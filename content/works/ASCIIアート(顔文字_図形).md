@@ -1,0 +1,43 @@
+---
+title: "ASCIIアート（顔文字/図形）"
+work: "ASCIIアート（顔文字/図形）"
+author: "【学名アルセスカブリ】"
+type: "詩"
+run: 20261122T2200_l1works
+link_audit: "P2全件実読判定→機械照合"
+---
+
+# ASCIIアート（顔文字/図形）
+
+（作者: 【学名アルセスカブリ】 ／ 類型: 詩 ／ 出典: [YJ-T172:56](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/172_雑談スレッド2/p0056.md)）
+
+## 冒頭（原文逐語・機械抽出）
+
+> ／￣￣￣￣￣￣ ＼
+
+> 
+
+> /⌒ヽ　 /　''''''　　　　　''''''　　　ヽ
+
+> 
+
+> | 　/ 　 |　（●）,　　　､（●）　　　|
+
+> 
+
+> |　|　 　|　　　 ,,ﾉ(､_, )ヽ､,,　　　　 |
+
+> 
+
+> |　|　 　|　　　 ｀-=ﾆ=- '　　　　　 |
+
+> 
+
+> | ｜　　 ! 　　　 ｀ﾆﾆ´　　　　　　.!
+
+> 
+
+
+→ 投稿元: [[full/YJ-T172#post-56|[YJ-T172:56](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/172_雑談スレッド2/p0056.md)]]
+
+※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。
