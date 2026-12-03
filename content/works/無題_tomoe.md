@@ -1,5 +1,5 @@
 ---
-title: "無題"
+title: "無題_tomoe"
 work: "無題"
 author: "tomoe"
 type: "脚本"
@@ -29,5 +29,7 @@ link_audit: "20261121T0743_l1works"
 **358** tomoe 2007-02-25T02:03:30+09:00 [#358](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T179/p4#post-358)
 
 私はニヴさんが私の理想とのギャップに苛立つことがある。何故私の想いの機微を汲み取ってくれないのか。
+
+
 
 でも、そういうあの人の個性がとても愛しい！ああ、好きなのに苛突く・・・・・あ、ぁァァぁぁああぁぁああぁああああぁ！

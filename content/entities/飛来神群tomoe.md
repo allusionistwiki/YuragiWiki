@@ -24,4 +24,4 @@ link_audit: "20261122T2100_l1en_deterministic"
 ## 関連創作（作品ページ）
 
 - [[works/保健所特殊コマンド急募|保健所特殊コマンド急募]]
-- [[works/無題_飛来神群tomoe|無題]]
+- [[works/無題_飛来神群tomoe|無題_飛来神群tomoe]]

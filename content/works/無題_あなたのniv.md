@@ -1,5 +1,5 @@
 ---
-title: "無題"
+title: "無題_あなたのniv"
 work: "無題"
 author: "あなたのniv"
 type: "その他創作"
@@ -20,5 +20,7 @@ link_audit: "20261121T0743_l1works"
 **870** あなたのniv 2008-06-17T23:56:23+09:00 [#870](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T095/p9#post-870)
 
 海の中にdrop、で死に結びつけらんないだろうか。
+
+
 
 水死したその命も焼け石に水、みたいな無常観を演出。

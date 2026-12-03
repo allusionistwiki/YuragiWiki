@@ -1,5 +1,5 @@
 ---
-title: "無題"
+title: "無題_宣伝大臣自重しやがれwww"
 work: "無題"
 author: "宣伝大臣自重しやがれwww"
 type: "短編・小説"
@@ -20,5 +20,7 @@ link_audit: "20261121T0743_l1works"
 **835** 宣伝大臣自重しやがれwww 2007-12-25T20:01:51+09:00 [#835](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T071/p9#post-835)
 
 一計を案じたゲッベルスの妻(彼女も九十九騎士だった)がある一言を告げたところ、
+
+
 
 その日から突然に彼の成功率は急上昇した。

@@ -1,5 +1,5 @@
 ---
-title: "無題"
+title: "無題_sillat"
 work: "無題"
 author: "sillat"
 type: "詩/短編・小説"

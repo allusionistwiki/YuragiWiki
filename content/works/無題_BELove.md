@@ -1,5 +1,5 @@
 ---
-title: "無題"
+title: "無題_belove"
 work: "無題"
 author: "BELove"
 type: "その他創作"
