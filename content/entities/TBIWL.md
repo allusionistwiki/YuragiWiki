@@ -18,15 +18,16 @@ link_audit: "20261122T2100_l1en_deterministic"
 > 「YES/NO の間にTBIWLがあると考えるからわからなくなる。三者の間にはCancel/Abort/Retryのような関係が成り立つ。」 [[full/YJ-T125|YJ-T125]]
 
 作中世界（または作中の学問体系）における概念。YES/NOの二極化を避けるための中間的な選択肢・関係性を示すものとして定義されている。
-> 「YES/NO の間にTBIWLがあると考えるからわからなくなる。
-
-三者の間にはCancel/Abort/Retryのような関係が成り立つ。」 [[full/YJ-T125|YJ-T125]]
 > 「要するにある事例に対して極端な肯定od否定の二極化された選択肢しか想定しない（できない）ことへの警鐘としての概念がＴＢＩＷＬだよ。」 [[full/YJ-T125|YJ-T125]]
 
 ---
 
 ※ 本記事は作中側抽出（Lane M）台帳からの決定論組立（v0.14 創作活動基準）。
 → [[entities_index|実体索引]] ／ [[entities_map/index|体系版索引]]
+
+## 対応する実世界参照（allusion 側）
+
+- [[allusion_entities/TBIWL|TBIWL]]（同義の実世界参照ページ）
 
 ## 同一名（別面）
 
