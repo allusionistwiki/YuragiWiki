@@ -77,11 +77,13 @@ run: publish
 - YJ-T071
 - YJ-T072
 - YJ-T073
+- YJ-T075
 - YJ-T076
 - YJ-T077
 - YJ-T078
 - YJ-T079
 - YJ-T081
+- YJ-T082
 - YJ-T083
 - YJ-T084
 - YJ-T085
@@ -92,6 +94,7 @@ run: publish
 - YJ-T090
 - YJ-T091
 - YJ-T092
+- YJ-T093
 - YJ-T094
 - YJ-T095
 - YJ-T096
@@ -142,6 +145,7 @@ run: publish
 - YJ-T146
 - YJ-T148
 - YJ-T149
+- YJ-T150
 - YJ-T151
 - YJ-T152
 - YJ-T154
