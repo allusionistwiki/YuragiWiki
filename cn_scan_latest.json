@@ -1,11 +1,11 @@
 {
- "scanned_files": 20994,
+ "scanned_files": 21996,
  "cn_total": 0,
  "cn_strict_total": 0,
  "non_jis_rare_total": 0,
  "char_counts": {},
  "top_files": [],
  "files_with_hits": 0,
- "method": "Unihan kSimplifiedVariant targets (Unicode 16.0.0) minus JP_SHARED(的了叶马乌风飞书东车); frontmatter+quoted(nested)+fenced/inline code+html comments/tags+URL+[[wiki]]+md link targets stripped",
- "scanned_at": "2026-12-04 02:37:22"
+ "method": "cn_gate._CN_STRICT + cp932 round-trip; frontmatter+quoted(nested)+fenced/inline code+html comments/tags+URL+[[wiki]]+md link targets stripped; JP_SHARED excluded",
+ "scanned_at": "2026-12-04 05:14:43"
 }
