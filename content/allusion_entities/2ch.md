@@ -66,3 +66,12 @@ IDを名前の素材として利用する実在の掲示板サイトとして言
 ---
 
 → [[allusion_entities/ルー|実世界参照 実体索引]] ／ [[allusions_index|実世界参照 索引]] ／ [[allusions_terms|対象名索引]]
+
+## 関連対象名（同一篇への共起）
+
+- [[allusion_entities/ひぐらしのなく頃に|ひぐらしのなく頃に]]（共起 4 篇）
+- [[allusion_entities/ギリシャ神話|ギリシャ神話]]（共起 3 篇）
+- [[allusion_entities/ハードボイルド|ハードボイルド]]（共起 3 篇）
+- [[allusion_entities/はてな|はてな]]（共起 3 篇）
+- [[allusion_entities/sage|sage]]（共起 2 篇）
+
