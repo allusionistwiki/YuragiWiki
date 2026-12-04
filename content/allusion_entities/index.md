@@ -2915,7 +2915,7 @@ run: publish
 - [[allusion_entities/伊耶那岐|伊耶那岐]]（1 篇）
 - [[allusion_entities/八岐大蛇|八岐大蛇]]（1 篇）
 - [[allusion_entities/吸血鬼|吸血鬼]]（1 篇）
-- [[works/スティックのりをスティックパンと間違える明太子丼の可能宇宙|太子]]（1 篇）
+- [[works/スティックのりをスティックパンの間違える明太子丼の可能宇宙|太子]]（1 篇）
 - [[allusion_entities/天之尾羽張|天之尾羽張]]（1 篇）
 - [[allusion_entities/岩戸隠れ|岩戸隠れ]]（1 篇）
 - [[allusion_entities/情欲の女神ウエイラナ|情欲の女神ウエイラナ]]（1 篇）
