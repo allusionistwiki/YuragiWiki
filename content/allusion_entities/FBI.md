@@ -1,11 +1,12 @@
 ---
 title: "FBI"
 run: publish
+type: "社会・制度"
 ---
 
 # FBI（実世界参照 実体）
 
-分類: その他 ／ 出現: 1 篇（YJ-T091）
+分類: 社会・制度 ／ 出現: 1 篇（YJ-T091）
 
 米国の連邦捜査局（Federal Bureau of Investigation）の略称として、作中組織「国家捜査局」のモデル・対比対象として明示されている。
 

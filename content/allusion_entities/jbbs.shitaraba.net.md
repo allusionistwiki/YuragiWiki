@@ -1,11 +1,12 @@
 ---
 title: "jbbs.shitaraba.net"
 run: publish
+type: "ブランド・商品"
 ---
 
 # jbbs.shitaraba.net（実世界参照 実体）
 
-分類: その他 ／ 出現: 1 篇（YJ-T045）
+分類: ブランド・商品 ／ 出現: 1 篇（YJ-T045）
 
 実在のBBSサイト（シタラバ）のURLが、議論スレッドへの参照として明示されている。
 

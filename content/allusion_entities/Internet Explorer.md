@@ -1,11 +1,12 @@
 ---
 title: "Internet Explorer"
 run: publish
+type: "ブランド・商品"
 ---
 
 # Internet Explorer（実世界参照 実体）
 
-分類: その他 ／ 篇横断: 4 篇
+分類: ブランド・商品 ／ 篇横断: 4 篇
 
 ブラウザのCookie削除手順を説明する際、対象として明示的に名前が挙げられている。
 

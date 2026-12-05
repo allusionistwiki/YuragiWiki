@@ -1,11 +1,12 @@
 ---
 title: "livedoor Wiki"
 run: publish
+type: "ブランド・商品"
 ---
 
 # livedoor Wiki（実世界参照 実体）
 
-分類: その他 ／ 出現: 1 篇（YJ-T162）
+分類: ブランド・商品 ／ 出現: 1 篇（YJ-T162）
 
 実在のWikiサービス名として、ゆらぎWikiのURLにおいて明示されている。
 

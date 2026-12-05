@@ -1,11 +1,12 @@
 ---
 title: "Magical Restaurant"
 run: publish
+type: "文学"
 ---
 
 # Magical Restaurant（実世界参照 実体）
 
-分類: その他 ／ 出現: 1 篇（YJ-T078）
+分類: 文学 ／ 出現: 1 篇（YJ-T078）
 
 作品タイトルや概念として、マジレス（真面目な返信）の略称が連想させるものとして明示されている。
 

@@ -1,11 +1,12 @@
 ---
 title: "April Fools' Day"
 run: publish
+type: "生活"
 ---
 
 # April Fools' Day（実世界参照 実体）
 
-分類: その他 ／ 出現: 1 篇（YJ-T078）
+分類: 生活 ／ 出現: 1 篇（YJ-T078）
 
 日付（4月1日）として、エイプ（猿）とリルフール（April Fool）の語呂合わせによる隠語の解説において明示されている。
 

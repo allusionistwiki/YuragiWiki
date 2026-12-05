@@ -1,11 +1,12 @@
 ---
 title: "JBBS"
 run: publish
+type: "社会・制度"
 ---
 
 # JBBS（実世界参照 実体）
 
-分類: その他 ／ 出現: 1 篇（YJ-T035）
+分類: 社会・制度 ／ 出現: 1 篇（YJ-T035）
 
 実在のBBSサービス名（livedoor JBBS）が、URLを通じて参照されている。
 

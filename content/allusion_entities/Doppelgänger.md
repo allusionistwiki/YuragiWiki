@@ -1,11 +1,12 @@
 ---
 title: "Doppelgänger"
 run: publish
+type: "科学・技術"
 ---
 
 # Doppelgänger（実世界参照 実体）
 
-分類: その他 ／ 出現: 1 篇（YJ-T037）
+分類: 科学・技術 ／ 出現: 1 篇（YJ-T037）
 
 「Doppel...接頭辞」「Doppelfenster二重窓」と、ドイツ語の語源・実在の言語学的事項を参照して用語の定義を行っている。
 

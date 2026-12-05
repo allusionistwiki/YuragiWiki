@@ -1,11 +1,12 @@
 ---
 title: "Hatena Keyword"
 run: publish
+type: "ブランド・商品"
 ---
 
 # Hatena Keyword（実世界参照 実体）
 
-分類: その他 ／ 出現: 1 篇（YJ-T146）
+分類: ブランド・商品 ／ 出現: 1 篇（YJ-T146）
 
 実在のWikiサービス名が用語集充実のための具体策として挙げられている
 

@@ -1,11 +1,12 @@
 ---
 title: "Unindentified Mythological Anormaly"
 run: publish
+type: "神話・宗教"
 ---
 
 # Unindentified Mythological Anormaly（実世界参照 実体）
 
-分類: その他 ／ 出現: 1 篇（YJ-T062）
+分類: 神話・宗教 ／ 出現: 1 篇（YJ-T062）
 
 投稿25でUMAの正式名称として英語表記が明示されている。
 

@@ -1,11 +1,12 @@
 ---
 title: "Rock-Paper-Scissors (Janken)"
 run: publish
+type: "ゲーム・遊戯"
 ---
 
 # Rock-Paper-Scissors (Janken)（実世界参照 実体）
 
-分類: その他 ／ 出現: 1 篇（YJ-T078）
+分類: ゲーム・遊戯 ／ 出現: 1 篇（YJ-T078）
 
 遊び・ゲームの名称として、世界各地に拡散する過程が神話的であることの代表例として挙げられている。
 

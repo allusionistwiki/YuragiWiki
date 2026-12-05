@@ -1,11 +1,12 @@
 ---
 title: "livedoor BBS"
 run: publish
+type: "ブランド・商品"
 ---
 
 # livedoor BBS（実世界参照 実体）
 
-分類: その他 ／ 出現: 1 篇（YJ-T162）
+分類: ブランド・商品 ／ 出現: 1 篇（YJ-T162）
 
 実在の掲示板サービス名として、記述BBSのURLにおいて明示されている。
 

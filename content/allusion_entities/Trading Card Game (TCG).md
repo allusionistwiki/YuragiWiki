@@ -1,11 +1,12 @@
 ---
 title: "Trading Card Game (TCG)"
 run: publish
+type: "ゲーム・遊戯"
 ---
 
 # Trading Card Game (TCG)（実世界参照 実体）
 
-分類: その他 ／ 出現: 1 篇（YJ-T078）
+分類: ゲーム・遊戯 ／ 出現: 1 篇（YJ-T078）
 
 ゲームジャンル名として、そのシステムやフォーマットが神話的に拡散する現象の主体として論じられている。
 

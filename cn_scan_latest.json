@@ -1,11 +1,26 @@
 {
- "scanned_files": 22045,
- "cn_total": 0,
+ "scanned_files": 22044,
+ "cn_total": 3,
  "cn_strict_total": 0,
- "non_jis_rare_total": 0,
- "char_counts": {},
- "top_files": [],
- "files_with_hits": 0,
- "method": "Unihan kSimplifiedVariant targets (Unicode 16.0.0) minus JP_SHARED(的了叶马乌风飞书东车); frontmatter+quoted(nested)+fenced/inline code+html comments/tags+URL+[[wiki]]+md link targets stripped",
- "scanned_at": "2026-12-05 21:59:12"
+ "non_jis_rare_total": 3,
+ "char_counts": {
+  "�": 3
+ },
+ "top_files": [
+  {
+   "file": "full\\YJ-T085.md",
+   "hits": 1
+  },
+  {
+   "file": "units\\YJ-T080.md",
+   "hits": 1
+  },
+  {
+   "file": "units\\YJ-T085.md",
+   "hits": 1
+  }
+ ],
+ "files_with_hits": 3,
+ "method": "cn_gate._CN_STRICT + cp932 round-trip; frontmatter+quoted(nested)+fenced/inline code+html comments/tags+URL+[[wiki]]+md link targets stripped; JP_SHARED excluded",
+ "scanned_at": "2026-12-05 23:19:20"
 }

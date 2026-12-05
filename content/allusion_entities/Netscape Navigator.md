@@ -1,11 +1,12 @@
 ---
 title: "Netscape Navigator"
 run: publish
+type: "ブランド・商品"
 ---
 
 # Netscape Navigator（実世界参照 実体）
 
-分類: その他 ／ 出現: 1 篇（YJ-T078）
+分類: ブランド・商品 ／ 出現: 1 篇（YJ-T078）
 
 ブラウザソフトの名称として、キャラクターの過去の設定（中毒）において明示的に言及されている。
 

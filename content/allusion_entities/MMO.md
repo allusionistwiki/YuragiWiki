@@ -1,11 +1,12 @@
 ---
 title: "MMO"
 run: publish
+type: "ゲーム・遊戯"
 ---
 
 # MMO（実世界参照 実体）
 
-分類: その他 ／ 篇横断: 2 篇
+分類: ゲーム・遊戯 ／ 篇横断: 2 篇
 
 作中ゲームのジャンル定義（Massive Multi-player Online）として明示
 

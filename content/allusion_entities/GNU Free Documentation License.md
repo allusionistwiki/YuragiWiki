@@ -1,11 +1,12 @@
 ---
 title: "GNU Free Documentation License"
 run: publish
+type: "社会・制度"
 ---
 
 # GNU Free Documentation License（実世界参照 実体）
 
-分類: その他 ／ 出現: 1 篇（YJ-T178）
+分類: 社会・制度 ／ 出現: 1 篇（YJ-T178）
 
 ウィキペディアのライセンスとして具体名を挙げて引用
 

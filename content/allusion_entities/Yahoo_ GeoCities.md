@@ -1,11 +1,12 @@
 ---
 title: "Yahoo! GeoCities"
 run: publish
+type: "ブランド・商品"
 ---
 
 # Yahoo! GeoCities（実世界参照 実体）
 
-分類: その他 ／ 出現: 1 篇（YJ-T077）
+分類: ブランド・商品 ／ 出現: 1 篇（YJ-T077）
 
 日記更新サイトのURLとして実在のWebホスティングサービス「geocities」を明示的に参照している。
 

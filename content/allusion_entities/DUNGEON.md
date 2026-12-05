@@ -1,11 +1,12 @@
 ---
 title: "DUNGEON"
 run: publish
+type: "ゲーム・遊戯"
 ---
 
 # DUNGEON（実世界参照 実体）
 
-分類: その他 ／ 出現: 1 篇（YJ-M2706511）
+分類: ゲーム・遊戯 ／ 出現: 1 篇（YJ-M2706511）
 
 語源変化（Siva=RudraからFirarudiaへ）の説明における類推例として挙げられた英単語
 

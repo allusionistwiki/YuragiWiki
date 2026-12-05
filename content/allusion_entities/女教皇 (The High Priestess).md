@@ -1,11 +1,12 @@
 ---
 title: "女教皇 (The High Priestess)"
 run: publish
+type: "ゲーム・遊戯"
 ---
 
 # 女教皇 (The High Priestess)（実世界参照 実体）
 
-分類: その他 ／ 出現: 1 篇（YJ-T172）
+分類: ゲーム・遊戯 ／ 出現: 1 篇（YJ-T172）
 
 タロットカードの一枚として実在のカード名が特定されている
 

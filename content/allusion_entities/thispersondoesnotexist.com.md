@@ -1,11 +1,12 @@
 ---
 title: "thispersondoesnotexist.com"
 run: publish
+type: "ブランド・商品"
 ---
 
 # thispersondoesnotexist.com（実世界参照 実体）
 
-分類: その他 ／ 出現: 1 篇（YJ-T028）
+分類: ブランド・商品 ／ 出現: 1 篇（YJ-T028）
 
 実在しない人物の顔写真を生成するWebサイトとしてURL付きで言及されている。
 
