@@ -1,9 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
 title: "TCGアプリの仕様案（プラン処理・神話概念）"
 work: "TCGアプリの仕様案（プラン処理・神話概念）"
 author: "からすとうさぎ"
-type: "設定資料"
+type: "設定文"
 run: 20261122T2200_l1works
 link_audit: "P2全件実読判定→機械照合"
 ---

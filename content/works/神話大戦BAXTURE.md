@@ -1,9 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
 title: "神話大戦BAXTURE"
 work: "神話大戦BAXTURE"
 author: "(匿名)"
-type: "劇中作品文"
+type: "劇中作品"
 run: 20261122T2200_l1worksP3
 link_audit: "P2全件実読判定→機械照合"
 ---

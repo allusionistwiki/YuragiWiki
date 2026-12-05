@@ -1,9 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
 title: "SM-TB-4（一休さん風ギャグ）"
 work: "SM-TB-4（一休さん風ギャグ）"
 author: "模倣者エンピツ"
-type: "劇中作品文"
+type: "劇中作品"
 run: 20261122T2200_l1works
 link_audit: "P2全件実読判定→機械照合"
 ---

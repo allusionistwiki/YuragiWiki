@@ -1,9 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
 title: "クラブでの黒服仕事とVIPルーム"
 work: "クラブでの黒服仕事とVIPルーム"
 author: "若い頃の木戸野"
-type: "物語"
+type: "小説"
 run: 20261122T2200_l1worksP3
 link_audit: "P2全件実読判定→機械照合"
 ---

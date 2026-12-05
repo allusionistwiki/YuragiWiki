@@ -1,9 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
 title: "宇宙怪獣大決戦2 【言語】VS【世界】！！"
 work: "宇宙怪獣大決戦2 【言語】VS【世界】！！"
 author: "言理の妖精語りて曰く、"
-type: "物語"
+type: "短編・小説"
 chains: 1
 run: 20261122T0920_l1works
 link_audit: "20261122T0920_l1works"

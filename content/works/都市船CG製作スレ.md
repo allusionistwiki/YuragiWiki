@@ -1,9 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
 title: "都市船CG製作スレ"
 work: "都市船CG製作スレ"
 author: "BELive"
-type: "設定資料"
+type: "設定文"
 chains: 2
 run: 20261121T0743_l1works
 link_audit: "20261121T0743_l1works"

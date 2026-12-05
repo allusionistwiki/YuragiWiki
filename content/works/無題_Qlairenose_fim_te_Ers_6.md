@@ -1,46 +1,23 @@
 ---
-
-tax_run: "20261205T1121_l1map"
-
 title: "無題_qlairenose_fim_te_ers_6"
-
 work: "無題"
-
 author: "Qlairenose fim te Ers（6）"
-
-type: "物語"
-
+type: "短編・小説"
 chains: 1
-
 run: 20261121T0743_l1works
-
 link_audit: "20261121T0743_l1works"
-
 ---
-
-
 
 # 無題
 
-
-
 （作者: Qlairenose fim te Ers（6） ／ 類型: 短編・小説 ／ 収録群: 1）
-
-
 
 ## 物語スレッド（YJ-T089） 群 g061
 
-
-
 - 話題: キュトス、キュトスの姉妹、戻れない、禁ずる結界
-
 - 掲載文脈: 絶叫で、クレアノーズがキュトス姉妹は戻れないとアルセスを拒絶する。
 
-
-
 **62** Qlairenose fim te Ers（6） 2006-08-08T22:21:36+09:00 [#62](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T089/#post-62)
-
-
 
 その濁った紫紺の瞳をぎょろりと上向かせて、クレアノーズはまるで狂女の如く喚いて叫ぶ。
 
@@ -171,4 +148,3 @@ link_audit: "20261121T0743_l1works"
 
 
 槍と刀が、中空で絡み合った。
-

@@ -1,9 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
 title: "超絶の究極ダンジョンPUNGEON"
 work: "超絶の究極ダンジョンPUNGEON"
 author: "【PUNGEON THE DUNGEON】"
-type: "設定資料"
+type: "設定文"
 run: 20261122T2200_l1works
 link_audit: "P2全件実読判定→機械照合"
 ---

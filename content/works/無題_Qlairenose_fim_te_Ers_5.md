@@ -1,46 +1,23 @@
 ---
-
-tax_run: "20261205T1121_l1map"
-
 title: "無題_qlairenose_fim_te_ers_5"
-
 work: "無題"
-
 author: "Qlairenose fim te Ers（5）"
-
-type: "物語"
-
+type: "短編・小説"
 chains: 1
-
 run: 20261121T0743_l1works
-
 link_audit: "20261121T0743_l1works"
-
 ---
-
-
 
 # 無題
 
-
-
 （作者: Qlairenose fim te Ers（5） ／ 類型: 短編・小説 ／ 収録群: 1）
-
-
 
 ## 物語スレッド（YJ-T089） 群 g060
 
-
-
 - 話題: —
-
 - 掲載文脈: 対峙で、クレアノーズがアルセスへ封じの刀を取り出し殺意を向ける。
 
-
-
 **61** Qlairenose fim te Ers（5） 2006-08-08T22:19:45+09:00 [#61](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T089/#post-61)
-
-
 
 「やあ、久しぶりだね、クレアノーズ」
 
@@ -159,4 +136,3 @@ link_audit: "20261121T0743_l1works"
 
 
 哄笑、いや、狂笑が誰もいない荒野に響き渡った。
-

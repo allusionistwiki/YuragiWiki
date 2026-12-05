@@ -1,9 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
 title: "ASCIIアート（顔文字/図形）"
 work: "ASCIIアート（顔文字/図形）"
 author: "【学名アルセスカブリ】"
-type: "韻文"
+type: "詩"
 run: 20261122T2200_l1works
 link_audit: "P2全件実読判定→機械照合"
 ---

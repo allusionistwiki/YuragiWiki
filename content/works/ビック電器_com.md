@@ -1,9 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
 title: "ビック電器.com"
 work: "ビック電器.com"
 author: "2"
-type: "メタ・議論"
+type: "販促文・宣伝文"
 chains: 1
 run: 20261121T0743_l1works
 link_audit: "20261121T0743_l1works"

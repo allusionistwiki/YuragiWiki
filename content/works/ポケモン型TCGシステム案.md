@@ -1,9 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
 title: "ポケモン型TCGシステム案"
 work: "ポケモン型TCGシステム案"
 author: "niv"
-type: "設定資料"
+type: "設定文"
 run: 20261122T2200_l1worksP3
 link_audit: "P2全件実読判定→機械照合"
 ---

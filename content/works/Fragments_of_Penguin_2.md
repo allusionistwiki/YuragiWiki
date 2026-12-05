@@ -1,9 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
 title: "Fragments of Penguin"
 work: "Fragments of Penguin"
 author: "雨が降っていた"
-type: "韻文"
+type: "詩"
 chains: 1
 run: 20261121T0743_l1works
 link_audit: "20261121T0743_l1works"

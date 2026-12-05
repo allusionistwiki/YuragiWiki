@@ -1,9 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
 title: "崩落の回廊-Gold four-"
 work: "崩落の回廊-Gold four-"
 author: "言理の妖精語りて曰く、"
-type: "韻文"
+type: "詩"
 run: 20261122T2200_l1worksP3
 link_audit: "P2全件実読判定→機械照合"
 ---

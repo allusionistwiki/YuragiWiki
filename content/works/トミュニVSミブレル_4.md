@@ -1,9 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
 title: "トミュニVSミブレル（4）"
 work: "トミュニVSミブレル（4）"
 author: "【トミュニ】　　　ＶＳミブレル　（4）"
-type: "物語"
+type: "短編・小説"
 chains: 1
 run: 20261121T0743_l1works
 link_audit: "20261121T0743_l1works"

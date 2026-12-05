@@ -1,9 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
 title: "TCGW第二回参加キャラ分析レポート"
 work: "TCGW第二回参加キャラ分析レポート"
 author: "RAY"
-type: "設定資料"
+type: "設定文"
 run: 20261122T2200_l1works
 link_audit: "P2全件実読判定→機械照合"
 ---

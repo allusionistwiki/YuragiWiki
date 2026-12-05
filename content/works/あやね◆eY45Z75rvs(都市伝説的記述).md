@@ -1,9 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
 title: "あやね◆eY45Z75rvs（都市伝説的記述）"
 work: "あやね◆eY45Z75rvs（都市伝説的記述）"
 author: "言理の妖精語りて曰く、"
-type: "伝承・記録"
+type: "伝承文"
 run: 20261122T2200_l1works
 link_audit: "P2全件実読判定→機械照合"
 ---

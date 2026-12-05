@@ -1,9 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
 title: "アマンとノルドールに関する対話（Avloniaへの言及）"
 work: "アマンとノルドールに関する対話（Avloniaへの言及）"
 author: "言の葉の精たち曰く、"
-type: "劇中作品文"
+type: "劇中作品"
 run: 20261122T2200_l1works
 link_audit: "P2全件実読判定→機械照合"
 ---

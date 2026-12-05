@@ -1,5 +1,4 @@
 ---
-tax_run: "20261205T1121_l1map"
 title: "TCGボイスドラマの試案"
 work: "TCGボイスドラマの試案"
 author: "bothhands"

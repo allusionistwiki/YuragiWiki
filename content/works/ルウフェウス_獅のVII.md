@@ -1,9 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
 title: "ルウフェウス「獅のＶＩＩ」"
 work: "ルウフェウス「獅のＶＩＩ」"
 author: "言理の妖精語りて曰く、"
-type: "劇中作品文"
+type: "劇中作品文(TCGカード・劇中ゲーム・劇中書物等の文面)"
 chains: 1
 run: 20261120T0902_l1works
 link_audit: "20261120T0902_l1works"

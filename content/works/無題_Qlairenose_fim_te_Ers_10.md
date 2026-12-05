@@ -1,46 +1,23 @@
 ---
-
-tax_run: "20261205T1121_l1map"
-
 title: "無題_qlairenose_fim_te_ers_10"
-
 work: "無題"
-
 author: "Qlairenose fim te Ers（10）"
-
-type: "物語"
-
+type: "短編・小説"
 chains: 1
-
 run: 20261121T0743_l1works
-
 link_audit: "20261121T0743_l1works"
-
 ---
-
-
 
 # 無題
 
-
-
 （作者: Qlairenose fim te Ers（10） ／ 類型: 短編・小説 ／ 収録群: 1）
-
-
 
 ## 物語スレッド（YJ-T089） 群 g065
 
-
-
 - 話題: —
-
 - 掲載文脈: 記述投稿：フラベウファが鎖でクレアノーズを阻止しアルセスを脱出させる創作。
 
-
-
 **66** Qlairenose fim te Ers（10） 2006-08-09T00:44:48+09:00 [#66](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T089/#post-66)
-
-
 
 振り下ろされた銀色の閃光は、しかし割って入った金色の光によって停止させられた。
 
@@ -123,4 +100,3 @@ link_audit: "20261121T0743_l1works"
 
 
 そう言って、かつての妹と、その主たる少年は、その場から姿を消した。
-

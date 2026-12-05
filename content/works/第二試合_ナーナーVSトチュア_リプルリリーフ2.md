@@ -1,9 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
 title: "第二試合：ナーナーVSトチュア＝リプルリリーフ2"
 work: "第二試合：ナーナーVSトチュア＝リプルリリーフ2"
 author: "第二試合：ナーナーVSトチュア＝リプルリリーフ2"
-type: "物語"
+type: "短編・小説"
 chains: 1
 run: 20261121T0743_l1works
 link_audit: "20261121T0743_l1works"
