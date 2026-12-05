@@ -1,6 +1,7 @@
 ---
 title: "AM"
 run: publish
+type: "文学"
 ---
 
 # AM（実世界参照 実体）

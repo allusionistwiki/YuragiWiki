@@ -1,6 +1,7 @@
 ---
 title: "Wiz小説"
 run: publish
+type: "文学"
 ---
 
 # Wiz小説（実世界参照 実体）

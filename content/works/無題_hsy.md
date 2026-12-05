@@ -1,23 +1,46 @@
 ---
+
+tax_run: "20261205T1121_l1map"
+
 title: "無題_hsy"
+
 work: "無題"
+
 author: "hsy"
-type: "短編・小説"
+
+type: "物語"
+
 chains: 4
+
 run: 20261122T0920_l1works
+
 link_audit: "20261122T0920_l1works"
+
 ---
+
+
 
 # 無題
 
+
+
 （作者: hsy ／ 類型: 短編・小説 ／ 収録群: 4）
+
+
 
 ## 芸術品・建築物・楽曲その他（YJ-T004） 群 g003
 
+
+
 - 話題: —
+
 - 掲載文脈: hsyが猛暑の台所で黴びた味噌汁を口にし、第一次地獄開放を連想した記述投稿。
 
+
+
 **11** hsy 2007-08-05T12:36:25+09:00 [#11](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T004/#post-11)
+
+
 
 > いかなるリビドーの元にこの傑作を世に送り出すのか
 
@@ -141,12 +164,21 @@ link_audit: "20261122T0920_l1works"
 
 　僕は神に、挑んだ。
 
+
+
 ## 芸術品・建築物・楽曲その他（YJ-T004） 群 g007
 
+
+
 - 話題: —
+
 - 掲載文脈: hsyがゆらぎ世界のリゾート曲やアルセス・ストーリーを想像した記述投稿。
 
+
+
 **17** hsy 2007-08-24T00:23:59+09:00 [#17](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T004/#post-17)
+
+
 
 http://homepage3.nifty.com/martianchronicles/resort.mp3
 
@@ -170,7 +202,11 @@ http://homepage3.nifty.com/martianchronicles/resort.mp3
 
 アルマによって食料全部食い荒されとか、酷い目にあう図しか浮かばないのだけど。
 
+
+
 **18** hsy 2007-09-21T00:15:25+09:00 [#18](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T004/#post-18)
+
+
 
 http://homepage3.nifty.com/martianchronicles/famicom.mp3
 
@@ -194,7 +230,11 @@ http://homepage3.nifty.com/martianchronicles/famicom.mp3
 
 ファミコン的、RPG的。
 
+
+
 **19** hsy 2007-11-04T07:20:26+09:00 [#19](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T004/#post-19)
+
+
 
 http://homepage3.nifty.com/martianchronicles/pianoren.mp3
 
@@ -218,12 +258,21 @@ http://homepage3.nifty.com/martianchronicles/pianoren.mp3
 
 そんな感じ。
 
+
+
 ## ゆらぎ実況スレッド5（YJ-T171） 群 g101
 
+
+
 - 話題: —
+
 - 掲載文脈: 巫女といちゃいちゃする九柱の神竜は虫に欲情すると雑談
 
+
+
 **171** hsy 2007-09-03T01:56:10+09:00 [#171](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T171/p2#post-171)
+
+
 
 >>167
 
@@ -235,12 +284,21 @@ http://homepage3.nifty.com/martianchronicles/pianoren.mp3
 
 虫に欲情するような変態ばっかりなんだ……！
 
+
+
 ## ゆらぎ実況スレッド5（YJ-T171） 群 g319
 
+
+
 - 話題: —
+
 - 掲載文脈: 墓守が墓参者や死霊の昔話を聴く形式の掌編集を構想する記述です。
 
+
+
 **534** hsy 2007-09-30T00:03:56+09:00 [#534](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T171/p6#post-534)
+
+
 
 墓守が墓参者や死霊の昔話を聴く、
 
@@ -251,3 +309,4 @@ http://homepage3.nifty.com/martianchronicles/pianoren.mp3
 
 
 まだ未定ですがたぶんやります。
+

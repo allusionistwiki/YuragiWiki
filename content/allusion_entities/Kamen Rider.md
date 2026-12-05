@@ -1,11 +1,12 @@
 ---
 title: "Kamen Rider"
 run: publish
+type: "芸能"
 ---
 
 # Kamen Rider（実世界参照 実体）
 
-分類: 映像 ／ 出現: 1 篇（YJ-T166）
+分類: 芸能 ／ 出現: 1 篇（YJ-T166）
 
 関連するWeb漫画の紹介対象として言及
 

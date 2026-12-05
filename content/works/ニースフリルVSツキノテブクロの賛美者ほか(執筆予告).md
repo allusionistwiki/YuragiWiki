@@ -1,8 +1,9 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "ニースフリルVSツキノテブクロの賛美者ほか（執筆予告）"
 work: "ニースフリルVSツキノテブクロの賛美者ほか（執筆予告）"
 author: "bothhands"
-type: "短編"
+type: "物語"
 run: 20261122T2200_l1works
 link_audit: "P2全件実読判定→機械照合"
 ---

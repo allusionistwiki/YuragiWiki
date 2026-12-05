@@ -1,6 +1,7 @@
 ---
 title: "BLACK CAT"
 run: publish
+type: "文学"
 ---
 
 # BLACK CAT（実世界参照 実体）

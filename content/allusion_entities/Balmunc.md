@@ -1,6 +1,7 @@
 ---
 title: "Balmunc"
 run: publish
+type: "文学"
 ---
 
 # Balmunc（実世界参照 実体）

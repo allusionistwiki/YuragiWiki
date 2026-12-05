@@ -1,6 +1,7 @@
 ---
 title: "チャンピオンRED"
 run: publish
+type: "文学"
 ---
 
 # チャンピオンRED（実世界参照 実体）

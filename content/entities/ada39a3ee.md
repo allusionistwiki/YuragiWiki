@@ -1,9 +1,10 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "ada39a3ee"
 run: 20261119T0932_l1en
 model: swift-1.5-iq3_xxs
 term: ""
-type: "概念"
+type: "概念・思想"
 count: 3
 generated: 2026-11-19T10:19:30.607361
 link_audit: "20261121T1430_l11en4aud"

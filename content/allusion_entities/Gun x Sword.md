@@ -1,11 +1,12 @@
 ---
 title: "Gun x Sword"
 run: publish
+type: "芸能"
 ---
 
 # Gun x Sword（実世界参照 実体）
 
-分類: 映像 ／ 出現: 1 篇（YJ-T166）
+分類: 芸能 ／ 出現: 1 篇（YJ-T166）
 
 アニメ作品の系譜比較の対象として言及
 

@@ -1,8 +1,9 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "屠殺彦ＶＳヒーローソード1"
 work: "屠殺彦ＶＳヒーローソード1"
 author: "第九試合：屠殺彦ＶＳヒーローソード1"
-type: "短編・小説"
+type: "物語"
 chains: 1
 run: 20261121T0743_l1works
 link_audit: "20261121T0743_l1works"

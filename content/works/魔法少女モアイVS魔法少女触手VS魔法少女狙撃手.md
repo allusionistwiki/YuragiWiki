@@ -1,8 +1,9 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "魔法少女モアイVS魔法少女触手VS魔法少女狙撃手"
 work: "魔法少女モアイVS魔法少女触手VS魔法少女狙撃手"
 author: "魔法少女モアイVS魔法少女触手VS魔法少女狙撃手"
-type: "短編・小説"
+type: "物語"
 chains: 1
 run: 20261121T0743_l1works
 link_audit: "20261121T0743_l1works"

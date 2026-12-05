@@ -1,6 +1,7 @@
 ---
 title: "Erehwon"
 run: publish
+type: "文学"
 ---
 
 # Erehwon（実世界参照 実体）

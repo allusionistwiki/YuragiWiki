@@ -1,11 +1,12 @@
 ---
 title: "Andy Mente"
 run: publish
+type: "芸能"
 ---
 
 # Andy Mente（実世界参照 実体）
 
-分類: 音楽 ／ 出現: 1 篇（YJ-T174）
+分類: 芸能 ／ 出現: 1 篇（YJ-T174）
 
 再生中のアルバム「SISMIC」のアーティスト名として明示
 

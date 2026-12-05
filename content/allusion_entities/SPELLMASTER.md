@@ -1,11 +1,12 @@
 ---
 title: "SPELLMASTER"
 run: publish
+type: "ゲーム・遊戯"
 ---
 
 # SPELLMASTER（実世界参照 実体）
 
-分類: ゲーム ／ 出現: 1 篇（YJ-T165）
+分類: ゲーム・遊戯 ／ 出現: 1 篇（YJ-T165）
 
 トレカゲーム風PBeM制作のきっかけとなった既存ゲームサイトとして言及
 

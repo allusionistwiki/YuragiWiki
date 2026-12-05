@@ -1,8 +1,9 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "PANGEONで夢を見続ける彼女（ファーゾナー事件）"
 work: "PANGEONで夢を見続ける彼女（ファーゾナー事件）"
 author: "第1回8番(I)有瀬昴"
-type: "小説"
+type: "物語"
 run: 20261122T2200_l1works
 link_audit: "P2全件実読判定→機械照合"
 ---

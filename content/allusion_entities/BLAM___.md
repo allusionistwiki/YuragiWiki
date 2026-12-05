@@ -1,6 +1,7 @@
 ---
 title: "BLAM!!!"
 run: publish
+type: "文学"
 ---
 
 # BLAM!!!（実世界参照 実体）

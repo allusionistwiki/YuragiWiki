@@ -1,6 +1,7 @@
 ---
 title: "GGスレイマン"
 run: publish
+type: "文学"
 ---
 
 # GGスレイマン（実世界参照 実体）

@@ -1,11 +1,12 @@
 ---
 title: "Drake's Equation"
 run: publish
+type: "科学・技術"
 ---
 
 # Drake's Equation（実世界参照 実体）
 
-分類: 科学 ／ 出現: 1 篇（YJ-T002）
+分類: 科学・技術 ／ 出現: 1 篇（YJ-T002）
 
 実在の天文学・宇宙生物学の概念であるドレイク方程式を作品名として引用する
 

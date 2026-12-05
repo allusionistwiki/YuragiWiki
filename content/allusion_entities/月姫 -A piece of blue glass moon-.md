@@ -1,11 +1,12 @@
 ---
 title: "月姫 -A piece of blue glass moon-"
 run: publish
+type: "芸能"
 ---
 
 # 月姫 -A piece of blue glass moon-（実世界参照 実体）
 
-分類: 映像 ／ 出現: 1 篇（YJ-T179）
+分類: 芸能 ／ 出現: 1 篇（YJ-T179）
 
 エーラマーンという作中要素のイメージ源として、実在のゲーム作品『月姫』内の「ワラキアの夜」を明示的に参照している
 

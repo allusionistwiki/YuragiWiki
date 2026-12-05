@@ -1,11 +1,12 @@
 ---
 title: "Italo Calvino"
 run: publish
+type: "歴史・人物"
 ---
 
 # Italo Calvino（実世界参照 実体）
 
-分類: 人物 ／ 出現: 1 篇（YJ-T172）
+分類: 歴史・人物 ／ 出現: 1 篇（YJ-T172）
 
 実在の作家名を挙げ、作品『狂えるオルランド』の作者として特定
 

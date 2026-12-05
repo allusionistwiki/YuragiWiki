@@ -1,11 +1,12 @@
 ---
 title: "Nice Boat"
 run: publish
+type: "芸能"
 ---
 
 # Nice Boat（実世界参照 実体）
 
-分類: 映像 ／ 出現: 1 篇（YJ-T171）
+分類: 芸能 ／ 出現: 1 篇（YJ-T171）
 
 ネットミーム・作品内の特定シーン（『School Days』）への言及として機能
 

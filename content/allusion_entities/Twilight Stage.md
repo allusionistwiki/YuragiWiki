@@ -1,11 +1,12 @@
 ---
 title: "Twilight Stage"
 run: publish
+type: "芸能"
 ---
 
 # Twilight Stage（実世界参照 実体）
 
-分類: 映像 ／ 出現: 1 篇（YJ-T078）
+分類: 芸能 ／ 出現: 1 篇（YJ-T078）
 
 ニコニコ動画におけるアイドルマスターのノベマス（小説風MAD）作品名として視聴記録されている。
 

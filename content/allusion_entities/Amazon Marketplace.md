@@ -1,11 +1,12 @@
 ---
 title: "Amazon Marketplace"
 run: publish
+type: "ブランド・商品"
 ---
 
 # Amazon Marketplace（実世界参照 実体）
 
-分類: ブランド ／ 出現: 1 篇（YJ-T166）
+分類: ブランド・商品 ／ 出現: 1 篇（YJ-T166）
 
 実在のオンライン書店サービス名を明示的に挙げている
 

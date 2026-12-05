@@ -1,6 +1,7 @@
 ---
 title: "Erlkonig"
 run: publish
+type: "文学"
 ---
 
 # Erlkonig（実世界参照 実体）

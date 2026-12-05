@@ -1,11 +1,12 @@
 ---
 title: "Kazuto Nakazawa"
 run: publish
+type: "歴史・人物"
 ---
 
 # Kazuto Nakazawa（実世界参照 実体）
 
-分類: 人物 ／ 出現: 1 篇（YJ-T166）
+分類: 歴史・人物 ／ 出現: 1 篇（YJ-T166）
 
 キル・ビルやビバップ等のアニメーション制作に関わった人物として言及
 

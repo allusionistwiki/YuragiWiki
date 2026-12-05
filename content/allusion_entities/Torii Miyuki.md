@@ -1,11 +1,12 @@
 ---
 title: "Torii Miyuki"
 run: publish
+type: "歴史・人物"
 ---
 
 # Torii Miyuki（実世界参照 実体）
 
-分類: 人物 ／ 出現: 1 篇（YJ-T166）
+分類: 歴史・人物 ／ 出現: 1 篇（YJ-T166）
 
 ニコニコ動画限定で活動している芸人として言及
 

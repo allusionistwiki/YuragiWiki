@@ -1,11 +1,12 @@
 ---
 title: "Takemikazuchi"
 run: publish
+type: "神話・宗教"
 ---
 
 # Takemikazuchi（実世界参照 実体）
 
-分類: 神話 ／ 出現: 1 篇（YJ-T035）
+分類: 神話・宗教 ／ 出現: 1 篇（YJ-T035）
 
 雷の神様を列挙するゲームにおける回答として名前が挙げられている
 

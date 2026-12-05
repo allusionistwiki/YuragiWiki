@@ -1,9 +1,10 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "オルガンローデーX１・デストロイア"
 run: 20261119T0932_l1en
 model: swift-1.5-iq3_xxs
 term: "オルガンローデーX１・デストロイア"
-type: "物品・武具"
+type: "物品"
 count: 3
 generated: 2026-11-19T10:12:37.152623
 link_audit: "20261121T1430_l11en4aud"

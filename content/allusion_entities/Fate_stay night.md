@@ -1,11 +1,12 @@
 ---
 title: "Fate/stay night"
 run: publish
+type: "ゲーム・遊戯"
 ---
 
 # Fate/stay night（実世界参照 実体）
 
-分類: ゲーム ／ 篇横断: 5 篇
+分類: ゲーム・遊戯 ／ 篇横断: 5 篇
 
 神話からの引用がある作品例として、実在のゲーム『Fate』を挙げている。
 

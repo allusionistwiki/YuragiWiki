@@ -1,11 +1,12 @@
 ---
 title: "Final Fantasy IX (FF)"
 run: publish
+type: "ゲーム・遊戯"
 ---
 
 # Final Fantasy IX (FF)（実世界参照 実体）
 
-分類: ゲーム ／ 出現: 1 篇（YJ-T056）
+分類: ゲーム・遊戯 ／ 出現: 1 篇（YJ-T056）
 
 キャラクター「アズーリア」の造形（ビビ）の比較対象として言及されている
 

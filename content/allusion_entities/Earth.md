@@ -1,6 +1,7 @@
 ---
 title: "Earth"
 run: publish
+type: "地理"
 ---
 
 # Earth（実世界参照 実体）

@@ -1,11 +1,12 @@
 ---
 title: "OVА"
 run: publish
+type: "芸能"
 ---
 
 # OVА（実世界参照 実体）
 
-分類: 映像 ／ 出現: 1 篇（YJ-T059）
+分類: 芸能 ／ 出現: 1 篇（YJ-T059）
 
 実在のアニメ制作形態（Original Video Animation）を希望対象として言及
 

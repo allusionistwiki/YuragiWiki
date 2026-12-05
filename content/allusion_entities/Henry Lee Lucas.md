@@ -1,11 +1,12 @@
 ---
 title: "Henry Lee Lucas"
 run: publish
+type: "歴史・人物"
 ---
 
 # Henry Lee Lucas（実世界参照 実体）
 
-分類: 人物 ／ 出現: 1 篇（YJ-T146）
+分類: 歴史・人物 ／ 出現: 1 篇（YJ-T146）
 
 実在の連続殺人犯の名前が召還対象として明示されている
 

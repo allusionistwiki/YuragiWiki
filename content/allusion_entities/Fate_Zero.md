@@ -1,6 +1,7 @@
 ---
 title: "Fate/Zero"
 run: publish
+type: "文学"
 ---
 
 # Fate/Zero（実世界参照 実体）

@@ -1,11 +1,12 @@
 ---
 title: "Microsoft"
 run: publish
+type: "ブランド・商品"
 ---
 
 # Microsoft（実世界参照 実体）
 
-分類: ブランド ／ 出現: 1 篇（YJ-T125）
+分類: ブランド・商品 ／ 出現: 1 篇（YJ-T125）
 
 Internet Explorerのサポートページへのリンク先として、実在企業名がURLに含まれている。
 

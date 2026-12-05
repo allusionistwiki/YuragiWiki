@@ -1,6 +1,7 @@
 ---
 title: "Nothung"
 run: publish
+type: "文学"
 ---
 
 # Nothung（実世界参照 実体）

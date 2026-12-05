@@ -1,11 +1,12 @@
 ---
 title: "Frederica Bernkastel"
 run: publish
+type: "歴史・人物"
 ---
 
 # Frederica Bernkastel（実世界参照 実体）
 
-分類: 人物 ／ 出現: 1 篇（YJ-T137）
+分類: 歴史・人物 ／ 出現: 1 篇（YJ-T137）
 
 実在人物と誤認された創作物（ひぐらし）のキャラクター名
 

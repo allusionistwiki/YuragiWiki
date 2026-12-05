@@ -1,6 +1,7 @@
 ---
 title: "Histories"
 run: publish
+type: "文学"
 ---
 
 # Histories（実世界参照 実体）

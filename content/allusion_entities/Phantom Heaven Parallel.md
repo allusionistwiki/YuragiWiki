@@ -1,11 +1,12 @@
 ---
 title: "Phantom Heaven Parallel"
 run: publish
+type: "芸能"
 ---
 
 # Phantom Heaven Parallel（実世界参照 実体）
 
-分類: 音楽 ／ 出現: 1 篇（YJ-T035）
+分類: 芸能 ／ 出現: 1 篇（YJ-T035）
 
 実在の曲名（または作品名）として、「ゆらぎは繰り返す」という概念を想起させる文脈で明示的に引用されている。
 

@@ -1,6 +1,7 @@
 ---
 title: "政令指定都市SAITAMA"
 run: publish
+type: "地理"
 ---
 
 # 政令指定都市SAITAMA（実世界参照 実体）

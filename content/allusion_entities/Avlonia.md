@@ -1,11 +1,12 @@
 ---
 title: "Avlonia"
 run: publish
+type: "ゲーム・遊戯"
 ---
 
 # Avlonia（実世界参照 実体）
 
-分類: ゲーム ／ 出現: 1 篇（YJ-T135）
+分類: ゲーム・遊戯 ／ 出現: 1 篇（YJ-T135）
 
 実在のMMORPG『Final Fantasy XI』の大陸名を、作中の地名命名に対する批判的比喩として使用
 

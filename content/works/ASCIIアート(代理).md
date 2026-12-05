@@ -1,8 +1,9 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "ASCIIアート（代理）"
 work: "ASCIIアート（代理）"
 author: "アルセス（紀神（えらい））"
-type: "詩"
+type: "韻文"
 run: 20261122T2200_l1works
 link_audit: "P2全件実読判定→機械照合"
 ---

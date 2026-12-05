@@ -1,11 +1,12 @@
 ---
 title: "ゲーテ (Johann Wolfgang von Goethe)"
 run: publish
+type: "歴史・人物"
 ---
 
 # ゲーテ (Johann Wolfgang von Goethe)（実世界参照 実体）
 
-分類: 人物 ／ 出現: 1 篇（YJ-T056）
+分類: 歴史・人物 ／ 出現: 1 篇（YJ-T056）
 
 作中の引用（詩）の出典として作者名が明示されている
 

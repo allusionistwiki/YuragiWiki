@@ -1,6 +1,7 @@
 ---
 title: "Bleiswijk"
 run: publish
+type: "地理"
 ---
 
 # Bleiswijk（実世界参照 実体）

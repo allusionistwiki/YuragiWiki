@@ -1,8 +1,9 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "ポルポルフィーナ二世と幻獣HF"
 work: "ポルポルフィーナ二世と幻獣HF"
 author: "タマラの冒険（劫）（5）"
-type: "短編"
+type: "物語"
 run: 20261122T2200_l1works
 link_audit: "P2全件実読判定→機械照合"
 ---

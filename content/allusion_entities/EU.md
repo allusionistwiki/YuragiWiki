@@ -1,6 +1,7 @@
 ---
 title: "EU"
 run: publish
+type: "地理"
 ---
 
 # EU（実世界参照 実体）

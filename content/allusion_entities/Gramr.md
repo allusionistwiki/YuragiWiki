@@ -1,6 +1,7 @@
 ---
 title: "Gramr"
 run: publish
+type: "文学"
 ---
 
 # Gramr（実世界参照 実体）

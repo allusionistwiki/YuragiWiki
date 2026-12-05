@@ -1,11 +1,12 @@
 ---
 title: "Final Fantasy II"
 run: publish
+type: "ゲーム・遊戯"
 ---
 
 # Final Fantasy II（実世界参照 実体）
 
-分類: ゲーム ／ 出現: 1 篇（YJ-T163）
+分類: ゲーム・遊戯 ／ 出現: 1 篇（YJ-T163）
 
 実在のゲーム『FF2』のBGM「町」をラジオBGMの参考曲として明示的に参照
 

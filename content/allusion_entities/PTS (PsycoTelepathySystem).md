@@ -1,11 +1,12 @@
 ---
 title: "PTS (PsycoTelepathySystem)"
 run: publish
+type: "科学・技術"
 ---
 
 # PTS (PsycoTelepathySystem)（実世界参照 実体）
 
-分類: 科学 ／ 出現: 1 篇（YJ-T089）
+分類: 科学・技術 ／ 出現: 1 篇（YJ-T089）
 
 作中世界における通信・五感増強技術の名称として定義され、SF的な技術体系の一部として機能。
 

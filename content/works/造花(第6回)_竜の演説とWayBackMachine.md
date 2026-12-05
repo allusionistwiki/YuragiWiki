@@ -1,8 +1,9 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "造花（第6回）：竜の演説とWayBack Machine"
 work: "造花（第6回）：竜の演説とWayBack Machine"
 author: "第１回３番（３／４）"
-type: "小説"
+type: "物語"
 run: 20261122T2200_l1worksP3
 link_audit: "P2全件実読判定→機械照合"
 ---

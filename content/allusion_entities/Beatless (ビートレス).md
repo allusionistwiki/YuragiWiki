@@ -1,6 +1,7 @@
 ---
 title: "Beatless (ビートレス)"
 run: publish
+type: "文学"
 ---
 
 # Beatless (ビートレス)（実世界参照 実体）

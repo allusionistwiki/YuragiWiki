@@ -1,11 +1,12 @@
 ---
 title: "Futsunomitama"
 run: publish
+type: "神話・宗教"
 ---
 
 # Futsunomitama（実世界参照 実体）
 
-分類: 神話 ／ 出現: 1 篇（YJ-T035）
+分類: 神話・宗教 ／ 出現: 1 篇（YJ-T035）
 
 タケミカヅチの得物（剣）として名前が挙げられている
 

@@ -1,6 +1,7 @@
 ---
 title: "Night John"
 run: publish
+type: "文学"
 ---
 
 # Night John（実世界参照 実体）

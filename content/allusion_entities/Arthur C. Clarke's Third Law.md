@@ -1,11 +1,12 @@
 ---
 title: "Arthur C. Clarke's Third Law"
 run: publish
+type: "科学・技術"
 ---
 
 # Arthur C. Clarke's Third Law（実世界参照 実体）
 
-分類: 科学 ／ 出現: 1 篇（YJ-T078）
+分類: 科学・技術 ／ 出現: 1 篇（YJ-T078）
 
 「高度に発達した魔術は科学と区別がつかない」という有名なSF的格言（クラークの第三法則）として、魔術記述の評価において引用されている。
 

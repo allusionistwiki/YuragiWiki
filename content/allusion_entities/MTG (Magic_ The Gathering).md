@@ -1,11 +1,12 @@
 ---
 title: "MTG (Magic: The Gathering)"
 run: publish
+type: "ゲーム・遊戯"
 ---
 
 # MTG (Magic: The Gathering)（実世界参照 実体）
 
-分類: ゲーム ／ 出現: 1 篇（YJ-T166）
+分類: ゲーム・遊戯 ／ 出現: 1 篇（YJ-T166）
 
 投稿470のURLに含まれる「Niv-Mizzet」は実在カードゲーム『マジック：ザ・ギャザリング』のカード名であり、TCGという文脈から同作品を指していると推測される
 

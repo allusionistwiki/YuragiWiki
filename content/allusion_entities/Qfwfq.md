@@ -1,6 +1,7 @@
 ---
 title: "Qfwfq"
 run: publish
+type: "文学"
 ---
 
 # Qfwfq（実世界参照 実体）

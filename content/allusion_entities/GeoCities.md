@@ -1,11 +1,12 @@
 ---
 title: "GeoCities"
 run: publish
+type: "ブランド・商品"
 ---
 
 # GeoCities（実世界参照 実体）
 
-分類: ブランド ／ 出現: 1 篇（YJ-T009）
+分類: ブランド・商品 ／ 出現: 1 篇（YJ-T009）
 
 実在のウェブホスティングサービス「GeoCities」のURLを、日記サイトの所在として提示する
 

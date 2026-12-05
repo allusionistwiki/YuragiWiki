@@ -1,11 +1,12 @@
 ---
 title: "Sugawara no Michizane"
 run: publish
+type: "歴史・人物"
 ---
 
 # Sugawara no Michizane（実世界参照 実体）
 
-分類: 人物 ／ 出現: 1 篇（YJ-T035）
+分類: 歴史・人物 ／ 出現: 1 篇（YJ-T035）
 
 雷神と結びつけられた怨霊として、Wikipediaからの引用文脈で名前が挙げられている
 

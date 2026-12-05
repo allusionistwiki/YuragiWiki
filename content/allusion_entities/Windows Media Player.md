@@ -1,11 +1,12 @@
 ---
 title: "Windows Media Player"
 run: publish
+type: "ブランド・商品"
 ---
 
 # Windows Media Player（実世界参照 実体）
 
-分類: ブランド ／ 出現: 1 篇（YJ-T095）
+分類: ブランド・商品 ／ 出現: 1 篇（YJ-T095）
 
 「WMP」と略称され、音楽プレイヤーソフトとして実在のソフトウェアを指して使用されている
 

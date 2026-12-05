@@ -1,11 +1,12 @@
 ---
 title: "Torihada Minoru"
 run: publish
+type: "歴史・人物"
 ---
 
 # Torihada Minoru（実世界参照 実体）
 
-分類: 人物 ／ 出現: 1 篇（YJ-T166）
+分類: 歴史・人物 ／ 出現: 1 篇（YJ-T166）
 
 鳥居みゆきとの対比・名前遊びの対象として言及
 

@@ -1,11 +1,12 @@
 ---
 title: "Samurai Champloo"
 run: publish
+type: "芸能"
 ---
 
 # Samurai Champloo（実世界参照 実体）
 
-分類: 映像 ／ 出現: 1 篇（YJ-T166）
+分類: 芸能 ／ 出現: 1 篇（YJ-T166）
 
 動画リンクおよびアニメ作品の系譜比較の対象として言及
 

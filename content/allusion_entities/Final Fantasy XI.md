@@ -1,11 +1,12 @@
 ---
 title: "Final Fantasy XI"
 run: publish
+type: "ゲーム・遊戯"
 ---
 
 # Final Fantasy XI（実世界参照 実体）
 
-分類: ゲーム ／ 篇横断: 2 篇
+分類: ゲーム・遊戯 ／ 篇横断: 2 篇
 
 RMTが規約違反である実在オンラインゲームとしてFF11を明示し、URL付きで参照している。
 

@@ -1,11 +1,12 @@
 ---
 title: "Combat Mission Beyond Overlord"
 run: publish
+type: "ゲーム・遊戯"
 ---
 
 # Combat Mission Beyond Overlord（実世界参照 実体）
 
-分類: ゲーム ／ 出現: 1 篇（YJ-T003）
+分類: ゲーム・遊戯 ／ 出現: 1 篇（YJ-T003）
 
 URL付きで実在のゲームタイトルを明示的に参照している
 

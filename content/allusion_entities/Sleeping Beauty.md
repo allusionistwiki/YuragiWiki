@@ -1,6 +1,7 @@
 ---
 title: "Sleeping Beauty"
 run: publish
+type: "文学"
 ---
 
 # Sleeping Beauty（実世界参照 実体）

@@ -1,6 +1,7 @@
 ---
 title: "JoJo's Bizarre Adventure"
 run: publish
+type: "文学"
 ---
 
 # JoJo's Bizarre Adventure（実世界参照 実体）

@@ -1,8 +1,9 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "TRPGセッションログ（新宿駅での友人誘導）"
 work: "TRPGセッションログ（新宿駅での友人誘導）"
 author: "よあけ"
-type: "劇中作品"
+type: "劇中作品文"
 run: 20261122T2200_l1works
 link_audit: "P2全件実読判定→機械照合"
 ---

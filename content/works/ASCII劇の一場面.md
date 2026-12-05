@@ -1,4 +1,5 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "ASCII劇の一場面"
 work: "ASCII劇の一場面"
 author: "アリアロー"

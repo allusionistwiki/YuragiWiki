@@ -1,6 +1,7 @@
 ---
 title: "DDD"
 run: publish
+type: "文学"
 ---
 
 # DDD（実世界参照 実体）

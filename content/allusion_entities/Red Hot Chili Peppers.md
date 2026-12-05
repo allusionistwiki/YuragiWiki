@@ -1,11 +1,12 @@
 ---
 title: "Red Hot Chili Peppers"
 run: publish
+type: "芸能"
 ---
 
 # Red Hot Chili Peppers（実世界参照 実体）
 
-分類: 音楽 ／ 出現: 1 篇（YJ-T166）
+分類: 芸能 ／ 出現: 1 篇（YJ-T166）
 
 デスノートのテーマ曲を歌ったバンドとして言及
 

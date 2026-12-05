@@ -1,6 +1,7 @@
 ---
 title: "テラ (Terra)"
 run: publish
+type: "地理"
 ---
 
 # テラ (Terra)（実世界参照 実体）

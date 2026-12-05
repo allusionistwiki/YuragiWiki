@@ -1,11 +1,12 @@
 ---
 title: "赤枝の騎士団 (The Red Branch Champions)"
 run: publish
+type: "神話・宗教"
 ---
 
 # 赤枝の騎士団 (The Red Branch Champions)（実世界参照 実体）
 
-分類: 神話 ／ 出現: 1 篇（YJ-T136）
+分類: 神話・宗教 ／ 出現: 1 篇（YJ-T136）
 
 トゥアハ・デ・ダナーンの故郷の世界に存在したとされる実在のケルト神話の集団名
 
