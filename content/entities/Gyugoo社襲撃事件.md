@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1219_l1rc"
+world: "現代系"
 subtype: "事件"
 title: "Gyugoo社襲撃事件"
 run: 20261122T2100_l1en
