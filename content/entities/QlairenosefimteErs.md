@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1601_l1rc"
-world: "言語魔術世界"
+world: "メタ・コミュニティ"
 subtype: "参加者活動"
 title: "Qlairenose fim te Ers"
 run: 20261122T2100_l1en
