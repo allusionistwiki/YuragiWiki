@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-world: "言語魔術世界"
+world: "メタ・コミュニティ"
 title: "オルガンローデX１－Xデストロイアチルドレン"
 run: 20261119T2042_l1en
 model: swift-1.5-iq3_xxs
