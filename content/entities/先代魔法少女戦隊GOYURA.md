@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1219_l1rc"
+world: "現代系"
 subtype: "一味・組"
 title: "先代魔法少女戦隊GOYURA"
 run: 20261122T2100_l1en

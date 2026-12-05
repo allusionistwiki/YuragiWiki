@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1219_l1rc"
+world: "メタ・コミュニティ"
 subtype: "企業・商組合"
 title: "七十二人委員会（Committee of 72）"
 run: 20261122T2100_l1en

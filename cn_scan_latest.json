@@ -1,11 +1,110 @@
 {
- "scanned_files": 22031,
- "cn_total": 0,
- "cn_strict_total": 0,
- "non_jis_rare_total": 0,
- "char_counts": {},
- "top_files": [],
- "files_with_hits": 0,
+ "scanned_files": 16222,
+ "cn_total": 2358,
+ "cn_strict_total": 2304,
+ "non_jis_rare_total": 54,
+ "char_counts": {
+  "�": 27,
+  "类": 2301,
+  "徯": 1,
+  "🍆": 1,
+  "变": 1,
+  "护": 1,
+  "說": 1,
+  "赖": 1,
+  "战": 1,
+  "鱓": 1,
+  "搔": 1,
+  "质": 1,
+  "螕": 9,
+  "ゔ": 6,
+  "捥": 1,
+  "哪": 2,
+  "吒": 2
+ },
+ "top_files": [
+  {
+   "file": "works\\ガンディスシャニティアの最高神螕神と網鋼螕の巡礼路.md",
+   "hits": 9
+  },
+  {
+   "file": "works\\キ神郷2.md",
+   "hits": 7
+  },
+  {
+   "file": "works\\ゆらぎ.md",
+   "hits": 5
+  },
+  {
+   "file": "works\\フィリスとナタク.md",
+   "hits": 5
+  },
+  {
+   "file": "works\\fragments_of_penguin.md",
+   "hits": 4
+  },
+  {
+   "file": "works\\きゅうりノウマとなすびノウシ.md",
+   "hits": 2
+  },
+  {
+   "file": "works\\けっこんしたい_ダイコン.md",
+   "hits": 2
+  },
+  {
+   "file": "works\\とうそうのけもの.md",
+   "hits": 2
+  },
+  {
+   "file": "works\\とうそうのけもの_2.md",
+   "hits": 2
+  },
+  {
+   "file": "works\\とうそうのけもの_3.md",
+   "hits": 2
+  },
+  {
+   "file": "works\\とうそうのけもの_4.md",
+   "hits": 2
+  },
+  {
+   "file": "works\\アストラルエミッション_ファーストドライブ.md",
+   "hits": 2
+  },
+  {
+   "file": "works\\アリス_アインシュタインら冥王眷族.md",
+   "hits": 2
+  },
+  {
+   "file": "works\\アリス_優れたる妹_妹以下.md",
+   "hits": 2
+  },
+  {
+   "file": "works\\アークヒーリング_ピュアヒーリング.md",
+   "hits": 2
+  },
+  {
+   "file": "works\\インサマリサ三部作完結編.md",
+   "hits": 2
+  },
+  {
+   "file": "works\\エッピグードゥーナル.md",
+   "hits": 2
+  },
+  {
+   "file": "works\\エテルネウス_グオネ.md",
+   "hits": 2
+  },
+  {
+   "file": "works\\クラフトインベイジョン_リリース.md",
+   "hits": 2
+  },
+  {
+   "file": "works\\コタトゥゥン.md",
+   "hits": 2
+  }
+ ],
+ "files_with_hits": 2309,
  "method": "cn_gate._CN_STRICT + cp932 round-trip; frontmatter+quoted(nested)+fenced/inline code+html comments/tags+URL+[[wiki]]+md link targets stripped; JP_SHARED excluded",
- "scanned_at": "2026-12-05 16:52:52"
+ "scanned_at": "2026-12-05 18:03:20"
 }

@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1434_l1rct"
+world: "キュトス世界"
 subtype: "経済"
 type: "仕組み"
 title: "G.R.I.M"
