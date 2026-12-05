@@ -1,97 +1,11 @@
 {
- "scanned_files": 14167,
- "cn_total": 903,
- "cn_strict_total": 903,
- "non_jis_rare_total": 903,
- "char_counts": {
-  "别": 3,
-  "种": 3,
-  "处": 1,
-  "类": 896
- },
- "top_files": [
-  [
-   1,
-   "works\\黒田速投.md"
-  ],
-  [
-   1,
-   "works\\黒歌子病.md"
-  ],
-  [
-   1,
-   "works\\黒の女王と黒銅の民.md"
-  ],
-  [
-   1,
-   "works\\黒き森の姫.md"
-  ],
-  [
-   1,
-   "works\\黄泉兎橋.md"
-  ],
-  [
-   1,
-   "works\\鰐.md"
-  ],
-  [
-   1,
-   "works\\魔路神群の多面的神格.md"
-  ],
-  [
-   1,
-   "works\\魔街第一層.md"
-  ],
-  [
-   1,
-   "works\\魔蒸気.md"
-  ],
-  [
-   1,
-   "works\\魔眼と魔体.md"
-  ],
-  [
-   1,
-   "works\\魔王役の台詞.md"
-  ],
-  [
-   1,
-   "works\\魔王ワレリィの信頼度低下.md"
-  ],
-  [
-   1,
-   "works\\魔王ネビロン.md"
-  ],
-  [
-   1,
-   "works\\魔王14歳online.md"
-  ],
-  [
-   1,
-   "works\\魔法料理.md"
-  ],
-  [
-   1,
-   "works\\魔法少女モアイvs魔法少女触手vs魔法少女狙撃手.md"
-  ],
-  [
-   1,
-   "works\\魔法少女きゆらの運命やいかに.md"
-  ],
-  [
-   1,
-   "works\\魔法少女きゆら.md"
-  ],
-  [
-   1,
-   "works\\魔法の定義.md"
-  ],
-  [
-   1,
-   "works\\魔法_第ショウ条_第キユラ項.md"
-  ]
- ],
- "files_with_hits": 903,
+ "scanned_files": 22045,
+ "cn_total": 0,
+ "cn_strict_total": 0,
+ "non_jis_rare_total": 0,
+ "char_counts": {},
+ "top_files": [],
+ "files_with_hits": 0,
  "method": "Unihan kSimplifiedVariant targets (Unicode 16.0.0) minus JP_SHARED(的了叶马乌风飞书东车); frontmatter+quoted(nested)+fenced/inline code+html comments/tags+URL+[[wiki]]+md link targets stripped",
- "scanned_at": "2026-12-05 21:11:12"
+ "scanned_at": "2026-12-05 21:59:12"
 }
