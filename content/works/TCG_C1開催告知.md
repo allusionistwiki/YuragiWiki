@@ -1,8 +1,9 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "TCG-C1開催告知"
 work: "TCG-C1開催告知"
 author: "かに"
-type: "販促文・宣伝文"
+type: "メタ・議論"
 chains: 1
 run: 20261121T0743_l1works
 link_audit: "20261121T0743_l1works"

@@ -1,23 +1,46 @@
 ---
+
+tax_run: "20261205T1121_l1map"
+
 title: "無題_p_c"
+
 work: "無題"
+
 author: "【P×C】"
+
 type: "脚本"
+
 chains: 1
+
 run: 20261121T0743_l1works
+
 link_audit: "20261121T0743_l1works"
+
 ---
+
+
 
 # 無題
 
+
+
 （作者: 【P×C】 ／ 類型: 脚本 ／ 収録群: 1）
+
+
 
 ## 紀神に関する記述スレッド（YJ-T037） 群 g046
 
+
+
 - 話題: —
+
 - 掲載文脈: アルセスやキュトスを交えた男女の会話劇を、実況のように書く。
 
+
+
 **101** 【P×C】 2006-07-25T18:30:01+09:00 [#101](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T037/p2#post-101)
+
+
 
 「あいつらは？」
 
@@ -140,3 +163,4 @@ link_audit: "20261121T0743_l1works"
 
 
 「ん……ペレンケテンヌル……」
+

@@ -1,9 +1,10 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "オルガンローデX１－Xデストロイアチルドレン"
 run: 20261119T2042_l1en
 model: swift-1.5-iq3_xxs
 term: "オルガンローデX１－Xデストロイアチルドレン"
-type: "物品・武具"
+type: "物品"
 count: 2
 generated: 2026-11-19T21:19:22.714418
 link_audit: "20261121T1430_l11en4aud"

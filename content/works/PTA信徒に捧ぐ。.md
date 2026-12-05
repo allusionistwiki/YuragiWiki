@@ -1,8 +1,10 @@
 ---
+tax_run: "20261205T1340_l1rcw"
+subtype: "運営・告知"
 title: "PTA信徒に捧ぐ。"
 work: "PTA信徒に捧ぐ。"
 author: "れき"
-type: "その他"
+type: "メタ・議論"
 run: 20261122T2200_l1works
 link_audit: "P2全件実読判定→機械照合"
 ---

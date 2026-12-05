@@ -1,8 +1,10 @@
 ---
+tax_run: "20261205T1418_l1rc"
+subtype: "スキル・ゲーム機構"
 title: "スキルパターンA"
 run: 20261122T2100_l1en
 term: "スキルパターンA"
-type: "作中実体"
+type: "技・能力・方法"
 count: 1
 link_audit: "20261122T2100_l1en_deterministic"
 ---

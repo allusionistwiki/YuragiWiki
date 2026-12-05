@@ -1,8 +1,11 @@
 ---
+tax_run: "20261205T1219_l1rc"
+aspect_of: "神威の双槍"
+subtype: "武具・衣装・装飾"
 title: "soldat"
 run: 20261122T2100_l1en
 term: "soldat"
-type: "作中実体"
+type: "物品"
 count: 1
 link_audit: "20261122T2100_l1en_deterministic"
 ---

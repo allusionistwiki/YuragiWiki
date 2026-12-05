@@ -1,23 +1,48 @@
 ---
+
+tax_run: "20261205T1340_l1rcw"
+
+subtype: "随筆"
+
 title: "無題_noel"
+
 work: "無題"
+
 author: "Noel"
-type: "その他創作"
+
+type: "メタ・議論"
+
 chains: 1
+
 run: 20261121T0743_l1works
+
 link_audit: "20261121T0743_l1works"
+
 ---
+
+
 
 # 無題
 
+
+
 （作者: Noel ／ 類型: その他創作 ／ 収録群: 1）
+
+
 
 ## パンゲオン・ザ・ダンジョン（YJ-T041） 群 g012
 
+
+
 - 話題: 最果ての二人
+
 - 掲載文脈: 批判。ノエルがガルディエーラと最果ての二人をやり直すと述べる。
 
+
+
 **15** Noel 2006-07-01T22:51:11+09:00 [#15](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T041/#post-15)
+
+
 
 間違ってガルディエーラと【最果ての二人】になっちまった……
 
@@ -28,3 +53,4 @@ link_audit: "20261121T0743_l1works"
 
 
 最初からやり直しだ……
+

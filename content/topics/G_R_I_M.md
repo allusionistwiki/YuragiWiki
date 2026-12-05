@@ -1,4 +1,7 @@
 ---
+tax_run: "20261205T1434_l1rct"
+subtype: "経済"
+type: "仕組み"
 title: "G.R.I.M"
 run: 20261119T1140_l1tp
 model: swift-1.5-iq3_xxs

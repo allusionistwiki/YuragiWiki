@@ -1,4 +1,5 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "PTA、観測庁"
 work: "PTA、観測庁"
 author: "【PTA】"

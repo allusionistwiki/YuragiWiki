@@ -1,8 +1,9 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "ビオロンVSブラスタ 決闘記"
 work: "ビオロンVSブラスタ 決闘記"
 author: "第二十二試合：ビオロンＶＳブラスタ3"
-type: "短編・小説"
+type: "物語"
 chains: 1
 run: 20261121T0743_l1works
 link_audit: "20261121T0743_l1works"

@@ -1,8 +1,10 @@
 ---
+tax_run: "20261205T1340_l1rcw"
+subtype: "短編"
 title: "†魔☆Fu☆スラッシュ†、ノヴァ・ステイシス"
 work: "†魔☆Fu☆スラッシュ†、ノヴァ・ステイシス"
 author: "第十八試合：停滞新生ＶＳ神生獣剣3"
-type: "詩/短編・小説"
+type: "物語"
 chains: 1
 run: 20261121T0743_l1works
 link_audit: "20261121T0743_l1works"

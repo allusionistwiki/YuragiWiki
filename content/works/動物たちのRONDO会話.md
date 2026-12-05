@@ -1,8 +1,9 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "動物たちのRONDO会話"
 work: "動物たちのRONDO会話"
 author: "言理の妖精語りて曰く、"
-type: "劇中作品"
+type: "劇中作品文"
 run: 20261122T2200_l1works
 link_audit: "P2全件実読判定→機械照合"
 ---

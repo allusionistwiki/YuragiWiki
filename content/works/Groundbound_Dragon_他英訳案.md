@@ -1,8 +1,10 @@
 ---
+tax_run: "20261205T1340_l1rcw"
+subtype: "システム考察"
 title: "Groundbound Dragon 他英訳案"
 work: "Groundbound Dragon 他英訳案"
 author: "niv"
-type: "その他創作"
+type: "メタ・議論"
 chains: 1
 run: 20261121T0743_l1works
 link_audit: "20261121T0743_l1works"

@@ -1,4 +1,5 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "SM-TB-4"
 work: "SM-TB-4"
 author: "模倣者エンピツ"

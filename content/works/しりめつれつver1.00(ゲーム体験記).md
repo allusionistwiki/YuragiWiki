@@ -1,8 +1,10 @@
 ---
+tax_run: "20261205T1430_l1rcw"
+subtype: "随筆"
 title: "しりめつれつ ver1.00（ゲーム体験記）"
 work: "しりめつれつ ver1.00（ゲーム体験記）"
 author: "言理の妖精語りて曰く、"
-type: "その他"
+type: "メタ・議論"
 run: 20261122T2200_l1works
 link_audit: "P2全件実読判定→機械照合"
 ---

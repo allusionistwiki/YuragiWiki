@@ -1,8 +1,9 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "百年迷宮の魔女アステリアwith南東からの脅威の眷属アウアウ"
 work: "百年迷宮の魔女アステリアwith南東からの脅威の眷属アウアウ"
 author: "辺見"
-type: "設定文"
+type: "設定資料"
 chains: 1
 run: 20261121T0743_l1works
 link_audit: "20261121T0743_l1works"

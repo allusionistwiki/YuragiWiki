@@ -1,8 +1,10 @@
 ---
+tax_run: "20261205T1219_l1rc"
+subtype: "一味・組"
 title: "魔法少女隊GOYURA"
 run: 20261122T2100_l1en
 term: "魔法少女隊GOYURA"
-type: "作中実体"
+type: "組織・勢力"
 count: 1
 link_audit: "20261122T2100_l1en_deterministic"
 ---

@@ -1,8 +1,10 @@
 ---
+tax_run: "20261205T1340_l1rcw"
+subtype: "物品・技設定"
 title: "ASCIIアート"
 work: "ASCIIアート"
 author: "言理の妖精語りて曰く、"
-type: "その他"
+type: "設定資料"
 run: 20261122T2200_l1works
 link_audit: "P2全件実読判定→機械照合"
 ---

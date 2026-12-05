@@ -1,8 +1,9 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "TCGロールプレイ（入室・挨拶）"
 work: "TCGロールプレイ（入室・挨拶）"
 author: "言理の妖精語りて曰く、"
-type: "劇中作品"
+type: "劇中作品文"
 run: 20261122T2200_l1worksP3
 link_audit: "P2全件実読判定→機械照合"
 ---

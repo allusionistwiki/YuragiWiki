@@ -1,8 +1,10 @@
 ---
+tax_run: "20261205T1219_l1rc"
+subtype: "映像・記録媒体"
 title: "宇宙怪獣大決戦2 【言語】VS【世界】！！"
 run: 20261122T2100_l1en
 term: "宇宙怪獣大決戦2 【言語】VS【世界】！！"
-type: "作中実体"
+type: "作中作品"
 count: 1
 link_audit: "20261122T2100_l1en_deterministic"
 ---

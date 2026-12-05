@@ -1,23 +1,46 @@
 ---
+
+tax_run: "20261205T1121_l1map"
+
 title: "無題_qlairenose_fim_te_ers_11"
+
 work: "無題"
+
 author: "Qlairenose fim te Ers（11）"
-type: "短編・小説"
+
+type: "物語"
+
 chains: 1
+
 run: 20261121T0743_l1works
+
 link_audit: "20261121T0743_l1works"
+
 ---
+
+
 
 # 無題
 
+
+
 （作者: Qlairenose fim te Ers（11） ／ 類型: 短編・小説 ／ 収録群: 1）
+
+
 
 ## 物語スレッド（YJ-T089） 群 g066
 
+
+
 - 話題: —
+
 - 掲載文脈: 記述投稿：戦後クレアノーズがアルセスを取り逃がした心情を姉妹と語る創作。
 
+
+
 **67** Qlairenose fim te Ers（11） 2006-08-09T01:04:02+09:00 [#67](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T089/#post-67)
+
+
 
 「終わりましたか58」
 
@@ -72,3 +95,4 @@ link_audit: "20261121T0743_l1works"
 
 
 ケルネー・ハーディリー著　『鼻晒のクレア』第三の紀　終
+

@@ -1,8 +1,10 @@
 ---
+tax_run: "20261205T1219_l1rc"
+subtype: "企業・商組合"
 title: "七十二人委員会（Committee of 72）"
 run: 20261122T2100_l1en
 term: "七十二人委員会（Committee of 72）"
-type: "作中実体"
+type: "組織・勢力"
 count: 1
 link_audit: "20261122T2100_l1en_deterministic"
 ---

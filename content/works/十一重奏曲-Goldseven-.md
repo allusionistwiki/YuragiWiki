@@ -1,8 +1,9 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "十一重奏曲-Gold seven-"
 work: "十一重奏曲-Gold seven-"
 author: "言理の妖精語りて曰く、"
-type: "詩"
+type: "韻文"
 run: 20261122T2200_l1worksP3
 link_audit: "P2全件実読判定→機械照合"
 ---

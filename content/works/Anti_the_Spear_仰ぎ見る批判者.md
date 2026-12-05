@@ -1,8 +1,9 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "Anti-the Spear / 仰ぎ見る批判者"
 work: "Anti-the Spear / 仰ぎ見る批判者"
 author: "言理の妖精語りて曰く、"
-type: "劇中作品文(TCGカード・劇中ゲーム・劇中書物等の文面)"
+type: "劇中作品文"
 chains: 1
 run: 20261121T0743_l1works
 link_audit: "20261121T0743_l1works"
