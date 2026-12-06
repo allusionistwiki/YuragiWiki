@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1434_l1rct"
-world: "言語魔術世界"
+world: "メタ・コミュニティ"
 subtype: "経済"
 type: "仕組み"
 title: "G.R.I.M"
