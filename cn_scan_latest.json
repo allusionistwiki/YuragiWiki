@@ -6,7 +6,6 @@
  "char_counts": {},
  "top_files": [],
  "files_with_hits": 0,
- "cn_gate_files_crosscheck": 0,
- "method": "Unihan kSimplifiedVariant targets minus JP_SHARED(的了叶马乌风飞书东车)+JIS(cp932) round-trip chars; frontmatter(CRLF対応)+quoted(nested)+fenced/inline code+html comments/tags+URL+[[wiki]]+md link targets stripped; cross-check cn_gate.find_cn",
- "scanned_at": "2026-12-07 02:17:51"
+ "method": "Unihan kSimplifiedVariant targets (Unicode 16.0.0) minus JP_SHARED(的了叶马乌风飞书东车); frontmatter+quoted(nested)+fenced/inline code+html comments/tags+URL+[[wiki]]+md link targets stripped",
+ "scanned_at": "2026-12-07 04:25:39"
 }
