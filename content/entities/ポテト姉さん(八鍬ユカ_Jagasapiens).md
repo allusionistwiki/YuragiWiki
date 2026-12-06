@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1219_l1rc"
-class: "人物/人物/魔法少女きゆら"
+class: "人物/人物/ゆらぎ実況スレッド・ポ"
 world: "現代系"
 subtype: "登場人物"
 title: "ポテト姉さん（八鍬ユカ/Jaga sapiens）"

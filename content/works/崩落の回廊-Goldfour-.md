@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-class: "韻文/単発/g0・崩"
+class: "韻文/歌曲・歌詞スレ/g0・崩"
 title: "崩落の回廊-Gold four-"
 work: "崩落の回廊-Gold four-"
 author: "言理の妖精語りて曰く、"

@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1352_l1rct"
-class: "仕組み/仕組み/共通"
+class: "仕組み/仕組み/【参加者必見】まずいかもスレ"
 subtype: "技術・魔法"
 type: "仕組み"
 title: "ALTH"

@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-class: "設定資料/人物設定/ドゥリグァ（Driguha）"
+class: "設定資料/宗教・神格設定/ドゥリグァ（Driguha）"
 title: "ドゥリグァ（Driguha）"
 work: "ドゥリグァ（Driguha）"
 author: "ドラッヘンリーゼ"

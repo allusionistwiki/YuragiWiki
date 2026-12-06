@@ -7,7 +7,7 @@ run: publish
 
 最小区分（葉）はすべて 20 件以下。上位区分（大分類/テーマ軸）に件数制約なし。
 
-## allusion_entities（6975 件）
+## allusion_entities（20340 件）
 
 - [[categories/allusion_entities__ゲーム・遊戯|ゲーム・遊戯]]
 - [[categories/allusion_entities__ブランド・商品|ブランド・商品]]
@@ -21,7 +21,7 @@ run: publish
 - [[categories/allusion_entities__芸能|芸能]]
 - [[categories/allusion_entities__言語|言語]]
 
-## entities（18923 件）
+## entities（29927 件）
 
 - [[categories/entities__メタ・外界|メタ・外界]]
 - [[categories/entities__人物|人物]]
@@ -37,7 +37,7 @@ run: publish
 - [[categories/entities__組織・勢力|組織・勢力]]
 - [[categories/entities__言語|言語]]
 
-## topics（1088 件）
+## topics（1640 件）
 
 - [[categories/topics__世界観|世界観]]
 - [[categories/topics__人物・存在|人物・存在]]
@@ -45,7 +45,7 @@ run: publish
 - [[categories/topics__企画・活動|企画・活動]]
 - [[categories/topics__出来事|出来事]]
 
-## works（34033 件）
+## works（34938 件）
 
 - [[categories/works__その他|その他]]
 - [[categories/works__その他創作|その他創作]]

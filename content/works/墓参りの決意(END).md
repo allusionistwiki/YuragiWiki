@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-class: "物語/単発/g0・35"
+class: "物語/企画リレー小説スレッド/g0・墓"
 title: "墓参りの決意（END）"
 work: "墓参りの決意（END）"
 author: "第1回8番(XI)"

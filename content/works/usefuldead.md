@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-class: "韻文/単発/g0・u"
+class: "韻文/歌曲・歌詞スレ/g0・u"
 title: "useful dead"
 work: "useful dead"
 author: "言理の妖精語りて曰く、"

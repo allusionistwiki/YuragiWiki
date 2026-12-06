@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-class: "設定資料/雑設定/共通・魔"
+class: "設定資料/TCG・ゲーム設定/共通"
 title: "魔女狩りTRPGの設定案"
 work: "魔女狩りTRPGの設定案"
 author: "言理の妖精語りて曰く、"

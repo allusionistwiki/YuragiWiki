@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1219_l1rc"
-class: "場所/場所/YJ-M2706511"
+class: "場所/場所/パンゲオン・ザ・ダンジョン"
 world: "メタ・コミュニティ"
 subtype: "建造物・施設"
 title: "PUNGEON"

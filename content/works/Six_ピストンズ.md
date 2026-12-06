@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-class: "韻文/単発/g0・S"
+class: "韻文/練習・チラシの裏・書き殴りスレ/g0"
 title: "S i X・ピストンズ"
 work: "S i X・ピストンズ"
 author: "言理の妖精語りて曰く、"

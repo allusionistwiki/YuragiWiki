@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-class: "物語/単発/g0・03"
+class: "物語/企画リレー小説スレッド/g0・ア"
 title: "アルスタと刑事の対話（PANGEON内劇中）"
 work: "アルスタと刑事の対話（PANGEON内劇中）"
 author: "第１回３番（２／４）"

@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-class: "設定資料/雑設定/ポニーにならいて"
+class: "設定資料/宗教・神格設定/ポニー教"
 title: "PonyTaleAppetites"
 work: "PonyTaleAppetites"
 author: "模倣者エンピツ"

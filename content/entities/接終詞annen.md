@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1219_l1rc"
-class: "言語/言語/言語を作ろう"
+class: "言語/言語/言語を作ろう・接"
 world: "言語魔術世界"
 subtype: "造語体系"
 title: "接終詞annen"

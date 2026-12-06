@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-class: "設定資料/雑設定/ニヴの怪発明"
+class: "設定資料/人物設定/ニヴの怪発明"
 title: "Ray＠緋叉女"
 work: "Ray＠緋叉女"
 author: "niv"

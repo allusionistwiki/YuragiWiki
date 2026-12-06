@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-class: "設定資料/世界観・概念設定/ルール"
+class: "設定資料/TCG・ゲーム設定/ルール"
 title: "TRPGキャラクター作成ルール"
 work: "TRPGキャラクター作成ルール"
 author: "ザリス"

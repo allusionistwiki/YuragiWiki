@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-class: "韻文/単発/g0・A"
+class: "韻文/雑談スレッド2/g0"
 title: "ASCIIアート（顔文字/図形）"
 work: "ASCIIアート（顔文字/図形）"
 author: "【学名アルセスカブリ】"

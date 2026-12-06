@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1219_l1rc"
-class: "物品/物品/汎用記述スレッド３"
+class: "物品/物品/ゆらぎ実況スレッド5・G"
 world: "メタ・コミュニティ"
 subtype: "乗り物"
 title: "Gyugoo蒸気船"

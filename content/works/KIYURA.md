@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1340_l1rcw"
-class: "設定資料/メタ設定/KIYURA"
+class: "設定資料/言語・用語設定/KIYURA"
 subtype: "人物設定"
 title: "KIYURA"
 work: "KIYURA"

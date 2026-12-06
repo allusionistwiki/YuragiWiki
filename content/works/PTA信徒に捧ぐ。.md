@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1340_l1rcw"
-class: "メタ・議論/単発/g0・P"
+class: "メタ・議論/ゆらぎの実験室/g0"
 world: "現代系"
 subtype: "運営・告知"
 title: "PTA信徒に捧ぐ。"

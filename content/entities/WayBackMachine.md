@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1219_l1rc"
-class: "物品/物品/企画リレー小説スレッド"
+class: "物品/物品/現代系"
 world: "現代系"
 subtype: "魔道具・遺物・機器"
 title: "WayBack Machine"

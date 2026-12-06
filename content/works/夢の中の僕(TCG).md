@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-class: "韻文/単発/g0・夢"
+class: "韻文/二重世界スレッド/g0"
 title: "夢の中の僕（TCG）"
 work: "夢の中の僕（TCG）"
 author: "言理の妖精語りて曰く、"

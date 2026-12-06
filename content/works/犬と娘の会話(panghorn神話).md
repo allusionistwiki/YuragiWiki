@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-class: "物語/単発/g0・46"
+class: "物語/１００人の死者たち/g0"
 title: "犬と娘の会話（panghorn神話）"
 work: "犬と娘の会話（panghorn神話）"
 author: "言理の妖精語りて曰く、"

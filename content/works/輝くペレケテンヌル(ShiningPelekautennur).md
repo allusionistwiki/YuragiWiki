@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-class: "韻文/単発/g0・輝"
+class: "韻文/二次裏/g0"
 title: "輝くペレケテンヌル（Shining Pelekautennur）"
 work: "輝くペレケテンヌル（Shining Pelekautennur）"
 author: "言理の妖精語りて曰く、"

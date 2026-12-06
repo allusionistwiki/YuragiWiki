@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-class: "物語/単発/g0・56"
+class: "物語/企画リレー小説スレッド/g0・造"
 title: "造花（第6回）：竜の演説とWayBack Machine"
 work: "造花（第6回）：竜の演説とWayBack Machine"
 author: "第１回３番（３／４）"

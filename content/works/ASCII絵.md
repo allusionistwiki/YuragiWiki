@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1340_l1rcw"
-class: "設定資料/雑設定/アレの霊廟／談話の間"
+class: "設定資料/場所・地域設定/アレの霊廟"
 subtype: "物品・技設定"
 title: "ASCII絵"
 work: "ASCII絵"

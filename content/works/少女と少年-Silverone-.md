@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-class: "韻文/単発/g0・少"
+class: "韻文/歌曲・歌詞スレ/g0・少"
 title: "少女と少年-Silver one-"
 work: "少女と少年-Silver one-"
 author: "言理の妖精語りて曰く、"

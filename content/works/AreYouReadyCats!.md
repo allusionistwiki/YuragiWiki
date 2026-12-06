@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-class: "韻文/単発/g0・A"
+class: "韻文/必殺技・大魔法・特殊アイテム/g0"
 title: "Are You Ready Cats！"
 work: "Are You Ready Cats！"
 author: "言理の妖精語りて曰く、"

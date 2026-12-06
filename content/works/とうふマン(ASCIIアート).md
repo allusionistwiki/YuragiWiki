@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1430_l1rcw"
-class: "メタ・議論/単発/g0・と"
+class: "メタ・議論/外典【女の子だけが使える秘密の魔法 】魔導書/g0"
 subtype: "随筆"
 title: "とうふマン（ASCIIアート）"
 work: "とうふマン（ASCIIアート）"
