@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "概念・思想/概念・思想/物語スレッド"
 world: "メタ・コミュニティ"
 title: "PTS"
 run: 20261122T1200_enK_l1en

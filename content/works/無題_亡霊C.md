@@ -2,6 +2,8 @@
 
 tax_run: "20261205T1340_l1rcw"
 
+class: "物語/１００人の死者たち/g005"
+
 subtype: "断片・構想"
 
 title: "無題_亡霊c"

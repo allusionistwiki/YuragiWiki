@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1601_l1rc"
+class: "メタ・外界/メタ・外界/罠トルソー"
 world: "言語魔術世界"
 subtype: "参加者活動"
 title: "Qlairenose fim te Ers"

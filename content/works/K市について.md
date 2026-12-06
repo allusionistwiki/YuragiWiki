@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "物語/物語スレッド/g155"
 title: "K市について"
 work: "K市について"
 author: "K市について"

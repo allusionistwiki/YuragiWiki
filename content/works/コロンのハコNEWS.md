@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1340_l1rcw"
+class: "メタ・議論/竜の記述空間/g016"
 subtype: "運営・告知"
 title: "コロンのハコNEWS"
 work: "コロンのハコNEWS"

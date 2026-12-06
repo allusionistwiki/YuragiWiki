@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "設定資料/雑設定/汎用記述スレッド・w"
 title: "way runner"
 work: "way runner"
 author: "：リーデ・ヘルサル語りて曰く、"

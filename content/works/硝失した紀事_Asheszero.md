@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "韻文/歌曲・歌詞スレ/g009"
 title: "硝失した紀事-Asheszero-"
 work: "硝失した紀事-Asheszero-"
 author: "言理の妖精語りて曰く、"

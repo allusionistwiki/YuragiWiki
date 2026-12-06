@@ -2,6 +2,8 @@
 
 tax_run: "20261205T1340_l1rcw"
 
+class: "韻文/アルセスにひどいことされたら報告するスレ/g041"
+
 subtype: "歌詞"
 
 title: "無題_belove"

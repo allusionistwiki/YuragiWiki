@@ -2,6 +2,8 @@
 
 tax_run: "20261205T1121_l1map"
 
+class: "物語/物語スレッド/g055"
+
 title: "無題_qlairenose_fim_te_ers_3"
 
 work: "無題"

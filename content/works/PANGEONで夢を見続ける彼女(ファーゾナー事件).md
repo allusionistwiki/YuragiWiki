@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "物語/単発/g0・00"
 title: "PANGEONで夢を見続ける彼女（ファーゾナー事件）"
 work: "PANGEONで夢を見続ける彼女（ファーゾナー事件）"
 author: "第1回8番(I)有瀬昴"

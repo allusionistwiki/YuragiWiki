@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "設定資料/地図・地誌設定/共通"
 title: "世界地図（ASCIIアート）"
 work: "世界地図（ASCIIアート）"
 author: "言理の妖精語りて曰く、"

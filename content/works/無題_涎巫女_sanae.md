@@ -2,6 +2,8 @@
 
 tax_run: "20261205T1121_l1map"
 
+class: "脚本/ゆらぎ実況スレッド2/g221"
+
 title: "無題_涎巫女_sanae"
 
 work: "無題"

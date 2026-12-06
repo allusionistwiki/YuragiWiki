@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "設定資料/世界観・概念設定/プラン"
 title: "プランH"
 work: "プランH"
 author: "たんぽぽ"

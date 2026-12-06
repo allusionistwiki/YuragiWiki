@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "メタ・議論/単発/g0・T"
 title: "TCG"
 work: "TCG"
 author: "からすとうさぎ"

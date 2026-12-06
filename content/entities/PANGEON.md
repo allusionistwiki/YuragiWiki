@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1219_l1rc"
+class: "場所/場所/汎用記述スレッド 2"
 world: "メタ・コミュニティ"
 subtype: "宇宙・世界・次元"
 title: "PANGEON"
@@ -31,6 +32,7 @@ link_audit: "20261122T2100_l1en_deterministic"
 
 - [[works/PANGEONで夢を見続ける彼女(ファーゾナー事件)|PANGEONで夢を見続ける彼女（ファーゾナー事件）]]
 - [[works/pangeon|PANGEON]]
+- [[works/pangeon_2|Pangeon]]
 - [[works/アルスタと刑事の対話(PANGEON内劇中)|アルスタと刑事の対話（PANGEON内劇中）]]
 - [[works/アンリエッタとデフォン|アンリエッタとデフォン]]
 - [[works/マグドール卿の遺言とシナリオ|マグドール卿の遺言とシナリオ]]

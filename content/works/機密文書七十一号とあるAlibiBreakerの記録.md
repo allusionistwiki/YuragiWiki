@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "物語/単発/g0・43"
 title: "機密文書七十一号とあるAlibi Breakerの記録"
 work: "機密文書七十一号とあるAlibi Breakerの記録"
 author: "言理の妖精語りて曰く、"

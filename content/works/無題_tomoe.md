@@ -2,6 +2,8 @@
 
 tax_run: "20261205T1121_l1map"
 
+class: "脚本/ゆらぎラジオ/g156+g160"
+
 title: "無題_tomoe"
 
 work: "無題"

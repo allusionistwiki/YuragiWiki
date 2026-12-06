@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "メタ・議論/紀人・新しき神に関するスレッド/g057"
 title: "ビック電器.com"
 work: "ビック電器.com"
 author: "2"

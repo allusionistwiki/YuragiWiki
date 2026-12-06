@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "設定資料/メタ設定/TCG"
 title: "TCGプラン交換システム"
 work: "TCGプラン交換システム"
 author: "からすとうさぎ"

@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "韻文/ゆらぎラジオ/g082"
 title: "USBメモリ、やっ、あっ、らめぇ"
 work: "USBメモリ、やっ、あっ、らめぇ"
 author: "Niv"

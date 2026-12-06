@@ -2,6 +2,8 @@
 
 tax_run: "20261205T1340_l1rcw"
 
+class: "メタ・議論/ゆらぎラジオ/g087+g126+g192"
+
 subtype: "随筆"
 
 title: "無題_niv"

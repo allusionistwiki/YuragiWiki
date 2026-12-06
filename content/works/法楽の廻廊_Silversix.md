@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "韻文/歌曲・歌詞スレ/g010"
 title: "法楽の廻廊-Silversix-"
 work: "法楽の廻廊-Silversix-"
 author: "言理の妖精語りて曰く、"

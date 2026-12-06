@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "設定資料/メタ設定/TCG"
 title: "ポケモン型TCGシステム案"
 work: "ポケモン型TCGシステム案"
 author: "niv"

@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1219_l1rc"
+class: "人物/人物/ゆらぎ市"
 subtype: "登場人物"
 title: "ターゲットD号"
 run: 20261122T2100_l1en

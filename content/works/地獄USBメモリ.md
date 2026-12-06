@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1340_l1rcw"
+class: "設定資料/雑設定/ゆらぎラジオ"
 subtype: "物品・技設定"
 title: "地獄USBメモリ"
 work: "地獄USBメモリ"

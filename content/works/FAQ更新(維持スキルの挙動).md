@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "設定資料/TCG・ゲーム設定/共通"
 title: "FAQ更新（維持スキルの挙動）"
 work: "FAQ更新（維持スキルの挙動）"
 author: "782"

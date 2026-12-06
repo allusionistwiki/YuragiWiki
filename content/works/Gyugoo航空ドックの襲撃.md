@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "物語/単発/g0・00"
 title: "Gyugoo航空ドックの襲撃"
 work: "Gyugoo航空ドックの襲撃"
 author: "言理の妖精語りて曰く、"

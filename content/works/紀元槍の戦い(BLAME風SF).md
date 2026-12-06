@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "物語/単発/g0・51"
 title: "紀元槍の戦い（BLAME風SF）"
 work: "紀元槍の戦い（BLAME風SF）"
 author: "言理の妖精語りて曰く、"

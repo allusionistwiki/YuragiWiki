@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "メタ・議論/ニヴの怪発明/g397"
 title: "TCG非公式試合参加募集"
 work: "TCG非公式試合参加募集"
 author: "スロウリィ"

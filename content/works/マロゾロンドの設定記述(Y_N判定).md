@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "設定資料/人物設定/マロゾロンド"
 title: "マロゾロンドの設定記述（Y/N判定）"
 work: "マロゾロンドの設定記述（Y/N判定）"
 author: "bothhands"

@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "設定資料/人物設定/アレ"
 title: "義国関連Wiki記述"
 work: "義国関連Wiki記述"
 author: "言理の妖精語りて曰く、"

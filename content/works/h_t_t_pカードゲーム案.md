@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "設定資料/TCG・ゲーム設定/雑談スレッド4"
 title: "h.t.t.pカードゲーム案"
 work: "h.t.t.pカードゲーム案"
 author: "言理の妖精語りて曰く、"

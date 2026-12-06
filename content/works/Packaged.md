@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "韻文/ゆらぎ実況スレッド6/g110"
 title: "Packaged"
 work: "Packaged"
 author: "sillat"

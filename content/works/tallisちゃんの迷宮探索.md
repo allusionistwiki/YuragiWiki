@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "物語/おためし記述スレッド/g027"
 title: "tallisちゃんの迷宮探索"
 work: "tallisちゃんの迷宮探索"
 author: "言理の妖精語りて曰く、"

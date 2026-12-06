@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "劇中作品文/単発/g0・神"
 title: "神話大戦BAXTURE"
 work: "神話大戦BAXTURE"
 author: "(匿名)"

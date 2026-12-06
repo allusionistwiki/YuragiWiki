@@ -2,6 +2,8 @@
 
 tax_run: "20261205T1340_l1rcw"
 
+class: "物語/ニヴの怪発明/g004+g167"
+
 subtype: "断片・構想"
 
 title: "無題_co"

@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "設定資料/物品設定/都市船"
 title: "都市船CG製作スレ"
 work: "都市船CG製作スレ"
 author: "BELive"

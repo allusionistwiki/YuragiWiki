@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "劇中作品文/単発/g0・T"
 title: "TRPGセッションログ（再試行と勝利）"
 work: "TRPGセッションログ（再試行と勝利）"
 author: "よあけ"

@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "設定資料/雑設定/ゆらぎ用語でしりとり"
 title: "UMA"
 work: "UMA"
 author: "言理の妖精語りて曰く、"

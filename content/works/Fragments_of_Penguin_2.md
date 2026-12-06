@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "韻文/ポニーにならいて/g055"
 title: "Fragments of Penguin"
 work: "Fragments of Penguin"
 author: "雨が降っていた"

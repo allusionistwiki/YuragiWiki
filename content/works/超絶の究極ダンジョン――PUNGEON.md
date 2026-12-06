@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "物語/単発/g0・55"
 title: "超絶の究極ダンジョン――PUNGEON"
 work: "超絶の究極ダンジョン――PUNGEON"
 author: "言理の妖精語りて曰く、"

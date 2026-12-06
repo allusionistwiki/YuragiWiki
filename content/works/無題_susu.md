@@ -2,6 +2,8 @@
 
 tax_run: "20261205T1121_l1map"
 
+class: "物語/人物に関する記述スレッド/g125+g127+g160"
+
 title: "無題_susu"
 
 work: "無題"

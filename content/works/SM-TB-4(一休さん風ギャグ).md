@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "劇中作品文/単発/g0・S"
 title: "SM-TB-4（一休さん風ギャグ）"
 work: "SM-TB-4（一休さん風ギャグ）"
 author: "模倣者エンピツ"

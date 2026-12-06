@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "脚本/ゆらぎ実況スレッド7/g055"
 title: "フリードリヒVSティム ボイスドラマ"
 work: "フリードリヒVSティム ボイスドラマ"
 author: "bothhands"

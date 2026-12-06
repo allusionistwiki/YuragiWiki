@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "設定資料/雑設定/ニヴの怪発明"
 title: "ねこ☆ぱんち♪そぉど ver.OPP"
 work: "ねこ☆ぱんち♪そぉど ver.OPP"
 author: "まもる"

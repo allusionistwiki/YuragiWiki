@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "物語/単発/g0・41"
 title: "星見の塔とPANGEON"
 work: "星見の塔とPANGEON"
 author: "第一回4番（1）"

@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1219_l1rc"
+class: "組織・勢力/組織・勢力/名前スレ"
 world: "現代系"
 subtype: "企業・商組合"
 title: "七十二人委員会（Committee of 72）"

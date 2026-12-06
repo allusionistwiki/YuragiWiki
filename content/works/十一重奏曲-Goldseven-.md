@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "韻文/単発/g0・十"
 title: "十一重奏曲-Gold seven-"
 work: "十一重奏曲-Gold seven-"
 author: "言理の妖精語りて曰く、"

@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1340_l1rcw"
+class: "メタ・議論/ニヴの怪発明/g371"
 subtype: "随筆"
 title: "騎士と商人のSS"
 work: "騎士と商人のSS"

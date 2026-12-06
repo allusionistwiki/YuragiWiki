@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "韻文/単発/g0・A"
 title: "ASCIIアート（代理）"
 work: "ASCIIアート（代理）"
 author: "アルセス（紀神（えらい））"

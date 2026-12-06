@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "メタ・議論/ニヴの怪発明/g497"
 title: "TCG-C1開催告知"
 work: "TCG-C1開催告知"
 author: "かに"

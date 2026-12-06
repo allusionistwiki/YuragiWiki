@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "物語/星見の塔　談話の間/g211"
 title: "Keraunosの雷での激突"
 work: "Keraunosの雷での激突"
 author: "言理の妖精語りて曰く、"

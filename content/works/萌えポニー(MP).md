@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "設定資料/雑設定/MP（萌えポニー）"
 title: "萌えポニー（MP）"
 work: "萌えポニー（MP）"
 author: "模倣者エンピツ"

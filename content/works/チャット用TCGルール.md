@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "劇中作品文/ニヴの怪発明/g482"
 title: "チャット用TCGルール"
 work: "チャット用TCGルール"
 author: "co"

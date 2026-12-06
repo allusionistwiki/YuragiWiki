@@ -2,6 +2,8 @@
 
 tax_run: "20261205T1121_l1map"
 
+class: "物語/ニヴの怪発明/g067+g133+g174"
+
 title: "無題_cob"
 
 work: "無題"

@@ -2,6 +2,8 @@
 
 tax_run: "20261205T1340_l1rcw"
 
+class: "メタ・議論/雑談スレッド/g128+g152+g320"
+
 subtype: "随筆"
 
 title: "無題_bothhands"

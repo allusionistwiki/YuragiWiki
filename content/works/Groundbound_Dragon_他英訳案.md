@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1340_l1rcw"
+class: "メタ・議論/罠トルソー/g373"
 subtype: "システム考察"
 title: "Groundbound Dragon 他英訳案"
 work: "Groundbound Dragon 他英訳案"

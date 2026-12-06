@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "物語/単発/g0・47"
 title: "狂精L.A.Philの編集権"
 work: "狂精L.A.Philの編集権"
 author: "言理の妖精語りて曰く、"

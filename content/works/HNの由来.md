@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1340_l1rcw"
+class: "メタ・議論/罠トルソー/g028"
 subtype: "企画・構想"
 title: "HNの由来"
 work: "HNの由来"

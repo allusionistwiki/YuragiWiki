@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "設定資料/メタ設定/TCG"
 title: "TCGCG簡素化案"
 work: "TCGCG簡素化案"
 author: "niv"

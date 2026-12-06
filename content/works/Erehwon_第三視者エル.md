@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "設定資料/雑設定/飛来神群について語るスレ"
 title: "Erehwon、第三視者エル"
 work: "Erehwon、第三視者エル"
 author: "言理の妖精語りて曰く、"

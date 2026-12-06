@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "韻文/歌曲・歌詞スレ/g006"
 title: "再会≠再開-Goldtwo-"
 work: "再会≠再開-Goldtwo-"
 author: "言理の妖精語りて曰く、"

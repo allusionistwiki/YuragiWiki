@@ -2,6 +2,8 @@
 
 tax_run: "20261205T1121_l1map"
 
+class: "物語/魔法・科学/g120"
+
 title: "無題_悪魔b"
 
 work: "無題"

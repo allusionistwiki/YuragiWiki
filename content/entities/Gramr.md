@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1219_l1rc"
+class: "物品/物品/歌曲・歌詞スレ"
 world: "横断・普遍"
 subtype: "武器"
 title: "Gramr"

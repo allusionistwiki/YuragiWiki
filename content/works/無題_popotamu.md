@@ -2,6 +2,8 @@
 
 tax_run: "20261205T1121_l1map"
 
+class: "物語/一行記述スレッド(3)/g059"
+
 title: "無題_popotamu"
 
 work: "無題"

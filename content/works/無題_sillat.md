@@ -2,6 +2,8 @@
 
 tax_run: "20261205T1340_l1rcw"
 
+class: "韻文/ゆらぎ実況スレッド3/g084"
+
 subtype: "詩"
 
 title: "無題_sillat"

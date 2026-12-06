@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "設定資料/場所・地域設定/PANGEON"
 title: "PANGEON"
 work: "PANGEON"
 author: "第一回4番（3）"

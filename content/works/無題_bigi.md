@@ -2,6 +2,8 @@
 
 tax_run: "20261205T1340_l1rcw"
 
+class: "韻文/ゆらぎ実況スレッド7/g004+g204+g208"
+
 subtype: "歌詞"
 
 title: "無題_bigi"

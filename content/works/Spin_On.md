@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+class: "劇中作品文/『猫の国』スレッド/g010"
 title: "Spin On"
 work: "Spin On"
 author: "言理の妖精語りて曰く、"
