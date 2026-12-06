@@ -2,6 +2,7 @@
 title: "VIP"
 run: publish
 type: "社会・制度"
+class: "社会・制度/社会・制度/VIPチャット"
 ---
 
 # VIP（実世界参照 実体）

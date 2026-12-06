@@ -2,6 +2,7 @@
 title: "Internet Explorer"
 run: publish
 type: "ブランド・商品"
+class: "ブランド・商品/ブランド・商品/Internet Explorer"
 ---
 
 # Internet Explorer（実世界参照 実体）

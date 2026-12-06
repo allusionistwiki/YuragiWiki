@@ -2,6 +2,7 @@
 title: "MMO"
 run: publish
 type: "ゲーム・遊戯"
+class: "ゲーム・遊戯/ゲーム・遊戯/MMO"
 ---
 
 # MMO（実世界参照 実体）

@@ -2,6 +2,7 @@
 title: "ZOE2"
 run: publish
 type: "ゲーム・遊戯"
+class: "ゲーム・遊戯/ゲーム・遊戯/ZOE2"
 ---
 
 # ZOE2（実世界参照 実体）

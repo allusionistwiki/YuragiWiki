@@ -2,6 +2,7 @@
 title: "Bleiswijk"
 run: publish
 type: "地理"
+class: "地理/地理/ブレイスヴァイク"
 ---
 
 # Bleiswijk（実世界参照 実体）

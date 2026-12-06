@@ -2,6 +2,7 @@
 title: "Tbilisi"
 run: publish
 type: "地理"
+class: "地理/地理/Tbilisi"
 ---
 
 # Tbilisi（実世界参照 実体）

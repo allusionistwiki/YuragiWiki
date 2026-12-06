@@ -2,6 +2,7 @@
 title: "PTS (PsycoTelepathySystem)"
 run: publish
 type: "科学・技術"
+class: "科学・技術/科学・技術/PTS (PsycoTelepathySystem)"
 ---
 
 # PTS (PsycoTelepathySystem)（実世界参照 実体）

@@ -2,6 +2,7 @@
 title: "ゲーテ (Johann Wolfgang von Goethe)"
 run: publish
 type: "歴史・人物"
+class: "歴史・人物/歴史・人物/ゲーテ"
 ---
 
 # ゲーテ (Johann Wolfgang von Goethe)（実世界参照 実体）

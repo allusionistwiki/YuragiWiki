@@ -2,6 +2,7 @@
 title: "thispersondoesnotexist.com"
 run: publish
 type: "ブランド・商品"
+class: "ブランド・商品/ブランド・商品/thispersondoesnotexist.com"
 ---
 
 # thispersondoesnotexist.com（実世界参照 実体）

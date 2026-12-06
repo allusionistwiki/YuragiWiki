@@ -2,6 +2,7 @@
 title: "ipdl.ncipi.go.jp"
 run: publish
 type: "ブランド・商品"
+class: "ブランド・商品/ブランド・商品/ipdl.ncipi.go.jp"
 ---
 
 # ipdl.ncipi.go.jp（実世界参照 実体）

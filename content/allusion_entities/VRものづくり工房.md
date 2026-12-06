@@ -2,6 +2,7 @@
 title: "VRものづくり工房"
 run: publish
 type: "地理"
+class: "地理/地理/VRものづくり工房"
 ---
 
 # VRものづくり工房（実世界参照 実体）

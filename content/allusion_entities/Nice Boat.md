@@ -2,6 +2,7 @@
 title: "Nice Boat"
 run: publish
 type: "芸能"
+class: "芸能/芸能/Nice Boat"
 ---
 
 # Nice Boat（実世界参照 実体）

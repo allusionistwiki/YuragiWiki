@@ -2,6 +2,7 @@
 title: "Jane系"
 run: publish
 type: "文学"
+class: "文学/文学/Jane"
 ---
 
 # Jane系（実世界参照 実体）

@@ -2,6 +2,7 @@
 title: "Mjolnir"
 run: publish
 type: "神話・宗教"
+class: "神話・宗教/神話・宗教/ミョルニール"
 ---
 
 # Mjolnir（実世界参照 実体）

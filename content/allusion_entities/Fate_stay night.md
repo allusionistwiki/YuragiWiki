@@ -2,6 +2,7 @@
 title: "Fate/stay night"
 run: publish
 type: "ゲーム・遊戯"
+class: "ゲーム・遊戯/ゲーム・遊戯/Fate・stay night"
 ---
 
 # Fate/stay night（実世界参照 実体）

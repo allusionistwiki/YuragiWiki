@@ -2,6 +2,7 @@
 title: "EU"
 run: publish
 type: "地理"
+class: "地理/地理/EU"
 ---
 
 # EU（実世界参照 実体）

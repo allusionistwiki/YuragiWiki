@@ -2,6 +2,7 @@
 title: "livedoor.jp"
 run: publish
 type: "ブランド・商品"
+class: "ブランド・商品/ブランド・商品/livedoor.jp"
 ---
 
 # livedoor.jp（実世界参照 実体）

@@ -2,6 +2,7 @@
 title: "WACOM"
 run: publish
 type: "ブランド・商品"
+class: "ブランド・商品/ブランド・商品/WACOM"
 ---
 
 # WACOM（実世界参照 実体）

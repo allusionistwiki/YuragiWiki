@@ -2,6 +2,7 @@
 title: "YMO"
 run: publish
 type: "芸能"
+class: "芸能/芸能/Yellow Magic Orchestra"
 ---
 
 # YMO（実世界参照 実体）

@@ -2,6 +2,7 @@
 title: "rēx leōnis"
 run: publish
 type: "文学"
+class: "文学/文学/rēx leōnis"
 ---
 
 # rēx leōnis（実世界参照 実体）

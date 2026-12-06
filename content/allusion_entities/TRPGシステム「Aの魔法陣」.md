@@ -2,6 +2,7 @@
 title: "TRPGシステム「Aの魔法陣」"
 run: publish
 type: "ゲーム・遊戯"
+class: "ゲーム・遊戯/ゲーム・遊戯/Aの魔法陣"
 ---
 
 # TRPGシステム「Aの魔法陣」（実世界参照 実体）

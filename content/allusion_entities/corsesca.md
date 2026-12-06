@@ -2,6 +2,7 @@
 title: "corsesca"
 run: publish
 type: "生活"
+class: "生活/生活/corsesca"
 ---
 
 # corsesca（実世界参照 実体）

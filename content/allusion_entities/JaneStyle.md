@@ -2,6 +2,7 @@
 title: "JaneStyle"
 run: publish
 type: "文学"
+class: "文学/文学/JaneStyle"
 ---
 
 # JaneStyle（実世界参照 実体）

@@ -2,6 +2,7 @@
 title: "meta ogre"
 run: publish
 type: "文学"
+class: "文学/文学/meta ogre"
 ---
 
 # meta ogre（実世界参照 実体）

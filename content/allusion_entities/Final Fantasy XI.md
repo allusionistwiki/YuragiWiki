@@ -2,6 +2,7 @@
 title: "Final Fantasy XI"
 run: publish
 type: "ゲーム・遊戯"
+class: "ゲーム・遊戯/ゲーム・遊戯/Final Fantasy XI"
 ---
 
 # Final Fantasy XI（実世界参照 実体）

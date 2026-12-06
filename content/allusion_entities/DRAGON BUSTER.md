@@ -2,6 +2,7 @@
 title: "DRAGON BUSTER"
 run: publish
 type: "文学"
+class: "文学/文学/DRAGON BUSTER"
 ---
 
 # DRAGON BUSTER（実世界参照 実体）

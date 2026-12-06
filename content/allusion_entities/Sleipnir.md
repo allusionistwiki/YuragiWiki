@@ -2,6 +2,7 @@
 title: "Sleipnir"
 run: publish
 type: "神話・宗教"
+class: "神話・宗教/神話・宗教/Sleipnir"
 ---
 
 # Sleipnir（実世界参照 実体）

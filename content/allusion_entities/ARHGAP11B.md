@@ -2,6 +2,7 @@
 title: "ARHGAP11B"
 run: publish
 type: "科学・技術"
+class: "科学・技術/科学・技術/ARHGAP11B"
 ---
 
 # ARHGAP11B（実世界参照 実体）

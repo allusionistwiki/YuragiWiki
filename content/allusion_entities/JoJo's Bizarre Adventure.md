@@ -2,6 +2,7 @@
 title: "JoJo's Bizarre Adventure"
 run: publish
 type: "文学"
+class: "文学/文学/ジョジョの奇妙な冒険"
 ---
 
 # JoJo's Bizarre Adventure（実世界参照 実体）

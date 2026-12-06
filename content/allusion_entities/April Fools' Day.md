@@ -2,6 +2,7 @@
 title: "April Fools' Day"
 run: publish
 type: "生活"
+class: "生活/生活/April Fools' Day"
 ---
 
 # April Fools' Day（実世界参照 実体）

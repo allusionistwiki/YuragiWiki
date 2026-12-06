@@ -2,6 +2,7 @@
 title: "ゲド戦記 (Earthsea)"
 run: publish
 type: "文学"
+class: "文学/文学/ゲド戦記"
 ---
 
 # ゲド戦記 (Earthsea)（実世界参照 実体）

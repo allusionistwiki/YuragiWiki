@@ -2,6 +2,7 @@
 title: "Sleeping Beauty"
 run: publish
 type: "文学"
+class: "文学/文学/眠れる森の美女"
 ---
 
 # Sleeping Beauty（実世界参照 実体）

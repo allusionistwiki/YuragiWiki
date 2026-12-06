@@ -2,6 +2,7 @@
 title: "BL"
 run: publish
 type: "文学"
+class: "文学/文学/ボーイズラブ"
 ---
 
 # BL（実世界参照 実体）

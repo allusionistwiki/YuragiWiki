@@ -2,6 +2,7 @@
 title: "HUNTER×HUNTER"
 run: publish
 type: "文学"
+class: "文学/文学/HUNTER×HUNTER"
 ---
 
 # HUNTER×HUNTER（実世界参照 実体）

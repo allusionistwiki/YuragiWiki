@@ -2,6 +2,7 @@
 title: "pinkmanko.in"
 run: publish
 type: "ブランド・商品"
+class: "ブランド・商品/ブランド・商品/pinkmanko.in"
 ---
 
 # pinkmanko.in（実世界参照 実体）

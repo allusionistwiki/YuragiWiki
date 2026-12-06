@@ -2,6 +2,7 @@
 title: "文部科学省 (mext.go.jp)"
 run: publish
 type: "社会・制度"
+class: "社会・制度/社会・制度/文部科学省"
 ---
 
 # 文部科学省 (mext.go.jp)（実世界参照 実体）

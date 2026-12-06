@@ -2,6 +2,7 @@
 title: "Qfwfq"
 run: publish
 type: "文学"
+class: "文学/文学/コスミコミクス"
 ---
 
 # Qfwfq（実世界参照 実体）

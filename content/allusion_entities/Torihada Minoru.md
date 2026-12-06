@@ -2,6 +2,7 @@
 title: "Torihada Minoru"
 run: publish
 type: "歴史・人物"
+class: "歴史・人物/歴史・人物/鳥肌実"
 ---
 
 # Torihada Minoru（実世界参照 実体）

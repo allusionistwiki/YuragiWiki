@@ -2,6 +2,7 @@
 title: "PiCNiC"
 run: publish
 type: "芸能"
+class: "芸能/芸能/ピクニック"
 ---
 
 # PiCNiC（実世界参照 実体）

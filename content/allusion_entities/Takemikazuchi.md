@@ -2,6 +2,7 @@
 title: "Takemikazuchi"
 run: publish
 type: "神話・宗教"
+class: "神話・宗教/神話・宗教/建御雷神"
 ---
 
 # Takemikazuchi（実世界参照 実体）

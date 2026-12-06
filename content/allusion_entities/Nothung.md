@@ -2,6 +2,7 @@
 title: "Nothung"
 run: publish
 type: "文学"
+class: "文学/文学/Nothung"
 ---
 
 # Nothung（実世界参照 実体）

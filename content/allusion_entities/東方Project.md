@@ -2,6 +2,7 @@
 title: "東方Project"
 run: publish
 type: "ゲーム・遊戯"
+class: "ゲーム・遊戯/ゲーム・遊戯/東方Project"
 ---
 
 # 東方Project（実世界参照 実体）

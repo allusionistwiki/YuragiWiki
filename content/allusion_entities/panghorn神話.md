@@ -2,6 +2,7 @@
 title: "panghorn神話"
 run: publish
 type: "神話・宗教"
+class: "神話・宗教/神話・宗教/panghorn神話"
 ---
 
 # panghorn神話（実世界参照 実体）

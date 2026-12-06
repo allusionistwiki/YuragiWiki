@@ -2,6 +2,7 @@
 title: "NTT"
 run: publish
 type: "ブランド・商品"
+class: "ブランド・商品/ブランド・商品/NTT"
 ---
 
 # NTT（実世界参照 実体）

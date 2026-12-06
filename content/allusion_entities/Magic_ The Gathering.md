@@ -2,6 +2,7 @@
 title: "Magic: The Gathering"
 run: publish
 type: "ゲーム・遊戯"
+class: "ゲーム・遊戯/ゲーム・遊戯/Magic: The Gathering"
 ---
 
 # Magic: The Gathering（実世界参照 実体）

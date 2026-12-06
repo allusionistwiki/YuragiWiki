@@ -2,6 +2,7 @@
 title: "Typepad"
 run: publish
 type: "ブランド・商品"
+class: "ブランド・商品/ブランド・商品/Typepad"
 ---
 
 # Typepad（実世界参照 実体）

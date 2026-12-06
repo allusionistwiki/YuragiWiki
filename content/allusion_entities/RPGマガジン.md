@@ -2,6 +2,7 @@
 title: "RPGマガジン"
 run: publish
 type: "文学"
+class: "文学/文学/RPGマガジン"
 ---
 
 # RPGマガジン（実世界参照 実体）

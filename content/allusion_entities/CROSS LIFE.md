@@ -2,6 +2,7 @@
 title: "CROSS LIFE"
 run: publish
 type: "芸能"
+class: "芸能/芸能/CROSS LIFE"
 ---
 
 # CROSS LIFE（実世界参照 実体）

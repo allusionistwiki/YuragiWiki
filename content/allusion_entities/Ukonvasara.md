@@ -2,6 +2,7 @@
 title: "Ukonvasara"
 run: publish
 type: "神話・宗教"
+class: "神話・宗教/神話・宗教/Ukonvasara"
 ---
 
 # Ukonvasara（実世界参照 実体）

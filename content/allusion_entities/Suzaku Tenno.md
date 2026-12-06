@@ -2,6 +2,7 @@
 title: "Suzaku Tenno"
 run: publish
 type: "歴史・人物"
+class: "歴史・人物/歴史・人物/醍醐天皇"
 ---
 
 # Suzaku Tenno（実世界参照 実体）

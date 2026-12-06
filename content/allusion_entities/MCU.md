@@ -2,6 +2,7 @@
 title: "MCU"
 run: publish
 type: "芸能"
+class: "芸能/芸能/マーベル・シネマティック・ユニバース"
 ---
 
 # MCU（実世界参照 実体）

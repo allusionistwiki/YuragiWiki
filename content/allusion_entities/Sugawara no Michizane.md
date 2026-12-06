@@ -2,6 +2,7 @@
 title: "Sugawara no Michizane"
 run: publish
 type: "歴史・人物"
+class: "歴史・人物/歴史・人物/菅原道真"
 ---
 
 # Sugawara no Michizane（実世界参照 実体）

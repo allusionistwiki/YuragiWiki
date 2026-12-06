@@ -2,6 +2,7 @@
 title: "Unindentified Mythological Anormaly"
 run: publish
 type: "神話・宗教"
+class: "神話・宗教/神話・宗教/共通"
 ---
 
 # Unindentified Mythological Anormaly（実世界参照 実体）

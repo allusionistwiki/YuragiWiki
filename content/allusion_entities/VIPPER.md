@@ -2,6 +2,7 @@
 title: "VIPPER"
 run: publish
 type: "ブランド・商品"
+class: "ブランド・商品/ブランド・商品/VIPPER"
 ---
 
 # VIPPER（実世界参照 実体）

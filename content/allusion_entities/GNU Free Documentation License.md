@@ -2,6 +2,7 @@
 title: "GNU Free Documentation License"
 run: publish
 type: "社会・制度"
+class: "社会・制度/社会・制度/GNU Free Documentation License"
 ---
 
 # GNU Free Documentation License（実世界参照 実体）

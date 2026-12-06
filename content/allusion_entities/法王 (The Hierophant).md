@@ -2,6 +2,7 @@
 title: "法王 (The Hierophant)"
 run: publish
 type: "神話・宗教"
+class: "神話・宗教/神話・宗教/法王 (The Hierophant)"
 ---
 
 # 法王 (The Hierophant)（実世界参照 実体）

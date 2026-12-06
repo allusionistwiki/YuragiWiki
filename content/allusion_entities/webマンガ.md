@@ -2,6 +2,7 @@
 title: "webマンガ"
 run: publish
 type: "文学"
+class: "文学/文学/webマンガ"
 ---
 
 # webマンガ（実世界参照 実体）

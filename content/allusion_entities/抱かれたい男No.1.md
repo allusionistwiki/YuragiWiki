@@ -2,6 +2,7 @@
 title: "抱かれたい男No.1"
 run: publish
 type: "芸能"
+class: "芸能/芸能/抱かれたい男No.1"
 ---
 
 # 抱かれたい男No.1（実世界参照 実体）

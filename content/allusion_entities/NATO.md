@@ -2,6 +2,7 @@
 title: "NATO"
 run: publish
 type: "社会・制度"
+class: "社会・制度/社会・制度/NATO"
 ---
 
 # NATO（実世界参照 実体）

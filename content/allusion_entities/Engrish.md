@@ -2,6 +2,7 @@
 title: "Engrish"
 run: publish
 type: "言語"
+class: "言語/言語/Engrish"
 ---
 
 # Engrish（実世界参照 実体）

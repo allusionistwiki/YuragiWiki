@@ -2,6 +2,7 @@
 title: "CC-BY-SA 4.0"
 run: publish
 type: "社会・制度"
+class: "社会・制度/社会・制度/CC-BY-SA 4.0"
 ---
 
 # CC-BY-SA 4.0（実世界参照 実体）

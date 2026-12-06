@@ -2,6 +2,7 @@
 title: "PTSD"
 run: publish
 type: "科学・技術"
+class: "科学・技術/科学・技術/PTSD"
 ---
 
 # PTSD（実世界参照 実体）

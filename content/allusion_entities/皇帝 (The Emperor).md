@@ -2,6 +2,7 @@
 title: "皇帝 (The Emperor)"
 run: publish
 type: "歴史・人物"
+class: "歴史・人物/歴史・人物/皇帝 (タロット)"
 ---
 
 # 皇帝 (The Emperor)（実世界参照 実体）

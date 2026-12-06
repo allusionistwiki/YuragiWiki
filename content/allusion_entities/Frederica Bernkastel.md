@@ -2,6 +2,7 @@
 title: "Frederica Bernkastel"
 run: publish
 type: "歴史・人物"
+class: "歴史・人物/歴史・人物/Frederica Bernkastel"
 ---
 
 # Frederica Bernkastel（実世界参照 実体）

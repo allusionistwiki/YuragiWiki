@@ -2,6 +2,7 @@
 title: "PISA"
 run: publish
 type: "社会・制度"
+class: "社会・制度/社会・制度/PISA"
 ---
 
 # PISA（実世界参照 実体）
