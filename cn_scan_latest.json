@@ -1,117 +1,12 @@
 {
  "scanned_files": 22045,
- "cn_total": 6733,
- "cn_strict_total": 6733,
- "non_jis_rare_total": 6733,
- "char_counts": {
-  "种": 8,
-  "实": 1,
-  "创": 253,
-  "别": 3,
-  "处": 1,
-  "类": 6447,
-  "变": 1,
-  "赖": 1,
-  "护": 1,
-  "战": 2,
-  "质": 2,
-  "纪": 1,
-  "华": 1,
-  "锅": 1,
-  "记": 1,
-  "显": 1,
-  "纤": 1,
-  "维": 1,
-  "压": 1,
-  "蹰": 1,
-  "绍": 1,
-  "观": 1,
-  "纳": 1,
-  "场": 1
- },
- "top_files": [
-  [
-   5,
-   "works\\偶然の三女神.md"
-  ],
-  [
-   4,
-   "works\\観測庁_2.md"
-  ],
-  [
-   4,
-   "works\\中華的鉄人.md"
-  ],
-  [
-   4,
-   "works\\ゆらぎ.md"
-  ],
-  [
-   3,
-   "works\\魔法少女必殺鎖鎌.md"
-  ],
-  [
-   2,
-   "works\\大長虫.md"
-  ],
-  [
-   2,
-   "works\\けっこんしたい_ダイコン.md"
-  ],
-  [
-   2,
-   "quality_layer.md"
-  ],
-  [
-   2,
-   "entities\\ラナ.md"
-  ],
-  [
-   1,
-   "works\\龍牢会.md"
-  ],
-  [
-   1,
-   "works\\龍滅者.md"
-  ],
-  [
-   1,
-   "works\\齧る四肢.md"
-  ],
-  [
-   1,
-   "works\\鼠の秩序均一化.md"
-  ],
-  [
-   1,
-   "works\\黙示録(アポカリプス)の定義.md"
-  ],
-  [
-   1,
-   "works\\黒騎士ディーアンシー.md"
-  ],
-  [
-   1,
-   "works\\黒竜ディスタングスの生い立ち.md"
-  ],
-  [
-   1,
-   "works\\黒田速投.md"
-  ],
-  [
-   1,
-   "works\\黒猫_2.md"
-  ],
-  [
-   1,
-   "works\\黒江リタ.md"
-  ],
-  [
-   1,
-   "works\\黒歌子病.md"
-  ]
- ],
- "files_with_hits": 6714,
- "method": "Unihan kSimplifiedVariant targets (Unicode 16.0.0) minus JP_SHARED(的了叶马乌风飞书东车); frontmatter+quoted(nested)+fenced/inline code+html comments/tags+URL+[[wiki]]+md link targets stripped",
- "scanned_at": "2026-12-06 11:09:02"
+ "cn_total": 0,
+ "cn_strict_total": 0,
+ "non_jis_rare_total": 0,
+ "char_counts": {},
+ "top_files": [],
+ "files_with_hits": 0,
+ "cn_gate_files_crosscheck": 0,
+ "method": "Unihan kSimplifiedVariant targets minus JP_SHARED(的了叶马乌风飞书东车)+JIS(cp932) round-trip chars; frontmatter+quoted(nested「」『』)+fenced/inline code+html comments/tags+URL+[[wiki]]+md link targets stripped; cross-check cn_gate.find_cn",
+ "scanned_at": "2026-12-06 12:26:56"
 }
