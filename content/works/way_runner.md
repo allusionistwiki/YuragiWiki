@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "世界観・宇宙論/キュトス世界/汎用記述スレッド・01"
+system: "神格・信仰/横断・普遍/同系90"
 class: "設定資料/宗教・神格設定/汎用記述スレッド"
 title: "way runner"
 work: "way runner"

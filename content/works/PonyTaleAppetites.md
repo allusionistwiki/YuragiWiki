@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "組織・勢力/キュトス世界/ポニー教"
+system: "概念・思想/キュトス世界/同系102"
 class: "設定資料/宗教・神格設定/ポニー教"
 title: "PonyTaleAppetites"
 work: "PonyTaleAppetites"

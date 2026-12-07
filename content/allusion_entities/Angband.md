@@ -3,7 +3,7 @@ title: "Angband"
 run: publish
 type: "ゲーム・遊戯"
 class: "ゲーム・遊戯/ゲーム・遊戯/共通00"
-system: "実世界参照・ゲーム/横断・普遍/同系90"
+system: "実世界参照・ゲーム/メタ・コミュニティ/同系90"
 ---
 
 # Angband（実世界参照 実体）

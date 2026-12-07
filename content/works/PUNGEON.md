@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "地理・場所/メタ・コミュニティ/PUNGEON"
+system: "世界観・宇宙論/キュトス世界/紀元槍"
 class: "設定資料/場所・地域設定/PUNGEON"
 title: "PUNGEON"
 work: "PUNGEON"

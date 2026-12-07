@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "物品・道具/メタ・コミュニティ/ニヴの怪発明・01"
+system: "人物/キュトス世界/同系138"
 class: "設定資料/技能・戦闘設定/ニヴの怪発明"
 title: "Intention stoneの思考記録"
 work: "Intention stoneの思考記録"

@@ -3,7 +3,7 @@ title: "jbbs.shitaraba.net"
 run: publish
 type: "ブランド・商品"
 class: "ブランド・商品/ブランド・商品/共通02"
-system: "実世界参照・ブランド/言語魔術世界/共通02"
+system: "実世界参照・社会/メタ・コミュニティ/同系90"
 ---
 
 # jbbs.shitaraba.net（実世界参照 実体）

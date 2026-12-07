@@ -3,7 +3,7 @@ title: "Death Note"
 run: publish
 type: "芸能"
 class: "芸能/芸能/共通00"
-system: "実世界参照・芸能/メタ・コミュニティ/共通00"
+system: "実世界参照・芸能/メタ・コミュニティ/同系90"
 ---
 
 # Death Note（実世界参照 実体）

@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "世界観・宇宙論/キュトス世界/共通00・02"
+system: "魔術・科学の仕組み/現代系/同系90"
 class: "設定資料/技術・科学設定/共通00"
 title: "CUTOS ss"
 work: "CUTOS ss"

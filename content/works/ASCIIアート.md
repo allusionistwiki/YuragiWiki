@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1340_l1rcw"
-system: "世界観・宇宙論/メタ・コミュニティ/共通・01"
+system: "メタ・創作活動/メタ・コミュニティ/ASCIIアート"
 class: "設定資料/雑設定/共通"
 subtype: "物品・技設定"
 title: "ASCIIアート"

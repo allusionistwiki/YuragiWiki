@@ -3,7 +3,7 @@ title: "Keraunos"
 run: publish
 type: "神話・宗教"
 class: "神話・宗教/神話・宗教/ケラウノス"
-system: "実世界参照・神話/キュトス世界/ケラウノス"
+system: "実世界参照・神話/横断・普遍/同系90"
 ---
 
 # Keraunos（実世界参照 実体）

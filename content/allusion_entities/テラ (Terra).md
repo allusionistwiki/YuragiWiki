@@ -3,7 +3,7 @@ title: "テラ (Terra)"
 run: publish
 type: "地理"
 class: "地理/地理/地球"
-system: "地理・場所/キュトス世界/地球"
+system: "実世界参照・地理/横断・普遍/同系90"
 ---
 
 # テラ (Terra)（実世界参照 実体）

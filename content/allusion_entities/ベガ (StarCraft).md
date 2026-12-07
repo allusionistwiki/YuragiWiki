@@ -3,7 +3,7 @@ title: "ベガ (StarCraft)"
 run: publish
 type: "ゲーム・遊戯"
 class: "ゲーム・遊戯/ゲーム・遊戯/共通09"
-system: "実世界参照・ゲーム/横断・普遍/共通09"
+system: "実世界参照・ゲーム/横断・普遍/同系90"
 ---
 
 # ベガ (StarCraft)（実世界参照 実体）

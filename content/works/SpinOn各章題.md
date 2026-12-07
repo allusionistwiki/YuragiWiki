@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "世界観・宇宙論/キュトス世界/共通・01"
+system: "物語・文学/キュトス世界/同系94"
 class: "設定資料/文献・記録設定/共通"
 title: "Spin On 各章題"
 work: "Spin On 各章題"

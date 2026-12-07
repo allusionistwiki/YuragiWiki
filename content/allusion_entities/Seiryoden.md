@@ -3,7 +3,7 @@ title: "Seiryoden"
 run: publish
 type: "地理"
 class: "地理/地理/共通00"
-system: "実世界参照・地理/言語魔術世界/同系90"
+system: "実世界参照・地理/メタ・コミュニティ/同系90"
 ---
 
 # Seiryoden（実世界参照 実体）

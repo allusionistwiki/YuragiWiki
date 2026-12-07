@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1219_l1rc"
-system: "劇中文献/メタ・コミュニティ/パンゲオン・ザ・ダンジョン・01"
+system: "地理・場所/キュトス世界/PUNGEON"
 class: "場所/場所/パンゲオン・ザ・ダンジョン"
 world: "メタ・コミュニティ"
 subtype: "建造物・施設"
@@ -28,6 +28,7 @@ link_audit: "20261122T2100_l1en_deterministic"
 
 ## 関連創作（作品ページ）
 
+- [[works/ptd基本説明|PtD基本説明]]
 - [[works/pungeon|PUNGEON]]
 - [[works/pungeon_the_dungeon|PUNGEON THE DUNGEON]]
 - [[works/pungeon_オルガンローデ|PUNGEON / オルガンローデ]]

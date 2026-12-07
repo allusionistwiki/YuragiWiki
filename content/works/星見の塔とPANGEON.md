@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "物語・文学/メタ・コミュニティ/g0・星"
+system: "物語・文学/現代系/PANGEON"
 class: "物語/企画リレー小説スレッド/g0・星"
 title: "星見の塔とPANGEON"
 work: "星見の塔とPANGEON"

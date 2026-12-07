@@ -3,7 +3,7 @@ title: "Final Fantasy II"
 run: publish
 type: "ゲーム・遊戯"
 class: "ゲーム・遊戯/ゲーム・遊戯/共通00"
-system: "実世界参照・ゲーム/メタ・コミュニティ/共通00"
+system: "実世界参照・ゲーム/メタ・コミュニティ/同系90"
 ---
 
 # Final Fantasy II（実世界参照 実体）

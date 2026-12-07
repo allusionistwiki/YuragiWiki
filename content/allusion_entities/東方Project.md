@@ -3,7 +3,7 @@ title: "東方Project"
 run: publish
 type: "ゲーム・遊戯"
 class: "ゲーム・遊戯/ゲーム・遊戯/共通12"
-system: "実世界参照・ゲーム/メタ・コミュニティ/共通12"
+system: "実世界参照・ゲーム/現代系/同系94"
 ---
 
 # 東方Project（実世界参照 実体）

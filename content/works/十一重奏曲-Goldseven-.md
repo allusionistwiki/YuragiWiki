@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "物語・文学/キュトス世界/共通00・17"
+system: "物語・文学/キュトス世界/十一重奏曲-Goldseven-"
 class: "韻文/歌曲・歌詞スレ/共通00"
 title: "十一重奏曲-Gold seven-"
 work: "十一重奏曲-Gold seven-"
