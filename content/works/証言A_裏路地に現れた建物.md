@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-class: "物語/【魔王14歳Online】/g0"
+class: "物語/【魔王14歳Online】/共通00"
 title: "証言A：裏路地に現れた建物"
 work: "証言A：裏路地に現れた建物"
 author: "言理の妖精語りて曰く、"

@@ -2,7 +2,7 @@
 title: "NARUTO (ナルト)"
 run: publish
 type: "文学"
-class: "文学/文学/NARUTO"
+class: "文学/文学/共通01"
 ---
 
 # NARUTO (ナルト)（実世界参照 実体）

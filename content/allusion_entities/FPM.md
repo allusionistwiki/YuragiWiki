@@ -2,7 +2,7 @@
 title: "FPM"
 run: publish
 type: "芸能"
-class: "芸能/芸能/FPM"
+class: "芸能/芸能/共通00"
 ---
 
 # FPM（実世界参照 実体）

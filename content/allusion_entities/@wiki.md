@@ -2,7 +2,7 @@
 title: "@wiki"
 run: publish
 type: "社会・制度"
-class: "社会・制度/社会・制度/@wiki"
+class: "社会・制度/社会・制度/共通00"
 ---
 
 # @wiki（実世界参照 実体）

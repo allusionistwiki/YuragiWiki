@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-class: "脚本/ゆらぎの物語／物語の破片/g014"
+class: "脚本/ゆらぎの物語／物語の破片/共通00"
 title: "SM-TB-4"
 work: "SM-TB-4"
 author: "模倣者エンピツ"

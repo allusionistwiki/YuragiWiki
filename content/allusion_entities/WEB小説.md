@@ -2,7 +2,7 @@
 title: "WEB小説"
 run: publish
 type: "文学"
-class: "文学/文学/WEB小説"
+class: "文学/文学/共通01"
 ---
 
 # WEB小説（実世界参照 実体）

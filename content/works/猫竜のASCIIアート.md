@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1340_l1rcw"
-class: "メタ・議論/雑談スレッド2/g009"
+class: "メタ・議論/雑談スレッド2/共通00"
 subtype: "随筆"
 title: "猫竜のASCIIアート"
 work: "猫竜のASCIIアート"

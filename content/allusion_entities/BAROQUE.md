@@ -2,7 +2,7 @@
 title: "BAROQUE"
 run: publish
 type: "ゲーム・遊戯"
-class: "ゲーム・遊戯/ゲーム・遊戯/BAROQUE"
+class: "ゲーム・遊戯/ゲーム・遊戯/共通00"
 ---
 
 # BAROQUE（実世界参照 実体）

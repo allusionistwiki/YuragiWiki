@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1418_l1rc"
-class: "人物/人物/メタ・コミュニティ・ド"
+class: "人物/人物/共通05"
 world: "メタ・コミュニティ"
 subtype: "神・神格"
 title: "ドゥリグァ（Driguha）"

@@ -2,7 +2,7 @@
 title: "SAT"
 run: publish
 type: "科学・技術"
-class: "科学・技術/科学・技術/SAT"
+class: "科学・技術/科学・技術/共通01"
 ---
 
 # SAT（実世界参照 実体）

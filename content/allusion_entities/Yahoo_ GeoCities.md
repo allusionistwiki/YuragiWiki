@@ -2,7 +2,7 @@
 title: "Yahoo! GeoCities"
 run: publish
 type: "ブランド・商品"
-class: "ブランド・商品/ブランド・商品/Yahoo! GeoCities"
+class: "ブランド・商品/ブランド・商品/共通02"
 ---
 
 # Yahoo! GeoCities（実世界参照 実体）

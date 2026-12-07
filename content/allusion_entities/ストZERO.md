@@ -2,7 +2,7 @@
 title: "ストZERO"
 run: publish
 type: "ゲーム・遊戯"
-class: "ゲーム・遊戯/ゲーム・遊戯/Street Fighter ZERO"
+class: "ゲーム・遊戯/ゲーム・遊戯/共通06"
 ---
 
 # ストZERO（実世界参照 実体）

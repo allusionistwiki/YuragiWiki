@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-class: "物語/ＮｏＵｓｅ/g0"
+class: "物語/ＮｏＵｓｅ/共通00"
 title: "帝都東京におけるNoUseの物語"
 work: "帝都東京におけるNoUseの物語"
 author: "言理の妖精語りて曰く、"

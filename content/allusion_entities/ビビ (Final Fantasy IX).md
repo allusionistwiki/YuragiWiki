@@ -2,7 +2,7 @@
 title: "ビビ (Final Fantasy IX)"
 run: publish
 type: "ゲーム・遊戯"
-class: "ゲーム・遊戯/ゲーム・遊戯/ビビ (Final Fantasy IX)"
+class: "ゲーム・遊戯/ゲーム・遊戯/共通08"
 ---
 
 # ビビ (Final Fantasy IX)（実世界参照 実体）

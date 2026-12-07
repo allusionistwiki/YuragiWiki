@@ -2,7 +2,7 @@
 title: "Abyss_in_Heaven"
 run: publish
 type: "芸能"
-class: "芸能/芸能/Abyss_in_Heaven"
+class: "芸能/芸能/共通00"
 ---
 
 # Abyss_in_Heaven（実世界参照 実体）

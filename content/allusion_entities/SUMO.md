@@ -2,7 +2,7 @@
 title: "SUMO"
 run: publish
 type: "社会・制度"
-class: "社会・制度/社会・制度/相撲"
+class: "社会・制度/社会・制度/共通01"
 ---
 
 # SUMO（実世界参照 実体）

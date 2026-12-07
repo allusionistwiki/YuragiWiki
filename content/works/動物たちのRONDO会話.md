@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-class: "劇中作品文/一行記述スレッド(2)/g0"
+class: "劇中作品文/共通91"
 title: "動物たちのRONDO会話"
 work: "動物たちのRONDO会話"
 author: "言理の妖精語りて曰く、"

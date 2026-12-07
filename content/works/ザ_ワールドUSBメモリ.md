@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1340_l1rcw"
-class: "物語/ゆらぎラジオ/g084"
+class: "物語/ゆらぎラジオ/共通00"
 subtype: "短編"
 title: "ザ・ワールドUSBメモリ"
 work: "ザ・ワールドUSBメモリ"

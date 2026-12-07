@@ -2,7 +2,7 @@
 title: "政令指定都市SAITAMA"
 run: publish
 type: "地理"
-class: "地理/地理/さいたま市"
+class: "地理/地理/共通06"
 ---
 
 # 政令指定都市SAITAMA（実世界参照 実体）

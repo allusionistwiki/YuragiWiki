@@ -2,7 +2,7 @@
 title: "Drake's Equation"
 run: publish
 type: "科学・技術"
-class: "科学・技術/科学・技術/ドレイク方程式"
+class: "科学・技術/科学・技術/共通00"
 ---
 
 # Drake's Equation（実世界参照 実体）

@@ -2,7 +2,7 @@
 title: "Kanon"
 run: publish
 type: "ゲーム・遊戯"
-class: "ゲーム・遊戯/ゲーム・遊戯/Kanon"
+class: "ゲーム・遊戯/ゲーム・遊戯/共通01"
 ---
 
 # Kanon（実世界参照 実体）

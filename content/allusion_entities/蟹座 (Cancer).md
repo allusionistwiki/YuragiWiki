@@ -2,7 +2,7 @@
 title: "蟹座 (Cancer)"
 run: publish
 type: "科学・技術"
-class: "科学・技術/科学・技術/蟹座 (Cancer)"
+class: "科学・技術/科学・技術/共通20"
 ---
 
 # 蟹座 (Cancer)（実世界参照 実体）

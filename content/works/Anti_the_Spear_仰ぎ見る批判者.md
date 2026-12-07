@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-class: "劇中作品文/一行記述スレッド(3)/g080"
+class: "劇中作品文/一行記述スレッド(3)/共通00"
 title: "Anti-the Spear / 仰ぎ見る批判者"
 work: "Anti-the Spear / 仰ぎ見る批判者"
 author: "言理の妖精語りて曰く、"

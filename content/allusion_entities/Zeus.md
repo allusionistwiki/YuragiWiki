@@ -2,7 +2,7 @@
 title: "Zeus"
 run: publish
 type: "神話・宗教"
-class: "神話・宗教/神話・宗教/Zeus"
+class: "神話・宗教/神話・宗教/共通00"
 ---
 
 # Zeus（実世界参照 実体）

@@ -2,7 +2,7 @@
 title: "NHK-FM"
 run: publish
 type: "社会・制度"
-class: "社会・制度/社会・制度/NHK-FM"
+class: "社会・制度/社会・制度/共通00"
 ---
 
 # NHK-FM（実世界参照 実体）

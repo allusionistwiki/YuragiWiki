@@ -2,7 +2,7 @@
 title: "節制 (Temperance)"
 run: publish
 type: "神話・宗教"
-class: "神話・宗教/神話・宗教/節制 (タロットカード)"
+class: "神話・宗教/神話・宗教/共通21"
 ---
 
 # 節制 (Temperance)（実世界参照 実体）

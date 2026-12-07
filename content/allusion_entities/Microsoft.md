@@ -2,7 +2,7 @@
 title: "Microsoft"
 run: publish
 type: "ブランド・商品"
-class: "ブランド・商品/ブランド・商品/Microsoft"
+class: "ブランド・商品/ブランド・商品/共通00"
 ---
 
 # Microsoft（実世界参照 実体）

@@ -2,7 +2,7 @@
 title: "RTA"
 run: publish
 type: "ゲーム・遊戯"
-class: "ゲーム・遊戯/ゲーム・遊戯/RTA"
+class: "ゲーム・遊戯/ゲーム・遊戯/共通01"
 ---
 
 # RTA（実世界参照 実体）

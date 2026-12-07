@@ -2,7 +2,7 @@
 title: "YHVH"
 run: publish
 type: "神話・宗教"
-class: "神話・宗教/神話・宗教/YHVH"
+class: "神話・宗教/神話・宗教/共通00"
 ---
 
 # YHVH（実世界参照 実体）

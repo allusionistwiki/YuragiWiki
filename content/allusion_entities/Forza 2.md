@@ -2,7 +2,7 @@
 title: "Forza 2"
 run: publish
 type: "ゲーム・遊戯"
-class: "ゲーム・遊戯/ゲーム・遊戯/Forza 2"
+class: "ゲーム・遊戯/ゲーム・遊戯/共通00"
 ---
 
 # Forza 2（実世界参照 実体）

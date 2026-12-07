@@ -2,7 +2,7 @@
 title: "NSA"
 run: publish
 type: "社会・制度"
-class: "社会・制度/社会・制度/National Security Agency"
+class: "社会・制度/社会・制度/共通00"
 ---
 
 # NSA（実世界参照 実体）

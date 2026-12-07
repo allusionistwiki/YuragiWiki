@@ -2,7 +2,7 @@
 title: "Arthur C. Clarke's Third Law"
 run: publish
 type: "科学・技術"
-class: "科学・技術/科学・技術/Arthur C. Clarke's Third Law"
+class: "科学・技術/科学・技術/共通00"
 ---
 
 # Arthur C. Clarke's Third Law（実世界参照 実体）

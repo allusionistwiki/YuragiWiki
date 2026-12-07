@@ -2,7 +2,7 @@
 title: "Mixi"
 run: publish
 type: "ブランド・商品"
-class: "ブランド・商品/ブランド・商品/MIXI"
+class: "ブランド・商品/ブランド・商品/共通01"
 ---
 
 # Mixi（実世界参照 実体）

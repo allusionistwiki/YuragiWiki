@@ -2,7 +2,7 @@
 title: "赤枝の騎士団 (The Red Branch Champions)"
 run: publish
 type: "神話・宗教"
-class: "神話・宗教/神話・宗教/赤枝の騎士団"
+class: "神話・宗教/神話・宗教/共通22"
 ---
 
 # 赤枝の騎士団 (The Red Branch Champions)（実世界参照 実体）

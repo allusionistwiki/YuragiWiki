@@ -2,7 +2,7 @@
 title: "Henry Lee Lucas"
 run: publish
 type: "歴史・人物"
-class: "歴史・人物/歴史・人物/ヘンリー・リー・ルーカス"
+class: "歴史・人物/歴史・人物/共通00"
 ---
 
 # Henry Lee Lucas（実世界参照 実体）

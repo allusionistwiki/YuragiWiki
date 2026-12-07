@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-class: "設定資料/技術・科学設定/CUTOS"
+class: "設定資料/技術・科学設定/共通00"
 title: "CUTOS ss"
 work: "CUTOS ss"
 author: "CUTOS"

@@ -2,7 +2,7 @@
 title: "GeoCities"
 run: publish
 type: "ブランド・商品"
-class: "ブランド・商品/ブランド・商品/GeoCities"
+class: "ブランド・商品/ブランド・商品/共通00"
 ---
 
 # GeoCities（実世界参照 実体）

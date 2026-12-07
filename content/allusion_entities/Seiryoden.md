@@ -2,7 +2,7 @@
 title: "Seiryoden"
 run: publish
 type: "地理"
-class: "地理/地理/清涼殿"
+class: "地理/地理/共通00"
 ---
 
 # Seiryoden（実世界参照 実体）

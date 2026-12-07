@@ -2,7 +2,7 @@
 title: "Futsunomitama"
 run: publish
 type: "神話・宗教"
-class: "神話・宗教/神話・宗教/フツノミタマ"
+class: "神話・宗教/神話・宗教/共通00"
 ---
 
 # Futsunomitama（実世界参照 実体）

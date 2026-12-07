@@ -2,7 +2,7 @@
 title: "アブ・ス（Abidosu7.JPG）"
 run: publish
 type: "地理"
-class: "地理/地理/アブドス"
+class: "地理/地理/共通00"
 ---
 
 # アブ・ス（Abidosu7.JPG）（実世界参照 実体）

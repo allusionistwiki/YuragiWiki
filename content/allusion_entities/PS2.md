@@ -2,7 +2,7 @@
 title: "PS2"
 run: publish
 type: "ブランド・商品"
-class: "ブランド・商品/ブランド・商品/PlayStation 2"
+class: "ブランド・商品/ブランド・商品/共通01"
 ---
 
 # PS2（実世界参照 実体）

@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-class: "設定資料/世界観・概念設定/魔王14歳Online"
+class: "設定資料/世界観・概念設定/共通08"
 title: "魔王14歳Onlineの世界観"
 work: "魔王14歳Onlineの世界観"
 author: "言理の妖精語りて曰く、"

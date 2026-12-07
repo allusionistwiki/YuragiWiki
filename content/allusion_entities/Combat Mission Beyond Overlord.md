@@ -2,7 +2,7 @@
 title: "Combat Mission Beyond Overlord"
 run: publish
 type: "ゲーム・遊戯"
-class: "ゲーム・遊戯/ゲーム・遊戯/Combat Mission Beyond Overlord"
+class: "ゲーム・遊戯/ゲーム・遊戯/共通00"
 ---
 
 # Combat Mission Beyond Overlord（実世界参照 実体）

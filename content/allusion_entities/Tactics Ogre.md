@@ -2,7 +2,7 @@
 title: "Tactics Ogre"
 run: publish
 type: "ゲーム・遊戯"
-class: "ゲーム・遊戯/ゲーム・遊戯/Tactics Ogre"
+class: "ゲーム・遊戯/ゲーム・遊戯/共通02"
 ---
 
 # Tactics Ogre（実世界参照 実体）

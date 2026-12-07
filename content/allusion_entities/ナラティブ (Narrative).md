@@ -2,7 +2,7 @@
 title: "ナラティブ (Narrative)"
 run: publish
 type: "文学"
-class: "文学/文学/ナラティブ"
+class: "文学/文学/共通10"
 ---
 
 # ナラティブ (Narrative)（実世界参照 実体）

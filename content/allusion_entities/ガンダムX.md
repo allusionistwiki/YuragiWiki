@@ -2,7 +2,7 @@
 title: "ガンダムX"
 run: publish
 type: "芸能"
-class: "芸能/芸能/ガンダムX"
+class: "芸能/芸能/共通04"
 ---
 
 # ガンダムX（実世界参照 実体）

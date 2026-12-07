@@ -2,7 +2,7 @@
 title: "戦車 (The Chariot)"
 run: publish
 type: "神話・宗教"
-class: "神話・宗教/神話・宗教/The Chariot (タロット)"
+class: "神話・宗教/神話・宗教/共通19"
 ---
 
 # 戦車 (The Chariot)（実世界参照 実体）

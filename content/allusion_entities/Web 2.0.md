@@ -2,7 +2,7 @@
 title: "Web 2.0"
 run: publish
 type: "科学・技術"
-class: "科学・技術/科学・技術/Web 2.0"
+class: "科学・技術/科学・技術/共通01"
 ---
 
 # Web 2.0（実世界参照 実体）

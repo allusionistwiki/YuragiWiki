@@ -2,7 +2,7 @@
 title: "livedoor BBS"
 run: publish
 type: "ブランド・商品"
-class: "ブランド・商品/ブランド・商品/livedoor BBS"
+class: "ブランド・商品/ブランド・商品/共通02"
 ---
 
 # livedoor BBS（実世界参照 実体）

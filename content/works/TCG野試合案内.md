@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-class: "メタ・議論/ニヴの怪発明/g489"
+class: "メタ・議論/ニヴの怪発明/共通00"
 title: "TCG野試合案内"
 work: "TCG野試合案内"
 author: "咲ちゃん"

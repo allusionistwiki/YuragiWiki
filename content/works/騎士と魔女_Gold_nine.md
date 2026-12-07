@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-class: "韻文/歌曲・歌詞スレ/g013"
+class: "韻文/歌曲・歌詞スレ/共通01"
 title: "騎士と魔女-Gold nine-"
 work: "騎士と魔女-Gold nine-"
 author: "言理の妖精語りて曰く、"

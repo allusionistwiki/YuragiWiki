@@ -2,7 +2,7 @@
 title: "SF"
 run: publish
 type: "文学"
-class: "文学/文学/SF"
+class: "文学/文学/共通01"
 ---
 
 # SF（実世界参照 実体）

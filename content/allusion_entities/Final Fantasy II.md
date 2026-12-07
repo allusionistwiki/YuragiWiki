@@ -2,7 +2,7 @@
 title: "Final Fantasy II"
 run: publish
 type: "ゲーム・遊戯"
-class: "ゲーム・遊戯/ゲーム・遊戯/Final Fantasy II"
+class: "ゲーム・遊戯/ゲーム・遊戯/共通00"
 ---
 
 # Final Fantasy II（実世界参照 実体）

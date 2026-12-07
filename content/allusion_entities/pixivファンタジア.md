@@ -2,7 +2,7 @@
 title: "pixivファンタジア"
 run: publish
 type: "文学"
-class: "文学/文学/pixivファンタジア"
+class: "文学/文学/共通01"
 ---
 
 # pixivファンタジア（実世界参照 実体）

@@ -2,7 +2,7 @@
 title: "Committee of 72"
 run: publish
 type: "歴史・人物"
-class: "歴史・人物/歴史・人物/Committee of 72"
+class: "歴史・人物/歴史・人物/共通00"
 ---
 
 # Committee of 72（実世界参照 実体）

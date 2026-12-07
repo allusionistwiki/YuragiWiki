@@ -2,7 +2,7 @@
 title: "BLACK CAT"
 run: publish
 type: "文学"
-class: "文学/文学/BLACK CAT"
+class: "文学/文学/共通00"
 ---
 
 # BLACK CAT（実世界参照 実体）

@@ -2,7 +2,7 @@
 title: "吊られた男 (The Hanged Man)"
 run: publish
 type: "神話・宗教"
-class: "神話・宗教/神話・宗教/吊られた男 (The Hanged Man)"
+class: "神話・宗教/神話・宗教/共通17"
 ---
 
 # 吊られた男 (The Hanged Man)（実世界参照 実体）

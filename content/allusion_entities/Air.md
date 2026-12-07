@@ -2,7 +2,7 @@
 title: "Air"
 run: publish
 type: "ゲーム・遊戯"
-class: "ゲーム・遊戯/ゲーム・遊戯/Air (ゲーム)"
+class: "ゲーム・遊戯/ゲーム・遊戯/共通00"
 ---
 
 # Air（実世界参照 実体）

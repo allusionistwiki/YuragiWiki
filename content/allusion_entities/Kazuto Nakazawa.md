@@ -2,7 +2,7 @@
 title: "Kazuto Nakazawa"
 run: publish
 type: "歴史・人物"
-class: "歴史・人物/歴史・人物/中沢一登"
+class: "歴史・人物/歴史・人物/共通00"
 ---
 
 # Kazuto Nakazawa（実世界参照 実体）

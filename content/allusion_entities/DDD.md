@@ -2,7 +2,7 @@
 title: "DDD"
 run: publish
 type: "文学"
-class: "文学/文学/DDD"
+class: "文学/文学/共通00"
 ---
 
 # DDD（実世界参照 実体）

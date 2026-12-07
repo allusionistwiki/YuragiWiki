@@ -2,7 +2,7 @@
 title: "TRICK"
 run: publish
 type: "芸能"
-class: "芸能/芸能/トリック"
+class: "芸能/芸能/共通01"
 ---
 
 # TRICK（実世界参照 実体）

@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-class: "韻文/星見の塔　談話の間/g120"
+class: "韻文/星見の塔　談話の間/共通00"
 title: "PrettyIsPower"
 work: "PrettyIsPower"
 author: "言理の妖精語りて曰く、"

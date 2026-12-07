@@ -2,7 +2,7 @@
 title: "WorldType"
 run: publish
 type: "科学・技術"
-class: "科学・技術/科学・技術/WorldType"
+class: "科学・技術/科学・技術/共通01"
 ---
 
 # WorldType（実世界参照 実体）

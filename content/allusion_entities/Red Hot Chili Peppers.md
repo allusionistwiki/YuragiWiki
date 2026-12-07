@@ -2,7 +2,7 @@
 title: "Red Hot Chili Peppers"
 run: publish
 type: "芸能"
-class: "芸能/芸能/Red Hot Chili Peppers"
+class: "芸能/芸能/共通01"
 ---
 
 # Red Hot Chili Peppers（実世界参照 実体）

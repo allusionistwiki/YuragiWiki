@@ -2,7 +2,7 @@
 title: "Sting"
 run: publish
 type: "ブランド・商品"
-class: "ブランド・商品/ブランド・商品/Sting"
+class: "ブランド・商品/ブランド・商品/共通01"
 ---
 
 # Sting（実世界参照 実体）

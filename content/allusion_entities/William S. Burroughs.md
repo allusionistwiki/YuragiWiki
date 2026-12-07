@@ -2,7 +2,7 @@
 title: "William S. Burroughs"
 run: publish
 type: "文学"
-class: "文学/文学/William S. Burroughs"
+class: "文学/文学/共通01"
 ---
 
 # William S. Burroughs（実世界参照 実体）

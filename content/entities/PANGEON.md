@@ -32,7 +32,6 @@ link_audit: "20261122T2100_l1en_deterministic"
 
 - [[works/PANGEONで夢を見続ける彼女(ファーゾナー事件)|PANGEONで夢を見続ける彼女（ファーゾナー事件）]]
 - [[works/pangeon|PANGEON]]
-- [[works/pangeon_2|Pangeon]]
 - [[works/アルスタと刑事の対話(PANGEON内劇中)|アルスタと刑事の対話（PANGEON内劇中）]]
 - [[works/アンリエッタとデフォン|アンリエッタとデフォン]]
 - [[works/マグドール卿の遺言とシナリオ|マグドール卿の遺言とシナリオ]]

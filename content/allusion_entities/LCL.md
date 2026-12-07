@@ -2,7 +2,7 @@
 title: "LCL"
 run: publish
 type: "芸能"
-class: "芸能/芸能/LCL"
+class: "芸能/芸能/共通00"
 ---
 
 # LCL（実世界参照 実体）

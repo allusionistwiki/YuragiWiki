@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-class: "物語/魔法少女きゆら/g106"
+class: "物語/魔法少女きゆら/共通01"
 title: "魔法少女きゆらignition!"
 work: "魔法少女きゆらignition!"
 author: "言理の妖精語りて曰く、"

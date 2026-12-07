@@ -2,7 +2,7 @@
 title: "Yahoo!知恵袋"
 run: publish
 type: "ブランド・商品"
-class: "ブランド・商品/ブランド・商品/Yahoo!知恵袋"
+class: "ブランド・商品/ブランド・商品/共通02"
 ---
 
 # Yahoo!知恵袋（実世界参照 実体）

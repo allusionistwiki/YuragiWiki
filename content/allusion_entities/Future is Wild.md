@@ -2,7 +2,7 @@
 title: "Future is Wild"
 run: publish
 type: "芸能"
-class: "芸能/芸能/Future is Wild"
+class: "芸能/芸能/共通00"
 ---
 
 # Future is Wild（実世界参照 実体）

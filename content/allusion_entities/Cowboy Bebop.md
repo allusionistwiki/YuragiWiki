@@ -2,7 +2,7 @@
 title: "Cowboy Bebop"
 run: publish
 type: "芸能"
-class: "芸能/芸能/Cowboy Bebop"
+class: "芸能/芸能/共通00"
 ---
 
 # Cowboy Bebop（実世界参照 実体）

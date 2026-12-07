@@ -2,7 +2,7 @@
 title: "DNA"
 run: publish
 type: "科学・技術"
-class: "科学・技術/科学・技術/DNA"
+class: "科学・技術/科学・技術/共通00"
 ---
 
 # DNA（実世界参照 実体）

@@ -2,7 +2,7 @@
 title: "ニュー速VIP"
 run: publish
 type: "社会・制度"
-class: "社会・制度/社会・制度/ニュー速VIP"
+class: "社会・制度/社会・制度/共通03"
 ---
 
 # ニュー速VIP（実世界参照 実体）

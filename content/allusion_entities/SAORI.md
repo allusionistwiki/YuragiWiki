@@ -2,7 +2,7 @@
 title: "SAORI"
 run: publish
 type: "文学"
-class: "文学/文学/SAORI"
+class: "文学/文学/共通01"
 ---
 
 # SAORI（実世界参照 実体）

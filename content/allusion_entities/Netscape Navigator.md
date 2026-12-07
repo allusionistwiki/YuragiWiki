@@ -2,7 +2,7 @@
 title: "Netscape Navigator"
 run: publish
 type: "ブランド・商品"
-class: "ブランド・商品/ブランド・商品/Netscape Navigator"
+class: "ブランド・商品/ブランド・商品/共通01"
 ---
 
 # Netscape Navigator（実世界参照 実体）

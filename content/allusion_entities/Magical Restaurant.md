@@ -2,7 +2,7 @@
 title: "Magical Restaurant"
 run: publish
 type: "文学"
-class: "文学/文学/Magical Restaurant"
+class: "文学/文学/共通01"
 ---
 
 # Magical Restaurant（実世界参照 実体）

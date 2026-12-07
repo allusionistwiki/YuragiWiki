@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-class: "韻文/薫桜子のモロ動画配信日決定/g0"
+class: "韻文/共通90"
 title: "ASCIIアート（代理）"
 work: "ASCIIアート（代理）"
 author: "アルセス（紀神（えらい））"

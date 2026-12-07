@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-class: "韻文/歌曲・歌詞スレ/g008"
+class: "韻文/歌曲・歌詞スレ/共通00"
 title: "崩落の回廊-Goldfour-"
 work: "崩落の回廊-Goldfour-"
 author: "言理の妖精語りて曰く、"

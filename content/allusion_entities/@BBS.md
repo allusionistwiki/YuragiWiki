@@ -2,7 +2,7 @@
 title: "@BBS"
 run: publish
 type: "社会・制度"
-class: "社会・制度/社会・制度/@BBS"
+class: "社会・制度/社会・制度/共通00"
 ---
 
 # @BBS（実世界参照 実体）

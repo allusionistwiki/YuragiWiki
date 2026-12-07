@@ -2,7 +2,7 @@
 title: "UMA"
 run: publish
 type: "科学・技術"
-class: "科学・技術/科学・技術/UMA"
+class: "科学・技術/科学・技術/共通01"
 ---
 
 # UMA（実世界参照 実体）

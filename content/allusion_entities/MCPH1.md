@@ -2,7 +2,7 @@
 title: "MCPH1"
 run: publish
 type: "科学・技術"
-class: "科学・技術/科学・技術/MCPH1"
+class: "科学・技術/科学・技術/共通00"
 ---
 
 # MCPH1（実世界参照 実体）

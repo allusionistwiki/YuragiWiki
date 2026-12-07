@@ -2,7 +2,7 @@
 title: "Fate/Zero"
 run: publish
 type: "文学"
-class: "文学/文学/Fate・Zero"
+class: "文学/文学/共通00"
 ---
 
 # Fate/Zero（実世界参照 実体）

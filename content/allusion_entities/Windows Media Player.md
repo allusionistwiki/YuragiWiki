@@ -2,7 +2,7 @@
 title: "Windows Media Player"
 run: publish
 type: "ブランド・商品"
-class: "ブランド・商品/ブランド・商品/Windows Media Player"
+class: "ブランド・商品/ブランド・商品/共通02"
 ---
 
 # Windows Media Player（実世界参照 実体）

@@ -2,7 +2,7 @@
 title: "DUNGEON"
 run: publish
 type: "ゲーム・遊戯"
-class: "ゲーム・遊戯/ゲーム・遊戯/DUNGEON"
+class: "ゲーム・遊戯/ゲーム・遊戯/共通00"
 ---
 
 # DUNGEON（実世界参照 実体）

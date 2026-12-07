@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-class: "韻文/歌曲・歌詞スレ/g0・独"
+class: "韻文/歌曲・歌詞スレ/共通01"
 title: "独奏曲-Silver eight-"
 work: "独奏曲-Silver eight-"
 author: "言理の妖精語りて曰く、"

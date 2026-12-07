@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-class: "韻文/歌曲・歌詞スレ/g0・焔"
+class: "韻文/歌曲・歌詞スレ/共通01"
 title: "焔竜と銀の少女-Sirogane three-"
 work: "焔竜と銀の少女-Sirogane three-"
 author: "言理の妖精語りて曰く、"

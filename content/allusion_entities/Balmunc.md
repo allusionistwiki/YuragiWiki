@@ -2,7 +2,7 @@
 title: "Balmunc"
 run: publish
 type: "文学"
-class: "文学/文学/バルムンク"
+class: "文学/文学/共通00"
 ---
 
 # Balmunc（実世界参照 実体）

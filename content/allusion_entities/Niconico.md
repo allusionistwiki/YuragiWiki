@@ -2,7 +2,7 @@
 title: "Niconico"
 run: publish
 type: "ブランド・商品"
-class: "ブランド・商品/ブランド・商品/Niconico"
+class: "ブランド・商品/ブランド・商品/共通01"
 ---
 
 # Niconico（実世界参照 実体）

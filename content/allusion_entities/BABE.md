@@ -2,7 +2,7 @@
 title: "BABE"
 run: publish
 type: "科学・技術"
-class: "科学・技術/科学・技術/BABE"
+class: "科学・技術/科学・技術/共通00"
 ---
 
 # BABE（実世界参照 実体）

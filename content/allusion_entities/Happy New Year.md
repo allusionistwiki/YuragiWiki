@@ -2,7 +2,7 @@
 title: "Happy New Year"
 run: publish
 type: "社会・制度"
-class: "社会・制度/社会・制度/Happy New Year"
+class: "社会・制度/社会・制度/共通00"
 ---
 
 # Happy New Year（実世界参照 実体）

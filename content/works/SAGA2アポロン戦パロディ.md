@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-class: "脚本/雑談スレッド/g012"
+class: "脚本/雑談スレッド/共通00"
 title: "SAGA2アポロン戦パロディ"
 work: "SAGA2アポロン戦パロディ"
 author: "26"

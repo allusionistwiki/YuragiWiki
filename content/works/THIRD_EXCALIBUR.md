@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-class: "設定資料/技能・戦闘設定/必殺技・大魔法・特殊アイテム・T"
+class: "設定資料/技能・戦闘設定/共通00"
 title: "THIRD EXCALIBUR"
 work: "THIRD EXCALIBUR"
 author: "言理の妖精語りて曰く、"

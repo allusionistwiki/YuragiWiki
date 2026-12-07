@@ -2,7 +2,7 @@
 title: "Niv-Mizzet"
 run: publish
 type: "ゲーム・遊戯"
-class: "ゲーム・遊戯/ゲーム・遊戯/Niv-Mizzet"
+class: "ゲーム・遊戯/ゲーム・遊戯/共通01"
 ---
 
 # Niv-Mizzet（実世界参照 実体）

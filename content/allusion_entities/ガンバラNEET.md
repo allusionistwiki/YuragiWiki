@@ -2,7 +2,7 @@
 title: "ガンバラNEET"
 run: publish
 type: "芸能"
-class: "芸能/芸能/ガンバラNEET"
+class: "芸能/芸能/共通04"
 ---
 
 # ガンバラNEET（実世界参照 実体）

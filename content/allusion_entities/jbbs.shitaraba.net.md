@@ -2,7 +2,7 @@
 title: "jbbs.shitaraba.net"
 run: publish
 type: "ブランド・商品"
-class: "ブランド・商品/ブランド・商品/シタラバ"
+class: "ブランド・商品/ブランド・商品/共通02"
 ---
 
 # jbbs.shitaraba.net（実世界参照 実体）

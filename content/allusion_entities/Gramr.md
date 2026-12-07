@@ -2,7 +2,7 @@
 title: "Gramr"
 run: publish
 type: "文学"
-class: "文学/文学/Gramr"
+class: "文学/文学/共通00"
 ---
 
 # Gramr（実世界参照 実体）

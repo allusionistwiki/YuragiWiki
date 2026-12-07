@@ -2,7 +2,7 @@
 title: "World War III"
 run: publish
 type: "歴史・人物"
-class: "歴史・人物/歴史・人物/第三次世界大戦"
+class: "歴史・人物/歴史・人物/共通00"
 ---
 
 # World War III（実世界参照 実体）

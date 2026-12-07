@@ -2,7 +2,7 @@
 title: "Gun x Sword"
 run: publish
 type: "芸能"
-class: "芸能/芸能/Gun x Sword"
+class: "芸能/芸能/共通00"
 ---
 
 # Gun x Sword（実世界参照 実体）

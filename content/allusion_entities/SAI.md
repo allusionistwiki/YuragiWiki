@@ -2,7 +2,7 @@
 title: "SAI"
 run: publish
 type: "ブランド・商品"
-class: "ブランド・商品/ブランド・商品/SAI"
+class: "ブランド・商品/ブランド・商品/共通01"
 ---
 
 # SAI（実世界参照 実体）

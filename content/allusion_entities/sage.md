@@ -2,7 +2,7 @@
 title: "sage"
 run: publish
 type: "文学"
-class: "文学/文学/sage"
+class: "文学/文学/共通01"
 ---
 
 # sage（実世界参照 実体）

@@ -2,7 +2,7 @@
 title: "チャンピオンRED"
 run: publish
 type: "文学"
-class: "文学/文学/チャンピオンRED"
+class: "文学/文学/共通09"
 ---
 
 # チャンピオンRED（実世界参照 実体）

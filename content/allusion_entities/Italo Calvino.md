@@ -2,7 +2,7 @@
 title: "Italo Calvino"
 run: publish
 type: "歴史・人物"
-class: "歴史・人物/歴史・人物/伊塔ロ・カルヴィーノ"
+class: "歴史・人物/歴史・人物/共通00"
 ---
 
 # Italo Calvino（実世界参照 実体）

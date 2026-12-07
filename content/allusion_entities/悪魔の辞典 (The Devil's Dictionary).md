@@ -2,7 +2,7 @@
 title: "悪魔の辞典 (The Devil's Dictionary)"
 run: publish
 type: "文学"
-class: "文学/文学/悪魔の辞典"
+class: "文学/文学/共通21"
 ---
 
 # 悪魔の辞典 (The Devil's Dictionary)（実世界参照 実体）

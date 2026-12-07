@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-class: "物語/単発/g0・E"
+class: "物語/単発/共通00"
 title: "Error Tales"
 work: "Error Tales"
 author: "(匿名)"

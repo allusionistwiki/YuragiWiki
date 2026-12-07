@@ -2,7 +2,7 @@
 title: "ADHD"
 run: publish
 type: "科学・技術"
-class: "科学・技術/科学・技術/ADHD"
+class: "科学・技術/科学・技術/共通00"
 ---
 
 # ADHD（実世界参照 実体）

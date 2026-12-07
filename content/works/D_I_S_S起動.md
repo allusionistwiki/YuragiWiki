@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-class: "脚本/魔法少女きゆら/g080"
+class: "脚本/魔法少女きゆら/共通00"
 title: "D.I.S.S起動"
 work: "D.I.S.S起動"
 author: "言理の妖精語りて曰く、"

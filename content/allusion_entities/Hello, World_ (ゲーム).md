@@ -2,7 +2,7 @@
 title: "Hello, World! (ゲーム)"
 run: publish
 type: "ゲーム・遊戯"
-class: "ゲーム・遊戯/ゲーム・遊戯/Hello, World! (ゲーム)"
+class: "ゲーム・遊戯/ゲーム・遊戯/共通01"
 ---
 
 # Hello, World! (ゲーム)（実世界参照 実体）

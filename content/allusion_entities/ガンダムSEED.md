@@ -2,7 +2,7 @@
 title: "ガンダムSEED"
 run: publish
 type: "芸能"
-class: "芸能/芸能/ガンダムSEED"
+class: "芸能/芸能/共通04"
 ---
 
 # ガンダムSEED（実世界参照 実体）

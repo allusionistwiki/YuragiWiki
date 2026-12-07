@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-class: "物語/汎用記述スレッド 2/g114"
+class: "物語/汎用記述スレッド 2/共通02"
 title: "決闘記述 屠殺彦vsNiv-Mizzet"
 work: "決闘記述 屠殺彦vsNiv-Mizzet"
 author: "niv"

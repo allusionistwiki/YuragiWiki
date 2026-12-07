@@ -2,7 +2,7 @@
 title: "STG"
 run: publish
 type: "ゲーム・遊戯"
-class: "ゲーム・遊戯/ゲーム・遊戯/STG"
+class: "ゲーム・遊戯/ゲーム・遊戯/共通01"
 ---
 
 # STG（実世界参照 実体）

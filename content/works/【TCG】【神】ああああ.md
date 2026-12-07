@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-class: "設定資料/TCG・ゲーム設定/ああああ"
+class: "設定資料/TCG・ゲーム設定/共通00"
 title: "【TCG】【神】ああああ"
 work: "【TCG】【神】ああああ"
 author: "かに"

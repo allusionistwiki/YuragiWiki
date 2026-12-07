@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-class: "脚本/魔法少女きゆら/g013"
+class: "脚本/魔法少女きゆら/共通00"
 title: "PTA、観測庁"
 work: "PTA、観測庁"
 author: "【PTA】"

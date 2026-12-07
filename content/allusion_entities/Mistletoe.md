@@ -2,7 +2,7 @@
 title: "Mistletoe"
 run: publish
 type: "生活"
-class: "生活/生活/ヤドリギ"
+class: "生活/生活/共通00"
 ---
 
 # Mistletoe（実世界参照 実体）

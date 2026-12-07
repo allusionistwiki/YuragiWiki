@@ -2,7 +2,7 @@
 title: "SMG"
 run: publish
 type: "科学・技術"
-class: "科学・技術/科学・技術/SMG"
+class: "科学・技術/科学・技術/共通01"
 ---
 
 # SMG（実世界参照 実体）

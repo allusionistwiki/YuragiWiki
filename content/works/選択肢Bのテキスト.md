@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-class: "劇中作品文/ノウフェイスマンの冒険/g039"
+class: "劇中作品文/共通91"
 title: "選択肢Bのテキスト"
 work: "選択肢Bのテキスト"
 author: "bothhands"
