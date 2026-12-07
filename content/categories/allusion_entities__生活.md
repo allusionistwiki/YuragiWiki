@@ -19,7 +19,7 @@ run: publish
 - [[allusion_entities/バレンタイン|バレンタイン]]
 - [[allusion_entities/バレンタインデー|バレンタインデー]]
 
-### 共通（11 件）
+### 共通（12 件）
 
 - [[allusion_entities/おもち|おもち]]
 - [[allusion_entities/フンドシ|フンドシ]]
@@ -32,6 +32,7 @@ run: publish
 - [[allusion_entities/蛇|蛇]]
 - [[allusion_entities/蛾|蛾]]
 - [[allusion_entities/鯉|鯉]]
+- [[allusion_entities/麻薬|麻薬]]
 
 ### 共通00（20 件）
 
@@ -309,7 +310,7 @@ run: publish
 - [[allusion_entities/豆腐|豆腐]]
 - [[allusion_entities/豚汁|豚汁]]
 
-### 共通12（21 件）
+### 共通12（20 件）
 
 - [[allusion_entities/象牙|象牙]]
 - [[allusion_entities/車椅子|車椅子]]
@@ -331,4 +332,3 @@ run: publish
 - [[allusion_entities/魚拓|魚拓]]
 - [[allusion_entities/鮭児|鮭児]]
 - [[allusion_entities/麻婆豆腐|麻婆豆腐]]
-- [[allusion_entities/麻薬|麻薬]]
