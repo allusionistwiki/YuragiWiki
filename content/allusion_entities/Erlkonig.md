@@ -3,6 +3,7 @@ title: "Erlkonig"
 run: publish
 type: "文学"
 class: "文学/文学/共通00"
+system: "実世界参照・文学/キュトス世界/共通00"
 ---
 
 # Erlkonig（実世界参照 実体）

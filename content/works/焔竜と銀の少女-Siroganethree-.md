@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+system: "物語・文学/キュトス世界/共通01・05"
 class: "韻文/歌曲・歌詞スレ/共通01"
 title: "焔竜と銀の少女-Sirogane three-"
 work: "焔竜と銀の少女-Sirogane three-"

@@ -3,6 +3,7 @@ title: "FSW"
 run: publish
 type: "社会・制度"
 class: "社会・制度/社会・制度/共通00"
+system: "実世界参照・社会/キュトス世界/共通00"
 ---
 
 # FSW（実世界参照 実体）

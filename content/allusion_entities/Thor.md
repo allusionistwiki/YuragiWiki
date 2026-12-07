@@ -3,6 +3,7 @@ title: "Thor"
 run: publish
 type: "神話・宗教"
 class: "神話・宗教/神話・宗教/共通00"
+system: "実世界参照・神話/言語魔術世界/共通00"
 ---
 
 # Thor（実世界参照 実体）

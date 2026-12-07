@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+system: "物語・文学/メタ・コミュニティ/共通00・01"
 class: "物語/単発/共通00"
 title: "Error Tales"
 work: "Error Tales"

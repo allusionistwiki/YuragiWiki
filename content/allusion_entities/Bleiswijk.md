@@ -3,6 +3,7 @@ title: "Bleiswijk"
 run: publish
 type: "地理"
 class: "地理/地理/共通00"
+system: "実世界参照・地理/メタ・コミュニティ/共通00"
 ---
 
 # Bleiswijk（実世界参照 実体）

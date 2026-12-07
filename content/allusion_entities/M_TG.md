@@ -3,6 +3,7 @@ title: "M:TG"
 run: publish
 type: "ゲーム・遊戯"
 class: "ゲーム・遊戯/ゲーム・遊戯/Magic: The Gathering"
+system: "実世界参照・ゲーム/メタ・コミュニティ/Magic: The Gathering"
 ---
 
 # M:TG（実世界参照 実体）

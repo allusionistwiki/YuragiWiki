@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+system: "世界観・宇宙論/キュトス世界/汎用記述スレッド・01"
 class: "設定資料/種族設定/汎用記述スレッド"
 title: "ahzhaldarnawt"
 work: "ahzhaldarnawt"

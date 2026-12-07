@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1340_l1rcw"
+system: "世界観・宇宙論/キュトス世界/共通00・19"
 class: "メタ・議論/おためし記述スレッド/共通00"
 subtype: "随筆"
 title: "鞭剣穴根田蛇ノ助とPHOENIX SUNS"

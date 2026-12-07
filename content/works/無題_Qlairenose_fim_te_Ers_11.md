@@ -2,6 +2,8 @@
 
 tax_run: "20261205T1121_l1map"
 
+system: "物語・文学/メタ・コミュニティ/共通10"
+
 class: "物語/物語スレッド/共通10"
 
 title: "無題_qlairenose_fim_te_ers_11"

@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+system: "物語・文学/キュトス世界/共通01・10"
 class: "韻文/歌曲・歌詞スレ/共通01"
 title: "騎士と魔女-Gold nine-"
 work: "騎士と魔女-Gold nine-"

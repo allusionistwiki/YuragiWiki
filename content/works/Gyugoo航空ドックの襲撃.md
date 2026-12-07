@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+system: "物語・文学/キュトス世界/g0・G"
 class: "物語/汎用記述スレッド３/g0・G"
 title: "Gyugoo航空ドックの襲撃"
 work: "Gyugoo航空ドックの襲撃"

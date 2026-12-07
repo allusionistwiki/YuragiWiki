@@ -3,6 +3,7 @@ title: "節制 (Temperance)"
 run: publish
 type: "神話・宗教"
 class: "神話・宗教/神話・宗教/共通21"
+system: "実世界参照・神話/メタ・コミュニティ/共通21"
 ---
 
 # 節制 (Temperance)（実世界参照 実体）

@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+system: "世界観・宇宙論/メタ・コミュニティ/g0・01"
 class: "メタ・議論/単発/g0"
 title: "TCG"
 work: "TCG"

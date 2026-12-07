@@ -3,6 +3,7 @@ title: "panghorn神話"
 run: publish
 type: "神話・宗教"
 class: "神話・宗教/神話・宗教/共通00"
+system: "実世界参照・神話/メタ・コミュニティ/共通00"
 ---
 
 # panghorn神話（実世界参照 実体）

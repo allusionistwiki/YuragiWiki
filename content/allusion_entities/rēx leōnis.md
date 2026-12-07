@@ -3,6 +3,7 @@ title: "rēx leōnis"
 run: publish
 type: "文学"
 class: "文学/文学/共通01"
+system: "実世界参照・文学/メタ・コミュニティ/共通01"
 ---
 
 # rēx leōnis（実世界参照 実体）

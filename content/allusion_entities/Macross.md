@@ -3,6 +3,7 @@ title: "Macross"
 run: publish
 type: "芸能"
 class: "芸能/芸能/マクロス"
+system: "実世界参照・芸能/メタ・コミュニティ/マクロス"
 ---
 
 # Macross（実世界参照 実体）

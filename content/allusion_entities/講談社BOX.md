@@ -3,6 +3,7 @@ title: "講談社BOX"
 run: publish
 type: "文学"
 class: "文学/文学/共通25"
+system: "実世界参照・文学/メタ・コミュニティ/共通25"
 ---
 
 # 講談社BOX（実世界参照 実体）

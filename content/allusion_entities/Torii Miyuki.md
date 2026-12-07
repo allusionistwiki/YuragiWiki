@@ -3,6 +3,7 @@ title: "Torii Miyuki"
 run: publish
 type: "歴史・人物"
 class: "歴史・人物/歴史・人物/鳥居みゆき"
+system: "実世界参照・歴史人物/メタ・コミュニティ/鳥居みゆき"
 ---
 
 # Torii Miyuki（実世界参照 実体）

@@ -3,6 +3,7 @@ title: "SPELLMASTER"
 run: publish
 type: "ゲーム・遊戯"
 class: "ゲーム・遊戯/ゲーム・遊戯/共通01"
+system: "実世界参照・ゲーム/メタ・コミュニティ/共通01"
 ---
 
 # SPELLMASTER（実世界参照 実体）

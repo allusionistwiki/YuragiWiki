@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+system: "メタ・創作活動/メタ・コミュニティ/同系95"
 class: "劇中作品文/共通91"
 title: "動物たちのRONDO会話"
 work: "動物たちのRONDO会話"

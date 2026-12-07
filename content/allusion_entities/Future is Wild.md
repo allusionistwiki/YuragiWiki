@@ -3,6 +3,7 @@ title: "Future is Wild"
 run: publish
 type: "芸能"
 class: "芸能/芸能/共通00"
+system: "実世界参照・芸能/キュトス世界/共通00"
 ---
 
 # Future is Wild（実世界参照 実体）

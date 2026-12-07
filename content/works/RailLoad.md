@@ -1,5 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
+system: "組織・勢力/メタ・コミュニティ/G.R.I.M"
 class: "設定資料/組織・勢力設定/G.R.I.M"
 title: "RailLoad"
 work: "RailLoad"
