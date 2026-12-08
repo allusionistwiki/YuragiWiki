@@ -104,7 +104,7 @@ jobs:
       - uses: actions/setup-node@v4
         if: steps.flag.outputs.deploy == 'true'
         with:
-          node-version: 20
+          node-version: 22
 
       - name: Restore node_modules cache
         if: steps.flag.outputs.deploy == 'true'
