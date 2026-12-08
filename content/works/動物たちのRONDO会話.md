@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "物語・文学/キュトス世界/同系115"
+system: "劇中文献/キュトス世界/同系99"
 class: "劇中作品文/共通91"
 title: "動物たちのRONDO会話"
 work: "動物たちのRONDO会話"

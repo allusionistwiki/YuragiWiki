@@ -1,111 +1,11 @@
 {
- "scanned_files": 21951,
- "cn_total": 6117,
- "cn_strict_total": 6117,
- "non_jis_rare_total": 6117,
- "char_counts": {
-  "类": 6097,
-  "变": 2,
-  "赖": 1,
-  "护": 1,
-  "战": 1,
-  "质": 2,
-  "纪": 1,
-  "华": 1,
-  "锅": 1,
-  "记": 1,
-  "显": 1,
-  "纤": 1,
-  "维": 1,
-  "压": 1,
-  "蹰": 2,
-  "绍": 1,
-  "观": 1,
-  "纳": 1
- },
- "top_files": [
-  [
-   5,
-   "works\\偶然の三女神.md"
-  ],
-  [
-   4,
-   "works\\観測庁_2.md"
-  ],
-  [
-   4,
-   "works\\中華的鉄人.md"
-  ],
-  [
-   4,
-   "works\\ゆらぎ.md"
-  ],
-  [
-   2,
-   "works\\大長虫.md"
-  ],
-  [
-   2,
-   "works\\けっこんしたい_ダイコン.md"
-  ],
-  [
-   1,
-   "works\\遺された紀憶_4.md"
-  ],
-  [
-   1,
-   "works\\遺された紀憶_3.md"
-  ],
-  [
-   1,
-   "works\\遺された紀憶_28.md"
-  ],
-  [
-   1,
-   "works\\遺された紀憶_27.md"
-  ],
-  [
-   1,
-   "works\\遺された紀憶_26.md"
-  ],
-  [
-   1,
-   "works\\遺された紀憶_25.md"
-  ],
-  [
-   1,
-   "works\\遺された紀憶_24.md"
-  ],
-  [
-   1,
-   "works\\遺された紀憶_23.md"
-  ],
-  [
-   1,
-   "works\\遺された紀憶_22.md"
-  ],
-  [
-   1,
-   "works\\遺された紀憶_21.md"
-  ],
-  [
-   1,
-   "works\\遺された紀憶_20.md"
-  ],
-  [
-   1,
-   "works\\遺された紀憶_2.md"
-  ],
-  [
-   1,
-   "works\\遺された紀憶_19.md"
-  ],
-  [
-   1,
-   "works\\遺された紀憶_18.md"
-  ]
- ],
- "files_with_hits": 6102,
+ "scanned_files": 22485,
+ "cn_total": 0,
+ "cn_strict_total": 0,
+ "non_jis_rare_total": 0,
+ "char_counts": {},
+ "top_files": [],
+ "files_with_hits": 0,
  "method": "Unihan kSimplifiedVariant targets (Unicode 16.0.0) minus JP_SHARED(的了叶马乌风飞书东车); frontmatter+quoted(nested)+fenced/inline code+html comments/tags+URL+[[wiki]]+md link targets stripped",
- "scanned_at": "2026-12-08 21:58:33"
+ "scanned_at": "2026-12-08 23:07:52"
 }

@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "人物/キュトス世界/Code：Hi-chan."
+system: "人物/現代系/同系93"
 class: "設定資料/人物設定/共通00"
 title: "Code：Hi-chan.の定義"
 work: "Code：Hi-chan.の定義"

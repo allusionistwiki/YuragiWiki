@@ -3,7 +3,7 @@ title: "Magic: The Gathering"
 run: publish
 type: "ゲーム・遊戯"
 class: "ゲーム・遊戯/ゲーム・遊戯/Magic: The Gathering"
-system: "実世界参照・ゲーム/メタ・コミュニティ/同系90"
+system: "実世界参照・ゲーム/現代系/同系91・02"
 ---
 
 # Magic: The Gathering（実世界参照 実体）

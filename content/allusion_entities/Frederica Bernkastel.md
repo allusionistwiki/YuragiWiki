@@ -3,7 +3,7 @@ title: "Frederica Bernkastel"
 run: publish
 type: "歴史・人物"
 class: "歴史・人物/歴史・人物/共通00"
-system: "実世界参照・文学/メタ・コミュニティ/同系90"
+system: "実世界参照・歴史・人物/現代系/同系90"
 ---
 
 # Frederica Bernkastel（実世界参照 実体）

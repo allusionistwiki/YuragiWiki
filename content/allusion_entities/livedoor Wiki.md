@@ -3,7 +3,7 @@ title: "livedoor Wiki"
 run: publish
 type: "ブランド・商品"
 class: "ブランド・商品/ブランド・商品/共通02"
-system: "実世界参照・ブランド/現代系/同系91"
+system: "実世界参照・ブランド/現代系/同系93"
 ---
 
 # livedoor Wiki（実世界参照 実体）

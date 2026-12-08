@@ -3,7 +3,7 @@ title: "Nothung"
 run: publish
 type: "文学"
 class: "文学/文学/共通01"
-system: "技・武具/キュトス世界/再生の刃(Nothung)"
+system: "実世界参照・文学/現代系/同系91"
 ---
 
 # Nothung（実世界参照 実体）

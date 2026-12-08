@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "実世界参照・神話/現代系/同系93"
+system: "メタ・創作活動/キュトス世界/クトゥルー神話"
 class: "設定資料/宗教・神格設定/ドゥリグァ（Driguha）"
 title: "ドゥリグァ（Driguha）"
 work: "ドゥリグァ（Driguha）"

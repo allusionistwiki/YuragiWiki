@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "概念・思想/メタ・コミュニティ/同系90"
+system: "概念・思想/キュトス世界/ポニー教"
 class: "設定資料/言語・用語設定/共通00"
 title: "Symphony"
 work: "Symphony"
