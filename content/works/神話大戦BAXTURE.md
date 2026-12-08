@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "劇中文献/キュトス世界/同系101"
+system: "メタ・創作活動/メタ・コミュニティ/同系145"
 class: "劇中作品文/神話の記述/g0"
 title: "神話大戦BAXTURE"
 work: "神話大戦BAXTURE"

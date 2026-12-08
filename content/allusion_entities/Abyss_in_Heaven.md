@@ -14,7 +14,7 @@ system: "実世界参照・芸能/現代系/同系90"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「シネ☆ＭＡＤ2ndからAbyss_in_Heaven。」 [[full/YJ-T078/p5#post-402|YJ-T078:402]]
+> 「シネ☆ＭＡＤ2ndからAbyss_in_Heaven。」 YJ-T078:402
 
 ---
 

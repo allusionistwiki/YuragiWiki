@@ -14,7 +14,7 @@ system: "実世界参照・ブランド/現代系/同系93"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「http://jbbs.livedoor.jp/bbs/read.cgi/movie/7039/1140326832/49」 [[full/YJ-T177/p4#post-379|YJ-T177:379]]
+> 「http://jbbs.livedoor.jp/bbs/read.cgi/movie/7039/1140326832/49」 YJ-T177:379
 
 ---
 

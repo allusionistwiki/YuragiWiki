@@ -14,7 +14,7 @@ system: "実世界参照・ゲーム/現代系/同系92"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「http://www.konami.jp/gs/game/zoe2/japanese/」 [[full/YJ-T070/p1#post-43|YJ-T070:43]]
+> 「http://www.konami.jp/gs/game/zoe2/japanese/」 YJ-T070:43
 
 ---
 

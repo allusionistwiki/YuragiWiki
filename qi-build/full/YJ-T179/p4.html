@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr"><head><title>ゆらぎラジオ | ゆらぎの神話 Wiki</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen Kaku Gothic New:wght@400;500;700&amp;family=Noto Sans JP:wght@400;500;700&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="ゆらぎの神話 BBS 実況 Wiki"/><meta property="og:title" content="ゆらぎラジオ | ゆらぎの神話 Wiki"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="ゆらぎラジオ | ゆらぎの神話 Wiki"/><meta name="twitter:description" content="— 原文 301〜400 / 全 1014 投稿（4/11 ページ）— 前のページ 次のページ 篇記事へ 301 アルセス 2007-02-25T01:31:48+09:00 #301 ＿_ ｨ^8 lﾍ `8ﾍ ／￣￣￣￣￣ 従iﾉﾘﾉ ）))ﾘ | ﾉ (li ﾟ ヮﾟﾉﾘ ＜ ネットラジオでMtG語りとは場末感が漂ってますね(ﾌﾟ ’^⊂)代理つ|."/><meta property="og:description" content="— 原文 301〜400 / 全 1014 投稿（4/11 ページ）— 前のページ 次のページ 篇記事へ 301 アルセス 2007-02-25T01:31:48+09:00 #301 ＿_ ｨ^8 lﾍ `8ﾍ ／￣￣￣￣￣ 従iﾉﾘﾉ ）))ﾘ | ﾉ (li ﾟ ヮﾟﾉﾘ ＜ ネットラジオでMtG語りとは場末感が漂ってますね(ﾌﾟ ’^⊂)代理つ|."/><meta property="og:image:alt" content="— 原文 301〜400 / 全 1014 投稿（4/11 ページ）— 前のページ 次のページ 篇記事へ 301 アルセス 2007-02-25T01:31:48+09:00 #301 ＿_ ｨ^8 lﾍ `8ﾍ ／￣￣￣￣￣ 従iﾉﾘﾉ ）))ﾘ | ﾉ (li ﾟ ヮﾟﾉﾘ ＜ ネットラジオでMtG語りとは場末感が漂ってますね(ﾌﾟ ’^⊂)代理つ|."/><meta property="og:image" content="https://allusionistwiki.github.io/YuragiWiki/static/og-image.png"/><meta property="og:image:url" content="https://allusionistwiki.github.io/YuragiWiki/static/og-image.png"/><meta name="twitter:image" content="https://allusionistwiki.github.io/YuragiWiki/static/og-image.png"/><meta property="og:image:type" content="image/.png"/><meta property="twitter:domain" content="allusionistwiki.github.io/YuragiWiki"/><meta property="og:url" content="https://allusionistwiki.github.io/YuragiWiki/full/YJ-T179/p4"/><meta property="twitter:url" content="https://allusionistwiki.github.io/YuragiWiki/full/YJ-T179/p4"/><link rel="icon" href="../../static/icon.png"/><meta name="description" content="— 原文 301〜400 / 全 1014 投稿（4/11 ページ）— 前のページ 次のページ 篇記事へ 301 アルセス 2007-02-25T01:31:48+09:00 #301 ＿_ ｨ^8 lﾍ `8ﾍ ／￣￣￣￣￣ 従iﾉﾘﾉ ）))ﾘ | ﾉ (li ﾟ ヮﾟﾉﾘ ＜ ネットラジオでMtG語りとは場末感が漂ってますね(ﾌﾟ ’^⊂)代理つ|."/><meta name="generator" content="Quartz"/><link href="../../index.css?v=dev" rel="stylesheet" type="text/css" spa-preserve/><style>.expand-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  right: 0;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.expand-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.expand-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.expand-button:focus {
+  outline: 0;
+}
+
+pre:hover > .expand-button {
+  opacity: 1;
+  transition: 0.2s;
+}
+
+#mermaid-container {
+  position: fixed;
+  contain: layout;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: none;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.5);
+}
+#mermaid-container.active {
+  display: inline-block;
+}
+#mermaid-container > #mermaid-space {
+  border: 1px solid var(--lightgray);
+  background-color: var(--light);
+  border-radius: 5px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 80vh;
+  width: 80vw;
+  overflow: hidden;
+}
+#mermaid-container > #mermaid-space > .mermaid-content {
+  padding: 2rem;
+  position: relative;
+  transform-origin: 0 0;
+  transition: transform 0.1s ease;
+  overflow: visible;
+  min-height: 200px;
+  min-width: 200px;
+}
+#mermaid-container > #mermaid-space > .mermaid-content pre {
+  margin: 0;
+  border: none;
+}
+#mermaid-container > #mermaid-space > .mermaid-content svg {
+  max-width: none;
+  height: auto;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: var(--bodyFont);
+  transition: all 0.2s ease;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:hover {
+  background: var(--lightgray);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:active {
+  transform: translateY(1px);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:nth-child(2) {
+  width: auto;
+  padding: 0 12px;
+  font-size: 14px;
+}
+/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiQzpcXFVzZXJzXFxkNWR4XFxEb3dubG9hZHNcXENvZGVcXFl1cmFnaVdpa2lcXHF1YXJ0elxcY29tcG9uZW50c1xcc3R5bGVzIiwic291cmNlcyI6WyJtZXJtYWlkLmlubGluZS5zY3NzIl0sIm5hbWVzIjpbXSwibWFwcGluZ3MiOiJBQUFBO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTtFQUNBOztBQUdGO0VBQ0U7RUFDQTs7QUFHRjtFQUNFOzs7QUFLRjtFQUNFO0VBQ0E7OztBQUlKO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFOztBQUdGO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7O0FBR0Y7RUFDRTtFQUNBOztBQUlKO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTs7QUFHRjtFQUNFOztBQUlGO0VBQ0U7RUFDQTtFQUNBIiwic291cmNlc0NvbnRlbnQiOlsiLmV4cGFuZC1idXR0b24ge1xuICBwb3NpdGlvbjogYWJzb2x1dGU7XG4gIGRpc3BsYXk6IGZsZXg7XG4gIGZsb2F0OiByaWdodDtcbiAgcGFkZGluZzogMC40cmVtO1xuICBtYXJnaW46IDAuM3JlbTtcbiAgcmlnaHQ6IDA7IC8vIE5PVEU6IHJpZ2h0IHdpbGwgYmUgc2V0IGluIG1lcm1haWQuaW5saW5lLnRzXG4gIGNvbG9yOiB2YXIoLS1ncmF5KTtcbiAgYm9yZGVyLWNvbG9yOiB2YXIoLS1kYXJrKTtcbiAgYmFja2dyb3VuZC1jb2xvcjogdmFyKC0tbGlnaHQpO1xuICBib3JkZXI6IDFweCBzb2xpZDtcbiAgYm9yZGVyLXJhZGl1czogNXB4O1xuICBvcGFjaXR5OiAwO1xuICB0cmFuc2l0aW9uOiAwLjJzO1xuXG4gICYgPiBzdmcge1xuICAgIGZpbGw6IHZhcigtLWxpZ2h0KTtcbiAgICBmaWx0ZXI6IGNvbnRyYXN0KDAuMyk7XG4gIH1cblxuICAmOmhvdmVyIHtcbiAgICBjdXJzb3I6IHBvaW50ZXI7XG4gICAgYm9yZGVyLWNvbG9yOiB2YXIoLS1zZWNvbmRhcnkpO1xuICB9XG5cbiAgJjpmb2N1cyB7XG4gICAgb3V0bGluZTogMDtcbiAgfVxufVxuXG5wcmUge1xuICAmOmhvdmVyID4gLmV4cGFuZC1idXR0b24ge1xuICAgIG9wYWNpdHk6IDE7XG4gICAgdHJhbnNpdGlvbjogMC4ycztcbiAgfVxufVxuXG4jbWVybWFpZC1jb250YWluZXIge1xuICBwb3NpdGlvbjogZml4ZWQ7XG4gIGNvbnRhaW46IGxheW91dDtcbiAgei1pbmRleDogOTk5O1xuICBsZWZ0OiAwO1xuICB0b3A6IDA7XG4gIHdpZHRoOiAxMDB2dztcbiAgaGVpZ2h0OiAxMDB2aDtcbiAgb3ZlcmZsb3c6IGhpZGRlbjtcbiAgZGlzcGxheTogbm9uZTtcbiAgYmFja2Ryb3AtZmlsdGVyOiBibHVyKDRweCk7XG4gIGJhY2tncm91bmQ6IHJnYmEoMCwgMCwgMCwgMC41KTtcblxuICAmLmFjdGl2ZSB7XG4gICAgZGlzcGxheTogaW5saW5lLWJsb2NrO1xuICB9XG5cbiAgJiA+ICNtZXJtYWlkLXNwYWNlIHtcbiAgICBib3JkZXI6IDFweCBzb2xpZCB2YXIoLS1saWdodGdyYXkpO1xuICAgIGJhY2tncm91bmQtY29sb3I6IHZhcigtLWxpZ2h0KTtcbiAgICBib3JkZXItcmFkaXVzOiA1cHg7XG4gICAgcG9zaXRpb246IGZpeGVkO1xuICAgIHRvcDogNTAlO1xuICAgIGxlZnQ6IDUwJTtcbiAgICB0cmFuc2Zvcm06IHRyYW5zbGF0ZSgtNTAlLCAtNTAlKTtcbiAgICBoZWlnaHQ6IDgwdmg7XG4gICAgd2lkdGg6IDgwdnc7XG4gICAgb3ZlcmZsb3c6IGhpZGRlbjtcblxuICAgICYgPiAubWVybWFpZC1jb250ZW50IHtcbiAgICAgIHBhZGRpbmc6IDJyZW07XG4gICAgICBwb3NpdGlvbjogcmVsYXRpdmU7XG4gICAgICB0cmFuc2Zvcm0tb3JpZ2luOiAwIDA7XG4gICAgICB0cmFuc2l0aW9uOiB0cmFuc2Zvcm0gMC4xcyBlYXNlO1xuICAgICAgb3ZlcmZsb3c6IHZpc2libGU7XG4gICAgICBtaW4taGVpZ2h0OiAyMDBweDtcbiAgICAgIG1pbi13aWR0aDogMjAwcHg7XG5cbiAgICAgIHByZSB7XG4gICAgICAgIG1hcmdpbjogMDtcbiAgICAgICAgYm9yZGVyOiBub25lO1xuICAgICAgfVxuXG4gICAgICBzdmcge1xuICAgICAgICBtYXgtd2lkdGg6IG5vbmU7XG4gICAgICAgIGhlaWdodDogYXV0bztcbiAgICAgIH1cbiAgICB9XG5cbiAgICAmID4gLm1lcm1haWQtY29udHJvbHMge1xuICAgICAgcG9zaXRpb246IGFic29sdXRlO1xuICAgICAgYm90dG9tOiAyMHB4O1xuICAgICAgcmlnaHQ6IDIwcHg7XG4gICAgICBkaXNwbGF5OiBmbGV4O1xuICAgICAgZ2FwOiA4cHg7XG4gICAgICBwYWRkaW5nOiA4cHg7XG4gICAgICBiYWNrZ3JvdW5kOiB2YXIoLS1saWdodCk7XG4gICAgICBib3JkZXI6IDFweCBzb2xpZCB2YXIoLS1saWdodGdyYXkpO1xuICAgICAgYm9yZGVyLXJhZGl1czogNnB4O1xuICAgICAgYm94LXNoYWRvdzogMCAycHggNHB4IHJnYmEoMCwgMCwgMCwgMC4xKTtcbiAgICAgIHotaW5kZXg6IDI7XG5cbiAgICAgIC5tZXJtYWlkLWNvbnRyb2wtYnV0dG9uIHtcbiAgICAgICAgZGlzcGxheTogZmxleDtcbiAgICAgICAgYWxpZ24taXRlbXM6IGNlbnRlcjtcbiAgICAgICAganVzdGlmeS1jb250ZW50OiBjZW50ZXI7XG4gICAgICAgIHdpZHRoOiAzMnB4O1xuICAgICAgICBoZWlnaHQ6IDMycHg7XG4gICAgICAgIHBhZGRpbmc6IDA7XG4gICAgICAgIGJvcmRlcjogMXB4IHNvbGlkIHZhcigtLWxpZ2h0Z3JheSk7XG4gICAgICAgIGJhY2tncm91bmQ6IHZhcigtLWxpZ2h0KTtcbiAgICAgICAgY29sb3I6IHZhcigtLWRhcmspO1xuICAgICAgICBib3JkZXItcmFkaXVzOiA0cHg7XG4gICAgICAgIGN1cnNvcjogcG9pbnRlcjtcbiAgICAgICAgZm9udC1zaXplOiAxNnB4O1xuICAgICAgICBmb250LWZhbWlseTogdmFyKC0tYm9keUZvbnQpO1xuICAgICAgICB0cmFuc2l0aW9uOiBhbGwgMC4ycyBlYXNlO1xuXG4gICAgICAgICY6aG92ZXIge1xuICAgICAgICAgIGJhY2tncm91bmQ6IHZhcigtLWxpZ2h0Z3JheSk7XG4gICAgICAgIH1cblxuICAgICAgICAmOmFjdGl2ZSB7XG4gICAgICAgICAgdHJhbnNmb3JtOiB0cmFuc2xhdGVZKDFweCk7XG4gICAgICAgIH1cblxuICAgICAgICAvLyBTdHlsZSB0aGUgcmVzZXQgYnV0dG9uIGRpZmZlcmVudGx5XG4gICAgICAgICY6bnRoLWNoaWxkKDIpIHtcbiAgICAgICAgICB3aWR0aDogYXV0bztcbiAgICAgICAgICBwYWRkaW5nOiAwIDEycHg7XG4gICAgICAgICAgZm9udC1zaXplOiAxNHB4O1xuICAgICAgICB9XG4gICAgICB9XG4gICAgfVxuICB9XG59XG4iXX0= */</style><link href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" rel="stylesheet" type="text/css" spa-preserve/><script src="../../prescript.js?v=dev" type="application/javascript" spa-preserve></script><script type="application/javascript" spa-preserve>const fetchData = fetch("../../static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://allusionistwiki.github.io/YuragiWiki/index.xml"/></head><body data-slug="full/YJ-T179/p4"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="../..">ゆらぎの神話 BBS 実況 Wiki</a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>検索</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="検索ワードを入力" placeholder="検索ワードを入力"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="ダークモード"><title>ダークモード</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="ライトモード"><title>ライトモード</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="リーダーモード"><title>リーダーモード</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="explorer" data-behavior="collapse" data-collapsed="collapsed" data-savestate="false" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>{let LABELS={units:\&quot;\\u7BC7\\u8A18\\u4E8B\\uFF08L1 \\u7248\\uFF09\&quot;,full:\&quot;\\u539F\\u6587\\u5168\\u6587\\u7248\&quot;,free:\&quot;\\u81EA\\u7531\\u8A18\\u8FF0\\u7248\&quot;,entities:\&quot;\\u5B9F\\u4F53\\u7D22\\u5F15\&quot;,entities_map:\&quot;\\u5B9F\\u4F53\\u7D22\\u5F15 \\u4F53\\u7CFB\\u7248\&quot;,topics:\&quot;\\u8A71\\u984C\\u7D22\\u5F15\&quot;,allusions:\&quot;\\u5B9F\\u4E16\\u754C\\u53C2\\u7167 \\u7BC7\&quot;,allusion_entities:\&quot;\\u5B9F\\u4E16\\u754C\\u53C2\\u7167 \\u5B9F\\u4F53\&quot;,authors:\&quot;\\u6295\\u7A3F\\u8005\\u7D22\\u5F15\&quot;,works:\&quot;\\u4F5C\\u54C1\\u30DA\\u30FC\\u30B8\&quot;,works_index:\&quot;\\u5275\\u4F5C\\u985E\\u578B\\u7D22\\u5F15\&quot;,widx_authors:\&quot;\\u5275\\u4F5C\\u4F5C\\u8005\\u7D22\\u5F15\&quot;,widx_units:\&quot;\\u5275\\u4F5C\\u7BC7\\u53CE\\u5BB9\\u7D22\\u5F15\&quot;,flicker:\&quot;\\u65E5\\u8A18\\uFF08Flicker\\uFF09\&quot;,static:\&quot;static\&quot;};return LABELS[node.slugSegment]&amp;&amp;(node.displayName=LABELS[node.slugSegment]),node.children.length>40&amp;&amp;(node.collapsed=!0,node.children=[]),node}&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-11021"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>エクスプローラー</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-11021" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../full/">full 篇索引（原文全文）</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../full/YJ-T179/">ゆらぎラジオ</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>ゆらぎラジオ</a></div></nav><h1 class="article-title">ゆらぎラジオ</h1><p class="content-meta"><span class="content-meta-segment"><span>作成 <time datetime="2026-12-08T15:17:34.239Z">2026年12月09日</time></span></span><span class="content-meta-segment"><span>最終更新 <time datetime="2026-12-08T13:49:02.000Z">2026年12月08日</time></span></span><span class="content-meta-segment"><span>21 min read</span></span></p></div></div><article class="popover-hint"><p>— 原文 301〜400 / 全 1014 投稿（4/11 ページ）— <a href="../../full/YJ-T179/p3" class="internal alias" data-slug="full/YJ-T179/p3">前のページ</a> <a href="../../full/YJ-T179/p5" class="internal alias" data-slug="full/YJ-T179/p5">次のページ</a> <a href="../../units/YJ-T179" class="internal alias" data-slug="units/YJ-T179">篇記事へ</a>
+<a id="post-301"></a></p>
+<p><strong>301</strong> アルセス 2007-02-25T01:31:48+09:00 <a href="#post-301" class="internal alias">#301</a></p>
+<p>＿_</p>
+<p>　ｨ^8　 lﾍ `8ﾍ　　　　　　／￣￣￣￣￣</p>
+<p>　従iﾉﾘﾉ　）))ﾘ　　　　　　|　</p>
+<p>　 ﾉ (li ﾟ ヮﾟﾉﾘ 　 　　 　＜ ネットラジオでMtG語りとは場末感が漂ってますね(ﾌﾟ</p>
+<p>　 ’^⊂)代理つ|. 　 　　 ｜　</p>
+<p>　　　,く/_|」　｜　　　　　 ＼＿＿＿＿＿</p>
+<p>　　　し’ l_ﾉ　＠</p>
+<p><a id="post-302"></a></p>
+<p><strong>302</strong> 言理の妖精語りて曰く、 2007-02-25T01:32:27+09:00 <a href="#post-302" class="internal alias">#302</a></p>
+<blockquote>
+<blockquote>
+<p>300</p>
+</blockquote>
+</blockquote>
+<p>「ぶっちゃけ俺の仕業」</p>
+<p>じゃあ、帰れよ！！ｗｗ</p>
+<p><a id="post-303"></a></p>
+<p><strong>303</strong> 言理の妖精語りて曰く、 2007-02-25T01:32:45+09:00 <a href="#post-303" class="internal alias">#303</a></p>
+<p>話題を投下したいけど質問が浮かばないな･･･</p>
+<p><a id="post-304"></a></p>
+<p><strong>304</strong> 言理の妖精語りて曰く、 2007-02-25T01:33:32+09:00 <a href="#post-304" class="internal alias">#304</a></p>
+<p>アルセスは44騎士一人より弱い。</p>
+<p>アルセスはキュトスの姉妹一人より弱い。</p>
+<p>アルセスは最弱</p>
+<p><a id="post-305"></a></p>
+<p><strong>305</strong> アルセス 2007-02-25T01:34:26+09:00 <a href="#post-305" class="internal alias">#305</a></p>
+<p>＿_</p>
+<p>　ｨ^8　 lﾍ `8ﾍ　　　　　　／￣￣￣￣￣</p>
+<p>　従iﾉﾘﾉ　）))ﾘ　　　　　　|　</p>
+<p>　 ﾉ (li ﾟ ヮﾟﾉﾘ 　 　　 　＜ そこでリスナーからテーマ募集すりゃいいじゃん。</p>
+<p>　 ’^⊂)代理つ|. 　 　　 ｜　</p>
+<p>　　　,く/_|」　｜　　　　　 ＼＿＿＿＿＿</p>
+<p>　　　し’ l_ﾉ　＠</p>
+<p><a id="post-306"></a></p>
+<p><strong>306</strong> 言理の妖精語りて曰く、 2007-02-25T01:34:31+09:00 <a href="#post-306" class="internal alias">#306</a></p>
+<p>不気味な泡さんのすねっぷり萌え</p>
+<p><a id="post-307"></a></p>
+<p><strong>307</strong> 言理の妖精語りて曰く、 2007-02-25T01:34:50+09:00 <a href="#post-307" class="internal alias">#307</a></p>
+<p>そんなアルセスが作った世界に住んでる俺たち。</p>
+<p><a id="post-308"></a></p>
+<p><strong>308</strong> 言理の妖精語りて曰く、 2007-02-25T01:35:16+09:00 <a href="#post-308" class="internal alias">#308</a></p>
+<p>一冊十円で売るくらいならタダでいいと思います</p>
+<p>めんどくさいですよ、渡すの。即売会で</p>
+<p><a id="post-309"></a></p>
+<p><strong>309</strong> 言理の妖精語りて曰く、 2007-02-25T01:35:47+09:00 <a href="#post-309" class="internal alias">#309</a></p>
+<p>フリー配布のほうがまだ受け取ってもらえるのでわ</p>
+<p><a id="post-310"></a></p>
+<p><strong>310</strong> 言理の妖精語りて曰く、 2007-02-25T01:37:02+09:00 <a href="#post-310" class="internal alias">#310</a></p>
+<p>値段より内容かと</p>
+<p><a id="post-311"></a></p>
+<p><strong>311</strong> 言理の妖精語りて曰く、 2007-02-25T01:38:16+09:00 <a href="#post-311" class="internal alias">#311</a></p>
+<p>即売会で売るなら、最低は百円だと思う。</p>
+<p>一円とか十円とか五十円とかはめんどくさい。財布にないかもしれないし。</p>
+<p>買う側からすれば、十円も百円もかわらない。</p>
+<p>（百円と二百円はちょっと違う）</p>
+<p><a id="post-312"></a></p>
+<p><strong>312</strong> 言理の妖精語りて曰く、 2007-02-25T01:38:16+09:00 <a href="#post-312" class="internal alias">#312</a></p>
+<p>元々の首謀者はアルセスだな。＞本</p>
+<p><a id="post-313"></a></p>
+<p><strong>313</strong> アルセス 2007-02-25T01:38:25+09:00 <a href="#post-313" class="internal alias">#313</a></p>
+<p>＿_</p>
+<p>　ｨ^8　 lﾍ `8ﾍ　　　　　　／￣￣￣￣￣</p>
+<p>　従iﾉﾘﾉ　）))ﾘ　　　　　　|　</p>
+<p>　 ﾉ (li ﾟ ヮﾟﾉﾘ 　 　　 　＜ フリーペーパー配布＋100円コピー誌の組み合わせが割と安定してると思いますよ</p>
+<p>　 ’^⊂)代理つ|. 　 　　 ｜　</p>
+<p>　　　,く/_|」　｜　　　　　 ＼＿＿＿＿＿</p>
+<p>　　　し’ l_ﾉ　＠</p>
+<p><a id="post-314"></a></p>
+<p><strong>314</strong> 言理の妖精語りて曰く、 2007-02-25T01:39:14+09:00 <a href="#post-314" class="internal alias">#314</a></p>
+<p>今日は何人くらい聴いてるんですか？</p>
+<p><a id="post-315"></a></p>
+<p><strong>315</strong> 上井 2007-02-25T01:40:15+09:00 <a href="#post-315" class="internal alias">#315</a></p>
+<blockquote>
+<blockquote>
+<p>314</p>
+</blockquote>
+</blockquote>
+<p>何人に聞かれているか不明なのです</p>
+<p><a id="post-316"></a></p>
+<p><strong>316</strong> 言理の妖精語りて曰く、 2007-02-25T01:40:17+09:00 <a href="#post-316" class="internal alias">#316</a></p>
+<p>アルセスが初めてまともな発言した気がする。</p>
+<p><a id="post-317"></a></p>
+<p><strong>317</strong> 言理の妖精語りて曰く、 2007-02-25T01:40:37+09:00 <a href="#post-317" class="internal alias">#317</a></p>
+<p>ちょっと分かる＞達成感</p>
+<p><a id="post-318"></a></p>
+<p><strong>318</strong> アルセス 2007-02-25T01:41:11+09:00 <a href="#post-318" class="internal alias">#318</a></p>
+<p>＿_</p>
+<p>　ｨ^8　 lﾍ `8ﾍ　　　　　　／￣￣￣￣￣</p>
+<p>　従iﾉﾘﾉ　）))ﾘ　　　　　　|　>>294 支援thx</p>
+<p>　 ﾉ (li ﾟ ヮﾟﾉﾘ 　 　　 　＜　>>295 まったくですね</p>
+<p>　 ’^⊂）代理つ|. 　 　　 ｜ >>296 スルー乙</p>
+<p>　　　,く/_|」’　 ｜　 　　　｜ >>297 うむ</p>
+<p>　　　‘し’ l_ﾉ　＠　　　　　｜ >>298 ただの田舎者です</p>
+<p>　　　　　　　　　　　　　　｜ >>299 うむ</p>
+<p>　　　　　　　　　　　　　　｜ >>300 300ｵﾒ</p>
+<p>　　　　　　　　　　　　　　｜ >>302 そんな　ひどい……</p>
+<p>　　　　　　　　　　　　　　｜ >>303 まあゆら神も末期だしなあ</p>
+<p>　　　　　　　　　　　　　　｜ >>304 でもアーザノエルあたりに泣きつけばわりと世話焼いてくれます</p>
+<p>　　　　　　　　　　　　　 　＼＿＿＿＿＿</p>
+<p><a id="post-319"></a></p>
+<p><strong>319</strong> 言理の妖精語りて曰く、 2007-02-25T01:41:11+09:00 <a href="#post-319" class="internal alias">#319</a></p>
+<p>ところで、「僕と魔王だけが使っている」「あしか」ってなんすか？</p>
+<p><a id="post-320"></a></p>
+<p><strong>320</strong> 言理の妖精語りて曰く、 2007-02-25T01:41:40+09:00 <a href="#post-320" class="internal alias">#320</a></p>
+<p>あしか</p>
+<p><a href="http://flicker.g.hatena.ne.jp/task/" class="external">http://flicker.g.hatena.ne.jp/task/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><a id="post-321"></a></p>
+<p><strong>321</strong> 言理の妖精語りて曰く、 2007-02-25T01:41:46+09:00 <a href="#post-321" class="internal alias">#321</a></p>
+<p><a href="http://flicker.g.hatena.ne.jp/task/" class="external">http://flicker.g.hatena.ne.jp/task/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p>↑あしか</p>
+<p><a id="post-322"></a></p>
+<p><strong>322</strong> 言理の妖精語りて曰く、 2007-02-25T01:42:07+09:00 <a href="#post-322" class="internal alias">#322</a></p>
+<p>面白いレスだけ読んでくれればいいよ。</p>
+<p><a id="post-323"></a></p>
+<p><strong>323</strong> 言理の妖精語りて曰く、 2007-02-25T01:43:21+09:00 <a href="#post-323" class="internal alias">#323</a></p>
+<p>＞レス全読み</p>
+<p>まぁ、前回までは練習みたいなもんだったし、間が持つのであれば読まなくてもいいスよね</p>
+<p><a id="post-324"></a></p>
+<p><strong>324</strong> 言理の妖精語りて曰く、 2007-02-25T01:43:36+09:00 <a href="#post-324" class="internal alias">#324</a></p>
+<blockquote>
+<blockquote>
+<p>320>>321</p>
+</blockquote>
+</blockquote>
+<p>サンクス。</p>
+<p><a id="post-325"></a></p>
+<p><strong>325</strong> 言理の妖精語りて曰く、 2007-02-25T01:43:56+09:00 <a href="#post-325" class="internal alias">#325</a></p>
+<p>じゃあ１０円で配布するということで。</p>
+<p><a id="post-326"></a></p>
+<p><strong>326</strong> 言理の妖精語りて曰く、 2007-02-25T01:46:07+09:00 <a href="#post-326" class="internal alias">#326</a></p>
+<p>僕なら、十円で売ってたらスルーする気がします。</p>
+<p>タダで配っててもスルーする気がします。</p>
+<p>値段よりも、スペースの飾りつけとか、本の装丁とか、看板とかスケッチブックとかで目立たせたほうがいいと思いますよ。</p>
+<p><a id="post-327"></a></p>
+<p><strong>327</strong> 言理の妖精語りて曰く、 2007-02-25T01:46:32+09:00 <a href="#post-327" class="internal alias">#327</a></p>
+<p>中継者ってラナさん？</p>
+<p><a id="post-328"></a></p>
+<p><strong>328</strong> 言理の妖精語りて曰く、 2007-02-25T01:46:47+09:00 <a href="#post-328" class="internal alias">#328</a></p>
+<p>聞いとるわーーーwwww</p>
+<p><a id="post-329"></a></p>
+<p><strong>329</strong> 言理の妖精語りて曰く、 2007-02-25T01:47:27+09:00 <a href="#post-329" class="internal alias">#329</a></p>
+<p>ただで配るのよりは10円がいいな。</p>
+<p>「金を払う」という行為をしてもらえるのがいい。</p>
+<p>見た目とかに凝るのはある意味当然というか前提の話っしょ。</p>
+<p><a id="post-330"></a></p>
+<p><strong>330</strong> 上井ラナ 2007-02-25T01:48:21+09:00 <a href="#post-330" class="internal alias">#330</a></p>
+<blockquote>
+<blockquote>
+<p>327</p>
+</blockquote>
+</blockquote>
+<p>はい。不肖上井、中継させていただいております。</p>
+<p><a id="post-331"></a></p>
+<p><strong>331</strong> アルセス 2007-02-25T01:48:39+09:00 <a href="#post-331" class="internal alias">#331</a></p>
+<p>＿_</p>
+<p>　ｨ^8　 lﾍ `8ﾍ　　　　　　／￣￣￣￣￣</p>
+<p>　従iﾉﾘﾉ　）))ﾘ　　　　　　|　>>306 萌えとか簡単に言うな！</p>
+<p>　 ﾉ (li ﾟ ヮﾟﾉﾘ 　 　　 　＜　>>307 がんがれ</p>
+<p>　 ’^⊂）代理つ|. 　 　　 ｜ >>308 そうでもないよ</p>
+<p>　　　,く/_|」’　 ｜　 　　　｜ >>309 うむ</p>
+<p>　　　‘し’ l_ﾉ　＠　　　　　｜ >>310 うむ</p>
+<p>　　　　　　　　　　　　　　｜ >>311 うむ</p>
+<p>　　　　　　　　　　　　　　｜ >>312 そんな　ひどい……</p>
+<p>　　　　　　　　　　　　　　｜ >>314 ミュリエンティ0.7人分です</p>
+<p>　　　　　　　　　　　　　　｜ >>315 いいかげんですね</p>
+<p>　　　　　　　　　　　　　　｜ >>316 そうでもないよ</p>
+<p>　　　　　　　　　　　　　 　＼＿＿＿＿＿</p>
+<p><a id="post-332"></a></p>
+<p><strong>332</strong> 言理の妖精語りて曰く、 2007-02-25T01:49:26+09:00 <a href="#post-332" class="internal alias">#332</a></p>
+<blockquote>
+<blockquote>
+<p>326</p>
+</blockquote>
+</blockquote>
+<p>えーと、ごめん。</p>
+<p>金額って別に目立つ要素にならないと思う、ってことが言いたかった。</p>
+<p><a id="post-333"></a></p>
+<p><strong>333</strong> アルセス 2007-02-25T01:50:13+09:00 <a href="#post-333" class="internal alias">#333</a></p>
+<p>＿_</p>
+<p>　ｨ^8　 lﾍ `8ﾍ　　　　　　／￣￣￣￣￣</p>
+<p>　従iﾉﾘﾉ　）))ﾘ　　　　　　|　</p>
+<p>　 ﾉ (li ﾟ ヮﾟﾉﾘ 　 　　 　＜ 萌理あたり巻き込んでFSW合同誌とか出せばいいんじゃね？</p>
+<p>　 ’^⊂)代理つ|. 　 　　 ｜　</p>
+<p>　　　,く/_|」　｜　　　　　 ＼＿＿＿＿＿</p>
+<p>　　　し’ l_ﾉ　＠</p>
+<p><a id="post-334"></a></p>
+<p><strong>334</strong> 言理の妖精語りて曰く、 2007-02-25T01:50:41+09:00 <a href="#post-334" class="internal alias">#334</a></p>
+<p>買う人がいるかな・・・・・。</p>
+<p><a id="post-335"></a></p>
+<p><strong>335</strong> アルセス 2007-02-25T01:52:10+09:00 <a href="#post-335" class="internal alias">#335</a></p>
+<p>＿_</p>
+<p>　ｨ^8　 lﾍ `8ﾍ　　　　　　／￣￣￣￣￣</p>
+<p>　従iﾉﾘﾉ　）))ﾘ　　　　　　|　>>317 萌えとか簡単に言うな！</p>
+<p>　 ﾉ (li ﾟ ヮﾟﾉﾘ 　 　　 　＜　>>319 はてなグループユーザーの99％がスルーしてる機能です</p>
+<p>　 ’^⊂）代理つ|. 　 　　 ｜ >>320 ｲﾗﾈ</p>
+<p>　　　,く/_|」’　 ｜　 　　　｜ >>321 ｲﾗﾈ</p>
+<p>　　　‘し’ l_ﾉ　＠　　　　　｜ >>322 うむ</p>
+<p>　　　　　　　　　　　　　　｜ >>323 うむ</p>
+<p>　　　　　　　　　　　　　　｜ >>324 ｲﾗﾈ</p>
+<p>　　　　　　　　　　　　　　｜ >>325 えー</p>
+<p>　　　　　　　　　　　　　　｜ >>326 とりあえずフリーペーパー配布というのは一つの手段ですよ</p>
+<p>　　　　　　　　　　　　　　｜ >>327 さあ？</p>
+<p>　　　　　　　　　　　　　 　＼＿＿＿＿＿</p>
+<p><a id="post-336"></a></p>
+<p><strong>336</strong> 言理の妖精語りて曰く、 2007-02-25T01:52:20+09:00 <a href="#post-336" class="internal alias">#336</a></p>
+<p>ニヴさんは誇り高いな。格好いい。</p>
+<p><a id="post-337"></a></p>
+<p><strong>337</strong> 言理の妖精語りて曰く、 2007-02-25T01:53:01+09:00 <a href="#post-337" class="internal alias">#337</a></p>
+<p>他のいっているサイトで感想とかと一緒にＵＲＬを貼って広めよう進めようと頑張っています。</p>
+<p>前に(一時的ながら)荒しと間違えられて削除されたんですがｗ</p>
+<p><a id="post-338"></a></p>
+<p><strong>338</strong> 言理の妖精語りて曰く、 2007-02-25T01:53:36+09:00 <a href="#post-338" class="internal alias">#338</a></p>
+<p>なぜそこでタクティクス。</p>
+<p><a id="post-339"></a></p>
+<p><strong>339</strong> アルセス 2007-02-25T01:53:40+09:00 <a href="#post-339" class="internal alias">#339</a></p>
+<p>＿_</p>
+<p>　ｨ^8　 lﾍ `8ﾍ　　　　　　／￣￣￣￣￣</p>
+<p>　従iﾉﾘﾉ　）))ﾘ　　　　　　|　＞Niv</p>
+<p>　 ﾉ (li ﾟ ヮﾟﾉﾘ 　 　　 　＜ 既存権力とか言ってるからお前はもてないんだよ(ﾌﾟ</p>
+<p>　 ’^⊂)代理つ|. 　 　　 ｜　</p>
+<p>　　　,く/_|」　｜　　　　　 ＼＿＿＿＿＿</p>
+<p>　　　し’ l_ﾉ　＠</p>
+<p><a id="post-340"></a></p>
+<p><strong>340</strong> 言理の妖精語りて曰く、 2007-02-25T01:54:13+09:00 <a href="#post-340" class="internal alias">#340</a></p>
+<p>萌理結構大きいと思う。</p>
+<p>萌理賞・萌理学園・wikiに限ったら微妙だけど、</p>
+<p>萌理論blogと主催者のsirout2はゆらぎより知られてる気が。</p>
+<p><a id="post-341"></a></p>
+<p><strong>341</strong> 言理の妖精語りて曰く、 2007-02-25T01:54:21+09:00 <a href="#post-341" class="internal alias">#341</a></p>
+<blockquote>
+<blockquote>
+<p>337</p>
+</blockquote>
+</blockquote>
+<p>生粋なる言理の妖精を確認。</p>
+<p>賞賛を送る。</p>
+<p><a id="post-342"></a></p>
+<p><strong>342</strong> 言理の妖精語りて曰く、 2007-02-25T01:55:03+09:00 <a href="#post-342" class="internal alias">#342</a></p>
+<p>もてないってｗｗｗそんなどうどうといわれると清々しいですがｗｗｗ</p>
+<p><a id="post-343"></a></p>
+<p><strong>343</strong> アルセス 2007-02-25T01:57:20+09:00 <a href="#post-343" class="internal alias">#343</a></p>
+<p>＿_</p>
+<p>　ｨ^8　 lﾍ `8ﾍ　　　　　　／￣￣￣￣￣</p>
+<p>　従iﾉﾘﾉ　）))ﾘ　　　　　　|　>>328 そうですか</p>
+<p>　 ﾉ (li ﾟ ヮﾟﾉﾘ 　 　　 　＜　>>329 だから配るのと売るのと両方すりゃいいと思うんだけど…</p>
+<p>　 ’^⊂）代理つ|. 　 　　 ｜ >>330 おつかれさまです</p>
+<p>　　　,く/_|」’　 ｜　 　　　｜ >>332 そうですね</p>
+<p>　　　‘し’ l_ﾉ　＠　　　　　｜ >>334 買う人がいるかなじゃない、買う気にさせるんだ。</p>
+<p>　　　　　　　　　　　　　　｜ >>336 そうでもないよ</p>
+<p>　　　　　　　　　　　　　　｜ >>337 地道な活動ありがとうございます</p>
+<p>　　　　　　　　　　　　　　｜ >>338 一定の年齢層のオタにはデフォだからでしょう</p>
+<p>　　　　　　　　　　　　　　｜ >>340 うむ</p>
+<p>　　　　　　　　　　　　　　｜ >>341 うむ</p>
+<p>　　　　　　　　　　　　　 　＼＿＿＿＿＿</p>
+<p><a id="post-344"></a></p>
+<p><strong>344</strong> 言理の妖精語りて曰く、 2007-02-25T01:57:41+09:00 <a href="#post-344" class="internal alias">#344</a></p>
+<p>私ニヴさんと寝たわ！</p>
+<p><a id="post-345"></a></p>
+<p><strong>345</strong> アルセス 2007-02-25T01:57:56+09:00 <a href="#post-345" class="internal alias">#345</a></p>
+<p>＿_</p>
+<p>　ｨ^8　 lﾍ `8ﾍ　　　　　　／￣￣￣￣￣</p>
+<p>　従iﾉﾘﾉ　）))ﾘ　　　　　　|　＞Niv</p>
+<p>　 ﾉ (li ﾟ ヮﾟﾉﾘ 　 　　 　＜ じゃあ顔写真うｐきぼん</p>
+<p>　 ’^⊂)代理つ|. 　 　　 ｜　</p>
+<p>　　　,く/_|」　｜　　　　　 ＼＿＿＿＿＿</p>
+<p>　　　し’ l_ﾉ　＠</p>
+<p><a id="post-346"></a></p>
+<p><strong>346</strong> 言理の妖精語りて曰く、 2007-02-25T01:58:51+09:00 <a href="#post-346" class="internal alias">#346</a></p>
+<blockquote>
+<blockquote>
+<p>344</p>
+</blockquote>
+</blockquote>
+<p>ちょっとニヴくん！　その女誰なのよ！</p>
+<p>あたしを放さないっていったじゃない！</p>
+<p><a id="post-347"></a></p>
+<p><strong>347</strong> アルセス 2007-02-25T01:59:14+09:00 <a href="#post-347" class="internal alias">#347</a></p>
+<p>＿_</p>
+<p>　ｨ^8　 lﾍ `8ﾍ　　　　　　／￣￣￣￣￣</p>
+<p>　従iﾉﾘﾉ　）))ﾘ　　　　　　|　</p>
+<p>　 ﾉ (li ﾟ ヮﾟﾉﾘ 　 　　 　＜ からすとうさぎは外面取り繕いすぎ。</p>
+<p>　 ’^⊂)代理つ|. 　 　　 ｜　</p>
+<p>　　　,く/_|」　｜　　　　　 ＼＿＿＿＿＿</p>
+<p>　　　し’ l_ﾉ　＠</p>
+<p><a id="post-348"></a></p>
+<p><strong>348</strong> 言理の妖精語りて曰く、 2007-02-25T01:59:36+09:00 <a href="#post-348" class="internal alias">#348</a></p>
+<p>そういう前にアルセスが顔みせろ。</p>
+<p><a id="post-349"></a></p>
+<p><strong>349</strong> 言理の妖精語りて曰く、 2007-02-25T01:59:38+09:00 <a href="#post-349" class="internal alias">#349</a></p>
+<p>何参加者食ってんのｗｗｗｗｗｗｗｗｗｗ</p>
+<p><a id="post-350"></a></p>
+<p><strong>350</strong> 言理の妖精語りて曰く、 2007-02-25T02:00:13+09:00 <a href="#post-350" class="internal alias">#350</a></p>
+<blockquote>
+<blockquote>
+<p>344</p>
+</blockquote>
+</blockquote>
+<p>アンタなんて遊びに決まってるでしょ！</p>
+<p>一回寝たくらいでいい気にならないでくれる？</p>
+<p><a id="post-351"></a></p>
+<p><strong>351</strong> tomoe 2007-02-25T02:00:21+09:00 <a href="#post-351" class="internal alias">#351</a></p>
+<p>ニヴさん、私のこと覚えていてくれたのね！</p>
+<p><a id="post-352"></a></p>
+<p><strong>352</strong> 言理の妖精語りて曰く、 2007-02-25T02:00:36+09:00 <a href="#post-352" class="internal alias">#352</a></p>
+<p>薬やればぜんぶ解決だよ！</p>
+<p><a id="post-353"></a></p>
+<p><strong>353</strong> 言理の妖精語りて曰く、 2007-02-25T02:01:55+09:00 <a href="#post-353" class="internal alias">#353</a></p>
+<p>あ、停まった？</p>
+<p><a id="post-354"></a></p>
+<p><strong>354</strong> 言理の妖精語りて曰く、 2007-02-25T02:01:57+09:00 <a href="#post-354" class="internal alias">#354</a></p>
+<p>もっと黒い所とか汚い所を見せて欲しいってことですよ。</p>
+<p>みんな安心したいのね。</p>
+<p>うとさんのダークな所見てみたい！</p>
+<p><a id="post-355"></a></p>
+<p><strong>355</strong> 上井 2007-02-25T02:02:16+09:00 <a href="#post-355" class="internal alias">#355</a></p>
+<p>しばしラジオ落ちましたごめんなさい。</p>
+<p><a id="post-356"></a></p>
+<p><strong>356</strong> 言理の妖精語りて曰く、 2007-02-25T02:02:42+09:00 <a href="#post-356" class="internal alias">#356</a></p>
+<p>うとさんが今までに出会ってきたビッチの話とか聞いてみたい。</p>
+<p><a id="post-357"></a></p>
+<p><strong>357</strong> 言理の妖精語りて曰く、 2007-02-25T02:02:57+09:00 <a href="#post-357" class="internal alias">#357</a></p>
+<p>ニヴは私の夫なんだけど？</p>
+<p><a id="post-358"></a></p>
+<p><strong>358</strong> tomoe 2007-02-25T02:03:30+09:00 <a href="#post-358" class="internal alias">#358</a></p>
+<p>私はニヴさんが私の理想とのギャップに苛立つことがある。何故私の想いの機微を汲み取ってくれないのか。</p>
+<p>でも、そういうあの人の個性がとても愛しい！ああ、好きなのに苛突く・・・・・あ、ぁァァぁぁああぁぁああぁああああぁ！</p>
+<p><a id="post-359"></a></p>
+<p><strong>359</strong> 言理の妖精語りて曰く、 2007-02-25T02:03:55+09:00 <a href="#post-359" class="internal alias">#359</a></p>
+<p>みんな見え透いた嘘はやめなさい。</p>
+<p>ニヴさんはオンナノコダヨ？</p>
+<p><a id="post-360"></a></p>
+<p><strong>360</strong> アルセス 2007-02-25T02:04:27+09:00 <a href="#post-360" class="internal alias">#360</a></p>
+<p>＿_</p>
+<p>　ｨ^8　 lﾍ `8ﾍ　　　　　　／￣￣￣￣￣</p>
+<p>　従iﾉﾘﾉ　）))ﾘ　　　　　　|　>>342 そうですか</p>
+<p>　 ﾉ (li ﾟ ヮﾟﾉﾘ 　 　　 　＜　>>344 そうですか</p>
+<p>　 ’^⊂）代理つ|. 　 　　 ｜ >>346 そうですか</p>
+<p>　　　,く/_|」’　 ｜　 　　　｜ >>348 肖像画とか彫刻とか結構されてるのでそれ参照</p>
+<p>　　　‘し’ l_ﾉ　＠　　　　　｜ >>349 そうですか</p>
+<p>　　　　　　　　　　　　　　｜ >>350 そうですか</p>
+<p>　　　　　　　　　　　　　　｜ >>351 そうですか</p>
+<p>　　　　　　　　　　　　　　｜ >>352 そうですね</p>
+<p>　　　　　　　　　　　　　　｜ >>353 ちょっと止まりましたね</p>
+<p>　　　　　　　　　　　　　　｜ >>354 うむ</p>
+<p>　　　　　　　　　　　　　 　＼＿＿＿＿＿</p>
+<p><a id="post-361"></a></p>
+<p><strong>361</strong> 言理の妖精語りて曰く、 2007-02-25T02:05:05+09:00 <a href="#post-361" class="internal alias">#361</a></p>
+<p>ビッチ＝淫売、いやらしいおんな。しりがる。</p>
+<p>汚れを知らないからすさん萌えｗｗｗｗ　あ゛？いい年こいてっていった奴出て来い。</p>
+<p><a id="post-362"></a></p>
+<p><strong>362</strong> アルセス 2007-02-25T02:05:06+09:00 <a href="#post-362" class="internal alias">#362</a></p>
+<p>＿_</p>
+<p>　ｨ^8　 lﾍ `8ﾍ　　　　　　／￣￣￣￣￣</p>
+<p>　従iﾉﾘﾉ　）))ﾘ　　　　　　|　＞ビッチ</p>
+<p>　 ﾉ (li ﾟ ヮﾟﾉﾘ 　 　　 　＜ タクティクスオウガのカチュアは俺の嫁</p>
+<p>　 ’^⊂)代理つ|. 　 　　 ｜　</p>
+<p>　　　,く/_|」　｜　　　　　 ＼＿＿＿＿＿</p>
+<p>　　　し’ l_ﾉ　＠</p>
+<p><a id="post-363"></a></p>
+<p><strong>363</strong> 言理の妖精語りて曰く、 2007-02-25T02:05:19+09:00 <a href="#post-363" class="internal alias">#363</a></p>
+<p>２ｃｈとかオタク界隈だと結構見る気が＞bitch</p>
+<p><a id="post-364"></a></p>
+<p><strong>364</strong> 言理の妖精語りて曰く、 2007-02-25T02:05:42+09:00 <a href="#post-364" class="internal alias">#364</a></p>
+<p>ビッチの定義について話合うとはまた面白いインターネッツですね</p>
+<p>「このバカ！」の米国版と考えりゃいいんじゃないですか</p>
+<p><a id="post-365"></a></p>
+<p><strong>365</strong> 言理の妖精語りて曰く、 2007-02-25T02:05:50+09:00 <a href="#post-365" class="internal alias">#365</a></p>
+<p>＞アルセス</p>
+<p>とりあえず、「そうですね」「そうですか」ってレスはつけないでいいよ。</p>
+<p>面白い書き込みにだけレスつけてよ。</p>
+<p><a id="post-366"></a></p>
+<p><strong>366</strong> 言理の妖精語りて曰く、 2007-02-25T02:06:07+09:00 <a href="#post-366" class="internal alias">#366</a></p>
+<p>ゆらぎの話をしようぜ。</p>
+<p><a id="post-367"></a></p>
+<p><strong>367</strong> 言理の妖精語りて曰く、 2007-02-25T02:06:21+09:00 <a href="#post-367" class="internal alias">#367</a></p>
+<p>童貞すら守れる男になにが守れる。</p>
+<p><a id="post-368"></a></p>
+<p><strong>368</strong> 言理の妖精語りて曰く、 2007-02-25T02:06:47+09:00 <a href="#post-368" class="internal alias">#368</a></p>
+<p>うん、一撃必殺っぽいレスがみたい。＞アルセス</p>
+<p><a id="post-369"></a></p>
+<p><strong>369</strong> 言理の妖精語りて曰く、 2007-02-25T02:06:58+09:00 <a href="#post-369" class="internal alias">#369</a></p>
+<p>本来はメス犬という意味だった気が</p>
+<p>ていうかビッチビッチ言いまくるのも酷いラジオｗｗｗｗｗ</p>
+<p><a id="post-370"></a></p>
+<p><strong>370</strong> 言理の妖精語りて曰く、 2007-02-25T02:07:27+09:00 <a href="#post-370" class="internal alias">#370</a></p>
+<p>最近面白いと思った記述はありますか？</p>
+<p><a id="post-371"></a></p>
+<p><strong>371</strong> 言理の妖精語りて曰く、 2007-02-25T02:07:33+09:00 <a href="#post-371" class="internal alias">#371</a></p>
+<p>童貞発言はセクハラ</p>
+<p><a id="post-372"></a></p>
+<p><strong>372</strong> 言理の妖精語りて曰く、 2007-02-25T02:07:51+09:00 <a href="#post-372" class="internal alias">#372</a></p>
+<p>全部。</p>
+<p><a id="post-373"></a></p>
+<p><strong>373</strong> 言理の妖精語りて曰く、 2007-02-25T02:07:56+09:00 <a href="#post-373" class="internal alias">#373</a></p>
+<p>このラジオはビッチビッチ言いまくる良いラジオｗｗｗｗ</p>
+<p><a id="post-374"></a></p>
+<p><strong>374</strong> アルセス 2007-02-25T02:08:01+09:00 <a href="#post-374" class="internal alias">#374</a></p>
+<p>＿_</p>
+<p>　ｨ^8　 lﾍ `8ﾍ　　　　　　／￣￣￣￣￣</p>
+<p>　従iﾉﾘﾉ　）))ﾘ　　　　　　|　>>355 メンテおつかれさまです</p>
+<p>　 ﾉ (li ﾟ ヮﾟﾉﾘ 　 　　 　＜　>>356 うむ</p>
+<p>　 ’^⊂）代理つ|. 　 　　 ｜ >>357 そうですか</p>
+<p>　　　,く/_|」’　 ｜　 　　　｜ >>358 そうですか</p>
+<p>　　　‘し’ l_ﾉ　＠　　　　　｜ >>359 異議あり！</p>
+<p>　　　　　　　　　　　　　　｜ >>361 Nivの書き込みはわかりやすいですね</p>
+<p>　　　　　　　　　　　　　　｜ >>363 そんな感じですね</p>
+<p>　　　　　　　　　　　　　　｜ >>364 ヤンデレあたりと関連付けて萌え要素の一つとして扱われている場合もありますね</p>
+<p>　　　　　　　　　　　　　　｜ >>365 そうですね</p>
+<p>　　　　　　　　　　　　　　｜ >>366 そうですね</p>
+<p>　　　　　　　　　　　　　 　＼＿＿＿＿＿</p>
+<p><a id="post-375"></a></p>
+<p><strong>375</strong> 言理の妖精語りて曰く、 2007-02-25T02:08:10+09:00 <a href="#post-375" class="internal alias">#375</a></p>
+<p>体系・・・あるの？</p>
+<p><a id="post-376"></a></p>
+<p><strong>376</strong> 言理の妖精語りて曰く、 2007-02-25T02:08:44+09:00 <a href="#post-376" class="internal alias">#376</a></p>
+<p>ゆらぎキャラで童貞っぽい奴をあげようぜ</p>
+<p><a id="post-377"></a></p>
+<p><strong>377</strong> 言理の妖精語りて曰く、 2007-02-25T02:09:13+09:00 <a href="#post-377" class="internal alias">#377</a></p>
+<p>この語られる言葉、記述全てがゆらぎの神話体系。</p>
+<p><a id="post-378"></a></p>
+<p><strong>378</strong> 言理の妖精語りて曰く、 2007-02-25T02:09:13+09:00 <a href="#post-378" class="internal alias">#378</a></p>
+<blockquote>
+<blockquote>
+<p>376</p>
+</blockquote>
+</blockquote>
+<p>アルセス。</p>
+<p><a id="post-379"></a></p>
+<p><strong>379</strong> 言理の妖精語りて曰く、 2007-02-25T02:09:40+09:00 <a href="#post-379" class="internal alias">#379</a></p>
+<p>ソルダーーーッ！</p>
+<p><a id="post-380"></a></p>
+<p><strong>380</strong> 言理の妖精語りて曰く、 2007-02-25T02:09:41+09:00 <a href="#post-380" class="internal alias">#380</a></p>
+<p>ゆらぎ市いいっすよね。</p>
+<p>上手いこと世界観を広げていきたい。</p>
+<p><a id="post-381"></a></p>
+<p><strong>381</strong> 言理の妖精語りて曰く、 2007-02-25T02:10:14+09:00 <a href="#post-381" class="internal alias">#381</a></p>
+<blockquote>
+<blockquote>
+<p>376</p>
+</blockquote>
+</blockquote>
+<p>ラナvv</p>
+<p><a id="post-382"></a></p>
+<p><strong>382</strong> アルセス 2007-02-25T02:10:53+09:00 <a href="#post-382" class="internal alias">#382</a></p>
+<p>＿_</p>
+<p>　ｨ^8　 lﾍ `8ﾍ　　　　　　／￣￣￣￣￣</p>
+<p>　従iﾉﾘﾉ　）))ﾘ　　　　　　|　＞冬の魔女</p>
+<p>　 ﾉ (li ﾟ ヮﾟﾉﾘ 　 　　 　＜ ビークレットを取り合ってイングロールと戦争しかけたというエーラマーン情報が</p>
+<p>　 ’^⊂)代理つ|. 　 　　 ｜　</p>
+<p>　　　,く/_|」　｜　　　　　 ＼＿＿＿＿＿</p>
+<p>　　　し’ l_ﾉ　＠</p>
+<p><a id="post-383"></a></p>
+<p><strong>383</strong> 言理の妖精語りて曰く、 2007-02-25T02:10:57+09:00 <a href="#post-383" class="internal alias">#383</a></p>
+<p>コルセスカはメクセトに蕾を散らされた。</p>
+<p><a id="post-384"></a></p>
+<p><strong>384</strong> 言理の妖精語りて曰く、 2007-02-25T02:11:31+09:00 <a href="#post-384" class="internal alias">#384</a></p>
+<p>メクセトとバター犬</p>
+<p><a id="post-385"></a></p>
+<p><strong>385</strong> 言理の妖精語りて曰く、 2007-02-25T02:11:55+09:00 <a href="#post-385" class="internal alias">#385</a></p>
+<p>犬は死ぬ。</p>
+<p><a id="post-386"></a></p>
+<p><strong>386</strong> 言理の妖精語りて曰く、 2007-02-25T02:11:59+09:00 <a href="#post-386" class="internal alias">#386</a></p>
+<p>ゆらぎ市で「僕のワティワの盾を紀元槍で撃ちぬいてぇ！」が思ったより反応薄いのがоｒｚ</p>
+<p><a id="post-387"></a></p>
+<p><strong>387</strong> 言理の妖精語りて曰く、 2007-02-25T02:12:19+09:00 <a href="#post-387" class="internal alias">#387</a></p>
+<p>全部開くにすればいいじゃない。　　＞物語スレ</p>
+<p><a id="post-388"></a></p>
+<p><strong>388</strong> 言理の妖精語りて曰く、 2007-02-25T02:12:27+09:00 <a href="#post-388" class="internal alias">#388</a></p>
+<p>アンカーを使って読み易くしたりとか？＞省略</p>
+<p><a id="post-389"></a></p>
+<p><strong>389</strong> アルセス 2007-02-25T02:12:35+09:00 <a href="#post-389" class="internal alias">#389</a></p>
+<p>＿_</p>
+<p>　ｨ^8　 lﾍ `8ﾍ　　　　　　／￣￣￣￣￣</p>
+<p>　従iﾉﾘﾉ　）))ﾘ　　　　　　|　＞長文はよそで書け</p>
+<p>　 ﾉ (li ﾟ ヮﾟﾉﾘ 　 　　 　＜ 同意。</p>
+<p>　 ’^⊂)代理つ|. 　 　　 ｜　もしくは長文SS投下場の新設が必要か？</p>
+<p>　　　,く/_|」　｜　　　　　 ＼＿＿＿＿＿</p>
+<p>　　　し’ l_ﾉ　＠</p>
+<p><a id="post-390"></a></p>
+<p><strong>390</strong> 言理の妖精語りて曰く、 2007-02-25T02:12:54+09:00 <a href="#post-390" class="internal alias">#390</a></p>
+<blockquote>
+<blockquote>
+<p>388</p>
+</blockquote>
+</blockquote>
+<p>書き込む人が。</p>
+<p><a id="post-391"></a></p>
+<p><strong>391</strong> 言理の妖精語りて曰く、 2007-02-25T02:14:13+09:00 <a href="#post-391" class="internal alias">#391</a></p>
+<p>ワティワの盾。</p>
+<p>ワラティワの盾？</p>
+<p><a id="post-392"></a></p>
+<p><strong>392</strong> 言理の妖精語りて曰く、 2007-02-25T02:14:33+09:00 <a href="#post-392" class="internal alias">#392</a></p>
+<p>ゆらぎの時代背景がいまいちわからない。</p>
+<p>気にしてない気にしない。時空を超えるゆらぎの世界。</p>
+<p><a id="post-393"></a></p>
+<p><strong>393</strong> 言理の妖精語りて曰く、 2007-02-25T02:15:11+09:00 <a href="#post-393" class="internal alias">#393</a></p>
+<p>殷（いん）（紀元前1600年頃 - 紀元前1046年）は、中国の王朝である。</p>
+<p>wikipediaより</p>
+<p><a id="post-394"></a></p>
+<p><strong>394</strong> 言理の妖精語りて曰く、 2007-02-25T02:15:17+09:00 <a href="#post-394" class="internal alias">#394</a></p>
+<blockquote>
+<blockquote>
+<p>391</p>
+</blockquote>
+</blockquote>
+<p>うん。</p>
+<p><a id="post-395"></a></p>
+<p><strong>395</strong> 言理の妖精語りて曰く、 2007-02-25T02:15:19+09:00 <a href="#post-395" class="internal alias">#395</a></p>
+<p>でもかっちり決まっていたほうが楽に書ける。</p>
+<p><a id="post-396"></a></p>
+<p><strong>396</strong> 言理の妖精語りて曰く、 2007-02-25T02:15:52+09:00 <a href="#post-396" class="internal alias">#396</a></p>
+<p>ヌトの出身がジャッフハリム。</p>
+<p><a id="post-397"></a></p>
+<p><strong>397</strong> 言理の妖精語りて曰く、 2007-02-25T02:16:07+09:00 <a href="#post-397" class="internal alias">#397</a></p>
+<p>制限があるほうが考えやすいというのは興味深い人間心理っすよね</p>
+<p><a id="post-398"></a></p>
+<p><strong>398</strong> アルセス 2007-02-25T02:16:26+09:00 <a href="#post-398" class="internal alias">#398</a></p>
+<p>＿_</p>
+<p>　ｨ^8　 lﾍ `8ﾍ　　　　　　／￣￣￣￣￣</p>
+<p>　従iﾉﾘﾉ　）))ﾘ　　　　　　|　>>367 そうですね</p>
+<p>　 ﾉ (li ﾟ ヮﾟﾉﾘ 　 　　 　＜　>>368 そうは言うがな大佐</p>
+<p>　 ’^⊂）代理つ|. 　 　　 ｜ >>369 そうですね</p>
+<p>　　　,く/_|」’　 ｜　 　　　｜ >>370 <a href="http://flicker.g.hatena.ne.jp/homiya/20070129/1170081199" class="external">http://flicker.g.hatena.ne.jp/homiya/20070129/1170081199<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p>　　　‘し’ l_ﾉ　＠　　　　　｜ >>371 そうは言うがな大佐</p>
+<p>　　　　　　　　　　　　　　｜ >>372 まったくですね</p>
+<p>　　　　　　　　　　　　　　｜ >>373 そうですね</p>
+<p>　　　　　　　　　　　　　　｜ >>375 ダーレス体系みたいなのなら。</p>
+<p>　　　　　　　　　　　　　　｜ >>376 俺</p>
+<p>　　　　　　　　　　　　　　｜ >>377 そんなノリだからゆら神界隈はキモいんだよ。</p>
+<p>　　　　　　　　　　　　　 　＼＿＿＿＿＿</p>
+<p><a id="post-399"></a></p>
+<p><strong>399</strong> 言理の妖精語りて曰く、 2007-02-25T02:16:34+09:00 <a href="#post-399" class="internal alias">#399</a></p>
+<p>ワラティワの盾、検索するまで知らんかった・・・。</p>
+<p>昔の書き込みを掘り返す方法があればいいんだが。</p>
+<p><a id="post-400"></a></p>
+<p><strong>400</strong> 言理の妖精語りて曰く、 2007-02-25T02:16:45+09:00 <a href="#post-400" class="internal alias">#400</a></p>
+<p>言語魔術師が嫌なら紀述者なりプレイヤーなり名称を変えればいい。</p>
+<p>本質的には何も変わらないのだから。</p></article><hr/><div class="page-footer"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>検索</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="検索ワードを入力" placeholder="検索ワードを入力"/><div class="search-layout" data-preview="false"></div></div></div></div></div></div><div class="right sidebar"><div class="backlinks"><h3>バックリンク</h3><ul id="list-2" class="overflow"><li><a href="../../allusion_entities/FSW" class="internal">FSW</a></li><li><a href="../../allusion_entities/MTG" class="internal">MTG</a></li><li><a href="../../allusion_entities/はてなグループ" class="internal">はてなグループ</a></li><li><a href="../../allusion_entities/オタク" class="internal">オタク</a></li><li><a href="../../allusion_entities/タクティクスオウガ" class="internal">タクティクスオウガ</a></li><li><a href="../../allusion_entities/殷王朝" class="internal">殷王朝</a></li><li><a href="../../allusion_entities/萌え" class="internal">萌え</a></li><li><a href="../../allusions/YJ-T179" class="internal">実世界参照 — YJ-T179</a></li><li><a href="../../full/YJ-T179/p3" class="internal">ゆらぎラジオ</a></li><li><a href="../../full/YJ-T179/p5" class="internal">ゆらぎラジオ</a></li><li class="overflow-end"></li></ul></div></div><footer class><p>作成 <a href="https://quartz.jzhao.xyz/">Quartz v4.5.2</a> © 2026</p><ul><li><a href="https://github.com/allusionistwiki/YuragiWiki">YuragiWiki repo（原文コーパス）</a></li><li><a href="https://github.com/allusionistwiki/AllusionistWiki_work">解析パイプライン（work）</a></li><li><a href="https://allusionistwiki.github.io/">AllusionistWiki portal</a></li><li><a href="https://github.com/jackyzha0/quartz">Quartz プロジェクト</a></li></ul></footer></div></div></body><script type="application/javascript">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+</script><script type="module">function f(i,e){if(!i)return;function r(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function t(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}i?.addEventListener("click",r),window.addCleanup(()=>i?.removeEventListener("click",r)),document.addEventListener("keydown",t),window.addCleanup(()=>document.removeEventListener("keydown",t))}function y(i){for(;i.firstChild;)i.removeChild(i.firstChild)}var h=class{constructor(e,r){this.container=e;this.content=r;this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}isDragging=!1;startPan={x:0,y:0};currentPan={x:0,y:0};scale=1;MIN_SCALE=.5;MAX_SCALE=3;cleanups=[];setupEventListeners(){let e=this.onMouseDown.bind(this),r=this.onMouseMove.bind(this),t=this.onMouseUp.bind(this),o=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",r),document.addEventListener("mouseup",t),window.addEventListener("resize",o),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",r),()=>document.removeEventListener("mouseup",t),()=>window.removeEventListener("resize",o))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let r=this.createButton("+",()=>this.zoom(.1)),t=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(t),e.appendChild(o),e.appendChild(r),this.container.appendChild(e)}createButton(e,r){let t=document.createElement("button");return t.textContent=e,t.className="mermaid-control-button",t.addEventListener("click",r),window.addCleanup(()=>t.removeEventListener("click",r)),t}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}zoom(e){let r=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),t=this.content.getBoundingClientRect(),o=t.width/2,n=t.height/2,c=r-this.scale;this.currentPan.x-=o*c,this.currentPan.y-=n*c,this.scale=r,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){this.scale=1;let e=this.content.querySelector("svg");this.currentPan={x:e.getBoundingClientRect().width/2,y:e.getBoundingClientRect().height/2},this.updateTransform()}},C=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],E;document.addEventListener("nav",async()=>{let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;E||=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs");let r=E.default,t=new WeakMap;for(let n of e)t.set(n,n.innerText);async function o(){for(let s of e){s.removeAttribute("data-processed");let a=t.get(s);a&&(s.innerHTML=a)}let n=C.reduce((s,a)=>(s[a]=window.getComputedStyle(document.documentElement).getPropertyValue(a),s),{}),c=document.documentElement.getAttribute("saved-theme")==="dark";r.initialize({startOnLoad:!1,securityLevel:"loose",theme:c?"dark":"base",themeVariables:{fontFamily:n["--codeFont"],primaryColor:n["--light"],primaryTextColor:n["--darkgray"],primaryBorderColor:n["--tertiary"],lineColor:n["--darkgray"],secondaryColor:n["--secondary"],tertiaryColor:n["--tertiary"],clusterBkg:n["--light"],edgeLabelBackground:n["--highlight"]}}),await r.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let n=0;n<e.length;n++){let v=function(){let g=l.querySelector("#mermaid-space"),m=l.querySelector(".mermaid-content");if(!m)return;y(m);let w=c.querySelector("svg").cloneNode(!0);m.appendChild(w),l.classList.add("active"),g.style.cursor="grab",u=new h(g,m)},M=function(){l.classList.remove("active"),u?.cleanup(),u=null},c=e[n],s=c.parentElement,a=s.querySelector(".clipboard-button"),d=s.querySelector(".expand-button"),p=window.getComputedStyle(a),L=a.offsetWidth+parseFloat(p.marginLeft||"0")+parseFloat(p.marginRight||"0");d.style.right=`calc(${L}px + 0.3rem)`,s.prepend(d);let l=s.querySelector("#mermaid-container");if(!l)return;let u=null;d.addEventListener("click",v),f(l,M),window.addCleanup(()=>{u?.cleanup(),d.removeEventListener("click",v)})}});
+</script><script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/copy-tex.min.js" type="application/javascript"></script><script src="../../postscript.js?v=dev" type="module"></script></html>

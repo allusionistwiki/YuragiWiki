@@ -24,11 +24,11 @@ FAVOは、WACOM社が実世界で展開するペンタブレットシリーズ�
 
 ### [[allusions/YJ-T033|YJ-T033]]
 
-> 「FAVOというシリーズっぽい。」 [[full/YJ-T033/p5#post-461|YJ-T033:461]]
+> 「FAVOというシリーズっぽい。」 YJ-T033:461
 
 ### [[allusions/YJ-T152|YJ-T152]]
 
-> 「機種はfavo？」 [[full/YJ-T152/p5#post-468|YJ-T152:468]]
+> 「機種はfavo？」 YJ-T152:468
 
 ---
 

@@ -14,7 +14,7 @@ link_audit: "20261122T2100_l1en_deterministic"
 ### [[units/YJ-T157|YJ-T157]]
 
 コストと効果を持つ作中の技・能力名として定義されている。
-> 「Ｏ/Re/Sa/Ma/チョーーーップ！！！」 [[full/YJ-T157/p1#post-16|YJ-16:16]]
+> 「Ｏ/Re/Sa/Ma/チョーーーップ！！！」 YJ-16:16
 
 ---
 

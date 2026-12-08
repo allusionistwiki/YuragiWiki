@@ -1,50 +1,26 @@
 ---
-
 tax_run: "20261205T1121_l1map"
-
-system: "物語・文学/キュトス世界/クレアノーズ(姉妹)"
-
+system: "メタ・創作活動/メタ・コミュニティ/クレアノーズ(姉妹)"
 class: "物語/物語スレッド/共通10"
-
 title: "無題_qlairenose_fim_te_ers_4"
-
 work: "無題"
-
 author: "Qlairenose fim te Ers（4）"
-
 type: "物語"
-
 chains: 1
-
 run: 20261121T0743_l1works
-
 link_audit: "20261121T0743_l1works"
-
 ---
-
-
 
 # 無題
 
-
-
 （作者: Qlairenose fim te Ers（4） ／ 類型: 短編・小説 ／ 収録群: 1）
-
-
 
 ## 物語スレッド（YJ-T089） 群 g059
 
-
-
 - 話題: —
-
 - 掲載文脈: 回想で、クレアがルスクォミーズの望みを支える姉妹のやり取りを描く。
 
-
-
 **60** Qlairenose fim te Ers（4） 2006-08-07T22:47:55+09:00 [#60](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T089/#post-60)
-
-
 
 これは、昔の話。　　遠い遠い、過去の話。
 
@@ -227,4 +203,3 @@ link_audit: "20261121T0743_l1works"
 
 
 彼女が、ただのクレアと呼ばれていた頃の、他愛のない話。
-

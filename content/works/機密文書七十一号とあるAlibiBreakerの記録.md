@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "物語・文学/キュトス世界/同系141"
+system: "物語・文学/キュトス世界/同系116"
 class: "物語/キュトス71姉妹/g0"
 title: "機密文書七十一号とあるAlibi Breakerの記録"
 work: "機密文書七十一号とあるAlibi Breakerの記録"

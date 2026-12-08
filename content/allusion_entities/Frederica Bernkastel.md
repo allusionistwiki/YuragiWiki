@@ -14,7 +14,7 @@ system: "実世界参照・歴史・人物/現代系/同系90"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「ぼくはFrederica Bernkastelがひぐらしの創作だとは知らず、」 [[full/YJ-T137/p6#post-582|YJ-T137:582]]
+> 「ぼくはFrederica Bernkastelがひぐらしの創作だとは知らず、」 YJ-T137:582
 
 ---
 

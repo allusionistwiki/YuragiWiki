@@ -24,19 +24,19 @@ pixivは、作中において実在する画像共有サイトとして参照さ
 
 ### [[allusions/YJ-T035|YJ-T035]]
 
-> 「TikTokで創作ダンスをしたり、Pixivでイラストを描いたりしても」 [[full/YJ-T035/p6#post-538|YJ-T035:538]]
+> 「TikTokで創作ダンスをしたり、Pixivでイラストを描いたりしても」 YJ-T035:538
 
 ### [[allusions/YJ-T059|YJ-T059]]
 
-> 「みんなpixivに絵をあげろォォォ！」 [[full/YJ-T059/p6#post-553|YJ-T059:553]]
+> 「みんなpixivに絵をあげろォォォ！」 YJ-T059:553
 
 ### [[allusions/YJ-T088|YJ-T088]]
 
-> 「本当はpixivみたいに、タグ編集機能があればいいんだけど」 [[full/YJ-T088/p1#post-2|YJ-T088:2]]
+> 「本当はpixivみたいに、タグ編集機能があればいいんだけど」 YJ-T088:2
 
 ### [[allusions/YJ-T106|YJ-T106]]
 
-> 「本当はpixivみたいに、タグ編集機能があればいいんだけど」 [[full/YJ-T106/p1#post-2|YJ-T106:2]]
+> 「本当はpixivみたいに、タグ編集機能があればいいんだけど」 YJ-T106:2
 
 ---
 

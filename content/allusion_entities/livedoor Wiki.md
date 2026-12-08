@@ -14,7 +14,7 @@ system: "実世界参照・ブランド/現代系/同系93"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「http://wiki.livedoor.jp/flicker2/d/FrontPage」 [[full/YJ-T162/p4#post-351|YJ-T162:351]]
+> 「http://wiki.livedoor.jp/flicker2/d/FrontPage」 YJ-T162:351
 
 ---
 

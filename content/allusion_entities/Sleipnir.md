@@ -14,7 +14,7 @@ system: "実世界参照・神話/現代系/同系90"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「それ、OperaとSleipnirにしかないんですよね」 [[full/YJ-T162/p6#post-599|YJ-T162:599]]
+> 「それ、OperaとSleipnirにしかないんですよね」 YJ-T162:599
 
 ---
 

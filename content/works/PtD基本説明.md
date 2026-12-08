@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "メタ・創作活動/キュトス世界/PUNGEON THE DUNGEON"
+system: "メタ・創作活動/メタ・コミュニティ/PUNGEON THE DUNGEON"
 class: "設定資料/メタ設定/共通00"
 title: "PtD基本説明"
 work: "PtD基本説明"

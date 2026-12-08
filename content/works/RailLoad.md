@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "組織・勢力/キュトス世界/同系105"
+system: "組織・勢力/現代系/同系91"
 class: "設定資料/組織・勢力設定/G.R.I.M"
 title: "RailLoad"
 work: "RailLoad"

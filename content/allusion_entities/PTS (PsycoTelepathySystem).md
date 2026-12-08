@@ -14,7 +14,7 @@ system: "実世界参照・科学/現代系/同系90"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「PTS（PsycoTelepathySystem）とは人間の持つ遠感現象を機械的な支援で増強かつ制御したもので」 [[full/YJ-T089/p2#post-146|YJ-T089:146]]
+> 「PTS（PsycoTelepathySystem）とは人間の持つ遠感現象を機械的な支援で増強かつ制御したもので」 YJ-T089:146
 
 ---
 

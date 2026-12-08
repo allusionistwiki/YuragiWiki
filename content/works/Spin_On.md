@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "劇中文献/キュトス世界/同系95"
+system: "劇中文献/キュトス世界/同系91"
 class: "劇中作品文/共通90"
 title: "Spin On"
 work: "Spin On"

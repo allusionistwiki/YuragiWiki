@@ -14,7 +14,7 @@ system: "実世界参照・科学/現代系/同系90"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「『竜の方程式（Drake's Equation）』」 [[full/YJ-T002/p3#post-300|YJ-T002:300]]
+> 「『竜の方程式（Drake's Equation）』」 YJ-T002:300
 
 ---
 

@@ -24,28 +24,28 @@ THIRD EXCALIBURは、実在するゲーム作品として複数の篇にまた�
 
 ### [[allusions/YJ-T002|YJ-T002]]
 
-> 「THIRD EXCALIBURの歴史、魔道兵器『王笏』」 [[full/YJ-T002/p2#post-193|YJ-T002:193]]
+> 「THIRD EXCALIBURの歴史、魔道兵器『王笏』」 YJ-T002:193
 
 ### [[allusions/YJ-T025|YJ-T025]]
 
-> 「このゲーム『THIRD EXCALIBUR』は岐阜本光健と金城ひろしに大いなる影響を与えた。」 [[full/YJ-T025/p2#post-118|YJ-T025:118]]
-> 「『THIRD EXCALIBUR』で仲間になるキャラ」 [[full/YJ-T025/p2#post-150|YJ-T025:150]]
+> 「このゲーム『THIRD EXCALIBUR』は岐阜本光健と金城ひろしに大いなる影響を与えた。」 YJ-T025:118
+> 「『THIRD EXCALIBUR』で仲間になるキャラ」 YJ-T025:150
 
 ### [[allusions/YJ-T033|YJ-T033]]
 
-> 「ミッタケがゲームを借りパクされたって話から発生したTHIRD EXCALIBURって作品ならあるけど」 [[full/YJ-T033/p6#post-583|YJ-T033:583]]
+> 「ミッタケがゲームを借りパクされたって話から発生したTHIRD EXCALIBURって作品ならあるけど」 YJ-T033:583
 
 ### [[allusions/YJ-T041|YJ-T041]]
 
-> 「>>244ってTHIRD EXCALIBURの隠しステージだったと思ふ」 [[full/YJ-T041/p3#post-246|YJ-T041:246]]
+> 「>>244ってTHIRD EXCALIBURの隠しステージだったと思ふ」 YJ-T041:246
 
 ### [[allusions/YJ-T046|YJ-T046]]
 
-> 「THIRD EXCALIBURってゲームでクリア後にでる大魔法使いオメガブロガー。」 [[full/YJ-T046/p1#post-50|YJ-T046:50]]
+> 「THIRD EXCALIBURってゲームでクリア後にでる大魔法使いオメガブロガー。」 YJ-T046:50
 
 ### [[allusions/YJ-T071|YJ-T071]]
 
-> 「本人が使うのは外法(異界常識、この場合THIRD EXCALIBURの魔法)」 [[full/YJ-T071/p4#post-318|YJ-T071:318]]
+> 「本人が使うのは外法(異界常識、この場合THIRD EXCALIBURの魔法)」 YJ-T071:318
 
 ---
 

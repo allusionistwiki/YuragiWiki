@@ -14,7 +14,7 @@ URLリンクとして実在のQ&Aサイトへの参照が明示されている�
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「http://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q1411224064」 [[full/YJ-T172/p1#post-48|YJ-T172:48]]
+> 「http://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q1411224064」 YJ-T172:48
 
 ---
 

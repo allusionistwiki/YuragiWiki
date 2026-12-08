@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "物語・文学/キュトス世界/同系92・01"
+system: "物語・文学/キュトス世界/同系91"
 class: "物語/星見の塔　談話の間/共通00"
 title: "Keraunosの雷での激突"
 work: "Keraunosの雷での激突"

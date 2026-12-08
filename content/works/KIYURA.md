@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1340_l1rcw"
-system: "概念・思想/言語魔術世界/同系91"
+system: "概念・思想/言語魔術世界/同系90"
 class: "設定資料/言語・用語設定/共通00"
 subtype: "人物設定"
 title: "KIYURA"
