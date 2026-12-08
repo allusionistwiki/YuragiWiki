@@ -3,7 +3,7 @@ title: "DRAGON BUSTER"
 run: publish
 type: "文学"
 class: "文学/文学/共通00"
-system: "実世界参照・文学/現代系/同系90・01"
+system: "実世界参照・文学/メタ・コミュニティ/同系90"
 ---
 
 # DRAGON BUSTER（実世界参照 実体）
@@ -14,7 +14,7 @@ system: "実世界参照・文学/現代系/同系90・01"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「2008/春 DRAGON BUSTER」 [[full/YJ-T166#post-314|YJ-T166:314]]
+> 「2008/春 DRAGON BUSTER」 YJ-T166:314
 
 ---
 

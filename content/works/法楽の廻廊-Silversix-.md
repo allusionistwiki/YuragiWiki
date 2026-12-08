@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "物語・文学/メタ・コミュニティ/同系94"
+system: "物語・文学/メタ・コミュニティ/法楽の廻廊-Silversix-"
 class: "韻文/歌曲・歌詞スレ/共通01"
 title: "法楽の廻廊-Silver six-"
 work: "法楽の廻廊-Silver six-"
@@ -41,6 +41,6 @@ link_audit: "P2全件実読判定→機械照合"
 > 
 
 
-→ 投稿元: [[full/YJ-T168#post-16|YJ-T168:16]]
+→ 投稿元: [[full/YJ-T168/p1#post-16|YJ-T168:16]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。

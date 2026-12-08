@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "物語・文学/キュトス世界/同系94・02"
+system: "物語・文学/キュトス世界/同系93"
 class: "韻文/歌曲・歌詞スレ/共通00"
 title: "useful dead"
 work: "useful dead"
@@ -41,6 +41,6 @@ link_audit: "P2全件実読判定→機械照合"
 > 
 
 
-→ 投稿元: [[full/YJ-T168#post-33|YJ-T168:33]]
+→ 投稿元: [[full/YJ-T168/p1#post-33|YJ-T168:33]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。

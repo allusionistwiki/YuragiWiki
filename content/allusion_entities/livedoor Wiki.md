@@ -3,7 +3,7 @@ title: "livedoor Wiki"
 run: publish
 type: "ブランド・商品"
 class: "ブランド・商品/ブランド・商品/共通02"
-system: "実世界参照・ブランド/現代系/同系92"
+system: "実世界参照・ブランド/現代系/同系91"
 ---
 
 # livedoor Wiki（実世界参照 実体）
@@ -14,7 +14,7 @@ system: "実世界参照・ブランド/現代系/同系92"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「http://wiki.livedoor.jp/flicker2/d/FrontPage」 [[full/YJ-T162#post-351|YJ-T162:351]]
+> 「http://wiki.livedoor.jp/flicker2/d/FrontPage」 YJ-T162:351
 
 ---
 

@@ -3,7 +3,7 @@ title: "Balmunc"
 run: publish
 type: "文学"
 class: "文学/文学/共通00"
-system: "実世界参照・文学/現代系/同系90・01"
+system: "技・武具/キュトス世界/Balmunc"
 ---
 
 # Balmunc（実世界参照 実体）
@@ -14,7 +14,7 @@ system: "実世界参照・文学/現代系/同系90・01"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「第三の剣は、破壊の刃(Balmunc)」 [[full/YJ-T168#post-12|YJ-T168:12]]
+> 「第三の剣は、破壊の刃(Balmunc)」 YJ-T168:12
 
 ---
 

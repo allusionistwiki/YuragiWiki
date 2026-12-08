@@ -14,7 +14,7 @@ system: "実世界参照・社会/現代系/同系91"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「http://www1.ipdl.ncipi.go.jp/syutsugan/TM_LIST_A.cgi?start=1&amp;size=10&amp;stime=1151255909&amp;rqtime=1151255909」 [[full/YJ-T108#post-3|YJ-T108:3]]
+> 「http://www1.ipdl.ncipi.go.jp/syutsugan/TM_LIST_A.cgi?start=1&amp;size=10&amp;stime=1151255909&amp;rqtime=1151255909」 YJ-T108:3
 
 ---
 

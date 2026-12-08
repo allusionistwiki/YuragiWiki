@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "物語・文学/メタ・コミュニティ/魔法少女きゆら"
+system: "メタ・創作活動/メタ・コミュニティ/魔法少女きゆら"
 class: "韻文/星見の塔　談話の間/共通00"
 title: "PrettyIsPower"
 work: "PrettyIsPower"

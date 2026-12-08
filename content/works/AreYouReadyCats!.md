@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "物語・文学/キュトス世界/同系94・01"
+system: "物語・文学/キュトス世界/同系92"
 class: "韻文/必殺技・大魔法・特殊アイテム/g0"
 title: "Are You Ready Cats！"
 work: "Are You Ready Cats！"
@@ -41,6 +41,6 @@ link_audit: "P2全件実読判定→機械照合"
 > 
 
 
-→ 投稿元: [[full/YJ-T025#post-65|YJ-T025:65]]
+→ 投稿元: [[full/YJ-T025/p1#post-65|YJ-T025:65]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。

@@ -11,7 +11,7 @@ run: publish
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「http://etc3.2ch.net/test/read.cgi/charaneta2/1142712747/49」 [[full/YJ-T177#post-379|YJ-T177:379]]
+> 「http://etc3.2ch.net/test/read.cgi/charaneta2/1142712747/49」 YJ-T177:379
 
 ---
 

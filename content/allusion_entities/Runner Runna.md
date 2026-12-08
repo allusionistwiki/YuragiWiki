@@ -3,7 +3,7 @@ title: "Runner Runna"
 run: publish
 type: "ゲーム・遊戯"
 class: "ゲーム・遊戯/ゲーム・遊戯/共通01"
-system: "実世界参照・ゲーム/現代系/同系92"
+system: "実世界参照・ゲーム/メタ・コミュニティ/同系91"
 ---
 
 # Runner Runna（実世界参照 実体）
@@ -14,7 +14,7 @@ system: "実世界参照・ゲーム/現代系/同系92"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「１面のボスがRunner Runnaでした。」 [[full/YJ-T095#post-428|YJ-T095:428]]
+> 「１面のボスがRunner Runnaでした。」 YJ-T095:428
 
 ---
 

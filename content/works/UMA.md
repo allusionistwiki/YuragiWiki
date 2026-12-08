@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "概念・思想/横断・普遍/同系92"
+system: "概念・思想/横断・普遍/UMA(未確認神話性異常)"
 class: "設定資料/世界観・概念設定/共通00"
 title: "UMA"
 work: "UMA"

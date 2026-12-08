@@ -3,7 +3,7 @@ title: "iPod touch"
 run: publish
 type: "ブランド・商品"
 class: "ブランド・商品/ブランド・商品/共通02"
-system: "実世界参照・ブランド/現代系/同系92"
+system: "実世界参照・ブランド/現代系/同系91"
 ---
 
 # iPod touch（実世界参照 実体）
@@ -14,7 +14,7 @@ system: "実世界参照・ブランド/現代系/同系92"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「今年の冬にipod touchに変える」 [[full/YJ-T171#post-323|YJ-T171:323]]
+> 「今年の冬にipod touchに変える」 YJ-T171:323
 
 ---
 

@@ -14,7 +14,7 @@ URL付きで実在のゲームタイトルを明示的に参照している
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「http://beyond-online.gratishp.com/index2.html Combat Mission Beyond Overlord」 [[full/YJ-T003#post-231|YJ-T003:231]]
+> 「http://beyond-online.gratishp.com/index2.html Combat Mission Beyond Overlord」 YJ-T003:231
 
 ---
 

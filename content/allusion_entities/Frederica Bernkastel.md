@@ -3,7 +3,7 @@ title: "Frederica Bernkastel"
 run: publish
 type: "歴史・人物"
 class: "歴史・人物/歴史・人物/共通00"
-system: "実世界参照・文学/現代系/同系90・02"
+system: "実世界参照・文学/メタ・コミュニティ/同系90"
 ---
 
 # Frederica Bernkastel（実世界参照 実体）
@@ -14,7 +14,7 @@ system: "実世界参照・文学/現代系/同系90・02"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「ぼくはFrederica Bernkastelがひぐらしの創作だとは知らず、」 [[full/YJ-T137#post-582|YJ-T137:582]]
+> 「ぼくはFrederica Bernkastelがひぐらしの創作だとは知らず、」 YJ-T137:582
 
 ---
 

@@ -3,7 +3,7 @@ title: "ZOE2"
 run: publish
 type: "ゲーム・遊戯"
 class: "ゲーム・遊戯/ゲーム・遊戯/共通02"
-system: "実世界参照・ゲーム/現代系/同系92"
+system: "実世界参照・ゲーム/メタ・コミュニティ/同系91"
 ---
 
 # ZOE2（実世界参照 実体）
@@ -14,7 +14,7 @@ system: "実世界参照・ゲーム/現代系/同系92"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「http://www.konami.jp/gs/game/zoe2/japanese/」 [[full/YJ-T070#post-43|YJ-T070:43]]
+> 「http://www.konami.jp/gs/game/zoe2/japanese/」 YJ-T070:43
 
 ---
 

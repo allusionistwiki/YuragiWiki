@@ -89,46 +89,46 @@ link_audit: "20261118T0149_l1ch"
 
 | 語句 | 初出 | 最終 |
 |---|---|---|
-| 猫の国 | [YJ-T021 投稿3（2006-06-07）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T021/#post-3) | [YJ-T018 投稿540（2023-12-30）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T018/p6#post-540) |
-| 人類 | [YJ-M2706511 投稿4（2005-11-19）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-M2706511/#post-4) | [YJ-T002 投稿531（2022-06-28）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T002/p6#post-531) |
-| 決闘記述 | [YJ-T108 投稿281（2008-01-11）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T108/p3#post-281) | [YJ-T121 投稿22（2008-01-17）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T121/#post-22) |
-| 眷属 | [YJ-T135 投稿100（2006-04-18）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T135/#post-100) | [YJ-T031 投稿286（2010-04-16）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T031/p3#post-286) |
-| 最果ての二人 | [YJ-M2706511 投稿57（2006-01-28）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-M2706511/#post-57) | [YJ-T096 投稿247（2008-01-15）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T096/p3#post-247) |
+| 猫の国 | [YJ-T021 投稿3（2006-06-07）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T021/p1#post-3) | [YJ-T018 投稿540（2023-12-30）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T018/p6#post-540) |
+| 人類 | [YJ-M2706511 投稿4（2005-11-19）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-M2706511/p1#post-4) | [YJ-T002 投稿531（2022-06-28）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T002/p6#post-531) |
+| 決闘記述 | [YJ-T108 投稿281（2008-01-11）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T108/p3#post-281) | [YJ-T121 投稿22（2008-01-17）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T121/p1#post-22) |
+| 眷属 | [YJ-T135 投稿100（2006-04-18）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T135/p1#post-100) | [YJ-T031 投稿286（2010-04-16）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T031/p3#post-286) |
+| 最果ての二人 | [YJ-M2706511 投稿57（2006-01-28）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-M2706511/p1#post-57) | [YJ-T096 投稿247（2008-01-15）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T096/p3#post-247) |
 | 地球 | [YJ-T135 投稿142（2006-05-17）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T135/p2#post-142) | [YJ-T026 投稿557（2020-04-30）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T026/p6#post-557) |
-| 神滅ぼしの武具 | [YJ-T001 投稿72（2006-07-25）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T001/#post-72) | [YJ-T012 投稿215（2022-11-06）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T012/p3#post-215) |
-| 紀元槍 | [YJ-M2706511 投稿1（2005-11-02）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-M2706511/#post-1) | [YJ-T001 投稿565（2020-02-13）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T001/p6#post-565) |
-| 南東からの脅威の眷属 | [YJ-T135 投稿59（2006-03-16）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T135/#post-59) | [YJ-T022 投稿143（2007-01-27）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T022/p2#post-143) |
-| キュトス | [YJ-T041 投稿9（2006-07-01）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T041/#post-9) | [YJ-T064 投稿225（2019-02-01）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T064/p3#post-225) |
-| 世界 | [YJ-T039 投稿35（2006-06-25）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T039/#post-35) | [YJ-T037 投稿186（2007-03-27）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T037/p2#post-186) |
+| 神滅ぼしの武具 | [YJ-T001 投稿72（2006-07-25）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T001/p1#post-72) | [YJ-T012 投稿215（2022-11-06）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T012/p3#post-215) |
+| 紀元槍 | [YJ-M2706511 投稿1（2005-11-02）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-M2706511/p1#post-1) | [YJ-T001 投稿565（2020-02-13）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T001/p6#post-565) |
+| 南東からの脅威の眷属 | [YJ-T135 投稿59（2006-03-16）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T135/p1#post-59) | [YJ-T022 投稿143（2007-01-27）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T022/p2#post-143) |
+| キュトス | [YJ-T041 投稿9（2006-07-01）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T041/p1#post-9) | [YJ-T064 投稿225（2019-02-01）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T064/p3#post-225) |
+| 世界 | [YJ-T039 投稿35（2006-06-25）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T039/p1#post-35) | [YJ-T037 投稿186（2007-03-27）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T037/p2#post-186) |
 | キュトスの姉妹 | [YJ-M2706511 投稿119（2006-02-27）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-M2706511/p2#post-119) | [YJ-T023 投稿589（2019-01-31）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T023/p6#post-589) |
-| 隔絶世界 | [YJ-T088 投稿27（2008-11-13）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T088/#post-27) | [YJ-T088 投稿61（2008-12-22）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T088/#post-61) |
+| 隔絶世界 | [YJ-T088 投稿27（2008-11-13）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T088/p1#post-27) | [YJ-T088 投稿61（2008-12-22）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T088/p1#post-61) |
 | 紀元錘 | [YJ-M2706511 投稿182（2006-04-14）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-M2706511/p2#post-182) | [YJ-T005 投稿134（2019-07-07）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T005/p2#post-134) |
-| バキスタの戦い | [YJ-M2706511 投稿25（2006-01-08）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-M2706511/#post-25) | [YJ-T114 投稿53（2007-08-11）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T114/#post-53) |
+| バキスタの戦い | [YJ-M2706511 投稿25（2006-01-08）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-M2706511/p1#post-25) | [YJ-T114 投稿53（2007-08-11）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T114/p1#post-53) |
 | アルセス | [YJ-M2706511 投稿179（2006-04-10）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-M2706511/p2#post-179) | [YJ-T064 投稿225（2019-02-01）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T064/p3#post-225) |
-| ＴＣＧ | [YJ-T106 投稿3（2008-11-09）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T106/#post-3) | [YJ-T106 投稿24（2008-11-22）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T106/#post-24) |
+| ＴＣＧ | [YJ-T106 投稿3（2008-11-09）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T106/p1#post-3) | [YJ-T106 投稿24（2008-11-22）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T106/p1#post-24) |
 | 姉妹 | [YJ-T136 投稿336（2006-05-21）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T136/p4#post-336) | [YJ-T046 投稿205（2018-09-24）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T046/p3#post-205) |
-| 言語 | [YJ-T018 投稿40（2006-06-24）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T018/#post-40) | [YJ-T027 投稿43（2007-01-23）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T027/#post-43) |
+| 言語 | [YJ-T018 投稿40（2006-06-24）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T018/p1#post-40) | [YJ-T027 投稿43（2007-01-23）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T027/p1#post-43) |
 | 坂本 | [YJ-T135 投稿182（2006-06-24）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T135/p2#post-182) | [YJ-T003 投稿109（2006-11-15）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T003/p2#post-109) |
-| 単眼神の群 | [YJ-T114 投稿10（2006-08-13）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T114/#post-10) | [YJ-T026 投稿258（2007-08-18）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T026/p3#post-258) |
+| 単眼神の群 | [YJ-T114 投稿10（2006-08-13）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T114/p1#post-10) | [YJ-T026 投稿258（2007-08-18）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T026/p3#post-258) |
 | ゆらぎの神話 | [YJ-T135 投稿470（2007-02-03）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T135/p5#post-470) | [YJ-T002 投稿536（2022-08-20）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T002/p6#post-536) |
-| 秩序 | [YJ-M2706511 投稿50（2006-01-21）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-M2706511/#post-50) | [YJ-T002 投稿332（2008-08-03）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T002/p4#post-332) |
+| 秩序 | [YJ-M2706511 投稿50（2006-01-21）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-M2706511/p1#post-50) | [YJ-T002 投稿332（2008-08-03）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T002/p4#post-332) |
 | 堕納豆 | [YJ-T135 投稿194（2006-06-25）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T135/p2#post-194) | [YJ-T005 投稿215（2022-02-22）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T005/p3#post-215) |
-| 魔法少女きゆら | [YJ-T026 投稿33（2006-07-09）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T026/#post-33) | [YJ-T011 投稿116（2018-05-23）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T011/p2#post-116) |
+| 魔法少女きゆら | [YJ-T026 投稿33（2006-07-09）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T026/p1#post-33) | [YJ-T011 投稿116（2018-05-23）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T011/p2#post-116) |
 | コルセスカ | [YJ-T023 投稿446（2017-04-26）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T023/p5#post-446) | [YJ-T023 投稿621（2024-01-06）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T023/p7#post-621) |
 | 地獄 | [YJ-T135 投稿154（2006-05-23）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T135/p2#post-154) | [YJ-T026 投稿525（2018-11-25）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T026/p6#post-525) |
 | 設定 | [YJ-T165 投稿161（2008-02-01）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T165/p2#post-161) | [YJ-T098 投稿984（2008-11-13）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T098/p10#post-984) |
-| 確定記述 | [YJ-T170 投稿7（2007-04-14）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T170/#post-7) | [YJ-T170 投稿25（2007-04-14）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T170/#post-25) |
-| 混沌 | [YJ-M2706511 投稿50（2006-01-21）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-M2706511/#post-50) | [YJ-T005 投稿216（2022-06-12）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T005/p3#post-216) |
-| 虚言の王 | [YJ-T018 投稿40（2006-06-24）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T018/#post-40) | [YJ-T027 投稿84（2018-11-18）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T027/#post-84) |
-| 納豆 | [YJ-T135 投稿195（2006-06-25）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T135/p2#post-195) | [YJ-T072 投稿22（2015-01-29）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T072/#post-22) |
-| TCG | [YJ-T062 投稿17（2008-02-22）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T062/#post-17) | [YJ-T050 投稿8（2008-12-06）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T050/#post-8) |
+| 確定記述 | [YJ-T170 投稿7（2007-04-14）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T170/p1#post-7) | [YJ-T170 投稿25（2007-04-14）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T170/p1#post-25) |
+| 混沌 | [YJ-M2706511 投稿50（2006-01-21）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-M2706511/p1#post-50) | [YJ-T005 投稿216（2022-06-12）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T005/p3#post-216) |
+| 虚言の王 | [YJ-T018 投稿40（2006-06-24）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T018/p1#post-40) | [YJ-T027 投稿84（2018-11-18）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T027/p1#post-84) |
+| 納豆 | [YJ-T135 投稿195（2006-06-25）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T135/p2#post-195) | [YJ-T072 投稿22（2015-01-29）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T072/p1#post-22) |
+| TCG | [YJ-T062 投稿17（2008-02-22）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T062/p1#post-17) | [YJ-T050 投稿8（2008-12-06）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T050/p1#post-8) |
 | 武士道 | [YJ-T135 投稿214（2006-06-26）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T135/p3#post-214) | [YJ-T165 投稿102（2007-12-15）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T165/p2#post-102) |
-| ゲーパート | [YJ-T050 投稿4（2008-12-05）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T050/#post-4) | [YJ-T050 投稿23（2021-12-03）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T050/#post-23) |
+| ゲーパート | [YJ-T050 投稿4（2008-12-05）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T050/p1#post-4) | [YJ-T050 投稿23（2021-12-03）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T050/p1#post-23) |
 | 紀納豆 | [YJ-T136 投稿430（2006-06-25）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T136/p5#post-430) | [YJ-T005 投稿215（2022-02-22）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T005/p3#post-215) |
 | 星見の塔 | [YJ-T177 投稿602（2006-12-05）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T177/p7#post-602) | [YJ-T023 投稿568（2018-10-09）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T023/p6#post-568) |
-| バキスタ卿 | [YJ-T114 投稿17（2006-09-10）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T114/#post-17) | [YJ-T100 投稿40（2006-11-20）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T100/#post-40) |
-| 五重剋 | [YJ-T134 投稿411（2007-03-06）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T134/p5#post-411) | [YJ-T068 投稿76（2007-09-05）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T068/#post-76) |
-| イア＝テム | [YJ-T106 投稿3（2008-11-09）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T106/#post-3) | [YJ-T106 投稿15（2008-11-10）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T106/#post-15) |
+| バキスタ卿 | [YJ-T114 投稿17（2006-09-10）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T114/p1#post-17) | [YJ-T100 投稿40（2006-11-20）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T100/p1#post-40) |
+| 五重剋 | [YJ-T134 投稿411（2007-03-06）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T134/p5#post-411) | [YJ-T068 投稿76（2007-09-05）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T068/p1#post-76) |
+| イア＝テム | [YJ-T106 投稿3（2008-11-09）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T106/p1#post-3) | [YJ-T106 投稿15（2008-11-10）](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T106/p1#post-15) |
 
 ## 実世界参照の密度（月別）
 

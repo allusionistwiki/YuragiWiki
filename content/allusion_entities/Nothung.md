@@ -3,7 +3,7 @@ title: "Nothung"
 run: publish
 type: "文学"
 class: "文学/文学/共通01"
-system: "実世界参照・文学/現代系/同系91"
+system: "技・武具/キュトス世界/再生の刃(Nothung)"
 ---
 
 # Nothung（実世界参照 実体）
@@ -14,7 +14,7 @@ system: "実世界参照・文学/現代系/同系91"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「第二は剣は、再生の刃(Nothung)」 [[full/YJ-T168#post-12|YJ-T168:12]]
+> 「第二は剣は、再生の刃(Nothung)」 YJ-T168:12
 
 ---
 
