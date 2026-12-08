@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1219_l1rc"
-system: "物品・道具/キュトス世界/同系90"
+system: "物品・道具/キュトス世界/同系90・01"
 class: "物品/物品/ゆらぎ実況スレッド7"
 world: "メタ・コミュニティ"
 subtype: "武器"
@@ -26,9 +26,3 @@ link_audit: "20261122T2100_l1en_deterministic"
 
 ※ 本記事は作中側抽出（Lane M）台帳からの決定論組立（v0.14 創作活動基準）。
 → [[entities_index|実体索引]] ／ [[entities_map/index|体系版索引]]
-
-## 関連創作（作品ページ）
-
-- [[works/再会_再開_goldtwo|再会≠再開-Goldtwo-]]
-- [[works/少女と少年-Silverone-|少女と少年-Silver one-]]
-- [[works/少女と少年_silverone|少女と少年-Silverone-]]

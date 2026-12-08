@@ -32,8 +32,3 @@ link_audit: "20261122T2100_l1en_deterministic"
 
 - [[works/Gyugoo航空ドックの戦闘|Gyugoo航空ドックの戦闘]]
 - [[works/Gyugoo航空ドックの襲撃|Gyugoo航空ドックの襲撃]]
-- [[works/ネコネコモード|ネコネコモード]]
-- [[works/ベルディーラとガリバーの会話|ベルディーラとガリバーの会話]]
-- [[works/文明|文明]]
-- [[works/第九地区の密造酒場|第九地区の密造酒場]]
-- [[works/閃光と安堵|閃光と安堵]]

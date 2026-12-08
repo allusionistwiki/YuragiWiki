@@ -8,6 +8,6 @@ link_audit: "20261122T2310_l1widx"
 
 - [[works/packaged|Packaged]]
 - [[works/ゆらぎの神話参加者紹介|ゆらぎの神話参加者紹介]]
-- [[works/外郎売|外郎売]]
-- [[works/昼ドラ風神話|昼ドラ風神話]]
-- [[works/無題_sillat|無題]]
+- [[allusion_entities/外郎売|外郎売]]
+- 昼ドラ風神話
+- 無題

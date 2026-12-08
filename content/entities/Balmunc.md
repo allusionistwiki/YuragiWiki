@@ -26,11 +26,6 @@ link_audit: "20261122T2100_l1en_deterministic"
 ※ 本記事は作中側抽出（Lane M）台帳からの決定論組立（v0.14 創作活動基準）。
 → [[entities_index|実体索引]] ／ [[entities_map/index|体系版索引]]
 
-## 関連創作（作品ページ）
-
-- [[works/再会_再開_goldtwo|再会≠再開-Goldtwo-]]
-- [[works/再会≠再開-Goldtwo-|再会≠再開-Gold two-]]
-
 ## 対応する実世界参照（allusion 側）
 
 - [[allusion_entities/Balmunc|Balmunc]]（同義の実世界参照ページ）

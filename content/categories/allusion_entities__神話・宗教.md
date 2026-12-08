@@ -479,7 +479,7 @@ run: publish
 - [[allusion_entities/吊られた男 (The Hanged Man)|吊られた男 (The Hanged Man)]]
 - [[allusion_entities/否定神学|否定神学]]
 - [[allusion_entities/吸血鬼|吸血鬼]]
-- [[works/スティックのりをスティックパンと間違える明太子丼の可能宇宙|太子]]
+- 太子
 - [[allusion_entities/唯一神教|唯一神教]]
 - [[allusion_entities/四天王|四天王]]
 - [[allusion_entities/四象|四象]]

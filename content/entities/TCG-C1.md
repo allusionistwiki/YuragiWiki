@@ -30,4 +30,3 @@ link_audit: "20261122T2100_l1en_deterministic"
 ## 関連創作（作品ページ）
 
 - [[works/tcg_c1開催告知|TCG-C1開催告知]]
-- [[works/辛口コメンテーターズ実況|辛口コメンテーターズ実況]]

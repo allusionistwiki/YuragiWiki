@@ -6,5 +6,5 @@ link_audit: "20261122T2310_l1widx"
 
 # 作者: Qlairenose fim te Ers（5）（掲載 2 作品）
 
-- [[works/クレアノーズ対アルセス_銀槍と刀の対峙|クレアノーズ対アルセス：銀槍と刀の対峙]]
-- [[works/無題_qlairenose_fim_te_ers_5|無題]]
+- クレアノーズ対アルセス：銀槍と刀の対峙
+- 無題

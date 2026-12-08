@@ -1480,7 +1480,7 @@ run: publish
 - [[allusion_entities/原罪|原罪]]（1 篇）
 - [[allusion_entities/否定神学|否定神学]]（1 篇）
 - [[allusion_entities/吸血鬼|吸血鬼]]（1 篇）
-- [[works/スティックのりをスティックパンと間違える明太子丼の可能宇宙|太子]]（1 篇）
+- 太子（1 篇）
 - [[allusion_entities/唯一神教|唯一神教]]（1 篇）
 - [[allusion_entities/四象|四象]]（1 篇）
 - [[allusion_entities/因果応報|因果応報]]（1 篇）
