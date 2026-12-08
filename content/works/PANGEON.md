@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "メタ・創作活動/メタ・コミュニティ/同系97"
+system: "メタ・創作活動/メタ・コミュニティ/PANGEON"
 class: "設定資料/世界観・概念設定/共通00"
 title: "PANGEON"
 work: "PANGEON"

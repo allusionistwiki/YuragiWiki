@@ -20,10 +20,11 @@ system: "実世界参照・文学/現代系/同系91"
 
 → [[allusion_entities/ルー|実世界参照 実体索引]] ／ [[allusions_index|実世界参照 索引]]
 
+## 同一名（別面）
+
+作中実体面に同一名の独立記事: [[entities/Nothung|Nothung]]
+
 ## 対応する作中実体
 
 - [[entities/Nothung|Nothung]]（同義の作中実体ページ）
 
-## 同一名（別面）
-
-作中実体面に同一名の独立記事: [[entities/Nothung|Nothung]]

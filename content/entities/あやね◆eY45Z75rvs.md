@@ -45,6 +45,7 @@ http://flicker.g.hatena.ne.jp/keyword/%e3%81%82%e3%82%84%e3%81%ad%e2%97%86eY45Z7
 ## 関連実体（同一篇への共起）
 
 - [[entities/アルセス|アルセス]]（共起 2 篇）
+
 ## 言及篇
 
 - [[units/YJ-T131|神神神神神神神神神神]]（1 件）
