@@ -3,7 +3,7 @@ title: "Doppelgänger"
 run: publish
 type: "科学・技術"
 class: "科学・技術/科学・技術/共通00"
-system: "実世界参照・科学/メタ・コミュニティ/同系90"
+system: "実世界参照・科学/現代系/同系90"
 ---
 
 # Doppelgänger（実世界参照 実体）
@@ -18,7 +18,7 @@ system: "実世界参照・科学/メタ・コミュニティ/同系90"
 
 名詞の頭に付ける。
 
-「二重・二倍」例：Doppelfenster二重窓」 YJ-T037:229
+「二重・二倍」例：Doppelfenster二重窓」 [[full/YJ-T037/p3#post-229|YJ-T037:229]]
 
 ---
 

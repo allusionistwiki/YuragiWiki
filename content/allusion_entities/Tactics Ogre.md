@@ -3,7 +3,7 @@ title: "Tactics Ogre"
 run: publish
 type: "ゲーム・遊戯"
 class: "ゲーム・遊戯/ゲーム・遊戯/共通02"
-system: "実世界参照・ゲーム/メタ・コミュニティ/同系91"
+system: "実世界参照・ゲーム/現代系/同系92"
 ---
 
 # Tactics Ogre（実世界参照 実体）
@@ -14,7 +14,7 @@ system: "実世界参照・ゲーム/メタ・コミュニティ/同系91"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「Tactics Ogre de Endless Battle」 YJ-T137:204
+> 「Tactics Ogre de Endless Battle」 [[full/YJ-T137/p3#post-204|YJ-T137:204]]
 
 ---
 

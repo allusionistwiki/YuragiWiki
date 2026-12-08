@@ -3,7 +3,7 @@ title: "SKILL"
 run: publish
 type: "芸能"
 class: "芸能/芸能/共通01"
-system: "実世界参照・芸能/現代系/同系90"
+system: "実世界参照・芸能/現代系/同系91"
 ---
 
 # SKILL（実世界参照 実体）
@@ -14,8 +14,8 @@ system: "実世界参照・芸能/現代系/同系90"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「SKILL」 YJ-T172:504
-> 「SKILL サビだけ知ってた。76点。」 YJ-T172:508
+> 「SKILL」 [[full/YJ-T172/p6#post-504|YJ-T172:504]]
+> 「SKILL サビだけ知ってた。76点。」 [[full/YJ-T172/p6#post-508|YJ-T172:508]]
 
 ---
 

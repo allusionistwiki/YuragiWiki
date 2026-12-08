@@ -14,7 +14,7 @@ URL付きで実在の未来生物予測番組（作品）を参照し、創作�
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「http://www.futureiswild.jp/characters.html」 YJ-T003:127
+> 「http://www.futureiswild.jp/characters.html」 [[full/YJ-T003/p2#post-127|YJ-T003:127]]
 
 ---
 

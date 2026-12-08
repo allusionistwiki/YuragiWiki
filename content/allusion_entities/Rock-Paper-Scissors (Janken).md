@@ -3,7 +3,7 @@ title: "Rock-Paper-Scissors (Janken)"
 run: publish
 type: "ゲーム・遊戯"
 class: "ゲーム・遊戯/ゲーム・遊戯/じゃんけん"
-system: "実世界参照・ゲーム/メタ・コミュニティ/同系91"
+system: "実世界参照・ゲーム/現代系/同系92"
 ---
 
 # Rock-Paper-Scissors (Janken)（実世界参照 実体）
@@ -14,7 +14,7 @@ system: "実世界参照・ゲーム/メタ・コミュニティ/同系91"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「じゃんけんとか代表例。」 YJ-T078:192
+> 「じゃんけんとか代表例。」 [[full/YJ-T078/p2#post-192|YJ-T078:192]]
 
 ---
 

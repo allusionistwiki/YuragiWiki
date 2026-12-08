@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "物語・文学/キュトス世界/同系131"
+system: "物語・文学/キュトス世界/同系156"
 class: "物語/１００人の死者たち/g0"
 title: "犬と娘の会話（panghorn神話）"
 work: "犬と娘の会話（panghorn神話）"

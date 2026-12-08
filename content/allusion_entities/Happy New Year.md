@@ -3,7 +3,7 @@ title: "Happy New Year"
 run: publish
 type: "社会・制度"
 class: "社会・制度/社会・制度/共通00"
-system: "実世界参照・社会/メタ・コミュニティ/同系90"
+system: "実世界参照・社会/現代系/同系90"
 ---
 
 # Happy New Year（実世界参照 実体）
@@ -14,7 +14,7 @@ system: "実世界参照・社会/メタ・コミュニティ/同系90"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「happy new year を略して「はにゃ〜」だと・・・？」 YJ-T081:519
+> 「happy new year を略して「はにゃ〜」だと・・・？」 [[full/YJ-T081/p6#post-519|YJ-T081:519]]
 
 ---
 

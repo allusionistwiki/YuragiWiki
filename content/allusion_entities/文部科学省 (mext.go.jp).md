@@ -3,7 +3,7 @@ title: "文部科学省 (mext.go.jp)"
 run: publish
 type: "社会・制度"
 class: "社会・制度/社会・制度/共通07"
-system: "実世界参照・社会/現代系/同系97"
+system: "実世界参照・社会/現代系/同系102"
 ---
 
 # 文部科学省 (mext.go.jp)（実世界参照 実体）
@@ -14,7 +14,7 @@ system: "実世界参照・社会/現代系/同系97"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「tp://www.mext.go.jp/programin/share/?share_id=e03a39155725d3e875de0a04c72bb8ca」 YJ-T039:187
+> 「tp://www.mext.go.jp/programin/share/?share_id=e03a39155725d3e875de0a04c72bb8ca」 [[full/YJ-T039/p2#post-187|YJ-T039:187]]
 
 ---
 

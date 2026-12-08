@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "物語・文学/キュトス世界/同系132"
+system: "物語・文学/キュトス世界/妖精"
 class: "物語/世界の終わり/g0"
 title: "狂精L.A.Philの編集権"
 work: "狂精L.A.Philの編集権"

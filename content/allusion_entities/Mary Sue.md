@@ -3,7 +3,7 @@ title: "Mary Sue"
 run: publish
 type: "文学"
 class: "文学/文学/共通01"
-system: "実世界参照・文学/メタ・コミュニティ/同系90"
+system: "実世界参照・文学/現代系/同系91"
 ---
 
 # Mary Sue（実世界参照 実体）
@@ -14,7 +14,7 @@ system: "実世界参照・文学/メタ・コミュニティ/同系90"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「rusymareでMary Sueのアナグラム」 YJ-T137:208
+> 「rusymareでMary Sueのアナグラム」 [[full/YJ-T137/p3#post-208|YJ-T137:208]]
 
 ---
 

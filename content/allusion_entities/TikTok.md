@@ -3,7 +3,7 @@ title: "TikTok"
 run: publish
 type: "ブランド・商品"
 class: "ブランド・商品/ブランド・商品/共通01"
-system: "実世界参照・ブランド/現代系/同系90"
+system: "実世界参照・ブランド/現代系/同系91"
 ---
 
 # TikTok（実世界参照 実体）
@@ -24,11 +24,11 @@ Discordに代わる媒体の例として、集客力への懸念を込めて言�
 
 ### [[allusions/YJ-T035|YJ-T035]]
 
-> 「TikTokで創作ダンスをしたり、Pixivでイラストを描いたりしても」 YJ-T035:538
+> 「TikTokで創作ダンスをしたり、Pixivでイラストを描いたりしても」 [[full/YJ-T035/p6#post-538|YJ-T035:538]]
 
 ### [[allusions/YJ-T042|YJ-T042]]
 
-> 「Discordじゃなくてtiktokに来て下さいでも」 YJ-T042:83
+> 「Discordじゃなくてtiktokに来て下さいでも」 [[full/YJ-T042/p1#post-83|YJ-T042:83]]
 
 ---
 

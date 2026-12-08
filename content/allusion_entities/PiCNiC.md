@@ -3,7 +3,7 @@ title: "PiCNiC"
 run: publish
 type: "芸能"
 class: "芸能/芸能/共通01"
-system: "実世界参照・芸能/メタ・コミュニティ/同系90"
+system: "実世界参照・芸能/現代系/同系91"
 ---
 
 # PiCNiC（実世界参照 実体）
@@ -14,8 +14,8 @@ system: "実世界参照・芸能/メタ・コミュニティ/同系90"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「そんなあなたにPiCNiC。」 YJ-T078:267
-> 「PiCNiCこんど見てみます。」 YJ-T078:269
+> 「そんなあなたにPiCNiC。」 [[full/YJ-T078/p3#post-267|YJ-T078:267]]
+> 「PiCNiCこんど見てみます。」 [[full/YJ-T078/p3#post-269|YJ-T078:269]]
 
 ---
 

@@ -3,7 +3,7 @@ title: "赤枝の騎士団 (The Red Branch Champions)"
 run: publish
 type: "神話・宗教"
 class: "神話・宗教/神話・宗教/共通22"
-system: "実世界参照・神話/横断・普遍/同系100"
+system: "実世界参照・神話/現代系/同系109"
 ---
 
 # 赤枝の騎士団 (The Red Branch Champions)（実世界参照 実体）
@@ -14,7 +14,7 @@ system: "実世界参照・神話/横断・普遍/同系100"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「赤枝の騎士団(The Red Branch Champions)というものもあったらしい。」 YJ-T136:522
+> 「赤枝の騎士団(The Red Branch Champions)というものもあったらしい。」 [[full/YJ-T136/p6#post-522|YJ-T136:522]]
 
 ---
 

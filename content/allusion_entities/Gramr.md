@@ -3,7 +3,7 @@ title: "Gramr"
 run: publish
 type: "文学"
 class: "文学/文学/共通00"
-system: "物品・道具/キュトス世界/Gramr"
+system: "実世界参照・文学/現代系/同系90・02"
 ---
 
 # Gramr（実世界参照 実体）
@@ -14,7 +14,7 @@ system: "物品・道具/キュトス世界/Gramr"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「第一は剣は、英雄の刃(Gramr)」 YJ-T168:12
+> 「第一は剣は、英雄の刃(Gramr)」 [[full/YJ-T168/p1#post-12|YJ-T168:12]]
 
 ---
 

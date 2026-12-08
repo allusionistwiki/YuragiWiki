@@ -3,7 +3,7 @@ title: "Opera"
 run: publish
 type: "芸能"
 class: "芸能/芸能/共通00"
-system: "実世界参照・ブランド/現代系/同系90"
+system: "実世界参照・ブランド/現代系/同系91"
 ---
 
 # Opera（実世界参照 実体）
@@ -14,7 +14,7 @@ system: "実世界参照・ブランド/現代系/同系90"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「それ、OperaとSleipnirにしかないんですよね」 YJ-T162:599
+> 「それ、OperaとSleipnirにしかないんですよね」 [[full/YJ-T162/p6#post-599|YJ-T162:599]]
 
 ---
 

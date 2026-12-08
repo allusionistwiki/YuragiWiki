@@ -14,7 +14,7 @@ system: "実世界参照・神話/現代系/同系90"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「Unindentified Mythological Anormaly」 YJ-T062:25
+> 「Unindentified Mythological Anormaly」 [[full/YJ-T062/p1#post-25|YJ-T062:25]]
 
 ---
 

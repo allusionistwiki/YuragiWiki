@@ -3,7 +3,7 @@ title: "Ustream"
 run: publish
 type: "ブランド・商品"
 class: "ブランド・商品/ブランド・商品/共通01"
-system: "実世界参照・ブランド/現代系/同系90"
+system: "実世界参照・ブランド/現代系/同系91"
 ---
 
 # Ustream（実世界参照 実体）
@@ -24,13 +24,13 @@ Ustreamは、実世界の実況配信プラットフォームとして作中に�
 
 ### [[allusions/YJ-T107|YJ-T107]]
 
-> 「今日はUstream使ってみます」 YJ-T107:496
-> 「http://www.ustream.tv/channel/timetide」 YJ-T107:499
+> 「今日はUstream使ってみます」 [[full/YJ-T107/p5#post-496|YJ-T107:496]]
+> 「http://www.ustream.tv/channel/timetide」 [[full/YJ-T107/p5#post-499|YJ-T107:499]]
 
 ### [[allusions/YJ-T162|YJ-T162]]
 
-> 「http://www.ustream.tv/channel/timetide」 YJ-T162:351
-> 「ustのチャット欄では、/nick ***とすることで名前を設定できます！」 YJ-T162:358
+> 「http://www.ustream.tv/channel/timetide」 [[full/YJ-T162/p4#post-351|YJ-T162:351]]
+> 「ustのチャット欄では、/nick ***とすることで名前を設定できます！」 [[full/YJ-T162/p4#post-358|YJ-T162:358]]
 
 ---
 

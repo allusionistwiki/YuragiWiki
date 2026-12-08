@@ -3,7 +3,7 @@ title: "Sugawara no Michizane"
 run: publish
 type: "歴史・人物"
 class: "歴史・人物/歴史・人物/菅原道真"
-system: "人物/現代系/同系90"
+system: "実世界参照・歴史・人物/現代系/菅原道真"
 ---
 
 # Sugawara no Michizane（実世界参照 実体）
@@ -16,7 +16,7 @@ system: "人物/現代系/同系90"
 
 > 「菅原道真公
 wikipediaより引用
->菅原道真の死後、京には異変が相次ぎ、醍醐天皇の皇子が次々に病死した。」 YJ-T035:300
+>菅原道真の死後、京には異変が相次ぎ、醍醐天皇の皇子が次々に病死した。」 [[full/YJ-T035/p3#post-300|YJ-T035:300]]
 
 ---
 

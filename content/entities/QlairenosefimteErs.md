@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1601_l1rc"
-system: "物語・文学/メタ・コミュニティ/同系90"
+system: "物語・文学/キュトス世界/同系90・01"
 class: "メタ・外界/メタ・外界/共通00"
 world: "言語魔術世界"
 subtype: "参加者活動"
@@ -19,7 +19,7 @@ link_audit: "20261122T2100_l1en_deterministic"
 ### [[units/YJ-T095|YJ-T095]]
 
 物語スレッドにおいて、その中に名前だけが登場する作品名として言及されている。
-> 「物語スレッド（Qlairenose fim te Ers（4）の中に名前だけ）」 YJ-322:60
+> 「物語スレッド（Qlairenose fim te Ers（4）の中に名前だけ）」 [[full/YJ-T095/p1#post-60|YJ-322:60]]
 
 ---
 
