@@ -6,5 +6,5 @@ link_audit: "20261122T2310_l1widx"
 
 # 作者: Qlairenose fim te Ers（3）（掲載 2 作品）
 
-- クレアノーズとワレリィの最後の別れ
-- 無題
+- [[works/クレアノーズとワレリィの最後の別れ|クレアノーズとワレリィの最後の別れ]]
+- [[works/無題_qlairenose_fim_te_ers_3|無題]]

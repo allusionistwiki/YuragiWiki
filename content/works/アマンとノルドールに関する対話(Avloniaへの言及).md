@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "劇中文献/現代系/同系90"
+system: "劇中文献/キュトス世界/同系90・02"
 class: "劇中作品文/汎用記述スレッド/g0"
 title: "アマンとノルドールに関する対話（Avloniaへの言及）"
 work: "アマンとノルドールに関する対話（Avloniaへの言及）"
@@ -30,6 +30,6 @@ link_audit: "P2全件実読判定→機械照合"
 
 > 「やるかー！」
 
-→ 投稿元: [[full/YJ-T135#post-124|[YJ-T135:124](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/135_汎用記述スレッド/p0124.md)]]
+→ 投稿元: [[full/YJ-T135#post-124|YJ-T135:124]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。

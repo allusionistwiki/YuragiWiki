@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "物品・道具/言語魔術世界/同系90"
+system: "物品・道具/キュトス世界/同系90・02"
 class: "設定資料/魔法体系設定/MP（萌えポニー）"
 title: "MP"
 work: "MP"
@@ -41,6 +41,6 @@ link_audit: "P2全件実読判定→機械照合"
 > 
 
 
-→ 投稿元: [[full/YJ-T001#post-93|[YJ-T001:93](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/001_武具・道具・祭具/p0040-0111.md)]]
+→ 投稿元: [[full/YJ-T001#post-93|YJ-T001:93]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。

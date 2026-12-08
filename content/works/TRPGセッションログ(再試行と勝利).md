@@ -34,6 +34,6 @@ link_audit: "P2全件実読判定→機械照合"
 
 > bothhands > 勝利、おめでとう。 (22:54:32 19-Apr-2007)
 
-→ 投稿元: [[full/YJ-T178#post-819|[YJ-T178:819](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/178_ゆらぎ実況スレッド/p0816-0819.md)]]
+→ 投稿元: [[full/YJ-T178#post-819|YJ-T178:819]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。

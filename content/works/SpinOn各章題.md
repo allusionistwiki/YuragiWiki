@@ -38,6 +38,6 @@ link_audit: "P2全件実読判定→機械照合"
 
 > 第五章：Spin On EXISTENCE
 
-→ 投稿元: [[full/YJ-T031#post-89|[YJ-T031:89](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/031_『猫の国』スレッド/p0062-0125.md)]]
+→ 投稿元: [[full/YJ-T031#post-89|YJ-T031:89]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。

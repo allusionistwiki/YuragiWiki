@@ -38,6 +38,6 @@ link_audit: "P2全件実読判定→機械照合"
 
 > 俺たちに出来なかったあれこれを乗せて。
 
-→ 投稿元: [[full/YJ-T016#post-85|[YJ-T016:85](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/016_一行記述スレッド(4)/p0001-0110.md)]]
+→ 投稿元: [[full/YJ-T016#post-85|YJ-T016:85]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。

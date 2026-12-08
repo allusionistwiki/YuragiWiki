@@ -41,6 +41,6 @@ link_audit: "P2全件実読判定→機械照合"
 > 
 
 
-→ 投稿元: [[full/YJ-T163#post-6|[YJ-T163:6](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/163_練習・チラシの裏・書き殴りスレ/p0004-0008.md)]]
+→ 投稿元: [[full/YJ-T163#post-6|YJ-T163:6]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。

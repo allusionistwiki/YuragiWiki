@@ -38,6 +38,6 @@ link_audit: "P2全件実読判定→機械照合"
 
 > その答えも、おそらくカードだけが知っているのだろう
 
-→ 投稿元: [[full/YJ-T014#post-85|[YJ-T014:85](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/014_嗜好品スレ/p0076-0094.md)]]
+→ 投稿元: [[full/YJ-T014#post-85|YJ-T014:85]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。

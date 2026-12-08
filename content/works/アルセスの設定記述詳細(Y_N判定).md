@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "神格・信仰/キュトス世界/アルセス"
+system: "メタ・創作活動/メタ・コミュニティ/アルセス"
 class: "設定資料/人物設定/アルセス"
 title: "アルセスの設定記述詳細（Y/N判定）"
 work: "アルセスの設定記述詳細（Y/N判定）"
@@ -41,6 +41,6 @@ link_audit: "P2全件実読判定→機械照合"
 > 
 
 
-→ 投稿元: [[full/YJ-T096#post-69|[YJ-T096:69](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/096_アンケート/p0069.md)]]
+→ 投稿元: [[full/YJ-T096#post-69|YJ-T096:69]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。

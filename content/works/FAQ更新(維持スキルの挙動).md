@@ -38,6 +38,6 @@ link_audit: "P2全件実読判定→機械照合"
 
 > 敵が途中から乱入してくるなどして戦闘が途切れずに継続している間は敗北になりません。
 
-→ 投稿元: [[full/YJ-T098#post-792|[YJ-T098:792](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/098_ニヴの怪発明/p0792.md)]]
+→ 投稿元: [[full/YJ-T098#post-792|YJ-T098:792]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。

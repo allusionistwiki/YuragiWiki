@@ -38,6 +38,6 @@ link_audit: "P2全件実読判定→機械照合"
 
 > しかし彼女の名に惑わされ不幸に見舞われた者たちの話は数が知れず、「レストロオセ」の異名すら持つ。
 
-→ 投稿元: [[full/YJ-T078#post-50|[YJ-T078:50](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/078_外典【女の子だけが使える秘密の魔法 】魔導書/p0050-0055.md)]]
+→ 投稿元: [[full/YJ-T078#post-50|YJ-T078:50]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。
