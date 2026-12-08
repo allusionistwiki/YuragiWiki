@@ -32,6 +32,7 @@ link_audit: "20261122T2100_l1en_deterministic"
 - [[works/pungeon|PUNGEON]]
 - [[works/pungeon_the_dungeon|PUNGEON THE DUNGEON]]
 - [[works/pungeon_オルガンローデ|PUNGEON / オルガンローデ]]
+- [[works/コピキャ|コピキャ]]
 - [[works/パンゲオンとダンジョン|パンゲオンとダンジョン]]
 - [[works/パンゲオン読み替えジョーク|パンゲオン読み替えジョーク]]
 - [[works/フィラルディアとシヴァ神の語源考察|フィラルディアとシヴァ神の語源考察]]
