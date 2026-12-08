@@ -3,7 +3,7 @@ title: "政令指定都市SAITAMA"
 run: publish
 type: "地理"
 class: "地理/地理/共通06"
-system: "実世界参照・地理/現代系/同系96"
+system: "実世界参照・地理/現代系/首都圏"
 ---
 
 # 政令指定都市SAITAMA（実世界参照 実体）

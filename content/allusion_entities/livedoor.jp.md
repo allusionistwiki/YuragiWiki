@@ -3,7 +3,7 @@ title: "livedoor.jp"
 run: publish
 type: "ブランド・商品"
 class: "ブランド・商品/ブランド・商品/共通03"
-system: "実世界参照・ブランド/現代系/同系93"
+system: "実世界参照・ブランド/現代系/Webサービス"
 ---
 
 # livedoor.jp（実世界参照 実体）

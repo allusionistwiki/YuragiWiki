@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1219_l1rc"
-system: "メタ・創作活動/メタ・コミュニティ/同系90・01"
+system: "メタ・創作活動/メタ・コミュニティ/ゲームシステム設計"
 class: "メタ・外界/メタ・外界/ゆらぎ実況スレッド・T"
 world: "メタ・コミュニティ"
 subtype: "参加者活動"
@@ -94,6 +94,7 @@ PHAEDRA氏（原文ではPHAERRAと表記される箇所あり）が主催する
 - [[works/TRPGキャラクター作成ルール|TRPGキャラクター作成ルール]]
 - [[works/anti_the_spear_仰ぎ見る批判者|Anti-the Spear / 仰ぎ見る批判者]]
 - [[works/h_t_t_pカードゲーム案|h.t.t.pカードゲーム案]]
+- [[works/l_s_長剣使い召喚師|L/S 長剣使い召喚師]]
 - [[works/pta聖都カバチン大司教の聖戦|PTA聖都カバチン大司教の聖戦]]
 - [[works/spin_on|Spin On]]
 - [[works/tcg|TCG]]
@@ -107,9 +108,8 @@ PHAEDRA氏（原文ではPHAERRAと表記される箇所あり）が主催する
 - [[works/tcg非公式試合参加募集|TCG非公式試合参加募集]]
 - [[works/tcg風物語連動ゲーム案|TCG風物語連動ゲーム案]]
 - [[works/『364日のオタク』ゲーム概要|『３６４日のオタク』ゲーム概要]]
-- [[works/【TCG】【神】ああああ|【TCG】【神】ああああ]]
 
-（全 320 作品・全一覧は[[entities_map/index|実体索引 体系版]]参照）
+（全 327 作品・全一覧は[[entities_map/index|実体索引 体系版]]参照）
 
 ## 対応する実世界参照（allusion 側）
 

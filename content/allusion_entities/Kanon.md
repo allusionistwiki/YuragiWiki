@@ -3,7 +3,7 @@ title: "Kanon"
 run: publish
 type: "ゲーム・遊戯"
 class: "ゲーム・遊戯/ゲーム・遊戯/共通01"
-system: "実世界参照・ゲーム/現代系/同系91"
+system: "実世界参照・ゲーム/現代系/Key作品"
 ---
 
 # Kanon（実世界参照 実体）

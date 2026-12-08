@@ -3,7 +3,7 @@ title: "PSYCHO-PASS サイコパス"
 run: publish
 type: "芸能"
 class: "芸能/芸能/共通01"
-system: "実世界参照・芸能/現代系/同系91"
+system: "実世界参照・芸能/現代系/ダークSF"
 ---
 
 # PSYCHO-PASS サイコパス（実世界参照 実体）

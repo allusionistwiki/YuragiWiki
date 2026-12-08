@@ -3,7 +3,7 @@ title: "Committee of 72"
 run: publish
 type: "歴史・人物"
 class: "歴史・人物/歴史・人物/共通00"
-system: "実世界参照・歴史・人物/現代系/同系90"
+system: "実世界参照・歴史・人物/現代系/未分類・特異"
 ---
 
 # Committee of 72（実世界参照 実体）

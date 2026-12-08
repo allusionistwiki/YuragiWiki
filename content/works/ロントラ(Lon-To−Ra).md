@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "神格・信仰/キュトス世界/同系105"
+system: "神格・信仰/キュトス世界/猫の国"
 class: "設定資料/人物設定/共通12"
 title: "ロントラ（Lon-To−Ra）"
 work: "ロントラ（Lon-To−Ra）"

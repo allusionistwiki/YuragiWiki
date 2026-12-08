@@ -3,7 +3,7 @@ title: "BABE"
 run: publish
 type: "科学・技術"
 class: "科学・技術/科学・技術/共通00"
-system: "実世界参照・科学/現代系/同系90"
+system: "実世界参照・科学/現代系/ゲーム要素"
 ---
 
 # BABE（実世界参照 実体）

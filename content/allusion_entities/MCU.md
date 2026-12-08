@@ -3,7 +3,7 @@ title: "MCU"
 run: publish
 type: "芸能"
 class: "芸能/芸能/共通00"
-system: "実世界参照・芸能/現代系/同系90"
+system: "実世界参照・芸能/現代系/実世界映画"
 ---
 
 # MCU（実世界参照 実体）

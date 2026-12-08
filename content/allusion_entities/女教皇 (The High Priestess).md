@@ -3,7 +3,7 @@ title: "女教皇 (The High Priestess)"
 run: publish
 type: "ゲーム・遊戯"
 class: "ゲーム・遊戯/ゲーム・遊戯/共通11"
-system: "実世界参照・ゲーム/現代系/同系103"
+system: "実世界参照・ゲーム/現代系/タロットカード"
 ---
 
 # 女教皇 (The High Priestess)（実世界参照 実体）

@@ -3,7 +3,7 @@ title: "舞-HiME"
 run: publish
 type: "芸能"
 class: "芸能/芸能/共通13"
-system: "実世界参照・芸能/現代系/同系104"
+system: "実世界参照・芸能/現代系/実世界作品参照"
 ---
 
 # 舞-HiME（実世界参照 実体）

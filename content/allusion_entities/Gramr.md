@@ -3,7 +3,7 @@ title: "Gramr"
 run: publish
 type: "文学"
 class: "文学/文学/共通00"
-system: "実世界参照・文学/現代系/同系90・02"
+system: "実世界参照・文学/現代系/神話伝承"
 ---
 
 # Gramr（実世界参照 実体）
@@ -20,11 +20,10 @@ system: "実世界参照・文学/現代系/同系90・02"
 
 → [[allusion_entities/ルー|実世界参照 実体索引]] ／ [[allusions_index|実世界参照 索引]]
 
-## 同一名（別面）
-
-作中実体面に同一名の独立記事: [[entities/Gramr|Gramr]]
-
 ## 対応する作中実体
 
 - [[entities/Gramr|Gramr]]（同義の作中実体ページ）
 
+## 同一名（別面）
+
+作中実体面に同一名の独立記事: [[entities/Gramr|Gramr]]

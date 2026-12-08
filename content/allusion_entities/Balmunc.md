@@ -3,7 +3,7 @@ title: "Balmunc"
 run: publish
 type: "文学"
 class: "文学/文学/共通00"
-system: "実世界参照・文学/メタ・コミュニティ/同系90"
+system: "実世界参照・文学/メタ・コミュニティ/実世界参照"
 ---
 
 # Balmunc（実世界参照 実体）
@@ -20,11 +20,10 @@ system: "実世界参照・文学/メタ・コミュニティ/同系90"
 
 → [[allusion_entities/ルー|実世界参照 実体索引]] ／ [[allusions_index|実世界参照 索引]]
 
-## 同一名（別面）
-
-作中実体面に同一名の独立記事: [[entities/Balmunc|Balmunc]]
-
 ## 対応する作中実体
 
 - [[entities/Balmunc|Balmunc]]（同義の作中実体ページ）
 
+## 同一名（別面）
+
+作中実体面に同一名の独立記事: [[entities/Balmunc|Balmunc]]

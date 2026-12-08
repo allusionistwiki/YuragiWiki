@@ -3,7 +3,7 @@ title: "Vector"
 run: publish
 type: "科学・技術"
 class: "科学・技術/科学・技術/共通01"
-system: "実世界参照・科学/現代系/同系91"
+system: "実世界参照・科学/現代系/情報通信"
 ---
 
 # Vector（実世界参照 実体）

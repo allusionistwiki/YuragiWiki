@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "メタ・創作活動/メタ・コミュニティ/同系98・01"
+system: "メタ・創作活動/メタ・コミュニティ/創作断章"
 class: "劇中作品文/共通90"
 title: "Young kidono the gangstar."
 work: "Young kidono the gangstar."

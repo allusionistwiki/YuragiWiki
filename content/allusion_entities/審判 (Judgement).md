@@ -3,7 +3,7 @@ title: "審判 (Judgement)"
 run: publish
 type: "神話・宗教"
 class: "神話・宗教/神話・宗教/共通18"
-system: "実世界参照・神話/現代系/同系109"
+system: "実世界参照・神話/現代系/タロットカード"
 ---
 
 # 審判 (Judgement)（実世界参照 実体）
