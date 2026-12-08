@@ -3,7 +3,7 @@ title: "Rock-Paper-Scissors (Janken)"
 run: publish
 type: "ゲーム・遊戯"
 class: "ゲーム・遊戯/ゲーム・遊戯/じゃんけん"
-system: "実世界参照・ゲーム/メタ・コミュニティ/同系91"
+system: "実世界参照・ゲーム/現代系/同系92"
 ---
 
 # Rock-Paper-Scissors (Janken)（実世界参照 実体）

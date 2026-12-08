@@ -3,7 +3,7 @@ title: "ufotable.com"
 run: publish
 type: "ブランド・商品"
 class: "ブランド・商品/ブランド・商品/共通03"
-system: "実世界参照・芸能/現代系/同系90"
+system: "実世界参照・芸能/現代系/同系91"
 ---
 
 # ufotable.com（実世界参照 実体）

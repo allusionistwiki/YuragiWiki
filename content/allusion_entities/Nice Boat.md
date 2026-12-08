@@ -3,7 +3,7 @@ title: "Nice Boat"
 run: publish
 type: "芸能"
 class: "芸能/芸能/共通00"
-system: "実世界参照・芸能/メタ・コミュニティ/同系90"
+system: "実世界参照・芸能/現代系/同系91"
 ---
 
 # Nice Boat（実世界参照 実体）
