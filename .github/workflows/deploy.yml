@@ -104,7 +104,7 @@ jobs:
       - uses: actions/setup-node@v4
         if: steps.flag.outputs.deploy == 'true'
         with:
-          node-version: 22
+          node-version: 26
 
       - name: Restore node_modules cache
         if: steps.flag.outputs.deploy == 'true'
@@ -112,7 +112,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: node_modules
-          key: yw-npm-${{ runner.os }}-node20-${{ hashFiles('package-lock.json') }}
+          key: yw-npm-${{ runner.os }}-node26-${{ hashFiles('package-lock.json') }}
 
       - name: Install dependencies
         if: steps.flag.outputs.deploy == 'true' && steps.npmcache.outputs.cache-hit != 'true'
