@@ -1,5 +1,4 @@
 ---
-tax_run: "20261205T1346_l1rca"
 title: "Yahoo!知恵袋"
 run: publish
 type: "ブランド・商品"

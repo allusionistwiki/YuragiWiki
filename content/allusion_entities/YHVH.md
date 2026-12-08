@@ -1,5 +1,4 @@
 ---
-tax_run: "20261205T1121_l1map"
 title: "YHVH"
 run: publish
 type: "神話・宗教"

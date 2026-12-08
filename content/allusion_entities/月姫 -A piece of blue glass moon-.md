@@ -1,5 +1,4 @@
 ---
-tax_run: "20261205T1121_l1map"
 title: "月姫 -A piece of blue glass moon-"
 run: publish
 type: "芸能"

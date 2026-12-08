@@ -25,3 +25,18 @@ link_audit: "20261122T2100_l1en_deterministic"
 
 ※ 本記事は作中側抽出（Lane M）台帳からの決定論組立（v0.14 創作活動基準）。
 → [[entities_index|実体索引]] ／ [[entities_map/index|体系版索引]]
+
+## 関連創作（作品ページ）
+
+- [[works/ptd基本説明|PtD基本説明]]
+- [[works/pungeon|PUNGEON]]
+- [[works/pungeon_the_dungeon|PUNGEON THE DUNGEON]]
+- [[works/pungeon_オルガンローデ|PUNGEON / オルガンローデ]]
+- [[works/パンゲオンとダンジョン|パンゲオンとダンジョン]]
+- [[works/パンゲオン読み替えジョーク|パンゲオン読み替えジョーク]]
+- [[works/フィラルディアとシヴァ神の語源考察|フィラルディアとシヴァ神の語源考察]]
+- [[works/マロゾロンド商会|マロゾロンド商会]]
+- [[works/ミブレル|ミブレル]]
+- [[works/無題_言理の妖精語りて曰く_2|無題_言理の妖精語りて曰く_2]]
+- [[works/超絶の究極ダンジョンPUNGEON|超絶の究極ダンジョンPUNGEON]]
+- [[works/超絶の究極ダンジョン――PUNGEON|超絶の究極ダンジョン――PUNGEON]]

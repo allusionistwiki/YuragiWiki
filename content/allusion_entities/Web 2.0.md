@@ -1,5 +1,4 @@
 ---
-tax_run: "20261205T2152_l1rca"
 title: "Web 2.0"
 run: publish
 type: "科学・技術"

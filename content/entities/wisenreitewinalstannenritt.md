@@ -28,17 +28,17 @@ wisenreitewinalstannenrittは、作中世界においてグラナリア語で用
 ### [[units/YJ-T102|YJ-T102]]
 
 「私は今彼と旧交を温めている」という意味を持つグラナリア語の複合単語。wisen（会う）、reite（古い）、winalst（好意を示す）、annen（接終詞）、ritt（〜する）から構成される。
-> 「この、wisenreitewinalstannenrittという単語は」 [[full/YJ-T102|YJ-T102]]
+> 「この、wisenreitewinalstannenrittという単語は」 [[full/YJ-T102/p1#post-4|YJ-T102:4]]
 > 「wisen  会う
 reite　古い、昔の
 winalst  好意を示す
 annen 　接終詞
-ritt　　〜する」 [[full/YJ-T102|YJ-T102]]
+ritt　　〜する」 [[full/YJ-T102/p1#post-4|YJ-T102:4]]
 
 ### [[units/YJ-T155|YJ-T155]]
 
 グラナリア語における複合語の具体例。「私は今彼と旧交を温めている」という意味を持つ長い単語として提示されている。
-> 「この、wisenreitewinalstannenrittという単語は」 [[full/YJ-T155|YJ-T155]]
+> 「この、wisenreitewinalstannenrittという単語は」 [[full/YJ-T102/p1#post-4|YJ-T102:4]]
 
 ---
 
@@ -51,3 +51,8 @@ ritt　　〜する」 [[full/YJ-T102|YJ-T102]]
 - [[entities/グラナリア語|グラナリア語]]（共起 2 篇）
 - [[entities/リーデ_アルティ=ヘルサル|リーデ・アルティ＝ヘルサル]]（共起 2 篇）
 
+## 関連創作（作品ページ）
+
+- [[works/よくわかる_はじめてのグラナリア語|よくわかる はじめてのグラナリア語]]
+- [[works/グラナリア語の特徴|グラナリア語の特徴]]
+- [[works/デューク_レメゲトン|デューク・レメゲトン]]

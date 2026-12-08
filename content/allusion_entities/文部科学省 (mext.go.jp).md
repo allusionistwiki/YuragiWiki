@@ -1,5 +1,4 @@
 ---
-tax_run: "20261205T1346_l1rca"
 title: "文部科学省 (mext.go.jp)"
 run: publish
 type: "社会・制度"
