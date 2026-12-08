@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "物語・文学/キュトス世界/同系119"
+system: "物語・文学/横断・普遍/同系90"
 class: "物語/練習・チラシの裏・書き殴りスレ/g0"
 title: "ミアスカとQfwfqの影（カーズガンとアルセスの対話）"
 work: "ミアスカとQfwfqの影（カーズガンとアルセスの対話）"
@@ -12,7 +12,7 @@ link_audit: "P2全件実読判定→機械照合"
 
 # ミアスカとQfwfqの影（カーズガンとアルセスの対話）
 
-（作者: 【最果ての二人（dx/dy）】 ／ 類型: 小説 ／ 出典: [YJ-T163:9](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/163_練習・チラシの裏・書き殴りスレ/p0009.md)）
+（作者: 【最果ての二人（dx/dy）】 ／ 类型: 小説 ／ 出典: [YJ-T163:9](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/163_練習・チラシの裏・書き殴りスレ/p0009.md)）
 
 ## 冒頭（原文逐語・機械抽出）
 
@@ -41,6 +41,6 @@ link_audit: "P2全件実読判定→機械照合"
 > 
 
 
-→ 投稿元: [[full/YJ-T163/p1#post-9|YJ-T163:9]]
+→ 投稿元: [[full/YJ-T163#post-9|YJ-T163:9]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。

@@ -1,4 +1,5 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "Kamen Rider"
 run: publish
 type: "芸能"

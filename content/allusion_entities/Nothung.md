@@ -1,9 +1,11 @@
 ---
+tax_run: "20261205T1121_l1map"
+world: "横断・普遍"
 title: "Nothung"
 run: publish
 type: "文学"
 class: "文学/文学/共通01"
-system: "実世界参照・文学/現代系/同系91"
+system: "技・武具/キュトス世界/再生の刃(Nothung)"
 ---
 
 # Nothung（実世界参照 実体）

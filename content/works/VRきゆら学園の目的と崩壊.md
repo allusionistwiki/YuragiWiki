@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "物語・文学/キュトス世界/同系94・01"
+system: "物語・文学/現代系/同系90・01"
 class: "物語/乗り物・機械・兵器スレッド/g0"
 title: "VRきゆら学園の目的と崩壊"
 work: "VRきゆら学園の目的と崩壊"
@@ -12,7 +12,7 @@ link_audit: "P2全件実読判定→機械照合"
 
 # VRきゆら学園の目的と崩壊
 
-（作者: 言理の妖精語りて曰く、 ／ 類型: 小説 ／ 出典: [YJ-T012:77](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/012_乗り物・機械・兵器スレッド/p0075-0238.md)）
+（作者: 言理の妖精語りて曰く、 ／ 类型: 小説 ／ 出典: [YJ-T012:77](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/012_乗り物・機械・兵器スレッド/p0075-0238.md)）
 
 ## 冒頭（原文逐語・機械抽出）
 
@@ -41,6 +41,6 @@ link_audit: "P2全件実読判定→機械照合"
 > 
 
 
-→ 投稿元: [[full/YJ-T012/p1#post-77|YJ-T012:77]]
+→ 投稿元: [[full/YJ-T012#post-77|YJ-T012:77]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。

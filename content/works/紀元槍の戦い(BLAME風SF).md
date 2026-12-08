@@ -12,7 +12,7 @@ link_audit: "P2全件実読判定→機械照合"
 
 # 紀元槍の戦い（BLAME風SF）
 
-（作者: 言理の妖精語りて曰く、 ／ 類型: 小説 ／ 出典: [YJ-T089:239](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/089_物語スレッド/p0238-0240.md)）
+（作者: 言理の妖精語りて曰く、 ／ 类型: 小説 ／ 出典: [YJ-T089:239](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/089_物語スレッド/p0238-0240.md)）
 
 ## 冒頭（原文逐語・機械抽出）
 
@@ -41,6 +41,6 @@ link_audit: "P2全件実読判定→機械照合"
 > 
 
 
-→ 投稿元: [[full/YJ-T089/p3#post-239|YJ-T089:239]]
+→ 投稿元: [[full/YJ-T089#post-239|YJ-T089:239]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。

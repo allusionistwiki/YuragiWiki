@@ -1,9 +1,10 @@
 ---
+tax_run: "20261205T2152_l1rca"
 title: "Mjolnir"
 run: publish
 type: "神話・宗教"
 class: "神話・宗教/神話・宗教/ミョルニール"
-system: "実世界参照・神話/現代系/同系90"
+system: "実世界参照・神話/横断・普遍/同系90"
 ---
 
 # Mjolnir（実世界参照 実体）

@@ -1,9 +1,10 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "Sugawara no Michizane"
 run: publish
 type: "歴史・人物"
 class: "歴史・人物/歴史・人物/菅原道真"
-system: "実世界参照・歴史・人物/現代系/菅原道真"
+system: "人物/現代系/同系90"
 ---
 
 # Sugawara no Michizane（実世界参照 実体）

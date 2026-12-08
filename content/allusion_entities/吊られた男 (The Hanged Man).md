@@ -1,9 +1,10 @@
 ---
+tax_run: "20261205T1346_l1rca"
 title: "吊られた男 (The Hanged Man)"
 run: publish
 type: "神話・宗教"
 class: "神話・宗教/神話・宗教/共通17"
-system: "実世界参照・社会/現代系/同系100"
+system: "実世界参照・社会/現代系/同系96"
 ---
 
 # 吊られた男 (The Hanged Man)（実世界参照 実体）

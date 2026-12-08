@@ -1,9 +1,10 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "MTG (Magic: The Gathering)"
 run: publish
 type: "ゲーム・遊戯"
 class: "ゲーム・遊戯/ゲーム・遊戯/マジック：ザ・ギャザリング"
-system: "実世界参照・ゲーム/現代系/同系91・02"
+system: "実世界参照・ゲーム/現代系/同系90"
 ---
 
 # MTG (Magic: The Gathering)（実世界参照 実体）

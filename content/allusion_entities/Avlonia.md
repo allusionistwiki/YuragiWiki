@@ -1,9 +1,10 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "Avlonia"
 run: publish
 type: "ゲーム・遊戯"
 class: "ゲーム・遊戯/ゲーム・遊戯/Final Fantasy XI"
-system: "実世界参照・ゲーム/現代系/同系90"
+system: "実世界参照・ゲーム/メタ・コミュニティ/同系90"
 ---
 
 # Avlonia（実世界参照 実体）

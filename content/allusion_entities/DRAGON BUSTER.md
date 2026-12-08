@@ -1,9 +1,10 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "DRAGON BUSTER"
 run: publish
 type: "文学"
 class: "文学/文学/共通00"
-system: "実世界参照・文学/現代系/同系90・01"
+system: "実世界参照・文学/メタ・コミュニティ/同系90"
 ---
 
 # DRAGON BUSTER（実世界参照 実体）

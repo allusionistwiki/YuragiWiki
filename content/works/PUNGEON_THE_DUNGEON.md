@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "メタ・創作活動/キュトス世界/PUNGEON THE DUNGEON"
+system: "メタ・創作活動/メタ・コミュニティ/PUNGEON THE DUNGEON"
 class: "設定資料/メタ設定/共通00"
 title: "PUNGEON THE DUNGEON"
 work: "PUNGEON THE DUNGEON"
@@ -13,7 +13,7 @@ link_audit: "20261121T0743_l1works"
 
 # PUNGEON THE DUNGEON
 
-（作者: 言理の妖精語りて曰く、 ／ 類型: 設定文 ／ 収録群: 1）
+（作者: 言理の妖精語りて曰く、 ／ 类型: 設定文 ／ 収録群: 1）
 
 ## 雑談スレッド2（YJ-T172） 群 g278
 

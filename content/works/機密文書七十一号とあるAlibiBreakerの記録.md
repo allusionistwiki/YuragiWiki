@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "物語・文学/キュトス世界/同系147"
+system: "物語・文学/キュトス世界/同系124"
 class: "物語/キュトス71姉妹/g0"
 title: "機密文書七十一号とあるAlibi Breakerの記録"
 work: "機密文書七十一号とあるAlibi Breakerの記録"
@@ -12,7 +12,7 @@ link_audit: "P2全件実読判定→機械照合"
 
 # 機密文書七十一号とあるAlibi Breakerの記録
 
-（作者: 言理の妖精語りて曰く、 ／ 類型: 小説 ／ 出典: [YJ-T177:941](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/177_キュトス71姉妹/p0929-1003.md)）
+（作者: 言理の妖精語りて曰く、 ／ 类型: 小説 ／ 出典: [YJ-T177:941](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/177_キュトス71姉妹/p0929-1003.md)）
 
 ## 冒頭（原文逐語・機械抽出）
 
@@ -28,7 +28,7 @@ link_audit: "P2全件実読判定→機械照合"
 
 > 
 
-> 「ええ、博士。存在素機関、ナットウダイト機関、第種ゴム巻き動力機関。どれも順調に作動中です」
+> 「ええ、博士。存在素機関、ナットウダイト機関、第鄴種ゴム巻き動力機関。どれも順調に作動中です」
 
 > 
 
@@ -41,6 +41,6 @@ link_audit: "P2全件実読判定→機械照合"
 > 
 
 
-→ 投稿元: [[full/YJ-T177/p10#post-941|YJ-T177:941]]
+→ 投稿元: [[full/YJ-T177#post-941|YJ-T177:941]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。

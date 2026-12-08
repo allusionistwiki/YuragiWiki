@@ -2,7 +2,7 @@
 tax_run: "20261205T1121_l1map"
 system: "物語・文学/キュトス世界/クレアノーズ(姉妹)"
 class: "物語/物語スレッド/共通10"
-title: "無題_qlairenose_fim_te_ers_8"
+title: "無題"
 work: "無題"
 author: "Qlairenose fim te Ers（8）"
 type: "物語"
@@ -13,7 +13,7 @@ link_audit: "20261121T0743_l1works"
 
 # 無題
 
-（作者: Qlairenose fim te Ers（8） ／ 類型: 短編・小説 ／ 収録群: 1）
+（作者: Qlairenose fim te Ers（8） ／ 类型: 短編・小説 ／ 収録群: 1）
 
 ## 物語スレッド（YJ-T089） 群 g063
 

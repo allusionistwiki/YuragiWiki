@@ -1,9 +1,10 @@
 ---
+tax_run: "20261205T2152_l1rca"
 title: "Opera"
 run: publish
 type: "芸能"
 class: "芸能/芸能/共通00"
-system: "実世界参照・ブランド/現代系/同系91"
+system: "実世界参照・ブランド/現代系/同系90"
 ---
 
 # Opera（実世界参照 実体）

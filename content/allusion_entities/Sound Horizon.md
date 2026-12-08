@@ -1,9 +1,10 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "Sound Horizon"
 run: publish
 type: "芸能"
 class: "芸能/芸能/共通01"
-system: "実世界参照・芸能/現代系/同系91"
+system: "実世界参照・芸能/メタ・コミュニティ/同系90"
 ---
 
 # Sound Horizon（実世界参照 実体）

@@ -1,9 +1,10 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "Drake's Equation"
 run: publish
 type: "科学・技術"
 class: "科学・技術/科学・技術/共通00"
-system: "実世界参照・科学/現代系/同系90"
+system: "実世界参照・科学/横断・普遍/同系90"
 ---
 
 # Drake's Equation（実世界参照 実体）

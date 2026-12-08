@@ -1,9 +1,10 @@
 ---
+tax_run: "20261205T2152_l1rca"
 title: "HAND OF GLORY"
 run: publish
 type: "ゲーム・遊戯"
 class: "ゲーム・遊戯/ゲーム・遊戯/共通00"
-system: "実世界参照・ゲーム/現代系/同系91・01"
+system: "実世界参照・ゲーム/メタ・コミュニティ/同系90"
 ---
 
 # HAND OF GLORY（実世界参照 実体）

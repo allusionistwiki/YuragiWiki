@@ -1,9 +1,10 @@
 ---
+tax_run: "20261205T1346_l1rca"
 title: "鉄の処女 (Iron Maiden)"
 run: publish
 type: "芸能"
 class: "芸能/芸能/共通13"
-system: "実世界参照・芸能/現代系/同系106"
+system: "実世界参照・芸能/現代系/同系97"
 ---
 
 # 鉄の処女 (Iron Maiden)（実世界参照 実体）

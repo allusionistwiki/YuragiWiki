@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1219_l1rc"
-system: "技・武具/キュトス世界/同系90・01"
+system: "技・武具/キュトス世界/同系90・02"
 class: "物品/物品/共通00"
 world: "メタ・コミュニティ"
 aspect_of: "神威の双槍"
@@ -26,7 +26,3 @@ link_audit: "20261122T2100_l1en_deterministic"
 
 ※ 本記事は作中側抽出（Lane M）台帳からの決定論組立（v0.14 創作活動基準）。
 → [[entities_index|実体索引]] ／ [[entities_map/index|体系版索引]]
-
-## 関連創作（作品ページ）
-
-- [[works/再会_再開_goldtwo|再会≠再開-Goldtwo-]]

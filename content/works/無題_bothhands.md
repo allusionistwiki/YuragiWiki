@@ -3,7 +3,7 @@ tax_run: "20261205T1340_l1rcw"
 system: "メタ・創作活動/メタ・コミュニティ/ゆらぎ実況スレッド"
 class: "メタ・議論/ゆらぎ実況スレッド6/共通00"
 subtype: "随筆"
-title: "無題_bothhands"
+title: "無題"
 work: "無題"
 author: "bothhands"
 type: "メタ・議論"
@@ -14,7 +14,7 @@ link_audit: "20261121T0743_l1works"
 
 # 無題
 
-（作者: bothhands ／ 類型: その他創作 ／ 収録群: 4）
+（作者: bothhands ／ 类型: その他創作 ／ 収録群: 4）
 
 ## 雑談スレッド（YJ-T137） 群 g128
 

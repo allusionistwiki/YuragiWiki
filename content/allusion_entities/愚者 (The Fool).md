@@ -1,9 +1,10 @@
 ---
+tax_run: "20261205T1346_l1rca"
 title: "愚者 (The Fool)"
 run: publish
 type: "ゲーム・遊戯"
 class: "ゲーム・遊戯/ゲーム・遊戯/共通12"
-system: "実世界参照・ゲーム/現代系/同系103"
+system: "実世界参照・ゲーム/横断・普遍/同系91"
 ---
 
 # 愚者 (The Fool)（実世界参照 実体）

@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "概念・思想/キュトス世界/UMA(未確認神話性異常)"
+system: "概念・思想/キュトス世界/同系93"
 class: "設定資料/世界観・概念設定/共通00"
 title: "UMA（未確認神話性異常）"
 work: "UMA（未確認神話性異常）"
@@ -12,7 +12,7 @@ link_audit: "P2全件実読判定→機械照合"
 
 # UMA（未確認神話性異常）
 
-（作者: 言理の妖精語りて曰く、 ／ 類型: 設定文 ／ 出典: [YJ-T062:25](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/062_ゆらぎ用語でしりとり/p0001-0026.md)）
+（作者: 言理の妖精語りて曰く、 ／ 类型: 設定文 ／ 出典: [YJ-T062:25](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/062_ゆらぎ用語でしりとり/p0001-0026.md)）
 
 ## 冒頭（原文逐語・機械抽出）
 
@@ -38,6 +38,6 @@ link_audit: "P2全件実読判定→機械照合"
 
 > 相当する記述が神話に見つかった場合はMAと呼ばれ、そうでなかった場合はnMAと呼ばれる。
 
-→ 投稿元: [[full/YJ-T062/p1#post-25|YJ-T062:25]]
+→ 投稿元: [[full/YJ-T062#post-25|YJ-T062:25]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。

@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "物語・文学/キュトス世界/同系97・02"
+system: "物語・文学/現代系/同系95"
 class: "物語/汎用記述スレッド 2/共通02"
 title: "決闘記述 屠殺彦vsNiv-Mizzet"
 work: "決闘記述 屠殺彦vsNiv-Mizzet"
@@ -13,7 +13,7 @@ link_audit: "20261121T0743_l1works"
 
 # 決闘記述 屠殺彦vsNiv-Mizzet
 
-（作者: niv ／ 類型: 短編・小説 ／ 収録群: 1）
+（作者: niv ／ 类型: 短編・小説 ／ 収録群: 1）
 
 ## 汎用記述スレッド 2（YJ-T065） 群 g114
 

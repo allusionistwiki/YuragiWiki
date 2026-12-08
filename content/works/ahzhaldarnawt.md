@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "種族・生物/キュトス世界/同系106"
+system: "種族・生物/キュトス世界/同系96"
 class: "設定資料/種族設定/汎用記述スレッド"
 title: "ahzhaldarnawt"
 work: "ahzhaldarnawt"
@@ -13,7 +13,7 @@ link_audit: "20261121T0743_l1works"
 
 # ahzhaldarnawt
 
-（作者: 言理の妖精語りて曰く、 ／ 類型: 設定文 ／ 収録群: 1）
+（作者: 言理の妖精語りて曰く、 ／ 类型: 設定文 ／ 収録群: 1）
 
 ## 汎用記述スレッド（YJ-T135） 群 g266
 

@@ -1,8 +1,8 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "物語・文学/キュトス世界/同系150"
+system: "物語・文学/現代系/同系95"
 class: "物語/ゆらぎ実況スレッド5/共通00"
-title: "無題_hsy"
+title: "無題"
 work: "無題"
 author: "hsy"
 type: "物語"

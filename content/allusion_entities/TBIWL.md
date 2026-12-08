@@ -1,9 +1,11 @@
 ---
+tax_run: "20261205T1121_l1map"
+world: "メタ・コミュニティ"
 title: "TBIWL"
 run: publish
 type: "科学・技術"
 class: "科学・技術/科学・技術/共通01"
-system: "実世界参照・科学/現代系/同系91"
+system: "概念・思想/横断・普遍/TBIWL"
 ---
 
 # TBIWL（実世界参照 実体）

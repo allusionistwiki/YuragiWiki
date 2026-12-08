@@ -1,9 +1,10 @@
 ---
+tax_run: "20261205T2152_l1rca"
 title: "NSA"
 run: publish
 type: "社会・制度"
 class: "社会・制度/社会・制度/共通00"
-system: "実世界参照・社会/現代系/同系91"
+system: "実世界参照・社会/現代系/同系90"
 ---
 
 # NSA（実世界参照 実体）

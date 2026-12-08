@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "人物/キュトス世界/同系139"
+system: "人物/キュトス世界/同系111"
 class: "設定資料/技能・戦闘設定/ニヴの怪発明"
 title: "Intention stoneの思考記録"
 work: "Intention stoneの思考記録"
@@ -13,7 +13,7 @@ link_audit: "20261121T0743_l1works"
 
 # Intention stoneの思考記録
 
-（作者: Intention stoneの思考記録 ／ 類型: 設定文 ／ 収録群: 1）
+（作者: Intention stoneの思考記録 ／ 类型: 設定文 ／ 収録群: 1）
 
 ## ニヴの怪発明（YJ-T098） 群 g469
 

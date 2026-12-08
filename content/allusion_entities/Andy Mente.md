@@ -1,9 +1,10 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "Andy Mente"
 run: publish
 type: "芸能"
 class: "芸能/芸能/共通00"
-system: "実世界参照・芸能/現代系/同系90"
+system: "実世界参照・芸能/メタ・コミュニティ/同系90"
 ---
 
 # Andy Mente（実世界参照 実体）

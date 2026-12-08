@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1340_l1rcw"
-system: "メタ・創作活動/メタ・コミュニティ/同系99"
+system: "メタ・創作活動/メタ・コミュニティ/同系95・02"
 class: "メタ・議論/罠トルソー/共通00"
 subtype: "システム考察"
 title: "Groundbound Dragon 他英訳案"
@@ -14,7 +14,7 @@ link_audit: "20261121T0743_l1works"
 
 # Groundbound Dragon 他英訳案
 
-（作者: niv ／ 類型: その他創作 ／ 収録群: 1）
+（作者: niv ／ 类型: その他創作 ／ 収録群: 1）
 
 ## 罠トルソー（YJ-T095） 群 g373
 

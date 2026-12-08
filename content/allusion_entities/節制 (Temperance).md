@@ -1,9 +1,10 @@
 ---
+tax_run: "20261205T1346_l1rca"
 title: "節制 (Temperance)"
 run: publish
 type: "神話・宗教"
 class: "神話・宗教/神話・宗教/共通21"
-system: "実世界参照・社会/現代系/同系104"
+system: "実世界参照・社会/現代系/同系98"
 ---
 
 # 節制 (Temperance)（実世界参照 実体）

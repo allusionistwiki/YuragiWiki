@@ -1,9 +1,10 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "テラ (Terra)"
 run: publish
 type: "地理"
 class: "地理/地理/地球"
-system: "実世界参照・地理/現代系/同系92"
+system: "実世界参照・地理/横断・普遍/同系90"
 ---
 
 # テラ (Terra)（実世界参照 実体）

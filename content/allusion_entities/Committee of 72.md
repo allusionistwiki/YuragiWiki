@@ -1,9 +1,10 @@
 ---
+tax_run: "20261205T2152_l1rca"
 title: "Committee of 72"
 run: publish
 type: "歴史・人物"
 class: "歴史・人物/歴史・人物/共通00"
-system: "実世界参照・歴史・人物/現代系/同系90"
+system: "人物/現代系/同系90"
 ---
 
 # Committee of 72（実世界参照 実体）

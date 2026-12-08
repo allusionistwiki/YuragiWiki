@@ -1,9 +1,10 @@
 ---
+tax_run: "20261205T1346_l1rca"
 title: "法王 (The Hierophant)"
 run: publish
 type: "神話・宗教"
 class: "神話・宗教/神話・宗教/共通20"
-system: "実世界参照・神話/現代系/同系108"
+system: "実世界参照・神話/現代系/同系93"
 ---
 
 # 法王 (The Hierophant)（実世界参照 実体）

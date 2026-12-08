@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "物語・文学/キュトス世界/同系134"
+system: "物語・文学/現代系/同系94・01"
 class: "物語/企画リレー小説スレッド/共通01"
 title: "墓参りの決意（END）"
 work: "墓参りの決意（END）"
@@ -12,7 +12,7 @@ link_audit: "P2全件実読判定→機械照合"
 
 # 墓参りの決意（END）
 
-（作者: 第1回8番(XI) ／ 類型: 小説 ／ 出典: [YJ-T127:71](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/127_企画リレー小説スレッド/p0071.md)）
+（作者: 第1回8番(XI) ／ 类型: 小説 ／ 出典: [YJ-T127:71](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/127_企画リレー小説スレッド/p0071.md)）
 
 ## 冒頭（原文逐語・機械抽出）
 
@@ -41,6 +41,6 @@ link_audit: "P2全件実読判定→機械照合"
 > 
 
 
-→ 投稿元: [[full/YJ-T127/p1#post-71|YJ-T127:71]]
+→ 投稿元: [[full/YJ-T127#post-71|YJ-T127:71]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。

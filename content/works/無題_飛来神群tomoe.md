@@ -1,9 +1,9 @@
 ---
 tax_run: "20261205T1340_l1rcw"
-system: "メタ・創作活動/メタ・コミュニティ/同系108"
+system: "メタ・創作活動/メタ・コミュニティ/同系115"
 class: "メタ・議論/ゆらぎラジオ/共通01"
 subtype: "随筆"
-title: "無題_飛来神群tomoe"
+title: "無題"
 work: "無題"
 author: "飛来神群tomoe"
 type: "メタ・議論"

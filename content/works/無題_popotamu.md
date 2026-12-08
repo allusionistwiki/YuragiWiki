@@ -1,8 +1,8 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "物語・文学/キュトス世界/同系150"
+system: "概念・思想/キュトス世界/同系99"
 class: "物語/一行記述スレッド(3)/共通00"
-title: "無題_popotamu"
+title: "無題"
 work: "無題"
 author: "popotamu"
 type: "物語"
@@ -13,7 +13,7 @@ link_audit: "20261121T0743_l1works"
 
 # 無題
 
-（作者: popotamu ／ 類型: 短編・小説 ／ 収録群: 1）
+（作者: popotamu ／ 类型: 短編・小説 ／ 収録群: 1）
 
 ## 一行記述スレッド(3)（YJ-T081） 群 g059
 

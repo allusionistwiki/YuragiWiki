@@ -1,9 +1,10 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "JoJo's Bizarre Adventure"
 run: publish
 type: "文学"
 class: "文学/文学/ジョジョの奇妙な冒険"
-system: "実世界参照・文学/現代系/同系90・02"
+system: "実世界参照・文学/メタ・コミュニティ/同系90"
 ---
 
 # JoJo's Bizarre Adventure（実世界参照 実体）

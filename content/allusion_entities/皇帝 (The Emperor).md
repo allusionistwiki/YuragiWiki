@@ -1,9 +1,10 @@
 ---
+tax_run: "20261205T1346_l1rca"
 title: "皇帝 (The Emperor)"
 run: publish
 type: "歴史・人物"
 class: "歴史・人物/歴史・人物/共通16"
-system: "実世界参照・歴史・人物/現代系/同系103"
+system: "人物/現代系/同系97"
 ---
 
 # 皇帝 (The Emperor)（実世界参照 実体）

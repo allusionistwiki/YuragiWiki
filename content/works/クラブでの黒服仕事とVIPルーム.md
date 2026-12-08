@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "物語・文学/キュトス世界/同系105"
+system: "物語・文学/現代系/同系91"
 class: "物語/物語（短文）スレッド/共通00"
 title: "クラブでの黒服仕事とVIPルーム"
 work: "クラブでの黒服仕事とVIPルーム"
@@ -12,7 +12,7 @@ link_audit: "P2全件実読判定→機械照合"
 
 # クラブでの黒服仕事とVIPルーム
 
-（作者: 若い頃の木戸野 ／ 類型: 小説 ／ 出典: [YJ-T103:18](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/103_物語（短文）スレッド/p0015-0019.md)）
+（作者: 若い頃の木戸野 ／ 类型: 小説 ／ 出典: [YJ-T103:18](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/103_物語（短文）スレッド/p0015-0019.md)）
 
 ## 冒頭（原文逐語・機械抽出）
 
@@ -41,6 +41,6 @@ link_audit: "P2全件実読判定→機械照合"
 > 
 
 
-→ 投稿元: [[full/YJ-T103/p1#post-18|YJ-T103:18]]
+→ 投稿元: [[full/YJ-T103#post-18|YJ-T103:18]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。

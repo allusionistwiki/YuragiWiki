@@ -1,9 +1,10 @@
 ---
+tax_run: "20261205T2152_l1rca"
 title: "RAZIE"
 run: publish
 type: "ブランド・商品"
 class: "ブランド・商品/ブランド・商品/共通01"
-system: "実世界参照・社会/現代系/同系91"
+system: "実世界参照・社会/現代系/同系90"
 ---
 
 # RAZIE（実世界参照 実体）

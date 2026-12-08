@@ -1,9 +1,10 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "Seiryoden"
 run: publish
 type: "地理"
 class: "地理/地理/共通00"
-system: "実世界参照・地理/現代系/同系90・01"
+system: "実世界参照・地理/メタ・コミュニティ/同系90"
 ---
 
 # Seiryoden（実世界参照 実体）

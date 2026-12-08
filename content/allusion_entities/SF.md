@@ -1,9 +1,10 @@
 ---
+tax_run: "20261205T2152_l1rca"
 title: "SF"
 run: publish
 type: "文学"
 class: "文学/文学/共通01"
-system: "実世界参照・文学/現代系/同系91"
+system: "実世界参照・文学/現代系/同系90・01"
 ---
 
 # SF（実世界参照 実体）

@@ -1,9 +1,10 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "ゲド戦記 (Earthsea)"
 run: publish
 type: "文学"
 class: "文学/文学/共通07"
-system: "実世界参照・文学/現代系/同系96"
+system: "実世界参照・文学/メタ・コミュニティ/同系92"
 ---
 
 # ゲド戦記 (Earthsea)（実世界参照 実体）

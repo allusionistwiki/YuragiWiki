@@ -1,4 +1,5 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "ipdl.ncipi.go.jp"
 run: publish
 type: "ブランド・商品"

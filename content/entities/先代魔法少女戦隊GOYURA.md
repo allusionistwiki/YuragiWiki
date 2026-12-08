@@ -1,6 +1,5 @@
 ---
 tax_run: "20261205T1219_l1rc"
-system: "組織・勢力/現代系/同系90"
 class: "組織・勢力/組織・勢力/魔法少女きゆら"
 world: "現代系"
 subtype: "一味・組"
@@ -19,13 +18,9 @@ link_audit: "20261122T2100_l1en_deterministic"
 ### [[units/YJ-T059|YJ-T059]]
 
 作中の組織・集団名。主人公と敵対関係にある。
-> 「先代魔法少女戦隊GOYURAと敵対。」 [[full/YJ-T059/p1#post-55|YJ-T059:55]]
+> 「先代魔法少女戦隊GOYURAと敵対。」 [[full/YJ-T059|YJ-T059]]
 
 ---
 
 ※ 本記事は作中側抽出（Lane M）台帳からの決定論組立（v0.14 創作活動基準）。
 → [[entities_index|実体索引]] ／ [[entities_map/index|体系版索引]]
-
-## 関連創作（作品ページ）
-
-- [[works/観測庁|観測庁]]

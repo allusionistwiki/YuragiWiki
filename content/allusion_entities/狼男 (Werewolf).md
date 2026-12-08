@@ -1,9 +1,10 @@
 ---
+tax_run: "20261205T1346_l1rca"
 title: "狼男 (Werewolf)"
 run: publish
 type: "神話・宗教"
 class: "神話・宗教/神話・宗教/狼男"
-system: "実世界参照・神話/現代系/同系108"
+system: "実世界参照・神話/横断・普遍/同系99"
 ---
 
 # 狼男 (Werewolf)（実世界参照 実体）

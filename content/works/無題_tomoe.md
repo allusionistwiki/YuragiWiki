@@ -1,8 +1,8 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "物語・文学/メタ・コミュニティ/同系92"
+system: "メタ・創作活動/メタ・コミュニティ/同系112"
 class: "脚本/共通90"
-title: "無題_tomoe"
+title: "無題"
 work: "無題"
 author: "tomoe"
 type: "脚本"
@@ -13,7 +13,7 @@ link_audit: "20261121T0743_l1works"
 
 # 無題
 
-（作者: tomoe ／ 類型: 脚本 ／ 収録群: 2）
+（作者: tomoe ／ 类型: 脚本 ／ 収録群: 2）
 
 ## ゆらぎラジオ（YJ-T179） 群 g156
 

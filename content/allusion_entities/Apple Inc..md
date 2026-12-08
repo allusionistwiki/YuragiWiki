@@ -1,9 +1,10 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "Apple Inc."
 run: publish
 type: "ブランド・商品"
 class: "ブランド・商品/ブランド・商品/共通00"
-system: "実世界参照・ブランド/現代系/同系90"
+system: "実世界参照・ブランド/メタ・コミュニティ/同系90"
 ---
 
 # Apple Inc.（実世界参照 実体）

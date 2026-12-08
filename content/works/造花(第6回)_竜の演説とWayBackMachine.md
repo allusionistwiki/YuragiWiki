@@ -12,7 +12,7 @@ link_audit: "P2全件実読判定→機械照合"
 
 # 造花（第6回）：竜の演説とWayBack Machine
 
-（作者: 第１回３番（３／４） ／ 類型: 小説 ／ 出典: [YJ-T127:14](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/127_企画リレー小説スレッド/p0014.md)）
+（作者: 第１回３番（３／４） ／ 类型: 小説 ／ 出典: [YJ-T127:14](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/127_企画リレー小説スレッド/p0014.md)）
 
 ## 冒頭（原文逐語・機械抽出）
 
@@ -41,6 +41,6 @@ link_audit: "P2全件実読判定→機械照合"
 > 
 
 
-→ 投稿元: [[full/YJ-T127/p1#post-14|YJ-T127:14]]
+→ 投稿元: [[full/YJ-T127#post-14|YJ-T127:14]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。

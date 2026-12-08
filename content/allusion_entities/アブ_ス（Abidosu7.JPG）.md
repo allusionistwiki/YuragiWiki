@@ -1,9 +1,10 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "アブ・ス（Abidosu7.JPG）"
 run: publish
 type: "地理"
 class: "地理/地理/共通00"
-system: "実世界参照・地理/現代系/同系90・01"
+system: "実世界参照・地理/メタ・コミュニティ/同系90"
 ---
 
 # アブ・ス（Abidosu7.JPG）（実世界参照 実体）

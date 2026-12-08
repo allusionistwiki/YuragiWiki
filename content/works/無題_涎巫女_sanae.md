@@ -1,8 +1,8 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "物語・文学/メタ・コミュニティ/同系92"
+system: "物語・文学/メタ・コミュニティ/同系91"
 class: "脚本/共通91"
-title: "無題_涎巫女_sanae"
+title: "無題"
 work: "無題"
 author: "涎巫女《sanae》"
 type: "脚本"
