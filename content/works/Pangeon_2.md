@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "生活・文化/キュトス世界/同系91"
+system: "生活・文化/キュトス世界/カチワリ"
 class: "設定資料/食文化設定/共通00"
 title: "Pangeon"
 work: "Pangeon"
