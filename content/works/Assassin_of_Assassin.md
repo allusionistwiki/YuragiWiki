@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "物語・文学/キュトス世界/決闘記述"
+system: "物語・文学/現代系/私立ゆらぎ学園"
 class: "設定資料/技能・戦闘設定/共通00"
 title: "Assassin of Assassin"
 work: "Assassin of Assassin"

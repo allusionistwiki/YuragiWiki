@@ -32,3 +32,4 @@ link_audit: "20261122T2100_l1en_deterministic"
 - [[works/再会_再開_goldtwo|再会≠再開-Goldtwo-]]
 - [[works/少女と少年-Silverone-|少女と少年-Silver one-]]
 - [[works/少女と少年_silverone|少女と少年-Silverone-]]
+- [[works/空目|空目]]
