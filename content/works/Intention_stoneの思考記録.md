@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "人物/メタ・コミュニティ/茨道のオーナーRAY"
+system: "人物/メタ・コミュニティ/虚構の神格"
 class: "設定資料/技能・戦闘設定/ニヴの怪発明"
 title: "Intention stoneの思考記録"
 work: "Intention stoneの思考記録"
