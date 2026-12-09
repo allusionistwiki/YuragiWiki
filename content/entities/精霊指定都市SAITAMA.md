@@ -19,7 +19,7 @@ link_audit: "20261122T2100_l1en_deterministic"
 ### [[units/YJ-T059|YJ-T059]]
 
 作中の舞台となる都市名。主人公の居住地として言及されている。
-> 「精霊指定都市SAITAMAに在住。10歳。」 [[full/YJ-T059|YJ-T059]]
+> 「精霊指定都市SAITAMAに在住。10歳。」 YJ-T059:55
 
 ---
 

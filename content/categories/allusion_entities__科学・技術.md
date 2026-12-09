@@ -11,50 +11,50 @@ run: publish
 
 ### エネルギー保存の法則（2 件）
 
-- エネルギー保存の法則
-- エネルギー保存法則
+- [[allusion_entities/エネルギー保存の法則|エネルギー保存の法則]]
+- [[allusion_entities/エネルギー保存法則|エネルギー保存法則]]
 
 ### シナプス（2 件）
 
-- [[entities/シナプス同調空間横断即時思考伝達装置|シナプス]]
-- ニューロンシナプス
+- [[allusion_entities/シナプス|シナプス]]
+- [[allusion_entities/ニューロンシナプス|ニューロンシナプス]]
 
 ### シミュレーション仮説（2 件）
 
-- シミュレーション_アーギュメント
-- シミュレーション仮説
+- [[allusion_entities/シミュレーション_アーギュメント|シミュレーション_アーギュメント]]
+- [[allusion_entities/シミュレーション仮説|シミュレーション仮説]]
 
 ### タイムパラドクス（2 件）
 
-- タイムパラドクス
-- タイムパラドックス
+- [[allusion_entities/タイムパラドクス|タイムパラドクス]]
+- [[allusion_entities/タイムパラドックス|タイムパラドックス]]
 
 ### テセウスの船（2 件）
 
-- テセウスの船
-- テセウスの船（パラドクス）
+- [[allusion_entities/テセウスの船|テセウスの船]]
+- [[allusion_entities/テセウスの船（パラドクス）|テセウスの船（パラドクス）]]
 
 ### ビッグバン（2 件）
 
-- ビックバン
-- [[entities/ビッグバンブレス|ビッグバン]]
+- [[allusion_entities/ビックバン|ビックバン]]
+- [[allusion_entities/ビッグバン|ビッグバン]]
 
 ### ミーム（2 件）
 
-- [[entities/ラミミムシ|ミーム]]
-- [[works/模倣子生物学|模倣子]]
+- [[allusion_entities/ミーム|ミーム]]
+- [[allusion_entities/模倣子|模倣子]]
 
 ### ユング心理学（2 件）
 
-- [[entities/カウ派心理学|カウ派心理学]]
-- ユング心理学
+- [[allusion_entities/カウ派心理学|カウ派心理学]]
+- [[allusion_entities/ユング心理学|ユング心理学]]
 
 ### ラプラスの悪魔（4 件）
 
-- ラプラスの悪魔
-- ラプラスの竜
-- ラプラスの魔
-- ラプラスの魔物
+- [[allusion_entities/ラプラスの悪魔|ラプラスの悪魔]]
+- [[allusion_entities/ラプラスの竜|ラプラスの竜]]
+- [[allusion_entities/ラプラスの魔|ラプラスの魔]]
+- [[allusion_entities/ラプラスの魔物|ラプラスの魔物]]
 
 ### 共通（7 件）
 
@@ -68,446 +68,446 @@ run: publish
 
 ### 共通00（20 件）
 
-- 3Dプリンター
-- ADHD
-- AIのべりすと
-- ARHGAP11B
-- AR（拡張現実）
-- Arthur C. Clarke's Third Law
-- BABE
-- DHA
-- DNA
-- DTM
-- Doppelgänger
-- Drake's Equation
-- Halogen
-- IoT
-- MCPH1
-- [[widx_authors/NPC(包丁持ち)|PC]]
-- PKFS
-- PTS (PsycoTelepathySystem)
-- PTSD
-- Q.E.D.
+- [[allusion_entities/3Dプリンター|3Dプリンター]]
+- [[allusion_entities/ADHD|ADHD]]
+- [[allusion_entities/AIのべりすと|AIのべりすと]]
+- [[allusion_entities/ARHGAP11B|ARHGAP11B]]
+- [[allusion_entities/AR（拡張現実）|AR（拡張現実）]]
+- [[allusion_entities/Arthur C. Clarke's Third Law|Arthur C. Clarke's Third Law]]
+- [[allusion_entities/BABE|BABE]]
+- [[allusion_entities/DHA|DHA]]
+- [[allusion_entities/DNA|DNA]]
+- [[allusion_entities/DTM|DTM]]
+- [[allusion_entities/Doppelgänger|Doppelgänger]]
+- [[allusion_entities/Drake's Equation|Drake's Equation]]
+- [[allusion_entities/Halogen|Halogen]]
+- [[allusion_entities/IoT|IoT]]
+- [[allusion_entities/MCPH1|MCPH1]]
+- [[allusion_entities/PC|PC]]
+- [[allusion_entities/PKFS|PKFS]]
+- [[allusion_entities/PTS (PsycoTelepathySystem)|PTS (PsycoTelepathySystem)]]
+- [[allusion_entities/PTSD|PTSD]]
+- [[allusion_entities/Q.E.D.|Q.E.D.]]
 
 ### 共通01（20 件）
 
-- SAT
-- [[entities/SMG2丁吊り|SMG]]
-- [[entities/TBIWL|TBIWL]]
-- [[entities/UL-79Aファイバー|UL-79Aファイバー]]
-- [[works/uma|UMA]]
-- Vector
-- [[widx_authors/宣伝大臣自重しやがれwww|WWW]]
-- Web 2.0
-- WorldType
-- X線
-- ぺんぺん草
-- アウフヘーベン
-- アストロラーベ
-- アダマンチウム
-- アニミズム
-- アボガド
-- アマランサス
-- アメーバ
-- アルキルベンゼン
-- アルテミシア (ヨモギ)
+- [[allusion_entities/SAT|SAT]]
+- [[allusion_entities/SMG|SMG]]
+- [[allusion_entities/TBIWL|TBIWL]]
+- [[allusion_entities/UL-79Aファイバー|UL-79Aファイバー]]
+- [[allusion_entities/UMA|UMA]]
+- [[allusion_entities/Vector|Vector]]
+- [[allusion_entities/WWW|WWW]]
+- [[allusion_entities/Web 2.0|Web 2.0]]
+- [[allusion_entities/WorldType|WorldType]]
+- [[allusion_entities/X線|X線]]
+- [[allusion_entities/ぺんぺん草|ぺんぺん草]]
+- [[allusion_entities/アウフヘーベン|アウフヘーベン]]
+- [[allusion_entities/アストロラーベ|アストロラーベ]]
+- [[allusion_entities/アダマンチウム|アダマンチウム]]
+- [[allusion_entities/アニミズム|アニミズム]]
+- [[allusion_entities/アボガド|アボガド]]
+- [[allusion_entities/アマランサス|アマランサス]]
+- [[allusion_entities/アメーバ|アメーバ]]
+- [[allusion_entities/アルキルベンゼン|アルキルベンゼン]]
+- [[allusion_entities/アルテミシア (ヨモギ)|アルテミシア (ヨモギ)]]
 
 ### 共通02（20 件）
 
-- アルデバラン
-- アルファ
-- アーキタイプ
-- アーコロジー
-- イド
-- イドラ
-- インターネット
-- インテリジェンス_デザイン
-- [[entities/インテリジェント_デザイン説|インテリジェント_デザイン説]]
-- インメルマンターン
-- ウィトゲンシュタイン-クリプキ
-- [[works/ウェルゲナーの翼論|ウェルゲナー]]
-- [[works/エクトプラズムの発見|エクトプラズム]]
-- [[entities/スプーキーエンデバー|エンデバー]]
-- エントロピー
-- エントロピー第二法則
-- [[widx_authors/エル・エル・デルクリュストロ|エーテル]]
-- オジギ草
-- オゾン層
-- オートファジー
+- [[allusion_entities/アルデバラン|アルデバラン]]
+- [[allusion_entities/アルファ|アルファ]]
+- [[allusion_entities/アーキタイプ|アーキタイプ]]
+- [[allusion_entities/アーコロジー|アーコロジー]]
+- [[allusion_entities/イド|イド]]
+- [[allusion_entities/イドラ|イドラ]]
+- [[allusion_entities/インターネット|インターネット]]
+- [[allusion_entities/インテリジェンス_デザイン|インテリジェンス_デザイン]]
+- [[allusion_entities/インテリジェント_デザイン説|インテリジェント_デザイン説]]
+- [[allusion_entities/インメルマンターン|インメルマンターン]]
+- [[allusion_entities/ウィトゲンシュタイン-クリプキ|ウィトゲンシュタイン-クリプキ]]
+- [[allusion_entities/ウェルゲナー|ウェルゲナー]]
+- [[allusion_entities/エクトプラズム|エクトプラズム]]
+- [[allusion_entities/エンデバー|エンデバー]]
+- [[allusion_entities/エントロピー|エントロピー]]
+- [[allusion_entities/エントロピー第二法則|エントロピー第二法則]]
+- [[allusion_entities/エーテル|エーテル]]
+- [[allusion_entities/オジギ草|オジギ草]]
+- [[allusion_entities/オゾン層|オゾン層]]
+- [[allusion_entities/オートファジー|オートファジー]]
 
 ### 共通03（20 件）
 
-- オーニソプター
-- [[entities/人権思想史上のオーパーツ|オーパーツ]]
-- オープンソース
-- オールオアナッシング
-- カオスメソッド
-- カカオ
-- カタパルト
-- カートリッジ
-- カーバイド
-- カーボンナノチューブ
-- キネマトグラフ
-- キャロットビット
-- [[entities/キューティクルストライプ|キューティクル]]
-- キュート_アグレッション
-- [[works/ギリシャ語数詞リスト|ギリシャ語]]
-- クォーク
-- [[works/クオリア保証値と革新値|クオリア]]
-- クラウド_コンピューティング
-- クレイモア地雷
-- ケルビン
+- [[allusion_entities/オーニソプター|オーニソプター]]
+- [[allusion_entities/オーパーツ|オーパーツ]]
+- [[allusion_entities/オープンソース|オープンソース]]
+- [[allusion_entities/オールオアナッシング|オールオアナッシング]]
+- [[allusion_entities/カオスメソッド|カオスメソッド]]
+- [[allusion_entities/カカオ|カカオ]]
+- [[allusion_entities/カタパルト|カタパルト]]
+- [[allusion_entities/カートリッジ|カートリッジ]]
+- [[allusion_entities/カーバイド|カーバイド]]
+- [[allusion_entities/カーボンナノチューブ|カーボンナノチューブ]]
+- [[allusion_entities/キネマトグラフ|キネマトグラフ]]
+- [[allusion_entities/キャロットビット|キャロットビット]]
+- [[allusion_entities/キューティクル|キューティクル]]
+- [[allusion_entities/キュート_アグレッション|キュート_アグレッション]]
+- [[allusion_entities/ギリシャ語|ギリシャ語]]
+- [[allusion_entities/クォーク|クォーク]]
+- [[allusion_entities/クオリア|クオリア]]
+- [[allusion_entities/クラウド_コンピューティング|クラウド_コンピューティング]]
+- [[allusion_entities/クレイモア地雷|クレイモア地雷]]
+- [[allusion_entities/ケルビン|ケルビン]]
 
 ### 共通04（20 件）
 
-- [[works/ゲシュタルト|ゲシュタルト]]
-- ゲシュタルト崩壊
-- ゲシュタルト心理学
-- ゲルマン人種
-- ゲーム理論（囚人のジレンマ）
-- コウモリ
-- コギト_エルゴ_スム
-- コントロールパネル
-- コーカソイド
-- ゴーレム効果
-- サイクロトロン
-- サイボーグ
-- サファイア
-- サブリミナル効果
-- サルとタイプライター定理
-- サンショウウオ
-- [[entities/サーベル|サーベル]]
-- サーベルタイガー
-- [[entities/言理の妖精シニフィエ|シニフィエ]]
-- シャム双生児
+- [[allusion_entities/ゲシュタルト|ゲシュタルト]]
+- [[allusion_entities/ゲシュタルト崩壊|ゲシュタルト崩壊]]
+- [[allusion_entities/ゲシュタルト心理学|ゲシュタルト心理学]]
+- [[allusion_entities/ゲルマン人種|ゲルマン人種]]
+- [[allusion_entities/ゲーム理論（囚人のジレンマ）|ゲーム理論（囚人のジレンマ）]]
+- [[allusion_entities/コウモリ|コウモリ]]
+- [[allusion_entities/コギト_エルゴ_スム|コギト_エルゴ_スム]]
+- [[allusion_entities/コントロールパネル|コントロールパネル]]
+- [[allusion_entities/コーカソイド|コーカソイド]]
+- [[allusion_entities/ゴーレム効果|ゴーレム効果]]
+- [[allusion_entities/サイクロトロン|サイクロトロン]]
+- [[allusion_entities/サイボーグ|サイボーグ]]
+- [[allusion_entities/サファイア|サファイア]]
+- [[allusion_entities/サブリミナル効果|サブリミナル効果]]
+- [[allusion_entities/サルとタイプライター定理|サルとタイプライター定理]]
+- [[allusion_entities/サンショウウオ|サンショウウオ]]
+- [[allusion_entities/サーベル|サーベル]]
+- [[allusion_entities/サーベルタイガー|サーベルタイガー]]
+- [[allusion_entities/シニフィエ|シニフィエ]]
+- [[allusion_entities/シャム双生児|シャム双生児]]
 
 ### 共通05（20 件）
 
-- シュレディンガーの猫
-- シュレーディンガーの猫
-- シロアリ
-- シード
-- シーラカンス
-- ジャン＝バティスト_ラマルク
-- ジュリアン_ジェインズ
-- スカラー波
-- [[entities/烙印(スティグマ)|スティグマ]]
-- ストア哲学
-- ストックホルム症候群
-- スベスベマンジュウガニ
-- スペースコロニー
-- セリアック病
-- タイプライター
-- タイプライター猿
-- タングステン
-- タントラミサイル
-- ダイアモンド
-- ダイソン球
+- [[allusion_entities/シュレディンガーの猫|シュレディンガーの猫]]
+- [[allusion_entities/シュレーディンガーの猫|シュレーディンガーの猫]]
+- [[allusion_entities/シロアリ|シロアリ]]
+- [[allusion_entities/シード|シード]]
+- [[allusion_entities/シーラカンス|シーラカンス]]
+- [[allusion_entities/ジャン＝バティスト_ラマルク|ジャン＝バティスト_ラマルク]]
+- [[allusion_entities/ジュリアン_ジェインズ|ジュリアン_ジェインズ]]
+- [[allusion_entities/スカラー波|スカラー波]]
+- [[allusion_entities/スティグマ|スティグマ]]
+- [[allusion_entities/ストア哲学|ストア哲学]]
+- [[allusion_entities/ストックホルム症候群|ストックホルム症候群]]
+- [[allusion_entities/スベスベマンジュウガニ|スベスベマンジュウガニ]]
+- [[allusion_entities/スペースコロニー|スペースコロニー]]
+- [[allusion_entities/セリアック病|セリアック病]]
+- [[allusion_entities/タイプライター|タイプライター]]
+- [[allusion_entities/タイプライター猿|タイプライター猿]]
+- [[allusion_entities/タングステン|タングステン]]
+- [[allusion_entities/タントラミサイル|タントラミサイル]]
+- [[allusion_entities/ダイアモンド|ダイアモンド]]
+- [[allusion_entities/ダイソン球|ダイソン球]]
 
 ### 共通06（20 件）
 
-- ダイナマイト
-- ダゲレオタイプ
-- ダンプカー
-- [[entities/ダークエネルギー量|ダークエネルギー]]
-- ダークマター
-- チャート (堆積岩)
-- チューリングテスト
-- ツンドラ気候
-- [[entities/テツガク|テツガク]]
-- テトロドトキシン
-- テンキー
-- ディラックの海
-- ディーゼルエンジン
-- ディープエコロジー
-- トド
-- トラペゾヘドロン
-- トランスヒューマン
-- トリニトロトルエン
-- トートロジー
-- ニヒリズム
+- [[allusion_entities/ダイナマイト|ダイナマイト]]
+- [[allusion_entities/ダゲレオタイプ|ダゲレオタイプ]]
+- [[allusion_entities/ダンプカー|ダンプカー]]
+- [[allusion_entities/ダークエネルギー|ダークエネルギー]]
+- [[allusion_entities/ダークマター|ダークマター]]
+- [[allusion_entities/チャート (堆積岩)|チャート (堆積岩)]]
+- [[allusion_entities/チューリングテスト|チューリングテスト]]
+- [[allusion_entities/ツンドラ気候|ツンドラ気候]]
+- [[allusion_entities/テツガク|テツガク]]
+- [[allusion_entities/テトロドトキシン|テトロドトキシン]]
+- [[allusion_entities/テンキー|テンキー]]
+- [[allusion_entities/ディラックの海|ディラックの海]]
+- [[allusion_entities/ディーゼルエンジン|ディーゼルエンジン]]
+- [[allusion_entities/ディープエコロジー|ディープエコロジー]]
+- [[allusion_entities/トド|トド]]
+- [[allusion_entities/トラペゾヘドロン|トラペゾヘドロン]]
+- [[allusion_entities/トランスヒューマン|トランスヒューマン]]
+- [[allusion_entities/トリニトロトルエン|トリニトロトルエン]]
+- [[allusion_entities/トートロジー|トートロジー]]
+- [[allusion_entities/ニヒリズム|ニヒリズム]]
 
 ### 共通07（20 件）
 
-- ニューロン
-- ネグロイド
-- [[entities/ノコギリソウの武士|ノコギリソウ]]
-- ノック_パー_セコンド
-- ハニカム構造
-- ハリモグラ
-- ハロー効果
-- [[works/霊的地下世界の王侯達とハーバー_ボッシュ法|ハーバー_ボッシュ法]]
-- バイオ_クンフー
-- バイオオスフィア
-- バイナリ
-- [[entities/バグ現象|バグ]]
-- バタフライエフェクト
-- バタフライ効果
-- バックファイア
-- バルティオール
-- バロット
-- パイドラ
-- パソコン
-- パブロフの犬
+- [[allusion_entities/ニューロン|ニューロン]]
+- [[allusion_entities/ネグロイド|ネグロイド]]
+- [[allusion_entities/ノコギリソウ|ノコギリソウ]]
+- [[allusion_entities/ノック_パー_セコンド|ノック_パー_セコンド]]
+- [[allusion_entities/ハニカム構造|ハニカム構造]]
+- [[allusion_entities/ハリモグラ|ハリモグラ]]
+- [[allusion_entities/ハロー効果|ハロー効果]]
+- [[allusion_entities/ハーバー_ボッシュ法|ハーバー_ボッシュ法]]
+- [[allusion_entities/バイオ_クンフー|バイオ_クンフー]]
+- [[allusion_entities/バイオオスフィア|バイオオスフィア]]
+- [[allusion_entities/バイナリ|バイナリ]]
+- [[allusion_entities/バグ|バグ]]
+- [[allusion_entities/バタフライエフェクト|バタフライエフェクト]]
+- [[allusion_entities/バタフライ効果|バタフライ効果]]
+- [[allusion_entities/バックファイア|バックファイア]]
+- [[allusion_entities/バルティオール|バルティオール]]
+- [[allusion_entities/バロット|バロット]]
+- [[allusion_entities/パイドラ|パイドラ]]
+- [[allusion_entities/パソコン|パソコン]]
+- [[allusion_entities/パブロフの犬|パブロフの犬]]
 
 ### 共通08（20 件）
 
-- パレートの法則
-- パンタグラフ
-- ヒエロスタイト
-- ヒヤデス星団
-- ヒューマノイド_ロボット
-- ビッグクランチ
-- ピグマリオン効果
-- ピラミッドパワー
-- ピロリ菌
-- ファンデルワールス状態方程式
-- フィロロジィ
-- フェーン
-- [[entities/HF(フッ化水素)|フッ化水素]]
-- [[widx_authors/プラクティカ|フラクタル]]
-- フラクタル構造
-- [[entities/有背市フリッカー現象災害|フリッカー現象]]
-- フレーム問題
-- フロギストン
-- ブッポウソウ
-- ブラウジング
+- [[allusion_entities/パレートの法則|パレートの法則]]
+- [[allusion_entities/パンタグラフ|パンタグラフ]]
+- [[allusion_entities/ヒエロスタイト|ヒエロスタイト]]
+- [[allusion_entities/ヒヤデス星団|ヒヤデス星団]]
+- [[allusion_entities/ヒューマノイド_ロボット|ヒューマノイド_ロボット]]
+- [[allusion_entities/ビッグクランチ|ビッグクランチ]]
+- [[allusion_entities/ピグマリオン効果|ピグマリオン効果]]
+- [[allusion_entities/ピラミッドパワー|ピラミッドパワー]]
+- [[allusion_entities/ピロリ菌|ピロリ菌]]
+- [[allusion_entities/ファンデルワールス状態方程式|ファンデルワールス状態方程式]]
+- [[allusion_entities/フィロロジィ|フィロロジィ]]
+- [[allusion_entities/フェーン|フェーン]]
+- [[allusion_entities/フッ化水素|フッ化水素]]
+- [[allusion_entities/フラクタル|フラクタル]]
+- [[allusion_entities/フラクタル構造|フラクタル構造]]
+- [[allusion_entities/フリッカー現象|フリッカー現象]]
+- [[allusion_entities/フレーム問題|フレーム問題]]
+- [[allusion_entities/フロギストン|フロギストン]]
+- [[allusion_entities/ブッポウソウ|ブッポウソウ]]
+- [[allusion_entities/ブラウジング|ブラウジング]]
 
 ### 共通09（20 件）
 
-- ブラックファットマン
-- ブラックホール
-- ブリコラージュ
-- ブルドッグ
-- [[works/ブルースクリーン邪神とアーサー|ブルースクリーン]]
-- ブロックチェーン
-- [[entities/アトゥムプリズムゥゥッ|プリズム]]
-- プロミネンス
-- ペドフィリア
-- ペニシリン
-- ペルソナ
-- [[works/5円玉のペンデュラム|ペンデュラム]]
-- ホムンクルス
-- ホモ_サピエンス
-- ホロフォニクス
-- ホーキング放射
-- ボーカロイド
-- ポジトロン
-- マイナスイオン
-- マクスウェルのデーモン
+- [[allusion_entities/ブラックファットマン|ブラックファットマン]]
+- [[allusion_entities/ブラックホール|ブラックホール]]
+- [[allusion_entities/ブリコラージュ|ブリコラージュ]]
+- [[allusion_entities/ブルドッグ|ブルドッグ]]
+- [[allusion_entities/ブルースクリーン|ブルースクリーン]]
+- [[allusion_entities/ブロックチェーン|ブロックチェーン]]
+- [[allusion_entities/プリズム|プリズム]]
+- [[allusion_entities/プロミネンス|プロミネンス]]
+- [[allusion_entities/ペドフィリア|ペドフィリア]]
+- [[allusion_entities/ペニシリン|ペニシリン]]
+- [[allusion_entities/ペルソナ|ペルソナ]]
+- [[allusion_entities/ペンデュラム|ペンデュラム]]
+- [[allusion_entities/ホムンクルス|ホムンクルス]]
+- [[allusion_entities/ホモ_サピエンス|ホモ_サピエンス]]
+- [[allusion_entities/ホロフォニクス|ホロフォニクス]]
+- [[allusion_entities/ホーキング放射|ホーキング放射]]
+- [[allusion_entities/ボーカロイド|ボーカロイド]]
+- [[allusion_entities/ポジトロン|ポジトロン]]
+- [[allusion_entities/マイナスイオン|マイナスイオン]]
+- [[allusion_entities/マクスウェルのデーモン|マクスウェルのデーモン]]
 
 ### 共通10（20 件）
 
-- マクスウェルの悪魔
-- [[works/ディスるマグナム44|マグナム44]]
-- [[entities/マッハ=ジョボビッチの遷移法則|マッハ＝ジョボビッチ]]
-- マトゥラーナとヴァレラ
-- マラリア
-- マングローブ
-- マンターゲット
-- [[works/マントル対流とティシムガンド|マントル対流]]
-- [[entities/巨大な毛有り象(マンモス)|マンモス]]
-- ミサイル
-- ミスリル
-- [[entities/ミュリエンティ現象|ミュリエンティ現象]]
-- ミュータント
-- メタフォーム
-- メタボ
-- メタ言語
-- メテオール
-- メビウスの輪
-- メートル
-- メートル原器
+- [[allusion_entities/マクスウェルの悪魔|マクスウェルの悪魔]]
+- [[allusion_entities/マグナム44|マグナム44]]
+- [[allusion_entities/マッハ＝ジョボビッチ|マッハ＝ジョボビッチ]]
+- [[allusion_entities/マトゥラーナとヴァレラ|マトゥラーナとヴァレラ]]
+- [[allusion_entities/マラリア|マラリア]]
+- [[allusion_entities/マングローブ|マングローブ]]
+- [[allusion_entities/マンターゲット|マンターゲット]]
+- [[allusion_entities/マントル対流|マントル対流]]
+- [[allusion_entities/マンモス|マンモス]]
+- [[allusion_entities/ミサイル|ミサイル]]
+- [[allusion_entities/ミスリル|ミスリル]]
+- [[allusion_entities/ミュリエンティ現象|ミュリエンティ現象]]
+- [[allusion_entities/ミュータント|ミュータント]]
+- [[allusion_entities/メタフォーム|メタフォーム]]
+- [[allusion_entities/メタボ|メタボ]]
+- [[allusion_entities/メタ言語|メタ言語]]
+- [[allusion_entities/メテオール|メテオール]]
+- [[allusion_entities/メビウスの輪|メビウスの輪]]
+- [[allusion_entities/メートル|メートル]]
+- [[allusion_entities/メートル原器|メートル原器]]
 
 ### 共通11（20 件）
 
-- [[topics/モナドリアクター|モナド]]
-- モノフィラメント
-- モンゴロイド
-- ヤコウクラゲ
-- ユーグレナ
-- ユーストリーム
-- ライトイプシロン
-- ラジオ
-- リビドー
-- リロード
-- [[allusion_entities/酒神ビッガイ|ルビー]]
-- レプス_コルヌトゥス
-- [[entities/ロイコクロリディウム|ロイコクロリディウム]]
-- [[works/ヴェロキラプトル|ヴェロキラプトル]]
-- 一次の関数
-- 一進法
-- 一酸化炭素
-- 万有引力
-- 三値論理
-- 三葉虫
+- [[allusion_entities/モナド|モナド]]
+- [[allusion_entities/モノフィラメント|モノフィラメント]]
+- [[allusion_entities/モンゴロイド|モンゴロイド]]
+- [[allusion_entities/ヤコウクラゲ|ヤコウクラゲ]]
+- [[allusion_entities/ユーグレナ|ユーグレナ]]
+- [[allusion_entities/ユーストリーム|ユーストリーム]]
+- [[allusion_entities/ライトイプシロン|ライトイプシロン]]
+- [[allusion_entities/ラジオ|ラジオ]]
+- [[allusion_entities/リビドー|リビドー]]
+- [[allusion_entities/リロード|リロード]]
+- [[allusion_entities/ルビー|ルビー]]
+- [[allusion_entities/レプス_コルヌトゥス|レプス_コルヌトゥス]]
+- [[allusion_entities/ロイコクロリディウム|ロイコクロリディウム]]
+- [[allusion_entities/ヴェロキラプトル|ヴェロキラプトル]]
+- [[allusion_entities/一次の関数|一次の関数]]
+- [[allusion_entities/一進法|一進法]]
+- [[allusion_entities/一酸化炭素|一酸化炭素]]
+- [[allusion_entities/万有引力|万有引力]]
+- [[allusion_entities/三値論理|三値論理]]
+- [[allusion_entities/三葉虫|三葉虫]]
 
 ### 共通12（20 件）
 
-- 三重水素
-- [[works/上昇気流と地上太陽|上昇気流]]
-- 不整脈
-- 不気味の谷
-- [[entities/世界三分前創造仮説|世界三分前創造仮説]]
-- 世界五分前創造仮説
-- [[works/世界終末時計|世界終末時計]]
-- 予知能力
-- 事象の地平線
-- 二十進法
-- 二次の関数
-- 二足歩行
-- 五元素
-- 人体発火
-- [[works/鬼畜医師ラーゼフの人工知能|人工知能]]
-- [[entities/仮借|仮借]]
-- [[works/鈴国の伝染病と砂漠の賢者|伝染病]]
-- 偏東風
-- 偏西風
-- 優生学
+- [[allusion_entities/三重水素|三重水素]]
+- [[allusion_entities/上昇気流|上昇気流]]
+- [[allusion_entities/不整脈|不整脈]]
+- [[allusion_entities/不気味の谷|不気味の谷]]
+- [[allusion_entities/世界三分前創造仮説|世界三分前創造仮説]]
+- [[allusion_entities/世界五分前創造仮説|世界五分前創造仮説]]
+- [[allusion_entities/世界終末時計|世界終末時計]]
+- [[allusion_entities/予知能力|予知能力]]
+- [[allusion_entities/事象の地平線|事象の地平線]]
+- [[allusion_entities/二十進法|二十進法]]
+- [[allusion_entities/二次の関数|二次の関数]]
+- [[allusion_entities/二足歩行|二足歩行]]
+- [[allusion_entities/五元素|五元素]]
+- [[allusion_entities/人体発火|人体発火]]
+- [[allusion_entities/人工知能|人工知能]]
+- [[allusion_entities/仮借|仮借]]
+- [[allusion_entities/伝染病|伝染病]]
+- [[allusion_entities/偏東風|偏東風]]
+- [[allusion_entities/偏西風|偏西風]]
+- [[allusion_entities/優生学|優生学]]
 
 ### 共通13（20 件）
 
-- 光ファイバー
-- 内燃機関
-- 冠状動脈
-- 冬虫夏草
-- 分割統治
-- 列車
-- 化学
-- [[works/生体化学兵器ュトス_シスターズ検体報告|化学兵器]]
-- 化学調味料
-- 化石燃料
-- 北極星
-- 単記非移譲式投票
-- 占星術
-- 原始のスープ
-- 原子力発電所
-- 原子論
-- 収斂進化
-- 哲学的ゾンビ
-- 唯心論
-- 四元素説
+- [[allusion_entities/光ファイバー|光ファイバー]]
+- [[allusion_entities/内燃機関|内燃機関]]
+- [[allusion_entities/冠状動脈|冠状動脈]]
+- [[allusion_entities/冬虫夏草|冬虫夏草]]
+- [[allusion_entities/分割統治|分割統治]]
+- [[allusion_entities/列車|列車]]
+- [[allusion_entities/化学|化学]]
+- [[allusion_entities/化学兵器|化学兵器]]
+- [[allusion_entities/化学調味料|化学調味料]]
+- [[allusion_entities/化石燃料|化石燃料]]
+- [[allusion_entities/北極星|北極星]]
+- [[allusion_entities/単記非移譲式投票|単記非移譲式投票]]
+- [[allusion_entities/占星術|占星術]]
+- [[allusion_entities/原始のスープ|原始のスープ]]
+- [[allusion_entities/原子力発電所|原子力発電所]]
+- [[allusion_entities/原子論|原子論]]
+- [[allusion_entities/収斂進化|収斂進化]]
+- [[allusion_entities/哲学的ゾンビ|哲学的ゾンビ]]
+- [[allusion_entities/唯心論|唯心論]]
+- [[allusion_entities/四元素説|四元素説]]
 
 ### 共通14（20 件）
 
-- [[works/四大元素|四大元素]]
-- 因果遡求法
-- 土星
-- 地動説
-- [[entities/夜明けの敵の地球温暖化|地球温暖化]]
-- 地磁気逆転
-- 地質学
-- 境界性人格障害
-- 夏の大三角形
-- 多世界解釈
-- 多弾頭ミサイル
-- 大三角形
-- 大統一理論
-- 天動説
-- 天文図
-- [[works/揺らぎ世界における天文学の未発達|天文学]]
-- 天然ガス
-- [[entities/ドラトリア太極拳|太極拳]]
-- 太陽光発電
-- [[entities/太陽系|太陽系]]
+- [[allusion_entities/四大元素|四大元素]]
+- [[allusion_entities/因果遡求法|因果遡求法]]
+- [[allusion_entities/土星|土星]]
+- [[allusion_entities/地動説|地動説]]
+- [[allusion_entities/地球温暖化|地球温暖化]]
+- [[allusion_entities/地磁気逆転|地磁気逆転]]
+- [[allusion_entities/地質学|地質学]]
+- [[allusion_entities/境界性人格障害|境界性人格障害]]
+- [[allusion_entities/夏の大三角形|夏の大三角形]]
+- [[allusion_entities/多世界解釈|多世界解釈]]
+- [[allusion_entities/多弾頭ミサイル|多弾頭ミサイル]]
+- [[allusion_entities/大三角形|大三角形]]
+- [[allusion_entities/大統一理論|大統一理論]]
+- [[allusion_entities/天動説|天動説]]
+- [[allusion_entities/天文図|天文図]]
+- [[allusion_entities/天文学|天文学]]
+- [[allusion_entities/天然ガス|天然ガス]]
+- [[allusion_entities/太極拳|太極拳]]
+- [[allusion_entities/太陽光発電|太陽光発電]]
+- [[allusion_entities/太陽系|太陽系]]
 
 ### 共通15（20 件）
 
-- 宇宙卵
-- 宇宙服
-- [[works/キュトスの初恋(宇宙背景放射)|宇宙背景放射]]
-- [[entities/ハザーリャ勢力の宇宙船団|宇宙船]]
-- [[allusion_entities/第五の完全数|完全数]]
-- 小世界問題
-- 尺取り虫
-- 差延
-- [[entities/カウ派心理学|心理学]]
-- 心筋梗塞
-- 心身問題
-- 恐竜
-- 恒星
-- 悪魔の証明
-- 惑星
-- 想像の共同体
-- [[works/はるまー観測と成層圏到達|成層圏]]
-- 我思う、ゆえに我あり
-- 担子菌類
-- 振り子
+- [[allusion_entities/宇宙卵|宇宙卵]]
+- [[allusion_entities/宇宙服|宇宙服]]
+- [[allusion_entities/宇宙背景放射|宇宙背景放射]]
+- [[allusion_entities/宇宙船|宇宙船]]
+- [[allusion_entities/完全数|完全数]]
+- [[allusion_entities/小世界問題|小世界問題]]
+- [[allusion_entities/尺取り虫|尺取り虫]]
+- [[allusion_entities/差延|差延]]
+- [[allusion_entities/心理学|心理学]]
+- [[allusion_entities/心筋梗塞|心筋梗塞]]
+- [[allusion_entities/心身問題|心身問題]]
+- [[allusion_entities/恐竜|恐竜]]
+- [[allusion_entities/恒星|恒星]]
+- [[allusion_entities/悪魔の証明|悪魔の証明]]
+- [[allusion_entities/惑星|惑星]]
+- [[allusion_entities/想像の共同体|想像の共同体]]
+- [[allusion_entities/成層圏|成層圏]]
+- [[allusion_entities/我思う、ゆえに我あり|我思う、ゆえに我あり]]
+- [[allusion_entities/担子菌類|担子菌類]]
+- [[allusion_entities/振り子|振り子]]
 
 ### 共通16（20 件）
 
-- 摂氏
-- [[works/放射線蓄電器|放射線]]
-- 放射能泉
-- [[entities/数学的直観|数学]]
-- 数学的帰納法
-- 数秘学
-- 整形手術
-- 昆虫標本
-- [[entities/暗黒エネルギー|暗黒エネルギー]]
-- 曝露反応法（エクスポージャー法）
-- 最大公約数
-- 果物電池
-- [[works/核融合技術に対する批判(『船乗りクプクプの冒険』引用)|核融合]]
-- 梅毒
-- 梅毒検査
-- 梅雨前線
-- 検索エンジン
-- 構造主義
-- [[works/模倣子生物学|模倣子生物学]]
-- 機会費用
+- [[allusion_entities/摂氏|摂氏]]
+- [[allusion_entities/放射線|放射線]]
+- [[allusion_entities/放射能泉|放射能泉]]
+- [[allusion_entities/数学|数学]]
+- [[allusion_entities/数学的帰納法|数学的帰納法]]
+- [[allusion_entities/数秘学|数秘学]]
+- [[allusion_entities/整形手術|整形手術]]
+- [[allusion_entities/昆虫標本|昆虫標本]]
+- [[allusion_entities/暗黒エネルギー|暗黒エネルギー]]
+- [[allusion_entities/曝露反応法（エクスポージャー法）|曝露反応法（エクスポージャー法）]]
+- [[allusion_entities/最大公約数|最大公約数]]
+- [[allusion_entities/果物電池|果物電池]]
+- [[allusion_entities/核融合|核融合]]
+- [[allusion_entities/梅毒|梅毒]]
+- [[allusion_entities/梅毒検査|梅毒検査]]
+- [[allusion_entities/梅雨前線|梅雨前線]]
+- [[allusion_entities/検索エンジン|検索エンジン]]
+- [[allusion_entities/構造主義|構造主義]]
+- [[allusion_entities/模倣子生物学|模倣子生物学]]
+- [[allusion_entities/機会費用|機会費用]]
 
 ### 共通17（20 件）
 
-- 正八面体
-- 水星
-- 水爆
-- [[works/氷河期と温暖期|氷河期]]
-- [[entities/永久機関|永久機関]]
-- 永劫回帰
-- 活版印刷
-- 海馬
-- 液体窒素
-- 深層心理学
-- [[works/氷河期と温暖期|温暖期]]
-- 瀉血
-- 火星
-- [[works/炭素生命体と新大陸|炭素]]
-- [[works/母之と無限後退の論理|無限後退]]
-- 熱力学第二法則
-- 熱的死
-- 燃素
-- 燃素説
-- 特殊相対論
+- [[allusion_entities/正八面体|正八面体]]
+- [[allusion_entities/水星|水星]]
+- [[allusion_entities/水爆|水爆]]
+- [[allusion_entities/氷河期|氷河期]]
+- [[allusion_entities/永久機関|永久機関]]
+- [[allusion_entities/永劫回帰|永劫回帰]]
+- [[allusion_entities/活版印刷|活版印刷]]
+- [[allusion_entities/海馬|海馬]]
+- [[allusion_entities/液体窒素|液体窒素]]
+- [[allusion_entities/深層心理学|深層心理学]]
+- [[allusion_entities/温暖期|温暖期]]
+- [[allusion_entities/瀉血|瀉血]]
+- [[allusion_entities/火星|火星]]
+- [[allusion_entities/炭素|炭素]]
+- [[allusion_entities/無限後退|無限後退]]
+- [[allusion_entities/熱力学第二法則|熱力学第二法則]]
+- [[allusion_entities/熱的死|熱的死]]
+- [[allusion_entities/燃素|燃素]]
+- [[allusion_entities/燃素説|燃素説]]
+- [[allusion_entities/特殊相対論|特殊相対論]]
 
 ### 共通18（20 件）
 
-- 狂犬病
-- 独我論
-- 猫座
-- 猫白血病ウイルス感染症
-- 生分解性プラスチック
-- 生物学的
-- 男性名詞女性名詞
-- 疑似科学
-- [[works/桜と白濁と発酵する死体|発酵]]
-- 白亜紀
-- 百匹目の猿
-- 百匹目の猿理論
-- 相対性理論
-- [[entities/真鍮魔人バエル|真鍮]]
-- 石油バレル
-- 石炭紀石灰岩
-- 硫黄泉
-- 磁場
-- 社会学的
-- [[allusion_entities/脳科学|科学]]
+- [[allusion_entities/狂犬病|狂犬病]]
+- [[allusion_entities/独我論|独我論]]
+- [[allusion_entities/猫座|猫座]]
+- [[allusion_entities/猫白血病ウイルス感染症|猫白血病ウイルス感染症]]
+- [[allusion_entities/生分解性プラスチック|生分解性プラスチック]]
+- [[allusion_entities/生物学的|生物学的]]
+- [[allusion_entities/男性名詞女性名詞|男性名詞女性名詞]]
+- [[allusion_entities/疑似科学|疑似科学]]
+- [[allusion_entities/発酵|発酵]]
+- [[allusion_entities/白亜紀|白亜紀]]
+- [[allusion_entities/百匹目の猿|百匹目の猿]]
+- [[allusion_entities/百匹目の猿理論|百匹目の猿理論]]
+- [[allusion_entities/相対性理論|相対性理論]]
+- [[allusion_entities/真鍮|真鍮]]
+- [[allusion_entities/石油バレル|石油バレル]]
+- [[allusion_entities/石炭紀石灰岩|石炭紀石灰岩]]
+- [[allusion_entities/硫黄泉|硫黄泉]]
+- [[allusion_entities/磁場|磁場]]
+- [[allusion_entities/社会学的|社会学的]]
+- [[allusion_entities/科学|科学]]
 
 ### 共通19（20 件）
 
-- 空圧 〔プレシャライズ〕
-- [[entities/空圧|空圧]]
-- [[entities/空時法|空時法]]
+- [[allusion_entities/空圧 〔プレシャライズ〕|空圧 〔プレシャライズ〕]]
+- [[allusion_entities/空圧|空圧]]
+- [[allusion_entities/空時法|空時法]]
 - [[allusion_entities/第五の完全数|第五の完全数]]
 - [[allusion_entities/筋ジストロフィー|筋ジストロフィー]]
 - [[allusion_entities/箱庭療法|箱庭療法]]
@@ -587,8 +587,8 @@ run: publish
 
 ### 宇宙のインフレーション（2 件）
 
-- インフレーション
-- インフレーション宇宙
+- [[allusion_entities/インフレーション|インフレーション]]
+- [[allusion_entities/インフレーション宇宙|インフレーション宇宙]]
 
 ### 量子コンピュータ（2 件）
 

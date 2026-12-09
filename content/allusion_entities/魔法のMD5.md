@@ -1,5 +1,4 @@
 ---
-tax_run: "20261205T1121_l1map"
 title: "魔法のMD5"
 run: publish
 type: "ゲーム・遊戯"
@@ -20,4 +19,4 @@ system: "実世界参照・ゲーム/現代系/ゲーム"
 
 ---
 
-→ [[authors/ルール|実世界参照 実体索引]] ／ [[allusions_index|実世界参照 索引]]
+→ [[allusion_entities/ルー|実世界参照 実体索引]] ／ [[allusions_index|実世界参照 索引]]

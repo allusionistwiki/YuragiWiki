@@ -28,17 +28,17 @@ wisenreitewinalstannenrittは、作中世界においてグラナリア語で用
 ### [[units/YJ-T102|YJ-T102]]
 
 「私は今彼と旧交を温めている」という意味を持つグラナリア語の複合単語。wisen（会う）、reite（古い）、winalst（好意を示す）、annen（接終詞）、ritt（〜する）から構成される。
-> 「この、wisenreitewinalstannenrittという単語は」 [[full/YJ-T102|YJ-T102]]
+> 「この、wisenreitewinalstannenrittという単語は」 YJ-T102:4
 > 「wisen  会う
 reite　古い、昔の
 winalst  好意を示す
 annen 　接終詞
-ritt　　〜する」 [[full/YJ-T102|YJ-T102]]
+ritt　　〜する」 YJ-T102:4
 
 ### [[units/YJ-T155|YJ-T155]]
 
 グラナリア語における複合語の具体例。「私は今彼と旧交を温めている」という意味を持つ長い単語として提示されている。
-> 「この、wisenreitewinalstannenrittという単語は」 [[full/YJ-T155|YJ-T155]]
+> 「この、wisenreitewinalstannenrittという単語は」 YJ-T102:4
 
 ---
 

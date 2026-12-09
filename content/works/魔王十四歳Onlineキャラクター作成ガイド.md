@@ -12,7 +12,7 @@ link_audit: "P2全件実読判定→機械照合"
 
 # 魔王十四歳Online キャラクター作成ガイド
 
-（作者: キャラメイクにあたり ／ 类型: 設定文 ／ 出典: [YJ-T076:65](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/076_【魔王14歳Online】/p0065.md)）
+（作者: キャラメイクにあたり ／ 類型: 設定文 ／ 出典: [YJ-T076:65](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/076_【魔王14歳Online】/p0065.md)）
 
 ## 冒頭（原文逐語・機械抽出）
 
@@ -41,6 +41,6 @@ link_audit: "P2全件実読判定→機械照合"
 > 
 
 
-→ 投稿元: [[full/YJ-T076#post-65|YJ-T076:65]]
+→ 投稿元: [[full/YJ-T076/p1#post-65|YJ-T076:65]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。

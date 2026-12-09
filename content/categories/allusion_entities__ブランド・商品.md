@@ -11,238 +11,238 @@ run: publish
 
 ### Skype（2 件）
 
-- Skype
-- スカイプ
+- [[allusion_entities/Skype|Skype]]
+- [[allusion_entities/スカイプ|スカイプ]]
 
 ### スマートフォン（2 件）
 
-- スマフォ
-- [[works/ガラケーの現代での利用価値とスマホの絶滅を記述する|スマホ]]
+- [[allusion_entities/スマフォ|スマフォ]]
+- [[allusion_entities/スマホ|スマホ]]
 
 ### 共通00（20 件）
 
-- Amazon Marketplace
-- Apple Inc.
-- Apple
-- AutoPage
-- Blog Pet
-- B○○K○FF
-- CD
-- CET-640
-- Discord
-- FAVO
-- Firefox
-- GeoCities
-- Google
-- Hatena Keyword
-- Internet Explorer
-- Livedoor
-- MSNメッセンジャー
-- MTR
-- McAfee
-- Microsoft
+- [[allusion_entities/Amazon Marketplace|Amazon Marketplace]]
+- [[allusion_entities/Apple Inc.|Apple Inc.]]
+- [[allusion_entities/Apple|Apple]]
+- [[allusion_entities/AutoPage|AutoPage]]
+- [[allusion_entities/Blog Pet|Blog Pet]]
+- [[allusion_entities/B○○K○FF|B○○K○FF]]
+- [[allusion_entities/CD|CD]]
+- [[allusion_entities/CET-640|CET-640]]
+- [[allusion_entities/Discord|Discord]]
+- [[allusion_entities/FAVO|FAVO]]
+- [[allusion_entities/Firefox|Firefox]]
+- [[allusion_entities/GeoCities|GeoCities]]
+- [[allusion_entities/Google|Google]]
+- [[allusion_entities/Hatena Keyword|Hatena Keyword]]
+- [[allusion_entities/Internet Explorer|Internet Explorer]]
+- [[allusion_entities/Livedoor|Livedoor]]
+- [[allusion_entities/MSNメッセンジャー|MSNメッセンジャー]]
+- [[allusion_entities/MTR|MTR]]
+- [[allusion_entities/McAfee|McAfee]]
+- [[allusion_entities/Microsoft|Microsoft]]
 
 ### 共通01（20 件）
 
-- [[widx_authors/mixi曰く、|Mixi]]
-- Mozilla Firefox
-- NTT
-- Netscape Navigator
-- Niconico
-- Nifty-serve
-- OpenJane
-- [[entities/PBBS|PBBS]]
-- PS2
-- PaintBBS
-- QWAGATA
-- RAZIE
-- [[entities/精霊指定都市SAITAMA|SAI]]
-- SeeStars
-- Sting
-- TSUTAYA
-- TikTok
-- Twitter
-- Typepad
-- Ustream
+- [[allusion_entities/Mixi|Mixi]]
+- [[allusion_entities/Mozilla Firefox|Mozilla Firefox]]
+- [[allusion_entities/NTT|NTT]]
+- [[allusion_entities/Netscape Navigator|Netscape Navigator]]
+- [[allusion_entities/Niconico|Niconico]]
+- [[allusion_entities/Nifty-serve|Nifty-serve]]
+- [[allusion_entities/OpenJane|OpenJane]]
+- [[allusion_entities/PBBS|PBBS]]
+- [[allusion_entities/PS2|PS2]]
+- [[allusion_entities/PaintBBS|PaintBBS]]
+- [[allusion_entities/QWAGATA|QWAGATA]]
+- [[allusion_entities/RAZIE|RAZIE]]
+- [[allusion_entities/SAI|SAI]]
+- [[allusion_entities/SeeStars|SeeStars]]
+- [[allusion_entities/Sting|Sting]]
+- [[allusion_entities/TSUTAYA|TSUTAYA]]
+- [[allusion_entities/TikTok|TikTok]]
+- [[allusion_entities/Twitter|Twitter]]
+- [[allusion_entities/Typepad|Typepad]]
+- [[allusion_entities/Ustream|Ustream]]
 
 ### 共通02（20 件）
 
-- VIPPER
-- WACOM
-- WinAmp
-- Windows Media Player
-- Windows XP
-- Winny
-- Yahoo_ GeoCities
-- Yahoo_知恵袋
-- YouTube
-- goo辞書
-- iPad
-- iPhone
-- iPod nano
-- iPod touch
-- iPod
-- iTunes
-- ipdl.ncipi.go.jp
-- jbbs.shitaraba.net
-- livedoor BBS
-- livedoor Wiki
+- [[allusion_entities/VIPPER|VIPPER]]
+- [[allusion_entities/WACOM|WACOM]]
+- [[allusion_entities/WinAmp|WinAmp]]
+- [[allusion_entities/Windows Media Player|Windows Media Player]]
+- [[allusion_entities/Windows XP|Windows XP]]
+- [[allusion_entities/Winny|Winny]]
+- [[allusion_entities/Yahoo_ GeoCities|Yahoo_ GeoCities]]
+- [[allusion_entities/Yahoo_知恵袋|Yahoo_知恵袋]]
+- [[allusion_entities/YouTube|YouTube]]
+- [[allusion_entities/goo辞書|goo辞書]]
+- [[allusion_entities/iPad|iPad]]
+- [[allusion_entities/iPhone|iPhone]]
+- [[allusion_entities/iPod nano|iPod nano]]
+- [[allusion_entities/iPod touch|iPod touch]]
+- [[allusion_entities/iPod|iPod]]
+- [[allusion_entities/iTunes|iTunes]]
+- [[allusion_entities/ipdl.ncipi.go.jp|ipdl.ncipi.go.jp]]
+- [[allusion_entities/jbbs.shitaraba.net|jbbs.shitaraba.net]]
+- [[allusion_entities/livedoor BBS|livedoor BBS]]
+- [[allusion_entities/livedoor Wiki|livedoor Wiki]]
 
 ### 共通03（20 件）
 
-- livedoor.jp
-- pinkmanko.in
-- pixiv
-- thispersondoesnotexist.com
-- ufotable.com
-- うたばんスレ
-- [[entities/おかめ納豆|おかめ納豆]]
-- おーぷん2ちゃんねる
-- しぃペインター
-- しぃペインターPro
-- したらば
-- したらばBBS
-- したらば掲示板
-- たまごっち
-- ちゅるやさん
-- ねとらじステーション
-- [[topics/無限の剣_はてなきのつるぎ|はてな]]
-- はてなグループ
-- はてなスター
-- はてなダイアリー
+- [[allusion_entities/livedoor.jp|livedoor.jp]]
+- [[allusion_entities/pinkmanko.in|pinkmanko.in]]
+- [[allusion_entities/pixiv|pixiv]]
+- [[allusion_entities/thispersondoesnotexist.com|thispersondoesnotexist.com]]
+- [[allusion_entities/ufotable.com|ufotable.com]]
+- [[allusion_entities/うたばんスレ|うたばんスレ]]
+- [[allusion_entities/おかめ納豆|おかめ納豆]]
+- [[allusion_entities/おーぷん2ちゃんねる|おーぷん2ちゃんねる]]
+- [[allusion_entities/しぃペインター|しぃペインター]]
+- [[allusion_entities/しぃペインターPro|しぃペインターPro]]
+- [[allusion_entities/したらば|したらば]]
+- [[allusion_entities/したらばBBS|したらばBBS]]
+- [[allusion_entities/したらば掲示板|したらば掲示板]]
+- [[allusion_entities/たまごっち|たまごっち]]
+- [[allusion_entities/ちゅるやさん|ちゅるやさん]]
+- [[allusion_entities/ねとらじステーション|ねとらじステーション]]
+- [[allusion_entities/はてな|はてな]]
+- [[allusion_entities/はてなグループ|はてなグループ]]
+- [[allusion_entities/はてなスター|はてなスター]]
+- [[allusion_entities/はてなダイアリー|はてなダイアリー]]
 
 ### 共通04（20 件）
 
-- はてなハイク
-- はてなブックマーク
-- はてなブログ
-- はてなポイント
-- はてなリング
-- はてなワールド
-- はてな暗黒会
-- ぶっくおふ
-- [[works/アグアルディエンテ|アグアルディエンテ]]
-- [[entities/牛の魔神アトラス|アトラス]]
-- アポロチョコ
-- [[entities/アリの巣コロリ|アリの巣コロリ]]
-- アリアンローズ
-- アリスソフト
-- アン○ールズ
-- [[entities/イオン|イオン]]
-- イマジナリーペディア
-- ウィキペディア
-- ウェブマネー
-- ウェブ魚拓
+- [[allusion_entities/はてなハイク|はてなハイク]]
+- [[allusion_entities/はてなブックマーク|はてなブックマーク]]
+- [[allusion_entities/はてなブログ|はてなブログ]]
+- [[allusion_entities/はてなポイント|はてなポイント]]
+- [[allusion_entities/はてなリング|はてなリング]]
+- [[allusion_entities/はてなワールド|はてなワールド]]
+- [[allusion_entities/はてな暗黒会|はてな暗黒会]]
+- [[allusion_entities/ぶっくおふ|ぶっくおふ]]
+- [[allusion_entities/アグアルディエンテ|アグアルディエンテ]]
+- [[allusion_entities/アトラス|アトラス]]
+- [[allusion_entities/アポロチョコ|アポロチョコ]]
+- [[allusion_entities/アリの巣コロリ|アリの巣コロリ]]
+- [[allusion_entities/アリアンローズ|アリアンローズ]]
+- [[allusion_entities/アリスソフト|アリスソフト]]
+- [[allusion_entities/アン○ールズ|アン○ールズ]]
+- [[allusion_entities/イオン|イオン]]
+- [[allusion_entities/イマジナリーペディア|イマジナリーペディア]]
+- [[allusion_entities/ウィキペディア|ウィキペディア]]
+- [[allusion_entities/ウェブマネー|ウェブマネー]]
+- [[allusion_entities/ウェブ魚拓|ウェブ魚拓]]
 
 ### 共通05（20 件）
 
-- [[entities/ウォッカ_ノーイエ|ウォッカ]]
-- ウラニウムダイス
-- ウーロン茶
-- エメンタールチーズ
-- エレコム
-- オセロマルチビジョン
-- [[works/オルテガ通商連合ギルドの取引ルール制定経緯|オルテガ通商連合ギルド]]
-- [[entities/カウンターティア|カウンターティア]]
-- [[works/反カップ焼きそば主義|カップ焼きそば]]
-- [[entities/カルピス|カルピス]]
-- [[works/ガラケーの現代での利用価値とスマホの絶滅を記述する|ガラケー]]
-- キャタピラー社
-- キューピー人形
-- キンカン
-- [[entities/エブグルグ_バフォウ|グーグル]]
-- グーグルアドセンス
-- [[entities/ケンちゃんラーメン|ケンちゃんラーメン]]
-- ケンタッキー
-- コナミ
-- コンタクトレンズ
+- [[allusion_entities/ウォッカ|ウォッカ]]
+- [[allusion_entities/ウラニウムダイス|ウラニウムダイス]]
+- [[allusion_entities/ウーロン茶|ウーロン茶]]
+- [[allusion_entities/エメンタールチーズ|エメンタールチーズ]]
+- [[allusion_entities/エレコム|エレコム]]
+- [[allusion_entities/オセロマルチビジョン|オセロマルチビジョン]]
+- [[allusion_entities/オルテガ通商連合ギルド|オルテガ通商連合ギルド]]
+- [[allusion_entities/カウンターティア|カウンターティア]]
+- [[allusion_entities/カップ焼きそば|カップ焼きそば]]
+- [[allusion_entities/カルピス|カルピス]]
+- [[allusion_entities/ガラケー|ガラケー]]
+- [[allusion_entities/キャタピラー社|キャタピラー社]]
+- [[allusion_entities/キューピー人形|キューピー人形]]
+- [[allusion_entities/キンカン|キンカン]]
+- [[allusion_entities/グーグル|グーグル]]
+- [[allusion_entities/グーグルアドセンス|グーグルアドセンス]]
+- [[allusion_entities/ケンちゃんラーメン|ケンちゃんラーメン]]
+- [[allusion_entities/ケンタッキー|ケンタッキー]]
+- [[allusion_entities/コナミ|コナミ]]
+- [[allusion_entities/コンタクトレンズ|コンタクトレンズ]]
 
 ### 共通06（20 件）
 
-- [[entities/ギリコエノコエ|コーエー]]
-- [[entities/サンズ|サンズ]]
-- シャングリラたこ焼き
-- シャープペンシル
-- スパンコールスーツ
-- スミノフ
-- スーファミ
-- セガ
-- セブン-イレブン
-- ソアラ
-- ソーシャルゲーム
-- ソーシャルブックマーク
-- タイプムーン
-- タカラトミー
-- チタニウムダイス
-- [[widx_authors/【宇宙戦艦セラテリス】チャットより転載_微修正|チャット]]
-- テラマック
-- ディアゴスティーニ
-- [[entities/ディズニーランド|ディズニー]]
-- トライデント社
+- [[allusion_entities/コーエー|コーエー]]
+- [[allusion_entities/サンズ|サンズ]]
+- [[allusion_entities/シャングリラたこ焼き|シャングリラたこ焼き]]
+- [[allusion_entities/シャープペンシル|シャープペンシル]]
+- [[allusion_entities/スパンコールスーツ|スパンコールスーツ]]
+- [[allusion_entities/スミノフ|スミノフ]]
+- [[allusion_entities/スーファミ|スーファミ]]
+- [[allusion_entities/セガ|セガ]]
+- [[allusion_entities/セブン-イレブン|セブン-イレブン]]
+- [[allusion_entities/ソアラ|ソアラ]]
+- [[allusion_entities/ソーシャルゲーム|ソーシャルゲーム]]
+- [[allusion_entities/ソーシャルブックマーク|ソーシャルブックマーク]]
+- [[allusion_entities/タイプムーン|タイプムーン]]
+- [[allusion_entities/タカラトミー|タカラトミー]]
+- [[allusion_entities/チタニウムダイス|チタニウムダイス]]
+- [[allusion_entities/チャット|チャット]]
+- [[allusion_entities/テラマック|テラマック]]
+- [[allusion_entities/ディアゴスティーニ|ディアゴスティーニ]]
+- [[allusion_entities/ディズニー|ディズニー]]
+- [[allusion_entities/トライデント社|トライデント社]]
 
 ### 共通07（20 件）
 
-- [[works/壊れない箸とドラム缶風呂|ドラム缶]]
-- ニコチン抜きタバコ
-- ニコニコ動画
-- ニトロプラス
-- ネットカフェ
-- ネトラジ
-- ノンアルコールビール
-- ハイパーヨーヨー
-- バファリン
-- バルサン
-- パルメザン
-- ビックリマン
-- ビックリマンシール
-- ビデオテープ
-- ピザまん
-- ピース
-- ファミコン
-- ファミリーマート
-- [[entities/フェンダー|フェンダー]]
-- ペッパーランチ
+- [[allusion_entities/ドラム缶|ドラム缶]]
+- [[allusion_entities/ニコチン抜きタバコ|ニコチン抜きタバコ]]
+- [[allusion_entities/ニコニコ動画|ニコニコ動画]]
+- [[allusion_entities/ニトロプラス|ニトロプラス]]
+- [[allusion_entities/ネットカフェ|ネットカフェ]]
+- [[allusion_entities/ネトラジ|ネトラジ]]
+- [[allusion_entities/ノンアルコールビール|ノンアルコールビール]]
+- [[allusion_entities/ハイパーヨーヨー|ハイパーヨーヨー]]
+- [[allusion_entities/バファリン|バファリン]]
+- [[allusion_entities/バルサン|バルサン]]
+- [[allusion_entities/パルメザン|パルメザン]]
+- [[allusion_entities/ビックリマン|ビックリマン]]
+- [[allusion_entities/ビックリマンシール|ビックリマンシール]]
+- [[allusion_entities/ビデオテープ|ビデオテープ]]
+- [[allusion_entities/ピザまん|ピザまん]]
+- [[allusion_entities/ピース|ピース]]
+- [[allusion_entities/ファミコン|ファミコン]]
+- [[allusion_entities/ファミリーマート|ファミリーマート]]
+- [[allusion_entities/フェンダー|フェンダー]]
+- [[allusion_entities/ペッパーランチ|ペッパーランチ]]
 
 ### 共通08（20 件）
 
-- ペニー_ファージング
-- ホビロン
-- ホワイト商社
-- ホームセンターコーナン
-- マイコンピュータ
-- マガジン
-- [[entities/アーサー_マクドナルド|マクドナルド]]
-- [[works/ディスるマグナム44|マグナム]]
-- マシュマロ
-- マックシェイク
-- マンダム
-- ミクシィ
-- ミシュランガイド
-- ミッキーマウス
-- ミネラルサーティーン
-- ライブドア
-- ライブドアブログ
-- リポビタンD
-- 三ツ矢サイダー
-- 人力検索はてな
+- [[allusion_entities/ペニー_ファージング|ペニー_ファージング]]
+- [[allusion_entities/ホビロン|ホビロン]]
+- [[allusion_entities/ホワイト商社|ホワイト商社]]
+- [[allusion_entities/ホームセンターコーナン|ホームセンターコーナン]]
+- [[allusion_entities/マイコンピュータ|マイコンピュータ]]
+- [[allusion_entities/マガジン|マガジン]]
+- [[allusion_entities/マクドナルド|マクドナルド]]
+- [[allusion_entities/マグナム|マグナム]]
+- [[allusion_entities/マシュマロ|マシュマロ]]
+- [[allusion_entities/マックシェイク|マックシェイク]]
+- [[allusion_entities/マンダム|マンダム]]
+- [[allusion_entities/ミクシィ|ミクシィ]]
+- [[allusion_entities/ミシュランガイド|ミシュランガイド]]
+- [[allusion_entities/ミッキーマウス|ミッキーマウス]]
+- [[allusion_entities/ミネラルサーティーン|ミネラルサーティーン]]
+- [[allusion_entities/ライブドア|ライブドア]]
+- [[allusion_entities/ライブドアブログ|ライブドアブログ]]
+- [[allusion_entities/リポビタンD|リポビタンD]]
+- [[allusion_entities/三ツ矢サイダー|三ツ矢サイダー]]
+- [[allusion_entities/人力検索はてな|人力検索はてな]]
 
 ### 共通09（20 件）
 
-- 健康カビ製造会社
-- 午後のティーボーンステーキ
-- 午後ティー
-- 吉本興業
-- 大盛りチャーシューメン
-- 山田洋行
-- 岩波文庫
-- 岩波書店
-- 広辞苑
-- 東京ガス
-- [[entities/民明書房|民明書房]]
-- 特上寿司
-- 生八橋
-- 神羅万象チョコ
-- 竹書房
+- [[allusion_entities/健康カビ製造会社|健康カビ製造会社]]
+- [[allusion_entities/午後のティーボーンステーキ|午後のティーボーンステーキ]]
+- [[allusion_entities/午後ティー|午後ティー]]
+- [[allusion_entities/吉本興業|吉本興業]]
+- [[allusion_entities/大盛りチャーシューメン|大盛りチャーシューメン]]
+- [[allusion_entities/山田洋行|山田洋行]]
+- [[allusion_entities/岩波文庫|岩波文庫]]
+- [[allusion_entities/岩波書店|岩波書店]]
+- [[allusion_entities/広辞苑|広辞苑]]
+- [[allusion_entities/東京ガス|東京ガス]]
+- [[allusion_entities/民明書房|民明書房]]
+- [[allusion_entities/特上寿司|特上寿司]]
+- [[allusion_entities/生八橋|生八橋]]
+- [[allusion_entities/神羅万象チョコ|神羅万象チョコ]]
+- [[allusion_entities/竹書房|竹書房]]
 - [[allusion_entities/築地書館|築地書館]]
 - [[allusion_entities/肉まん|肉まん]]
 - [[allusion_entities/芥子醤油|芥子醤油]]
