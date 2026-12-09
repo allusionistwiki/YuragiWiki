@@ -3,7 +3,7 @@ title: "Andy Mente"
 run: publish
 type: "芸能"
 class: "芸能/芸能/共通00"
-system: "実世界参照・芸能/現代系/アニメ関連"
+system: "実世界参照・芸能/現代系/実況者"
 ---
 
 # Andy Mente（実世界参照 実体）
