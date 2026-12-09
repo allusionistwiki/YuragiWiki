@@ -1,5 +1,4 @@
 ---
-tax_run: "20261205T1346_l1rca"
 title: "狼男 (Werewolf)"
 run: publish
 type: "神話・宗教"

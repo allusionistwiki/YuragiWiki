@@ -1,5 +1,4 @@
 ---
-tax_run: "20261205T1121_l1map"
 title: "テラ (Terra)"
 run: publish
 type: "地理"

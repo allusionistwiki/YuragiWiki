@@ -1,5 +1,4 @@
 ---
-tax_run: "20261205T2152_l1rca"
 title: "Twitter"
 run: publish
 type: "ブランド・商品"

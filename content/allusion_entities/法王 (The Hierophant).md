@@ -1,5 +1,4 @@
 ---
-tax_run: "20261205T1346_l1rca"
 title: "法王 (The Hierophant)"
 run: publish
 type: "神話・宗教"

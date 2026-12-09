@@ -1,5 +1,4 @@
 ---
-tax_run: "20261205T1346_l1rca"
 title: "愚者 (The Fool)"
 run: publish
 type: "ゲーム・遊戯"
