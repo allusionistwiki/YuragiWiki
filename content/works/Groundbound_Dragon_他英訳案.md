@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1340_l1rcw"
-system: "メタ・創作活動/メタ・コミュニティ/創作断章"
+system: "メタ・創作活動/メタ・コミュニティ/化身なる騎士"
 class: "メタ・議論/罠トルソー/共通00"
 subtype: "システム考察"
 title: "Groundbound Dragon 他英訳案"

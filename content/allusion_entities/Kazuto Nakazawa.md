@@ -3,7 +3,7 @@ title: "Kazuto Nakazawa"
 run: publish
 type: "歴史・人物"
 class: "歴史・人物/歴史・人物/共通00"
-system: "実世界参照・歴史・人物/現代系/芸術家・作家"
+system: "実世界参照・歴史・人物/現代系/ルネッサンス"
 ---
 
 # Kazuto Nakazawa（実世界参照 実体）
