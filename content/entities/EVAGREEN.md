@@ -19,7 +19,7 @@ link_audit: "20261122T2100_l1en_deterministic"
 ### [[units/YJ-T173|YJ-T173]]
 
 緑化船の命名候補の一つ。英語表記の案。
-> 「EVA GREEN」 YJ-001:47
+> 「EVA GREEN」 [[full/YJ-T173#post-47|YJ-001:47]]
 
 ---
 

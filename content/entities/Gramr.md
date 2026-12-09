@@ -31,11 +31,3 @@ link_audit: "20261122T2100_l1en_deterministic"
 
 - [[works/再会_再開_goldtwo|再会≠再開-Goldtwo-]]
 - [[works/再会≠再開-Goldtwo-|再会≠再開-Gold two-]]
-
-## 対応する実世界参照（allusion 側）
-
-- [[allusion_entities/Gramr|Gramr]]（同義の実世界参照ページ）
-
-## 同一名（別面）
-
-実世界参照面に同一名の独立記事: [[allusion_entities/Gramr|Gramr]]（作中作面と実世界参照面の住み分け）

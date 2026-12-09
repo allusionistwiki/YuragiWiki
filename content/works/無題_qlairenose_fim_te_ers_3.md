@@ -2,7 +2,7 @@
 
 tax_run: "20261205T1121_l1map"
 
-system: "メタ・創作活動/メタ・コミュニティ/クレアノーズ(姉妹)"
+system: "物語・文学/メタ・コミュニティ/悪魔地獄"
 
 class: "物語/物語スレッド/共通10"
 
@@ -28,7 +28,7 @@ link_audit: "20261121T0743_l1works"
 
 
 
-（作者: Qlairenose fim te Ers（3） ／ 類型: 短編・小説 ／ 収録群: 1）
+（作者: Qlairenose fim te Ers（3） ／ 类型: 短編・小説 ／ 収録群: 1）
 
 
 

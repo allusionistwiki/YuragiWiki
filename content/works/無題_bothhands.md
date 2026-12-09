@@ -30,7 +30,7 @@ link_audit: "20261121T0743_l1works"
 
 
 
-（作者: bothhands ／ 類型: その他創作 ／ 収録群: 4）
+（作者: bothhands ／ 类型: その他創作 ／ 収録群: 4）
 
 
 

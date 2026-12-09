@@ -11,562 +11,562 @@ run: publish
 
 ### Sleipnir（2 件）
 
-- [[allusion_entities/Sleipnir|Sleipnir]]
-- [[allusion_entities/スレイプニル|スレイプニル]]
+- Sleipnir
+- [[entities/スレイプニル|スレイプニル]]
 
 ### イエス・キリスト（2 件）
 
-- [[allusion_entities/イエス|イエス]]
-- [[allusion_entities/イエス_キリスト|イエス_キリスト]]
+- [[entities/イエスメン|イエス]]
+- イエス_キリスト
 
 ### ケラウノス（2 件）
 
-- [[allusion_entities/Keraunos|Keraunos]]
-- [[allusion_entities/ケラウノス|ケラウノス]]
+- [[works/keraunosの雷での激突|Keraunos]]
+- ケラウノス
 
 ### ゴエティア（5 件）
 
-- [[allusion_entities/ゴエティア|ゴエティア]]
-- [[allusion_entities/ソロモン72柱の魔神|ソロモン72柱の魔神]]
-- [[allusion_entities/ソロモンの72の悪魔|ソロモンの72の悪魔]]
-- [[allusion_entities/ソロモンの七十二柱の悪魔|ソロモンの七十二柱の悪魔]]
-- [[allusion_entities/ソロモンの霊|ソロモンの霊]]
+- ゴエティア
+- ソロモン72柱の魔神
+- ソロモンの72の悪魔
+- ソロモンの七十二柱の悪魔
+- ソロモンの霊
 
 ### ノアの方舟（2 件）
 
-- [[allusion_entities/ノアの方舟|ノアの方舟]]
-- [[allusion_entities/方舟|方舟]]
+- ノアの方舟
+- 方舟
 
 ### バベルの塔（2 件）
 
-- [[allusion_entities/バベル|バベル]]
-- [[allusion_entities/バベルの塔|バベルの塔]]
+- [[entities/バベル|バベル]]
+- [[works/バベルの塔|バベルの塔]]
 
 ### ミョルニル（2 件）
 
-- [[allusion_entities/ミョルニル|ミョルニル]]
-- [[allusion_entities/ミョルニール|ミョルニール]]
+- ミョルニル
+- ミョルニール
 
 ### ミョルニール（2 件）
 
-- [[allusion_entities/Mjolnir|Mjolnir]]
-- [[allusion_entities/Mjölnir|Mjölnir]]
+- Mjolnir
+- Mjölnir
 
 ### モロク（2 件）
 
-- [[allusion_entities/ムランカ|ムランカ]]
-- [[allusion_entities/モロク|モロク]]
+- [[authors/ムランカ|ムランカ]]
+- モロク
 
 ### ヨハネの黙示録（4 件）
 
-- [[allusion_entities/ニガヨモギ（聖書）|ニガヨモギ（聖書）]]
-- [[allusion_entities/ヨハネの黙示録|ヨハネの黙示録]]
-- [[allusion_entities/ヨハネの黙示録（2章18節）|ヨハネの黙示録（2章18節）]]
+- ニガヨモギ（聖書）
+- ヨハネの黙示録
+- ヨハネの黙示録（2章18節）
 - [[allusion_entities/黙示録|黙示録]]
 
 ### レメゲトン（2 件）
 
-- [[allusion_entities/デューク_レメゲトン|デューク_レメゲトン]]
-- [[allusion_entities/レメゲトン|レメゲトン]]
+- [[entities/デューク_レメゲトン|デューク_レメゲトン]]
+- [[entities/デューク_レメゲトン|レメゲトン]]
 
 ### 共通（3 件）
 
-- [[allusion_entities/Unindentified Mythological Anormaly|Unindentified Mythological Anormaly]]
-- [[allusion_entities/気|気]]
-- [[allusion_entities/竜|竜]]
+- Unindentified Mythological Anormaly
+- 気
+- [[allusion_entities/魔竜の巫女 (カード)|竜]]
 
 ### 共通00（20 件）
 
-- [[allusion_entities/666|666]]
-- [[allusion_entities/Adramelech|Adramelech]]
-- [[allusion_entities/Futsunomitama|Futsunomitama]]
-- [[allusion_entities/Takemikazuchi|Takemikazuchi]]
-- [[allusion_entities/The God|The God]]
-- [[allusion_entities/Thor|Thor]]
-- [[allusion_entities/Ukonvasara|Ukonvasara]]
-- [[allusion_entities/YHVH|YHVH]]
-- [[allusion_entities/Zeus|Zeus]]
-- [[allusion_entities/panghorn神話|panghorn神話]]
-- [[allusion_entities/ざしきわらし|ざしきわらし]]
-- [[allusion_entities/アイムール|アイムール]]
-- [[allusion_entities/アカシックレコード|アカシックレコード]]
-- [[allusion_entities/アガスティア|アガスティア]]
-- [[allusion_entities/アザゼル|アザゼル]]
-- [[allusion_entities/アスクレピオス|アスクレピオス]]
-- [[allusion_entities/アスタルト|アスタルト]]
-- [[allusion_entities/アステカ神話|アステカ神話]]
-- [[allusion_entities/アセンション|アセンション]]
-- [[allusion_entities/アセンデッドマスター|アセンデッドマスター]]
+- 666
+- Adramelech
+- Futsunomitama
+- Takemikazuchi
+- The God
+- Thor
+- Ukonvasara
+- YHVH
+- Zeus
+- [[works/犬と娘の会話(panghorn神話)|panghorn神話]]
+- ざしきわらし
+- アイムール
+- アカシックレコード
+- [[works/アガスティアの定義と神話完成に関する記述|アガスティア]]
+- [[works/肉体泥棒アザゼル|アザゼル]]
+- アスクレピオス
+- アスタルト
+- アステカ神話
+- [[entities/アセンション|アセンション]]
+- [[entities/アセンデッドマスター|アセンデッドマスター]]
 
 ### 共通01（20 件）
 
-- [[allusion_entities/アッシュール|アッシュール]]
-- [[allusion_entities/アッティス|アッティス]]
-- [[allusion_entities/アテン|アテン]]
-- [[allusion_entities/アテンプレク|アテンプレク]]
-- [[allusion_entities/アテーナー|アテーナー]]
-- [[allusion_entities/アドラメレク|アドラメレク]]
-- [[allusion_entities/アナト|アナト]]
-- [[allusion_entities/アヌビス|アヌビス]]
-- [[allusion_entities/アバドン|アバドン]]
-- [[allusion_entities/アフラマツダ|アフラマツダ]]
-- [[allusion_entities/アブラカタブラ|アブラカタブラ]]
-- [[allusion_entities/アプロディーテー|アプロディーテー]]
-- [[allusion_entities/アポカリプス（黙示録）|アポカリプス（黙示録）]]
-- [[allusion_entities/アポロオン|アポロオン]]
-- [[allusion_entities/アポロン|アポロン]]
-- [[allusion_entities/アマテラスオオミカミ|アマテラスオオミカミ]]
-- [[allusion_entities/アリアドネの糸|アリアドネの糸]]
-- [[allusion_entities/アルセス|アルセス]]
-- [[allusion_entities/アンシャル|アンシャル]]
-- [[allusion_entities/アンドラステ|アンドラステ]]
+- アッシュール
+- アッティス
+- アテン
+- アテンプレク
+- [[widx_authors/アテーナー|アテーナー]]
+- アドラメレク
+- アナト
+- [[entities/アヌビス|アヌビス]]
+- アバドン
+- アフラマツダ
+- アブラカタブラ
+- アプロディーテー
+- アポカリプス（黙示録）
+- アポロオン
+- アポロン
+- アマテラスオオミカミ
+- アリアドネの糸
+- [[authors/アルセス|アルセス]]
+- [[entities/月刊レムリアンジャーナル|アンシャル]]
+- アンドラステ
 
 ### 共通02（20 件）
 
-- [[allusion_entities/アンブロシア|アンブロシア]]
-- [[allusion_entities/アヴァロン|アヴァロン]]
-- [[allusion_entities/アヴェスター|アヴェスター]]
-- [[allusion_entities/アーリマン|アーリマン]]
-- [[allusion_entities/イザナギ|イザナギ]]
-- [[allusion_entities/イシス|イシス]]
-- [[allusion_entities/イシュタル|イシュタル]]
-- [[allusion_entities/イナンナ|イナンナ]]
-- [[allusion_entities/イヌヴ神話|イヌヴ神話]]
-- [[allusion_entities/イパフィト|イパフィト]]
-- [[allusion_entities/イフリート|イフリート]]
-- [[allusion_entities/イブリース|イブリース]]
-- [[allusion_entities/イペテウス|イペテウス]]
-- [[allusion_entities/イルミナティ|イルミナティ]]
-- [[allusion_entities/イヴ|イヴ]]
-- [[allusion_entities/イースター|イースター]]
-- [[allusion_entities/イースターエッグ|イースターエッグ]]
-- [[allusion_entities/ウィザード|ウィザード]]
-- [[allusion_entities/ウェヌス|ウェヌス]]
-- [[allusion_entities/ウェーラナッハ|ウェーラナッハ]]
+- アンブロシア
+- [[entities/アヴァロン|アヴァロン]]
+- アヴェスター
+- アーリマン
+- イザナギ
+- [[topics/糸竜グレイシス|イシス]]
+- イシュタル
+- イナンナ
+- イヌヴ神話
+- イパフィト
+- イフリート
+- [[entities/イブリース|イブリース]]
+- イペテウス
+- イルミナティ
+- イヴ
+- [[entities/イースター島の石像のような顔|イースター]]
+- イースターエッグ
+- [[works/アテナのリアリティとドーピング|ウィザード]]
+- ウェヌス
+- ウェーラナッハ
 
 ### 共通03（20 件）
 
-- [[allusion_entities/ウコンバサラ|ウコンバサラ]]
-- [[allusion_entities/ウトナピシュティム|ウトナピシュティム]]
-- [[allusion_entities/ウリエル|ウリエル]]
-- [[allusion_entities/ウロボロス|ウロボロス]]
-- [[allusion_entities/エオストレ|エオストレ]]
-- [[allusion_entities/エトラメトラトン|エトラメトラトン]]
-- [[allusion_entities/エペソの書|エペソの書]]
-- [[allusion_entities/エリ_エリ_レマ_サバクタニ|エリ_エリ_レマ_サバクタニ]]
-- [[allusion_entities/エリュシオン|エリュシオン]]
-- [[allusion_entities/エンジェル|エンジェル]]
-- [[allusion_entities/エール|エール]]
-- [[allusion_entities/オアンネス|オアンネス]]
-- [[allusion_entities/オケアノス|オケアノス]]
-- [[allusion_entities/オシリス|オシリス]]
-- [[allusion_entities/オメガ|オメガ]]
-- [[allusion_entities/オヤシロさま|オヤシロさま]]
-- [[allusion_entities/オヤシロ様|オヤシロ様]]
-- [[allusion_entities/オリハルコン|オリハルコン]]
-- [[allusion_entities/オリュンポス|オリュンポス]]
-- [[allusion_entities/オルフェウス|オルフェウス]]
+- ウコンバサラ
+- [[works/ウトナピシュティム|ウトナピシュティム]]
+- [[entities/ナタリエルの釘打ち|ウリエル]]
+- [[entities/ウロボロス|ウロボロス]]
+- エオストレ
+- [[entities/エトラメトラトン|エトラメトラトン]]
+- エペソの書
+- エリ_エリ_レマ_サバクタニ
+- エリュシオン
+- [[entities/エンジェル|エンジェル]]
+- エール
+- オアンネス
+- オケアノス
+- オシリス
+- オメガ
+- オヤシロさま
+- オヤシロ様
+- オリハルコン
+- [[works/オリュンポスへの帰還|オリュンポス]]
+- [[entities/オルフェウス|オルフェウス]]
 
 ### 共通04（20 件）
 
-- [[allusion_entities/オーディン|オーディン]]
-- [[allusion_entities/カイロス|カイロス]]
-- [[allusion_entities/カオス|カオス]]
-- [[allusion_entities/カシュタクルの民|カシュタクルの民]]
-- [[allusion_entities/カバラ|カバラ]]
-- [[allusion_entities/カミサマ|カミサマ]]
-- [[allusion_entities/カルキ|カルキ]]
-- [[allusion_entities/カルコサ|カルコサ]]
-- [[allusion_entities/カルラ|カルラ]]
-- [[allusion_entities/カー (エジプト神話)|カー (エジプト神話)]]
-- [[allusion_entities/ガブリエル|ガブリエル]]
-- [[allusion_entities/ガルーダ|ガルーダ]]
-- [[allusion_entities/キマイラ|キマイラ]]
-- [[allusion_entities/キマリス|キマリス]]
-- [[allusion_entities/キメラ|キメラ]]
-- [[allusion_entities/キリスト教|キリスト教]]
-- [[allusion_entities/キリスト誕生|キリスト誕生]]
-- [[allusion_entities/キング_アーサー|キング_アーサー]]
-- [[allusion_entities/ギャラルホルン|ギャラルホルン]]
-- [[allusion_entities/ギリシア神話|ギリシア神話]]
+- オーディン
+- カイロス
+- [[entities/カオス|カオス]]
+- カシュタクルの民
+- カバラ
+- カミサマ
+- カルキ
+- カルコサ
+- カルラ
+- カー (エジプト神話)
+- [[entities/ガブリエル|ガブリエル]]
+- [[entities/ガダルカナル梅号|ガルーダ]]
+- [[works/蒸気キマイラ|キマイラ]]
+- キマリス
+- キメラ
+- キリスト教
+- キリスト誕生
+- キング_アーサー
+- ギャラルホルン
+- ギリシア神話
 
 ### 共通05（20 件）
 
-- [[allusion_entities/ギリシャ神話|ギリシャ神話]]
-- [[allusion_entities/クサナギノツルギ|クサナギノツルギ]]
-- [[allusion_entities/クラウノラス|クラウノラス]]
-- [[allusion_entities/クレイヴ_ソリッシュ|クレイヴ_ソリッシュ]]
-- [[allusion_entities/クロム_クルアハ|クロム_クルアハ]]
-- [[allusion_entities/グノーシス|グノーシス]]
-- [[allusion_entities/グノーシス主義|グノーシス主義]]
-- [[allusion_entities/グル_グラント_サーヒブ|グル_グラント_サーヒブ]]
-- [[allusion_entities/グール|グール]]
-- [[allusion_entities/グーングニル|グーングニル]]
-- [[allusion_entities/ケツァルコアトル|ケツァルコアトル]]
-- [[allusion_entities/ケルト伝承|ケルト伝承]]
-- [[allusion_entities/ケルト神話|ケルト神話]]
-- [[allusion_entities/ケルヌンノス|ケルヌンノス]]
-- [[allusion_entities/ケルベロス|ケルベロス]]
-- [[allusion_entities/ケンタウロス|ケンタウロス]]
-- [[allusion_entities/ケートス|ケートス]]
-- [[allusion_entities/コカクチョウ|コカクチョウ]]
-- [[allusion_entities/コカトリス|コカトリス]]
-- [[allusion_entities/コキュートス|コキュートス]]
+- ギリシャ神話
+- [[works/クサナギノツルギ_タコヤキ|クサナギノツルギ]]
+- [[entities/クラウノラス|クラウノラス]]
+- クレイヴ_ソリッシュ
+- クロム_クルアハ
+- グノーシス
+- グノーシス主義
+- グル_グラント_サーヒブ
+- [[allusion_entities/過去ログ倉庫|グール]]
+- グーングニル
+- ケツァルコアトル
+- ケルト伝承
+- [[works/ケルト神話|ケルト神話]]
+- ケルヌンノス
+- [[entities/ケルベロス|ケルベロス]]
+- [[works/ケンタウロス|ケンタウロス]]
+- ケートス
+- コカクチョウ
+- [[entities/コカトリス|コカトリス]]
+- [[entities/コキュートス|コキュートス]]
 
 ### 共通06（20 件）
 
-- [[allusion_entities/コヘレト|コヘレト]]
-- [[allusion_entities/コリント人への第一の手紙|コリント人への第一の手紙]]
-- [[allusion_entities/コーラン|コーラン]]
-- [[allusion_entities/ゴブリン|ゴブリン]]
-- [[allusion_entities/ゴルゴダ|ゴルゴダ]]
-- [[allusion_entities/ゴルゴン|ゴルゴン]]
-- [[allusion_entities/ゴートゥーヘル|ゴートゥーヘル]]
-- [[allusion_entities/ゴーレム|ゴーレム]]
-- [[allusion_entities/サイの神|サイの神]]
-- [[allusion_entities/サイクロプス|サイクロプス]]
-- [[allusion_entities/サオシュヤント|サオシュヤント]]
-- [[allusion_entities/サタン|サタン]]
-- [[allusion_entities/サトゥルヌス|サトゥルヌス]]
-- [[allusion_entities/サトリ|サトリ]]
-- [[allusion_entities/サナカン|サナカン]]
-- [[allusion_entities/サバト|サバト]]
-- [[allusion_entities/サマエル|サマエル]]
-- [[allusion_entities/サンタクロース|サンタクロース]]
-- [[allusion_entities/サンダルフォン|サンダルフォン]]
-- [[allusion_entities/ザッハーク|ザッハーク]]
+- コヘレト
+- コリント人への第一の手紙
+- [[entities/コランダムの要素|コーラン]]
+- ゴブリン
+- ゴルゴダ
+- [[works/ゴルゴン_s_オーラ|ゴルゴン]]
+- ゴートゥーヘル
+- [[works/毒木ゴーレム|ゴーレム]]
+- サイの神
+- サイクロプス
+- サオシュヤント
+- [[entities/サタンの生け贄|サタン]]
+- サトゥルヌス
+- [[entities/サー_トリプルエース|サトリ]]
+- サナカン
+- [[entities/サバト|サバト]]
+- [[entities/サマエル|サマエル]]
+- サンタクロース
+- サンダルフォン
+- [[entities/吸脳鬼ザッハーク|ザッハーク]]
 
 ### 共通07（20 件）
 
-- [[allusion_entities/ザラスシュトラ|ザラスシュトラ]]
-- [[allusion_entities/シアーハートアタック|シアーハートアタック]]
-- [[allusion_entities/シク教|シク教]]
-- [[allusion_entities/シスマゲドン|シスマゲドン]]
-- [[allusion_entities/シモン_マグス|シモン_マグス]]
-- [[allusion_entities/シャイターン|シャイターン]]
-- [[allusion_entities/シャダイ_カイ|シャダイ_カイ]]
-- [[allusion_entities/シャルマキヒュ|シャルマキヒュ]]
-- [[allusion_entities/シャルマキヒュ神|シャルマキヒュ神]]
-- [[allusion_entities/シャーマン|シャーマン]]
-- [[allusion_entities/シュトゥットアテン|シュトゥットアテン]]
-- [[allusion_entities/シヴァ神|シヴァ神]]
-- [[allusion_entities/シーサーペント|シーサーペント]]
-- [[allusion_entities/シーシュポス|シーシュポス]]
-- [[allusion_entities/ジグルド|ジグルド]]
-- [[allusion_entities/ジャスラック|ジャスラック]]
-- [[allusion_entities/ジュゲム|ジュゲム]]
-- [[allusion_entities/スカジ|スカジ]]
-- [[allusion_entities/スカーサハ|スカーサハ]]
-- [[allusion_entities/スサノオ|スサノオ]]
+- [[entities/ザラスシュトラ|ザラスシュトラ]]
+- シアーハートアタック
+- シク教
+- [[entities/シスマゲドン|シスマゲドン]]
+- [[entities/シモン_マグスのアポクリュフォン|シモン_マグス]]
+- シャイターン
+- [[works/シャダイ_カイ|シャダイ_カイ]]
+- [[entities/シャルマキヒュ|シャルマキヒュ]]
+- [[entities/シャルマキヒュ神|シャルマキヒュ神]]
+- [[works/女の子だけが使える秘密のなげっぱなしジャーマン|シャーマン]]
+- [[entities/シュトゥットアテン|シュトゥットアテン]]
+- [[works/フィラルディアとシヴァ神の語源考察|シヴァ神]]
+- シーサーペント
+- [[entities/シーシュポス|シーシュポス]]
+- ジグルド
+- ジャスラック
+- ジュゲム
+- スカジ
+- スカーサハ
+- [[entities/スサノオ|スサノオ]]
 
 ### 共通08（20 件）
 
-- [[allusion_entities/ステュムパーロス|ステュムパーロス]]
-- [[allusion_entities/スピリチュアル_ハイアラーキー|スピリチュアル_ハイアラーキー]]
-- [[allusion_entities/スフィンクス|スフィンクス]]
-- [[allusion_entities/スリア|スリア]]
-- [[allusion_entities/スルト|スルト]]
-- [[allusion_entities/セフィロト|セフィロト]]
-- [[allusion_entities/セラフ|セラフ]]
-- [[allusion_entities/ゼウス|ゼウス]]
-- [[allusion_entities/ソロモン王の72の悪魔|ソロモン王の72の悪魔]]
-- [[allusion_entities/ソロモン王の鍵（72柱の魔神）|ソロモン王の鍵（72柱の魔神）]]
-- [[allusion_entities/ゾンビ|ゾンビ]]
-- [[allusion_entities/ゾート|ゾート]]
-- [[allusion_entities/タニト|タニト]]
-- [[allusion_entities/タルタロス|タルタロス]]
-- [[allusion_entities/タロット|タロット]]
-- [[allusion_entities/チャクラ|チャクラ]]
-- [[allusion_entities/ツチノコ|ツチノコ]]
-- [[allusion_entities/ティアマト|ティアマト]]
-- [[allusion_entities/ティル_ナ_ノーイ|ティル_ナ_ノーイ]]
-- [[allusion_entities/テウルギア|テウルギア]]
+- ステュムパーロス
+- [[entities/スピリチュアルハイアラーキー|スピリチュアル_ハイアラーキー]]
+- スフィンクス
+- スリア
+- [[allusion_entities/筋ジストロフィー|スルト]]
+- セフィロト
+- セラフ
+- ゼウス
+- ソロモン王の72の悪魔
+- ソロモン王の鍵（72柱の魔神）
+- ゾンビ
+- [[entities/ゾールート|ゾート]]
+- タニト
+- タルタロス
+- タロット
+- チャクラ
+- ツチノコ
+- ティアマト
+- ティル_ナ_ノーイ
+- テウルギア
 
 ### 共通09（20 件）
 
-- [[allusion_entities/テスカトリポカ|テスカトリポカ]]
-- [[allusion_entities/テセウスとミノタウロス|テセウスとミノタウロス]]
-- [[allusion_entities/テトラ_エクウス|テトラ_エクウス]]
-- [[allusion_entities/テュフォン|テュフォン]]
-- [[allusion_entities/ディオスクロイ|ディオスクロイ]]
-- [[allusion_entities/デミウルゴス|デミウルゴス]]
-- [[allusion_entities/デモゴルグ|デモゴルグ]]
-- [[allusion_entities/トゥアハ_デ_ダナーン|トゥアハ_デ_ダナーン]]
-- [[allusion_entities/トリシューラ|トリシューラ]]
-- [[allusion_entities/トリックスター|トリックスター]]
-- [[allusion_entities/トリニティ|トリニティ]]
-- [[allusion_entities/ドッペルゲンガー|ドッペルゲンガー]]
-- [[allusion_entities/ドラゴン|ドラゴン]]
-- [[allusion_entities/ドワーフ|ドワーフ]]
-- [[allusion_entities/ナキール|ナキール]]
-- [[allusion_entities/ナグ_ハマディ文書|ナグ_ハマディ文書]]
-- [[allusion_entities/ナルキッソス|ナルキッソス]]
-- [[allusion_entities/ナーガ|ナーガ]]
-- [[allusion_entities/ニュルグジュネバドロ|ニュルグジュネバドロ]]
-- [[allusion_entities/ニルヴァーナ|ニルヴァーナ]]
+- テスカトリポカ
+- テセウスとミノタウロス
+- テトラ_エクウス
+- [[works/テュフォンバースト|テュフォン]]
+- ディオスクロイ
+- デミウルゴス
+- [[entities/デモゴルグ|デモゴルグ]]
+- [[entities/トゥアハ_デ_ダナーン|トゥアハ_デ_ダナーン]]
+- [[entities/トリシューラ|トリシューラ]]
+- トリックスター
+- トリニティ
+- ドッペルゲンガー
+- ドラゴン
+- [[works/エルフとドワーフ|ドワーフ]]
+- ナキール
+- ナグ_ハマディ文書
+- ナルキッソス
+- ナーガ
+- ニュルグジュネバドロ
+- ニルヴァーナ
 
 ### 共通10（20 件）
 
-- [[allusion_entities/ニヴ-ミゼット|ニヴ-ミゼット]]
-- [[allusion_entities/ヌアザ|ヌアザ]]
-- [[allusion_entities/ヌト|ヌト]]
-- [[allusion_entities/ネッシー|ネッシー]]
-- [[allusion_entities/ノア|ノア]]
-- [[allusion_entities/ノドンス|ノドンス]]
-- [[allusion_entities/ノルヌバト_フェーリム|ノルヌバト_フェーリム]]
-- [[allusion_entities/ノルホル|ノルホル]]
-- [[allusion_entities/ノートゥング|ノートゥング]]
-- [[allusion_entities/ハザーリャ|ハザーリャ]]
-- [[allusion_entities/バアル|バアル]]
-- [[allusion_entities/バアル_シャミン|バアル_シャミン]]
-- [[allusion_entities/バアル_ハンモン|バアル_ハンモン]]
-- [[allusion_entities/バイブレーション|バイブレーション]]
-- [[allusion_entities/バエル|バエル]]
-- [[allusion_entities/バッカス|バッカス]]
-- [[allusion_entities/バハムート|バハムート]]
-- [[allusion_entities/バフォメット|バフォメット]]
-- [[allusion_entities/バモイドオキ神|バモイドオキ神]]
-- [[allusion_entities/バルバオン|バルバオン]]
+- [[entities/ニヴ-ミゼット|ニヴ-ミゼット]]
+- [[entities/ヌラヌラと輝く海|ヌアザ]]
+- ヌト
+- ネッシー
+- [[works/ノア|ノア]]
+- ノドンス
+- ノルヌバト_フェーリム
+- [[entities/ノルホルの神話|ノルホル]]
+- ノートゥング
+- [[entities/ハザーリャ|ハザーリャ]]
+- バアル
+- バアル_シャミン
+- バアル_ハンモン
+- バイブレーション
+- [[widx_authors/策神リバエブ語りて曰く、|バエル]]
+- [[entities/バッカス神のカルト教団|バッカス]]
+- バハムート
+- [[entities/バフォメット|バフォメット]]
+- バモイドオキ神
+- [[entities/ミルー=バルバオン|バルバオン]]
 
 ### 共通11（20 件）
 
-- [[allusion_entities/バルバトス|バルバトス]]
-- [[allusion_entities/バルムンク|バルムンク]]
-- [[allusion_entities/バール|バール]]
-- [[allusion_entities/パスカ|パスカ]]
-- [[allusion_entities/パンドラの壺|パンドラの壺]]
-- [[allusion_entities/パンドラの箱|パンドラの箱]]
-- [[allusion_entities/パールヴァティ|パールヴァティ]]
-- [[allusion_entities/ヒヒイロカネ|ヒヒイロカネ]]
-- [[allusion_entities/ヒュドラ|ヒュドラ]]
-- [[allusion_entities/ヒンズー教|ヒンズー教]]
-- [[allusion_entities/ヒンドゥーの仏典|ヒンドゥーの仏典]]
-- [[allusion_entities/ヒンドゥー教|ヒンドゥー教]]
-- [[allusion_entities/ファフマト|ファフマト]]
-- [[allusion_entities/ファルネース|ファルネース]]
-- [[allusion_entities/フェアリー|フェアリー]]
-- [[allusion_entities/フェニックス|フェニックス]]
-- [[allusion_entities/フェンリス|フェンリス]]
-- [[allusion_entities/フェンリル|フェンリル]]
-- [[allusion_entities/フライング_スパゲッティ_モンスター教|フライング_スパゲッティ_モンスター教]]
-- [[allusion_entities/フラガラッハ|フラガラッハ]]
+- バルバトス
+- バルムンク
+- [[allusion_entities/金属バット|バール]]
+- パスカ
+- パンドラの壺
+- パンドラの箱
+- パールヴァティ
+- ヒヒイロカネ
+- [[entities/ヒュドラボルテージ|ヒュドラ]]
+- ヒンズー教
+- ヒンドゥーの仏典
+- ヒンドゥー教
+- ファフマト
+- [[works/禅譲帝_ディオクレファネス帝|ファルネース]]
+- フェアリー
+- フェニックス
+- フェンリス
+- [[works/シンラとフェンリルが鍋で魔女王を語る|フェンリル]]
+- フライング_スパゲッティ_モンスター教
+- [[works/剣の設定解説(天之尾羽張、フラガラッハ等)|フラガラッハ]]
 
 ### 共通12（20 件）
 
-- [[allusion_entities/フレイヤ|フレイヤ]]
-- [[allusion_entities/ブラウニー|ブラウニー]]
-- [[allusion_entities/ブラフマン|ブラフマン]]
-- [[allusion_entities/ブリューナク|ブリューナク]]
-- [[allusion_entities/ブードゥー|ブードゥー]]
-- [[allusion_entities/ヘブライ神話|ヘブライ神話]]
-- [[allusion_entities/ヘラ|ヘラ]]
-- [[allusion_entities/ヘラクレス|ヘラクレス]]
-- [[allusion_entities/ヘラクレスの12の仕事|ヘラクレスの12の仕事]]
-- [[allusion_entities/ヘルマヌビス|ヘルマヌビス]]
-- [[allusion_entities/ヘルメス|ヘルメス]]
-- [[allusion_entities/ヘルメス_トリスメギストス|ヘルメス_トリスメギストス]]
-- [[allusion_entities/ヘルメース|ヘルメース]]
-- [[allusion_entities/ベヒモス|ベヒモス]]
-- [[allusion_entities/ベフォニス|ベフォニス]]
-- [[allusion_entities/ベヘモス|ベヘモス]]
-- [[allusion_entities/ベルゼブブ|ベルゼブブ]]
-- [[allusion_entities/ペルクーナス|ペルクーナス]]
-- [[allusion_entities/ペルセウス|ペルセウス]]
-- [[allusion_entities/ペレテケンヌル|ペレテケンヌル]]
+- フレイヤ
+- ブラウニー
+- ブラフマン
+- ブリューナク
+- ブードゥー
+- ヘブライ神話
+- ヘラ
+- ヘラクレス
+- ヘラクレスの12の仕事
+- [[works/ヘルマヌビス|ヘルマヌビス]]
+- ヘルメス
+- ヘルメス_トリスメギストス
+- ヘルメース
+- ベヒモス
+- [[entities/ベフォニス|ベフォニス]]
+- ベヘモス
+- ベルゼブブ
+- ペルクーナス
+- ペルセウス
+- [[entities/ペレテケンヌル|ペレテケンヌル]]
 
 ### 共通13（20 件）
 
-- [[allusion_entities/ホルス|ホルス]]
-- [[allusion_entities/マキシマムシュライン|マキシマムシュライン]]
-- [[allusion_entities/マフディー|マフディー]]
-- [[allusion_entities/マヤ神話|マヤ神話]]
-- [[allusion_entities/マリア|マリア]]
-- [[allusion_entities/マルドゥク|マルドゥク]]
-- [[allusion_entities/マンドラゴラ|マンドラゴラ]]
-- [[allusion_entities/マーラ|マーラ]]
-- [[allusion_entities/ミカエル|ミカエル]]
-- [[allusion_entities/ミノタウロス|ミノタウロス]]
-- [[allusion_entities/ムスリム|ムスリム]]
-- [[allusion_entities/ムンキル|ムンキル]]
-- [[allusion_entities/メギンジェル|メギンジェル]]
-- [[allusion_entities/メサイア|メサイア]]
-- [[allusion_entities/メシア|メシア]]
-- [[allusion_entities/メタトロン|メタトロン]]
-- [[allusion_entities/メフィスト星人|メフィスト星人]]
-- [[allusion_entities/メルクリウス|メルクリウス]]
-- [[allusion_entities/メーティス|メーティス]]
-- [[allusion_entities/モト|モト]]
+- [[entities/消火ホースによる高圧放水|ホルス]]
+- マキシマムシュライン
+- マフディー
+- マヤ神話
+- マリア
+- マルドゥク
+- マンドラゴラ
+- [[topics/タマラ|マーラ]]
+- ミカエル
+- ミノタウロス
+- ムスリム
+- [[entities/天使猫ムンキル|ムンキル]]
+- [[entities/メギンシェル|メギンジェル]]
+- [[entities/ダミー_メサイア|メサイア]]
+- [[works/シャルマキヒュとルーメシア|メシア]]
+- メタトロン
+- メフィスト星人
+- メルクリウス
+- [[entities/エトラメルティス|メーティス]]
+- モト
 
 ### 共通14（20 件）
 
-- [[allusion_entities/ヤグルシ|ヤグルシ]]
-- [[allusion_entities/ヤハウェ|ヤハウェ]]
-- [[allusion_entities/ヤム|ヤム]]
-- [[allusion_entities/ユグドラシル|ユグドラシル]]
-- [[allusion_entities/ユルムンガルド|ユルムンガルド]]
-- [[allusion_entities/ヨガ|ヨガ]]
-- [[allusion_entities/ヨゼフ|ヨゼフ]]
-- [[allusion_entities/ヨハネのアポクリュフォン|ヨハネのアポクリュフォン]]
-- [[allusion_entities/ラエリアン|ラエリアン]]
-- [[allusion_entities/ラグナロク|ラグナロク]]
-- [[allusion_entities/リヴァイアサン|リヴァイアサン]]
-- [[allusion_entities/リーラ|リーラ]]
-- [[allusion_entities/ルシファー|ルシファー]]
-- [[allusion_entities/ルシフェル|ルシフェル]]
-- [[allusion_entities/ルドラ|ルドラ]]
-- [[allusion_entities/ルー|ルー]]
-- [[allusion_entities/レイネンキント|レイネンキント]]
-- [[allusion_entities/レギオン|レギオン]]
-- [[allusion_entities/レプティリアン|レプティリアン]]
-- [[allusion_entities/レプラコーン|レプラコーン]]
+- ヤグルシ
+- ヤハウェ
+- ヤム
+- ユグドラシル
+- ユルムンガルド
+- ヨガ
+- ヨゼフ
+- ヨハネのアポクリュフォン
+- ラエリアン
+- ラグナロク
+- リヴァイアサン
+- [[allusion_entities/纏燐闘姫フラムキュリア|リーラ]]
+- ルシファー
+- ルシフェル
+- [[allusion_entities/韓流ドラマ|ルドラ]]
+- [[authors/ルール|ルー]]
+- [[entities/レイネンキント|レイネンキント]]
+- [[works/レギオン|レギオン]]
+- [[entities/レプティリアン|レプティリアン]]
+- レプラコーン
 
 ### 共通15（20 件）
 
-- [[allusion_entities/レメス|レメス]]
-- [[allusion_entities/レヴァンティン|レヴァンティン]]
-- [[allusion_entities/レヴィアタン|レヴィアタン]]
-- [[allusion_entities/レーヴァテイン|レーヴァテイン]]
-- [[allusion_entities/ロキ|ロキ]]
-- [[allusion_entities/ローマ法王|ローマ法王]]
-- [[allusion_entities/ローマ神話|ローマ神話]]
-- [[allusion_entities/ワルキューレ|ワルキューレ]]
-- [[allusion_entities/ヴァンパイア|ヴァンパイア]]
-- [[allusion_entities/ヴェータラ|ヴェータラ]]
-- [[allusion_entities/ヴリトラ|ヴリトラ]]
-- [[allusion_entities/一反木綿|一反木綿]]
-- [[allusion_entities/一夜祓い|一夜祓い]]
-- [[allusion_entities/一神教|一神教]]
-- [[allusion_entities/七不思議|七不思議]]
-- [[allusion_entities/七大罪|七大罪]]
-- [[allusion_entities/三位一体|三位一体]]
-- [[allusion_entities/三途の川|三途の川]]
-- [[allusion_entities/不死鳥|不死鳥]]
-- [[allusion_entities/世界樹|世界樹]]
+- [[entities/レメス|レメス]]
+- [[entities/レーヴァンティン|レヴァンティン]]
+- レヴィアタン
+- [[entities/レーヴァテイン|レーヴァテイン]]
+- [[allusion_entities/魔探偵ロキ|ロキ]]
+- ローマ法王
+- ローマ神話
+- ワルキューレ
+- [[entities/ヴァンパイア|ヴァンパイア]]
+- ヴェータラ
+- ヴリトラ
+- 一反木綿
+- 一夜祓い
+- 一神教
+- 七不思議
+- 七大罪
+- [[works/ポニー三位一体|三位一体]]
+- 三途の川
+- 不死鳥
+- [[entities/世界樹|世界樹]]
 
 ### 共通16（20 件）
 
-- [[allusion_entities/中国神話|中国神話]]
-- [[allusion_entities/主神|主神]]
-- [[allusion_entities/九頭龍|九頭龍]]
-- [[allusion_entities/乾錐神|乾錐神]]
-- [[allusion_entities/二口女|二口女]]
-- [[allusion_entities/五体投地|五体投地]]
-- [[allusion_entities/五芒星|五芒星]]
-- [[allusion_entities/五行説|五行説]]
-- [[allusion_entities/五輪塔|五輪塔]]
-- [[allusion_entities/人面犬|人面犬]]
-- [[allusion_entities/仏陀|仏陀]]
-- [[allusion_entities/仙人|仙人]]
-- [[allusion_entities/伊耶那岐|伊耶那岐]]
-- [[allusion_entities/八大竜王|八大竜王]]
-- [[allusion_entities/八岐大蛇|八岐大蛇]]
-- [[allusion_entities/八百万の神々|八百万の神々]]
-- [[allusion_entities/八百万体|八百万体]]
-- [[allusion_entities/八門遁甲の陣|八門遁甲の陣]]
-- [[allusion_entities/六芒星|六芒星]]
-- [[allusion_entities/分身の術|分身の術]]
+- 中国神話
+- [[entities/主神アルセス|主神]]
+- 九頭龍
+- 乾錐神
+- 二口女
+- 五体投地
+- [[works/モエ五芒星|五芒星]]
+- 五行説
+- 五輪塔
+- 人面犬
+- 仏陀
+- 仙人
+- 伊耶那岐
+- 八大竜王
+- 八岐大蛇
+- 八百万の神々
+- 八百万体
+- 八門遁甲の陣
+- 六芒星
+- 分身の術
 
 ### 共通17（20 件）
 
-- [[allusion_entities/剣歯虎|剣歯虎]]
-- [[allusion_entities/北欧神話|北欧神話]]
-- [[allusion_entities/十二星座|十二星座]]
-- [[allusion_entities/十字架|十字架]]
-- [[allusion_entities/千手観音|千手観音]]
-- [[allusion_entities/即身仏|即身仏]]
-- [[allusion_entities/原理主義|原理主義]]
-- [[allusion_entities/原罪|原罪]]
-- [[allusion_entities/吊られた男 (The Hanged Man)|吊られた男 (The Hanged Man)]]
-- [[allusion_entities/否定神学|否定神学]]
-- [[allusion_entities/吸血鬼|吸血鬼]]
-- [[works/スティックのりをスティックパンと間違える明太子丼の可能宇宙|太子]]
-- [[allusion_entities/唯一神教|唯一神教]]
-- [[allusion_entities/四天王|四天王]]
-- [[allusion_entities/四象|四象]]
-- [[allusion_entities/因果応報|因果応報]]
-- [[allusion_entities/国際ドラゴン条約|国際ドラゴン条約]]
-- [[allusion_entities/地、水、火、風|地、水、火、風]]
-- [[allusion_entities/地獄|地獄]]
-- [[allusion_entities/地蔵|地蔵]]
+- 剣歯虎
+- 北欧神話
+- 十二星座
+- 十字架
+- 千手観音
+- [[entities/即身仏|即身仏]]
+- 原理主義
+- [[entities/原罪官僚|原罪]]
+- 吊られた男 (The Hanged Man)
+- 否定神学
+- [[works/吸血鬼|吸血鬼]]
+- 哪吒太子
+- [[entities/唯一神教|唯一神教]]
+- 四天王
+- [[works/四象|四象]]
+- 因果応報
+- 国際ドラゴン条約
+- 地、水、火、風
+- [[entities/地獄|地獄]]
+- [[works/ナス地蔵|地蔵]]
 
 ### 共通18（20 件）
 
-- [[allusion_entities/堕天使|堕天使]]
-- [[allusion_entities/壺中天|壺中天]]
-- [[allusion_entities/大天使|大天使]]
-- 大日貴神
-- [[allusion_entities/大淫婦（聖書）|大淫婦（聖書）]]
-- [[allusion_entities/天上天下唯我独尊|天上天下唯我独尊]]
-- [[allusion_entities/天之尾羽張|天之尾羽張]]
-- [[allusion_entities/天使|天使]]
-- [[allusion_entities/天使と悪魔|天使と悪魔]]
-- [[allusion_entities/天地開闢|天地開闢]]
-- [[allusion_entities/天照大神|天照大神]]
-- [[allusion_entities/天狗|天狗]]
-- [[allusion_entities/天理教|天理教]]
-- [[allusion_entities/天邪鬼|天邪鬼]]
-- [[allusion_entities/太極図|太極図]]
-- [[allusion_entities/妖怪|妖怪]]
-- [[allusion_entities/審判 (Judgement)|審判 (Judgement)]]
-- [[allusion_entities/尼僧|尼僧]]
-- [[allusion_entities/山彦|山彦]]
-- [[allusion_entities/岩戸隠れ|岩戸隠れ]]
+- [[works/アヤ(堕天使)の背景設定|堕天使]]
+- 壺中天
+- [[entities/大天使カーズガン|大天使]]
+- 大日孁貴神
+- 大淫婦（聖書）
+- 天上天下唯我独尊
+- [[works/剣の設定解説(天之尾羽張、フラガラッハ等)|天之尾羽張]]
+- [[allusion_entities/黄道十二天使|天使]]
+- 天使と悪魔
+- 天地開闢
+- 天照大神
+- [[entities/天狗教|天狗]]
+- 天理教
+- 天邪鬼
+- 太極図
+- [[entities/妖怪|妖怪]]
+- 審判 (Judgement)
+- [[entities/アルビダ尼僧|尼僧]]
+- 山彦
+- 岩戸隠れ
 
 ### 共通19（20 件）
 
-- [[allusion_entities/巡礼|巡礼]]
-- [[allusion_entities/弥勒|弥勒]]
-- [[allusion_entities/弥勒菩薩|弥勒菩薩]]
-- [[allusion_entities/彦星|彦星]]
-- [[allusion_entities/急々如律令|急々如律令]]
-- [[allusion_entities/悟り（仏教）|悟り（仏教）]]
-- [[allusion_entities/悪魔召還|悪魔召還]]
-- [[allusion_entities/悪魔学|悪魔学]]
-- [[allusion_entities/情欲の女神ウエイラナ|情欲の女神ウエイラナ]]
-- [[allusion_entities/愚者の図|愚者の図]]
-- [[allusion_entities/戦車 (The Chariot)|戦車 (The Chariot)]]
-- [[allusion_entities/拝火教|拝火教]]
-- [[allusion_entities/救世主|救世主]]
-- [[allusion_entities/教皇|教皇]]
-- [[allusion_entities/数珠|数珠]]
-- [[allusion_entities/新世界の神|新世界の神]]
-- [[allusion_entities/新興宗教|新興宗教]]
-- [[allusion_entities/星命易|星命易]]
-- [[allusion_entities/智行仏母|智行仏母]]
-- [[allusion_entities/暁の女神|暁の女神]]
+- 巡礼
+- 弥勒
+- 弥勒菩薩
+- [[allusion_entities/織姫と彦星|彦星]]
+- 急々如律令
+- 悟り（仏教）
+- 悪魔召還
+- 悪魔学
+- [[entities/情欲の女神ウエイラナ|情欲の女神ウエイラナ]]
+- 愚者の図
+- 戦車 (The Chariot)
+- 拝火教
+- [[topics/救世主|救世主]]
+- 教皇
+- 数珠
+- 新世界の神
+- 新興宗教
+- [[entities/星命易|星命易]]
+- 智行仏母
+- 暁の女神
 
 ### 共通20（20 件）
 
-- [[allusion_entities/曼荼羅|曼荼羅]]
-- [[allusion_entities/曼陀羅華|曼陀羅華]]
-- [[allusion_entities/梵字|梵字]]
-- [[allusion_entities/梵書|梵書]]
-- [[allusion_entities/正典|正典]]
-- [[allusion_entities/正教|正教]]
-- [[allusion_entities/殺竜事件|殺竜事件]]
-- [[allusion_entities/水晶髑髏|水晶髑髏]]
-- [[allusion_entities/法王 (The Hierophant)|法王 (The Hierophant)]]
-- [[allusion_entities/海底文明|海底文明]]
-- [[allusion_entities/渡し銭|渡し銭]]
-- [[allusion_entities/湖の貴婦人|湖の貴婦人]]
-- [[allusion_entities/火之加具土|火之加具土]]
-- [[allusion_entities/火車|火車]]
-- [[allusion_entities/狐につままれる|狐につままれる]]
-- [[allusion_entities/猿田彦|猿田彦]]
-- [[allusion_entities/現人神|現人神]]
-- [[allusion_entities/生命の木|生命の木]]
-- [[allusion_entities/異端|異端]]
-- [[allusion_entities/異端審問官|異端審問官]]
+- [[works/電磁誘導式_描砂曼荼羅|曼荼羅]]
+- 曼陀羅華
+- 梵字
+- 梵書
+- [[works/正典|正典]]
+- [[entities/カリア正教|正教]]
+- 殺竜事件
+- 水晶髑髏
+- 法王 (The Hierophant)
+- 海底文明
+- 渡し銭
+- 湖の貴婦人
+- 火之加具土
+- 火車
+- 狐につままれる
+- [[entities/猿田彦|猿田彦]]
+- [[entities/現人神|現人神]]
+- 生命の木
+- [[widx_authors/異端彫刻家坂本|異端]]
+- [[entities/異端審問官|異端審問官]]
 
 ### 共通21（20 件）
 
-- [[allusion_entities/百鬼夜行|百鬼夜行]]
-- [[allusion_entities/知恵の実|知恵の実]]
-- [[allusion_entities/知恵の戦神|知恵の戦神]]
-- [[allusion_entities/神社|神社]]
-- [[allusion_entities/神道|神道]]
-- [[allusion_entities/祟徳院|祟徳院]]
-- [[allusion_entities/竜神信仰|竜神信仰]]
+- 百鬼夜行
+- 知恵の実
+- 知恵の戦神
+- [[entities/紀元槍山_凝心大竜神社|神社]]
+- [[entities/神道パリィ|神道]]
+- 祟徳院
+- [[entities/竜神信仰最果社|竜神信仰]]
 - [[allusion_entities/第三ゴエティア|第三ゴエティア]]
 - [[allusion_entities/第二ゴエティア|第二ゴエティア]]
 - [[allusion_entities/箱舟|箱舟]]
@@ -626,13 +626,13 @@ run: publish
 
 ### 日本神話（2 件）
 
-- [[allusion_entities/日本神話|日本神話]]
+- 日本神話
 - [[allusion_entities/紀元神話|紀元神話]]
 
 ### 狼男（2 件）
 
-- [[allusion_entities/狼男 (Werewolf)|狼男 (Werewolf)]]
-- [[allusion_entities/狼男|狼男]]
+- 狼男 (Werewolf)
+- [[works/狼男じゃないって事は知ってるでしょ_|狼男]]
 
 ### 草薙の剣（2 件）
 

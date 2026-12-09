@@ -11,23 +11,23 @@ run: publish
 
 ### カレー (料理)（2 件）
 
-- [[allusion_entities/カレー (料理)|カレー (料理)]]
-- [[allusion_entities/カレー|カレー]]
+- カレー (料理)
+- カレー
 
 ### バレンタインデー（2 件）
 
-- [[allusion_entities/バレンタイン|バレンタイン]]
-- [[allusion_entities/バレンタインデー|バレンタインデー]]
+- バレンタイン
+- バレンタインデー
 
 ### 共通（12 件）
 
-- [[allusion_entities/おもち|おもち]]
-- [[allusion_entities/フンドシ|フンドシ]]
-- [[allusion_entities/牛|牛]]
-- [[allusion_entities/犬|犬]]
-- [[allusion_entities/猫 (ネコ)|猫 (ネコ)]]
-- [[allusion_entities/猫|猫]]
-- [[allusion_entities/瓦|瓦]]
+- おもち
+- フンドシ
+- [[entities/牛の魔神アトラス|牛]]
+- [[allusion_entities/闘犬|犬]]
+- 猫 (ネコ)
+- [[authors/化け猫|猫]]
+- 瓦
 - [[allusion_entities/虎|虎]]
 - [[allusion_entities/蛇|蛇]]
 - [[allusion_entities/蛾|蛾]]
@@ -36,265 +36,265 @@ run: publish
 
 ### 共通00（20 件）
 
-- [[allusion_entities/April Fools' Day|April Fools' Day]]
-- [[allusion_entities/Mistletoe|Mistletoe]]
-- [[allusion_entities/corsesca|corsesca]]
-- [[allusion_entities/えくすかりばー|えくすかりばー]]
-- [[allusion_entities/えまのん|えまのん]]
-- [[allusion_entities/おしくらまんじゅう|おしくらまんじゅう]]
-- [[allusion_entities/おはぎ|おはぎ]]
-- [[allusion_entities/お友達|お友達]]
-- [[allusion_entities/お家に帰るまでが遠足|お家に帰るまでが遠足]]
-- [[allusion_entities/お神輿|お神輿]]
-- [[allusion_entities/きくらげ|きくらげ]]
-- [[allusion_entities/きしめん|きしめん]]
-- [[allusion_entities/きゅうり|きゅうり]]
-- [[allusion_entities/つみれ|つみれ]]
-- [[allusion_entities/てるてる坊主|てるてる坊主]]
-- [[allusion_entities/どぶろく|どぶろく]]
-- [[allusion_entities/なすび|なすび]]
-- [[allusion_entities/ふたば|ふたば]]
-- [[allusion_entities/ふんどし|ふんどし]]
-- [[allusion_entities/ほおずき飴|ほおずき飴]]
+- April Fools' Day
+- Mistletoe
+- [[entities/Corsesca|corsesca]]
+- えくすかりばー
+- えまのん
+- おしくらまんじゅう
+- おはぎ
+- お友達
+- お家に帰るまでが遠足
+- お神輿
+- きくらげ
+- きしめん
+- [[entities/きゅうり|きゅうり]]
+- [[works/さんまのつみれ合コンの悲劇|つみれ]]
+- てるてる坊主
+- どぶろく
+- [[works/きゅうりノウマとなすびノウシ|なすび]]
+- ふたば
+- [[entities/ふんどし童子|ふんどし]]
+- ほおずき飴
 
 ### 共通01（20 件）
 
-- [[allusion_entities/よっぺてく|よっぺてく]]
-- [[allusion_entities/わんこそば|わんこそば]]
-- [[allusion_entities/アイスキャンデー|アイスキャンデー]]
-- [[allusion_entities/アコヤ貝|アコヤ貝]]
-- [[allusion_entities/アバズレ|アバズレ]]
-- [[allusion_entities/アメンボ|アメンボ]]
-- [[allusion_entities/イカそうめん|イカそうめん]]
-- [[allusion_entities/イソギンチャク|イソギンチャク]]
-- [[allusion_entities/イワシ|イワシ]]
-- [[allusion_entities/インバネス_コート|インバネス_コート]]
-- [[allusion_entities/ウインナー|ウインナー]]
-- [[allusion_entities/ウサギ (ウサギ)|ウサギ (ウサギ)]]
-- [[allusion_entities/エイプリルフール|エイプリルフール]]
-- [[allusion_entities/エクレア|エクレア]]
-- [[allusion_entities/エビ|エビ]]
-- [[allusion_entities/エロゲヲタ|エロゲヲタ]]
-- [[allusion_entities/オカマ|オカマ]]
-- [[allusion_entities/オタク|オタク]]
-- [[allusion_entities/カタナ|カタナ]]
-- [[allusion_entities/カマキリ|カマキリ]]
+- よっぺてく
+- [[works/エクストリームわんこそば|わんこそば]]
+- アイスキャンデー
+- アコヤ貝
+- アバズレ
+- アメンボ
+- イカそうめん
+- イソギンチャク
+- [[entities/イワシ型護衛空母|イワシ]]
+- [[entities/インバネスコート|インバネス_コート]]
+- ウインナー
+- ウサギ (ウサギ)
+- エイプリルフール
+- [[works/エレファント_エクレア|エクレア]]
+- [[entities/エル_ビアンノ|エビ]]
+- エロゲヲタ
+- オカマ
+- [[works/『364日のオタク』ゲーム概要|オタク]]
+- [[entities/カタナ|カタナ]]
+- カマキリ
 
 ### 共通02（20 件）
 
-- [[allusion_entities/カモノハシ|カモノハシ]]
-- [[allusion_entities/カレーパン|カレーパン]]
-- [[allusion_entities/ガムシロップ|ガムシロップ]]
-- [[allusion_entities/キャベツ|キャベツ]]
-- [[allusion_entities/キャロットケーキ|キャロットケーキ]]
-- [[allusion_entities/キリギリス|キリギリス]]
-- [[allusion_entities/クサヤ|クサヤ]]
-- [[allusion_entities/クマノミ|クマノミ]]
-- [[allusion_entities/クラゲ|クラゲ]]
-- [[allusion_entities/グレート_ピレニーズ|グレート_ピレニーズ]]
-- [[allusion_entities/ケフィア|ケフィア]]
-- [[allusion_entities/ゲイシャ|ゲイシャ]]
-- [[allusion_entities/コウノトリ|コウノトリ]]
-- [[allusion_entities/コバンザメ|コバンザメ]]
-- [[allusion_entities/コランダムの壺|コランダムの壺]]
-- [[allusion_entities/コーギー|コーギー]]
-- [[allusion_entities/ゴキブリ|ゴキブリ]]
-- [[allusion_entities/ゴシックロリータ|ゴシックロリータ]]
-- [[allusion_entities/ゴリアテガエル|ゴリアテガエル]]
-- [[allusion_entities/サウナ|サウナ]]
+- カモノハシ
+- カレーパン
+- ガムシロップ
+- [[topics/デスキャベツ|キャベツ]]
+- キャロットケーキ
+- キリギリス
+- クサヤ
+- クマノミ
+- [[topics/クラゲ|クラゲ]]
+- [[works/グレート_ピレニーズ_ソォォォド|グレート_ピレニーズ]]
+- [[entities/ケフィア|ケフィア]]
+- ゲイシャ
+- コウノトリ
+- コバンザメ
+- コランダムの壺
+- [[entities/ノコギリソウの武士|コーギー]]
+- [[entities/ゴキプーリ|ゴキブリ]]
+- ゴシックロリータ
+- [[works/ゴリアテガエル事件|ゴリアテガエル]]
+- サウナ
 
 ### 共通03（20 件）
 
-- [[allusion_entities/サバ_タラ|サバ_タラ]]
-- [[allusion_entities/サバ類|サバ類]]
-- [[allusion_entities/サングラス|サングラス]]
-- [[allusion_entities/サーフィン|サーフィン]]
-- [[allusion_entities/シボ|シボ]]
-- [[allusion_entities/シャチ|シャチ]]
-- [[allusion_entities/シャベル|シャベル]]
-- [[allusion_entities/シュールストレミング|シュールストレミング]]
-- [[allusion_entities/ショタ萌え|ショタ萌え]]
-- [[allusion_entities/ジュゴン|ジュゴン]]
-- [[allusion_entities/ジョギング|ジョギング]]
-- [[allusion_entities/スク水|スク水]]
-- [[allusion_entities/スコップ|スコップ]]
-- [[allusion_entities/スタジアムジャンバー|スタジアムジャンバー]]
-- [[allusion_entities/スタンド|スタンド]]
-- [[allusion_entities/ステッパーズストップ|ステッパーズストップ]]
-- [[allusion_entities/ストレイトジャケット|ストレイトジャケット]]
-- [[allusion_entities/スパイス|スパイス]]
-- [[allusion_entities/スリーサイズ|スリーサイズ]]
-- [[allusion_entities/セイウチ|セイウチ]]
+- サバ_タラ
+- サバ類
+- サングラス
+- サーフィン
+- シボ
+- シャチ
+- [[works/シャベルスコップ大論争|シャベル]]
+- シュールストレミング
+- ショタ萌え
+- ジュゴン
+- ジョギング
+- [[entities/スク水|スク水]]
+- [[works/シャベルスコップ大論争|スコップ]]
+- スタジアムジャンバー
+- スタンド
+- ステッパーズストップ
+- ストレイトジャケット
+- スパイス
+- スリーサイズ
+- セイウチ
 
 ### 共通04（20 件）
 
-- [[allusion_entities/セーラー服|セーラー服]]
-- [[allusion_entities/タケノコ|タケノコ]]
-- [[allusion_entities/タコ_イカ|タコ_イカ]]
-- [[allusion_entities/タコヤキ|タコヤキ]]
-- [[allusion_entities/ダイス|ダイス]]
-- [[allusion_entities/ダックスフント|ダックスフント]]
-- [[allusion_entities/チキン|チキン]]
-- [[allusion_entities/チャリオット|チャリオット]]
-- [[allusion_entities/チャンピオンベルト|チャンピオンベルト]]
-- [[allusion_entities/チリメン|チリメン]]
-- [[allusion_entities/チーズ|チーズ]]
-- [[allusion_entities/ツインテール2|ツインテール2]]
-- [[allusion_entities/ツッコミ|ツッコミ]]
-- [[allusion_entities/ツバメ|ツバメ]]
-- [[allusion_entities/ツンデレ|ツンデレ]]
-- [[allusion_entities/ヅラ|ヅラ]]
-- [[allusion_entities/テンガロンハット|テンガロンハット]]
-- [[allusion_entities/デスマーチ|デスマーチ]]
-- [[allusion_entities/デリヘル|デリヘル]]
-- [[allusion_entities/トウモロコシ|トウモロコシ]]
+- セーラー服
+- タケノコ
+- タコ_イカ
+- [[works/クサナギノツルギ_タコヤキ|タコヤキ]]
+- ダイス
+- ダックスフント
+- チキン
+- チャリオット
+- チャンピオンベルト
+- チリメン
+- チーズ
+- ツインテール2
+- ツッコミ
+- ツバメ
+- [[entities/ツンデレ|ツンデレ]]
+- [[entities/ヅアート英雄協会|ヅラ]]
+- テンガロンハット
+- デスマーチ
+- デリヘル
+- トウモロコシ
 
 ### 共通05（20 件）
 
-- [[allusion_entities/トラック|トラック]]
-- [[allusion_entities/トリコロールカラー|トリコロールカラー]]
-- [[allusion_entities/トリック_オア_トリート|トリック_オア_トリート]]
-- [[allusion_entities/トリネコ|トリネコ]]
-- [[allusion_entities/ドリアン|ドリアン]]
-- [[allusion_entities/ドリームキャッチャー|ドリームキャッチャー]]
-- [[allusion_entities/ドーラン|ドーラン]]
-- [[allusion_entities/ナメクジ|ナメクジ]]
-- [[allusion_entities/ニガヨモギ|ニガヨモギ]]
-- [[allusion_entities/ネズミ|ネズミ]]
-- [[allusion_entities/ノートブック|ノートブック]]
-- [[allusion_entities/ハバネロ|ハバネロ]]
-- [[allusion_entities/ハーレム|ハーレム]]
-- [[allusion_entities/バナナ|バナナ]]
-- [[allusion_entities/バリスタ|バリスタ]]
-- [[allusion_entities/バルサミコ酢|バルサミコ酢]]
-- [[allusion_entities/バレルロール|バレルロール]]
-- [[allusion_entities/バーガー|バーガー]]
-- [[allusion_entities/バールのようなもの|バールのようなもの]]
-- [[allusion_entities/パエリア|パエリア]]
+- [[widx_authors/転生トラックだっ!|トラック]]
+- トリコロールカラー
+- トリック_オア_トリート
+- トリネコ
+- ドリアン
+- ドリームキャッチャー
+- ドーラン
+- [[entities/ナメクジ飛来神|ナメクジ]]
+- [[works/ニガヨモギ騎士団と巨木の女|ニガヨモギ]]
+- [[entities/ネズミー王国|ネズミ]]
+- ノートブック
+- ハバネロ
+- [[entities/地獄ハーレム|ハーレム]]
+- [[entities/バナナ魔法|バナナ]]
+- バリスタ
+- バルサミコ酢
+- バレルロール
+- [[widx_authors/【食鬼人バルガラッド】|バーガー]]
+- [[widx_authors/【バールのようなもの】|バールのようなもの]]
+- パエリア
 
 ### 共通06（20 件）
 
-- [[allusion_entities/パセリ|パセリ]]
-- [[allusion_entities/パンケーキ|パンケーキ]]
-- [[allusion_entities/ヒッチハイク|ヒッチハイク]]
-- [[allusion_entities/ヒーローごっこ|ヒーローごっこ]]
-- [[allusion_entities/ピクルス|ピクルス]]
-- [[allusion_entities/ピザ|ピザ]]
-- [[allusion_entities/ピッツァ|ピッツァ]]
-- [[allusion_entities/ピラニア|ピラニア]]
-- [[allusion_entities/ピーラー|ピーラー]]
-- [[allusion_entities/ファイプロ|ファイプロ]]
-- [[allusion_entities/ファストフード|ファストフード]]
-- [[allusion_entities/ファーストフード|ファーストフード]]
-- [[allusion_entities/フィギュア|フィギュア]]
-- [[allusion_entities/フェチ|フェチ]]
-- [[allusion_entities/フクロウ|フクロウ]]
-- [[allusion_entities/フグ|フグ]]
-- [[allusion_entities/フレイル|フレイル]]
-- [[allusion_entities/ブリーチ|ブリーチ]]
-- [[allusion_entities/ブルマー|ブルマー]]
-- [[allusion_entities/ブレザー|ブレザー]]
+- パセリ
+- [[works/パンケーキ|パンケーキ]]
+- ヒッチハイク
+- ヒーローごっこ
+- [[works/ピクルスを欠く|ピクルス]]
+- [[entities/女にはコピーとお茶くみしかやらせない|ピザ]]
+- ピッツァ
+- ピラニア
+- [[works/ピーラー|ピーラー]]
+- ファイプロ
+- [[works/猫の国由来のファーストフード|ファストフード]]
+- [[works/猫の国由来のファーストフード|ファーストフード]]
+- フィギュア
+- フェチ
+- フクロウ
+- フグ
+- フレイル
+- ブリーチ
+- ブルマー
+- ブレザー
 
 ### 共通07（20 件）
 
-- [[allusion_entities/ブービエ_ド_フランデル|ブービエ_ド_フランデル]]
-- [[allusion_entities/ホウレンソウ|ホウレンソウ]]
-- [[allusion_entities/ホワイトカレー|ホワイトカレー]]
-- [[allusion_entities/ボクシング|ボクシング]]
-- [[allusion_entities/ボーリング|ボーリング]]
-- [[allusion_entities/ポニーテール|ポニーテール]]
-- [[allusion_entities/マグロ|マグロ]]
-- [[allusion_entities/マタタビ|マタタビ]]
-- [[allusion_entities/マネージャー|マネージャー]]
-- [[allusion_entities/マルディ_グラ|マルディ_グラ]]
-- [[allusion_entities/マワシ|マワシ]]
-- [[allusion_entities/ミサンガ|ミサンガ]]
-- [[allusion_entities/メカジキ|メカジキ]]
-- [[allusion_entities/メガネ|メガネ]]
-- [[allusion_entities/モノクル|モノクル]]
-- [[allusion_entities/ヨーグルト|ヨーグルト]]
-- [[allusion_entities/ライオン|ライオン]]
-- [[allusion_entities/ラグビーボール|ラグビーボール]]
-- [[allusion_entities/ラップ音|ラップ音]]
-- [[allusion_entities/ルージュ|ルージュ]]
+- [[entities/ブービエ_ド_フランデル|ブービエ_ド_フランデル]]
+- ホウレンソウ
+- ホワイトカレー
+- [[works/リンさんの説教とボクシング|ボクシング]]
+- [[works/ゆらぎ学園ボーリング大会|ボーリング]]
+- [[widx_authors/前髪をポニテにしている男|ポニーテール]]
+- マグロ
+- [[entities/マタタビ|マタタビ]]
+- マネージャー
+- マルディ_グラ
+- マワシ
+- ミサンガ
+- メカジキ
+- [[entities/はれー!ときどきメガネ|メガネ]]
+- [[works/モノクル|モノクル]]
+- ヨーグルト
+- [[entities/ライオン|ライオン]]
+- ラグビーボール
+- ラップ音
+- [[topics/ヘレゼクシュかぜ|ルージュ]]
 
 ### 共通08（20 件）
 
-- [[allusion_entities/レオタード|レオタード]]
-- [[allusion_entities/レタス|レタス]]
-- [[allusion_entities/レモンサワー|レモンサワー]]
-- [[allusion_entities/ロケット花火|ロケット花火]]
-- [[allusion_entities/ロッククライミング|ロッククライミング]]
-- [[allusion_entities/ロリコン|ロリコン]]
-- [[allusion_entities/ロリショタ|ロリショタ]]
-- [[allusion_entities/ロリータコンプレックス|ロリータコンプレックス]]
-- [[allusion_entities/ヴィネグレットソース|ヴィネグレットソース]]
-- [[allusion_entities/一本背負い|一本背負い]]
-- [[allusion_entities/三つ子の魂百まで|三つ子の魂百まで]]
-- [[allusion_entities/三本締め|三本締め]]
-- [[allusion_entities/中二病|中二病]]
-- [[allusion_entities/中性洗剤|中性洗剤]]
-- [[allusion_entities/乾酪屋|乾酪屋]]
-- [[allusion_entities/井戸|井戸]]
-- [[allusion_entities/今川焼き|今川焼き]]
-- [[allusion_entities/修復 〔レストア〕|修復 〔レストア〕]]
-- [[allusion_entities/修正液|修正液]]
-- [[allusion_entities/出世魚|出世魚]]
+- レオタード
+- [[widx_authors/第1回8番(ζ)ソルキレウス・バッカンドーラ|レタス]]
+- レモンサワー
+- ロケット花火
+- ロッククライミング
+- ロリコン
+- ロリショタ
+- ロリータコンプレックス
+- ヴィネグレットソース
+- 一本背負い
+- 三つ子の魂百まで
+- 三本締め
+- 中二病
+- 中性洗剤
+- 乾酪屋
+- [[works/井戸作りの勝負と棍棒を持つ人物|井戸]]
+- 今川焼き
+- 修復 〔レストア〕
+- 修正液
+- 出世魚
 
 ### 共通09（20 件）
 
-- [[allusion_entities/剣道|剣道]]
-- [[allusion_entities/卓袱台返し|卓袱台返し]]
-- [[allusion_entities/同人板|同人板]]
-- [[allusion_entities/君子危うきに近寄らず|君子危うきに近寄らず]]
-- [[allusion_entities/味噌|味噌]]
-- [[allusion_entities/味噌ラーメン|味噌ラーメン]]
-- [[allusion_entities/味噌汁|味噌汁]]
-- [[allusion_entities/回転寿司|回転寿司]]
-- [[allusion_entities/回転焼き|回転焼き]]
-- [[allusion_entities/塩漬け|塩漬け]]
-- [[allusion_entities/大判焼き|大判焼き]]
-- [[allusion_entities/大豆|大豆]]
-- [[allusion_entities/天ぷら|天ぷら]]
-- [[allusion_entities/女子高生|女子高生]]
-- [[allusion_entities/好敵手|好敵手]]
-- [[allusion_entities/学ラン|学ラン]]
-- [[allusion_entities/学食制覇黄金伝説|学食制覇黄金伝説]]
-- [[allusion_entities/孫の手|孫の手]]
-- [[allusion_entities/尼さん萌え|尼さん萌え]]
-- [[allusion_entities/居合|居合]]
+- 剣道
+- 卓袱台返し
+- 同人板
+- 君子危うきに近寄らず
+- [[works/味噌|味噌]]
+- 味噌ラーメン
+- 味噌汁
+- 回転寿司
+- 回転焼き
+- 塩漬け
+- 大判焼き
+- [[entities/紀大豆|大豆]]
+- 天ぷら
+- [[widx_authors/女子高生|女子高生]]
+- 好敵手
+- 学ラン
+- 学食制覇黄金伝説
+- 孫の手
+- 尼さん萌え
+- 居合
 
 ### 共通10（20 件）
 
-- [[allusion_entities/山高帽|山高帽]]
-- [[allusion_entities/岡目八目|岡目八目]]
-- [[allusion_entities/思想ドラッグ|思想ドラッグ]]
-- [[allusion_entities/押しくら饅頭|押しくら饅頭]]
-- [[allusion_entities/日曜大工|日曜大工]]
-- [[allusion_entities/月見団子|月見団子]]
-- [[allusion_entities/木刀|木刀]]
-- [[allusion_entities/柳葉刀|柳葉刀]]
-- [[allusion_entities/桔梗|桔梗]]
-- [[allusion_entities/棒高跳び|棒高跳び]]
-- [[allusion_entities/水無月|水無月]]
-- [[allusion_entities/水煙草|水煙草]]
-- [[allusion_entities/流し雛|流し雛]]
-- [[allusion_entities/海苔|海苔]]
-- [[allusion_entities/消しゴム|消しゴム]]
-- [[allusion_entities/潜水服|潜水服]]
-- [[allusion_entities/炒めもの|炒めもの]]
-- [[allusion_entities/猿酒|猿酒]]
-- [[allusion_entities/獅子|獅子]]
-- [[allusion_entities/白魚|白魚]]
+- 山高帽
+- 岡目八目
+- 思想ドラッグ
+- [[works/押しくら饅頭|押しくら饅頭]]
+- 日曜大工
+- 月見団子
+- 木刀
+- 柳葉刀
+- 桔梗
+- 棒高跳び
+- 水無月
+- 水煙草
+- 流し雛
+- 海苔
+- 消しゴム
+- 潜水服
+- 炒めもの
+- 猿酒
+- 獅子
+- 白魚
 
 ### 共通11（20 件）
 
-- [[allusion_entities/相撲|相撲]]
-- [[allusion_entities/砲丸投|砲丸投]]
-- [[allusion_entities/福袋|福袋]]
-- [[allusion_entities/空心菜|空心菜]]
-- [[allusion_entities/空手|空手]]
-- [[allusion_entities/競馬新聞|競馬新聞]]
+- [[entities/相撲|相撲]]
+- 砲丸投
+- 福袋
+- 空心菜
+- [[works/砕覇空手|空手]]
+- 競馬新聞
 - [[allusion_entities/糸鋸|糸鋸]]
 - [[allusion_entities/紅葉|紅葉]]
 - [[allusion_entities/納豆|納豆]]

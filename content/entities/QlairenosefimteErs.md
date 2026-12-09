@@ -19,7 +19,7 @@ link_audit: "20261122T2100_l1en_deterministic"
 ### [[units/YJ-T095|YJ-T095]]
 
 物語スレッドにおいて、その中に名前だけが登場する作品名として言及されている。
-> 「物語スレッド（Qlairenose fim te Ers（4）の中に名前だけ）」 YJ-322:60
+> 「物語スレッド（Qlairenose fim te Ers（4）の中に名前だけ）」 [[full/YJ-T095#post-60|YJ-322:60]]
 
 ---
 

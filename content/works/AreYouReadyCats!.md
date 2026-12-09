@@ -12,7 +12,7 @@ link_audit: "P2全件実読判定→機械照合"
 
 # Are You Ready Cats！
 
-（作者: 言理の妖精語りて曰く、 ／ 類型: 歌詞 ／ 出典: [YJ-T025:65](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/025_必殺技・大魔法・特殊アイテム/p0055-0074.md)）
+（作者: 言理の妖精語りて曰く、 ／ 类型: 歌詞 ／ 出典: [YJ-T025:65](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/025_必殺技・大魔法・特殊アイテム/p0055-0074.md)）
 
 ## 冒頭（原文逐語・機械抽出）
 
@@ -41,6 +41,6 @@ link_audit: "P2全件実読判定→機械照合"
 > 
 
 
-→ 投稿元: [[full/YJ-T025/p1#post-65|YJ-T025:65]]
+→ 投稿元: [[full/YJ-T025#post-65|YJ-T025:65]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。
