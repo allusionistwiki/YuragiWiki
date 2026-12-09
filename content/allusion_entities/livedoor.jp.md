@@ -1,4 +1,5 @@
 ---
+tax_run: "20261205T2152_l1rca"
 title: "livedoor.jp"
 run: publish
 type: "ブランド・商品"

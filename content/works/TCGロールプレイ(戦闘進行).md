@@ -12,7 +12,7 @@ link_audit: "P2全件実読判定→機械照合"
 
 # TCGロールプレイ（戦闘進行）
 
-（作者: 言理の妖精語りて曰く、 ／ 類型: 劇中作品 ／ 出典: [YJ-T165:94](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/165_チャットログ保存スレッド/p0011-0183.md)）
+（作者: 言理の妖精語りて曰く、 ／ 类型: 劇中作品 ／ 出典: [YJ-T165:94](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/165_チャットログ保存スレッド/p0011-0183.md)）
 
 ## 冒頭（原文逐語・機械抽出）
 
@@ -41,6 +41,6 @@ link_audit: "P2全件実読判定→機械照合"
 > 
 
 
-→ 投稿元: [[full/YJ-T165/p1#post-94|YJ-T165:94]]
+→ 投稿元: [[full/YJ-T165#post-94|YJ-T165:94]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。

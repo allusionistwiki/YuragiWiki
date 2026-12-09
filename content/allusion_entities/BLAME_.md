@@ -1,4 +1,5 @@
 ---
+tax_run: "20261205T1432_l1rca"
 title: "BLAME!"
 run: publish
 type: "文学"

@@ -19,7 +19,7 @@ link_audit: "20261122T2100_l1en_deterministic"
 ### [[units/YJ-T059|YJ-T059]]
 
 作中の組織・集団名。主人公と敵対関係にある。
-> 「先代魔法少女戦隊GOYURAと敵対。」 YJ-T059:55
+> 「先代魔法少女戦隊GOYURAと敵対。」 [[full/YJ-T059|YJ-T059]]
 
 ---
 

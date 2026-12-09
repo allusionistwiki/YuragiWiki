@@ -1,4 +1,5 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "講談社BOX"
 run: publish
 type: "文学"

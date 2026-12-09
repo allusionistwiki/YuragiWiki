@@ -1,4 +1,5 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "ソード・ワールドRPG"
 run: publish
 type: "ゲーム・遊戯"

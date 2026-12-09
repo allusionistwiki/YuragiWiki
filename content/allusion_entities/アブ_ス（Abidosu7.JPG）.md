@@ -1,4 +1,5 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "アブ・ス（Abidosu7.JPG）"
 run: publish
 type: "地理"

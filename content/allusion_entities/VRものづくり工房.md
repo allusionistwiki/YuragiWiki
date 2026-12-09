@@ -1,4 +1,5 @@
 ---
+tax_run: "20261205T2152_l1rca"
 title: "VRものづくり工房"
 run: publish
 type: "地理"

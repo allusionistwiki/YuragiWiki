@@ -1,4 +1,5 @@
 ---
+tax_run: "20261205T2152_l1rca"
 title: "Ustream"
 run: publish
 type: "ブランド・商品"

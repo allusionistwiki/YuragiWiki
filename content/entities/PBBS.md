@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1219_l1rc"
-system: "メタ・創作活動/メタ・コミュニティ/作中用語"
+system: "メタ・創作活動/メタ・コミュニティ/世界構造論"
 class: "メタ・外界/メタ・外界/謎の卵の成長記録"
 world: "メタ・コミュニティ"
 subtype: "参加者活動"
@@ -34,11 +34,3 @@ link_audit: "20261122T2100_l1en_deterministic"
 - [[works/劇台本協議|劇台本協議]]
 - [[works/猫の声|猫の声]]
 - [[works/跨祈ワクチン試用版|跨祈ワクチン試用版]]
-
-## 対応する実世界参照（allusion 側）
-
-- [[allusion_entities/PBBS|PBBS]]（同義の実世界参照ページ）
-
-## 同一名（別面）
-
-実世界参照面に同一名の独立記事: [[allusion_entities/PBBS|PBBS]]（作中作面と実世界参照面の住み分け）

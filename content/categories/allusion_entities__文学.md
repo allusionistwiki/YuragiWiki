@@ -491,7 +491,7 @@ run: publish
 - [[allusion_entities/兎に角|兎に角]]
 - [[allusion_entities/八っつぁん|八っつぁん]]
 - [[allusion_entities/八橋|八橋]]
-- [[allusion_entities/内田百輭|内田百]]
+- [[allusion_entities/内田百輭|内田百輭]]
 - [[allusion_entities/円卓|円卓]]
 - [[allusion_entities/円卓の騎士|円卓の騎士]]
 - [[allusion_entities/円環少女|円環少女]]

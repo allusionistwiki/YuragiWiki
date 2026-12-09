@@ -1,4 +1,6 @@
 ---
+tax_run: "20261205T1121_l1map"
+world: "キュトス世界"
 title: "UL-79Aファイバー"
 run: publish
 type: "科学・技術"

@@ -1,4 +1,5 @@
 ---
+tax_run: "20261205T1346_l1rca"
 title: "戦車 (The Chariot)"
 run: publish
 type: "神話・宗教"

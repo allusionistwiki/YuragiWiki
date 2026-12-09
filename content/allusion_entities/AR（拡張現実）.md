@@ -1,4 +1,5 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "AR（拡張現実）"
 run: publish
 type: "科学・技術"

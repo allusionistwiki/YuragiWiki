@@ -1,4 +1,6 @@
 ---
+tax_run: "20261205T1121_l1map"
+world: "横断・普遍"
 title: "Gramr"
 run: publish
 type: "文学"

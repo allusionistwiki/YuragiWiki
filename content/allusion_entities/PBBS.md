@@ -1,4 +1,6 @@
 ---
+tax_run: "20261205T2152_l1rca"
+world: "メタ・コミュニティ"
 title: "PBBS"
 run: publish
 type: "ブランド・商品"

@@ -1,4 +1,5 @@
 ---
+tax_run: "20261205T2152_l1rca"
 title: "HAND OF GLORY"
 run: publish
 type: "ゲーム・遊戯"

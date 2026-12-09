@@ -1,4 +1,5 @@
 ---
+tax_run: "20261205T1121_l1map"
 title: "赤枝の騎士団 (The Red Branch Champions)"
 run: publish
 type: "神話・宗教"
