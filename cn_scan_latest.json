@@ -1,21 +1,15 @@
 {
- "scanned_files": 22491,
- "cn_total": 6745,
- "cn_strict_total": 6464,
- "non_jis_rare_total": 281,
+ "scanned_files": 22012,
+ "cn_total": 6409,
+ "cn_strict_total": 6149,
+ "non_jis_rare_total": 260,
  "char_counts": {
-  "鄴": 1,
-  "别": 3,
-  "种": 3,
-  "�": 156,
-  "处": 1,
-  "鄱": 1,
-  "捥": 5,
-  "类": 6447,
+  "�": 148,
+  "捥": 4,
   "哪": 3,
   "吒": 3,
   "唫": 2,
-  "🍆": 2,
+  "🍆": 1,
   "睪": 7,
   "祅": 2,
   "螕": 14,
@@ -26,8 +20,8 @@
   "俱": 2,
   "搔": 2,
   "剝": 2,
-  "徯": 4,
-  "变": 2,
+  "徯": 3,
+  "变": 1,
   "ゔ": 10,
   "𠀋": 1,
   "ㄈ": 2,
@@ -45,11 +39,7 @@
   "類": 2,
   "唎": 2,
   "漚": 1,
-  "龙": 1,
-  "护": 1,
-  "說": 1,
-  "赖": 1,
-  "战": 2,
+  "类": 6137,
   "质": 2,
   "纪": 1,
   "华": 1,
@@ -62,6 +52,7 @@
   "绍": 1,
   "观": 1,
   "纳": 1,
+  "战": 1,
   "场": 1
  },
  "top_files": [
@@ -102,10 +93,6 @@
    "hits": 6
   },
   {
-   "file": "works\\ゆらぎ.md",
-   "hits": 5
-  },
-  {
    "file": "works\\フィリスとナタク.md",
    "hits": 5
   },
@@ -126,10 +113,6 @@
    "hits": 4
   },
   {
-   "file": "works\\fragments_of_penguin.md",
-   "hits": 4
-  },
-  {
    "file": "works\\中華的鉄人.md",
    "hits": 4
   },
@@ -144,9 +127,17 @@
   {
    "file": "full\\YJ-T051\\p4.md",
    "hits": 3
+  },
+  {
+   "file": "works\\妖刀_2.md",
+   "hits": 3
+  },
+  {
+   "file": "works\\猫クラッカー.md",
+   "hits": 3
   }
  ],
- "files_with_hits": 6502,
+ "files_with_hits": 6179,
  "method": "cn_gate._CN_STRICT + cp932 round-trip; frontmatter+quoted(nested)+fenced/inline code+html comments/tags+URL+[[wiki]]+md link targets stripped; JP_SHARED excluded",
- "scanned_at": "2026-12-09 13:57:41"
+ "scanned_at": "2026-12-09 14:44:26"
 }

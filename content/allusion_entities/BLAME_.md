@@ -3,7 +3,7 @@ title: "BLAME!"
 run: publish
 type: "文学"
 class: "文学/文学/共通00"
-system: "実世界参照・文学/現代系/漫画作品"
+system: "実世界参照・文学/現代系/カプリコーン時代"
 ---
 
 # BLAME!（実世界参照 実体）

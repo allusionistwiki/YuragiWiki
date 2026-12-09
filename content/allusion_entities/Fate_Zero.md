@@ -3,7 +3,7 @@ title: "Fate/Zero"
 run: publish
 type: "文学"
 class: "文学/文学/共通00"
-system: "実世界参照・文学/現代系/特異現象"
+system: "実世界参照・文学/現代系/エセ著作権事件簿"
 ---
 
 # Fate/Zero（実世界参照 実体）
