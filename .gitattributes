@@ -1,2 +1,4 @@
 * -text
 
+content/*.md merge=lf
+content/index.md merge=lf
