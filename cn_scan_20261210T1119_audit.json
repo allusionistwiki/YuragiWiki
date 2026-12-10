@@ -1,0 +1,28 @@
+{
+ "run_id": "cn_scan_20261210T1119_audit",
+ "ts": "20261210T1119",
+ "scanned_files": 22491,
+ "cn_total": 2,
+ "cn_strict_total": 0,
+ "non_jis_rare_total": 2,
+ "warn_de_total": 22878,
+ "char_counts": {
+  "輭": 1,
+  "睪": 1
+ },
+ "top_files": [
+  [
+   1,
+   "entities_map\\index.md"
+  ],
+  [
+   1,
+   "allusion_entities\\index.md"
+  ]
+ ],
+ "prev_run": {
+  "id": "cn_scan_20261210T1041_audit",
+  "cn_total": 6479
+ },
+ "method": "cn_gate.find_cn (cp932 round-trip + JP_SHARED whitelist), quotes and excluded, quotes and JP-shared 的了叶马乌风飞书东车 excluded"
+}
