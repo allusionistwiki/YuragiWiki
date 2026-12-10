@@ -1,0 +1,124 @@
+{
+ "scanned_files": 22491,
+ "cn_total": 6476,
+ "cn_strict_total": 6476,
+ "non_jis_rare_total": 6476,
+ "char_counts": {
+  "别": 3,
+  "种": 3,
+  "处": 1,
+  "类": 6447,
+  "变": 2,
+  "赖": 1,
+  "护": 1,
+  "战": 2,
+  "质": 2,
+  "纪": 1,
+  "华": 1,
+  "锅": 1,
+  "记": 1,
+  "显": 1,
+  "纤": 1,
+  "维": 1,
+  "压": 1,
+  "蹰": 2,
+  "绍": 1,
+  "观": 1,
+  "纳": 1,
+  "场": 1
+ },
+ "top_files": [
+  [
+   5,
+   "works\\偶然の三女神.md"
+  ],
+  [
+   4,
+   "works\\観測庁_2.md"
+  ],
+  [
+   4,
+   "works\\中華的鉄人.md"
+  ],
+  [
+   4,
+   "works\\ゆらぎ.md"
+  ],
+  [
+   3,
+   "works\\魔法少女必殺鎖鎌.md"
+  ],
+  [
+   2,
+   "works\\大長虫.md"
+  ],
+  [
+   2,
+   "works\\けっこんしたい_ダイコン.md"
+  ],
+  [
+   1,
+   "works\\龍牢会.md"
+  ],
+  [
+   1,
+   "works\\龍滅者.md"
+  ],
+  [
+   1,
+   "works\\齧る四肢.md"
+  ],
+  [
+   1,
+   "works\\鼠の秩序均一化.md"
+  ],
+  [
+   1,
+   "works\\黙示録(アポカリプス)の定義.md"
+  ],
+  [
+   1,
+   "works\\黒騎士ディーアンシー.md"
+  ],
+  [
+   1,
+   "works\\黒竜ディスタングスの生い立ち.md"
+  ],
+  [
+   1,
+   "works\\黒田速投.md"
+  ],
+  [
+   1,
+   "works\\黒猫_2.md"
+  ],
+  [
+   1,
+   "works\\黒江リタ.md"
+  ],
+  [
+   1,
+   "works\\黒歌子病.md"
+  ],
+  [
+   1,
+   "works\\黒川教授.md"
+  ],
+  [
+   1,
+   "works\\黒の碑文.md"
+  ]
+ ],
+ "files_with_hits": 6459,
+ "method": "Unihan kSimplifiedVariant targets (Unicode 16.0.0) minus JP_SHARED(的了叶马乌风飞书东车); frontmatter+quoted(nested)+fenced/inline code+html comments/tags+URL+[[wiki]]+md link targets stripped",
+ "scanned_at": "2026-12-11 03:14:55",
+ "verdict": "CN_MIX_DETECTED",
+ "baseline": "0 hits 2026-12-11T01:16（HEAD 0de7ccf88 v85）。検出は v86/v87 再生成レーンの worktree 内容、HEAD 0de7ccf88 側は 0（git grep 类型 HEAD=0 files）",
+ "classification": {
+  "TEMPLATE_LABEL": "works ページ冒頭ヘッダ『／ 类型: …』6446 行（全 works 1 行/頁）。publisher build_yuragi_works.py テンプレは『類型』で正字 → 类型 は上流生成物のラベル混入。publish 前の生成物側修正必要",
+  "BOILER_LABEL": "『作中创作面と実世界参照面』boilerplate 250 行（entities/*.md 1 行/頁）＋索引ラベル『种族』7 行（entities_index/quality_layer/stats）＋『实体ページ』1 行（quality_layer）。publish_yuragi_site.py / classify_yuragi_system_merge.py 内のラベル定数に簡体字混入（grep 実測）",
+  "LLM_PROSE_MIX": "works 掲載文脈 7 行（说明/依赖/守护/战斗・食物纤维/压制・酱妹/闇锅・性质・介绍观測庁起源/纳豆/刺客・宣战/登场）＋ entities 記述 7 行（别名×3・处于・类型: 観点・创作×3）＝生成プロース簡体字混入 14 行。CN_CHAR ゲート（cn_gate）未通過の产物",
+  "RAW_EXCERPT": "full/YJ-T055/p1『变化』・full/YJ-T081/p5『踟蹰』は原文逐語（スレッド原文）で対応 works 引用行と全文一致 → 混入非該当（原文引用は除外対象、スキャンの引用除外が full 頁に未適用）"
+ },
+ "chain_state": "chain_v87 live（03:24 laneT cross-links→linkfix 2 目、publish 済）。このまま qbuild→commit/push で CN 混入内容が site に push される。chain に CN ゲートなし（chain_v87.sh に cn 照合なし）。chain 側への再提出が必要"
+}
