@@ -3,7 +3,7 @@ title: "Mixi"
 run: publish
 type: "ブランド・商品"
 class: "ブランド・商品/ブランド・商品/共通01"
-system: "実世界参照・ブランド/現代系/SNS"
+system: "実世界参照・ブランド/現代系/同系91"
 ---
 
 # Mixi（実世界参照 実体）

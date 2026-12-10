@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "人物/現代系/Code：Hi-chan."
+system: "人物/メタ・コミュニティ/木村さなえ"
 class: "設定資料/人物設定/共通12"
 title: "ロントラ（Lon-To−Ra）"
 work: "ロントラ（Lon-To−Ra）"

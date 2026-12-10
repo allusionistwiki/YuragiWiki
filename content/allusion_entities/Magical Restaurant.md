@@ -3,7 +3,7 @@ title: "Magical Restaurant"
 run: publish
 type: "文学"
 class: "文学/文学/共通01"
-system: "実世界参照・文学/現代系/四十四士"
+system: "実世界参照・文学/現代系/同系91"
 ---
 
 # Magical Restaurant（実世界参照 実体）

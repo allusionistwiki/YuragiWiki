@@ -3,7 +3,7 @@ title: "Trading Card Game (TCG)"
 run: publish
 type: "ゲーム・遊戯"
 class: "ゲーム・遊戯/ゲーム・遊戯/共通02"
-system: "実世界参照・ゲーム/現代系/カードゲーム・TCG"
+system: "実世界参照・ゲーム/現代系/同系92"
 ---
 
 # Trading Card Game (TCG)（実世界参照 実体）

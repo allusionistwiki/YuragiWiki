@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "物語・文学/横断・普遍/言語と世界の対話"
+system: "物語・文学/横断・普遍/同系92"
 class: "物語/世界の終わり/g0"
 title: "狂精L.A.Philの編集権"
 work: "狂精L.A.Philの編集権"

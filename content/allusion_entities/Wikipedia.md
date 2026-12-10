@@ -3,7 +3,7 @@ title: "Wikipedia"
 run: publish
 type: "社会・制度"
 class: "社会・制度/社会・制度/共通01"
-system: "実世界参照・社会/現代系/インターネット掲示板"
+system: "実世界参照・社会/現代系/同系91"
 ---
 
 # Wikipedia（実世界参照 実体）

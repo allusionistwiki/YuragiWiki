@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "組織・勢力/キュトス世界/G.R.I.M"
+system: "組織・勢力/キュトス世界/同系100"
 class: "設定資料/組織・勢力設定/G.R.I.M"
 title: "G.R.I.M"
 work: "G.R.I.M"

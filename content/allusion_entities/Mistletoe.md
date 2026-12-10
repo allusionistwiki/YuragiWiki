@@ -3,7 +3,7 @@ title: "Mistletoe"
 run: publish
 type: "生活"
 class: "生活/生活/共通00"
-system: "実世界参照・生活/現代系/武器語源"
+system: "実世界参照・生活/現代系/同系90"
 ---
 
 # Mistletoe（実世界参照 実体）

@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "物語・文学/キュトス世界/言理の妖精語りて曰く"
+system: "物語・文学/キュトス世界/同系120"
 class: "韻文/歌曲・歌詞スレ/共通01"
 title: "硝失した紀事-Asheszero-"
 work: "硝失した紀事-Asheszero-"

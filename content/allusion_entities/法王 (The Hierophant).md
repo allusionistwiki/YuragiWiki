@@ -3,7 +3,7 @@ title: "法王 (The Hierophant)"
 run: publish
 type: "神話・宗教"
 class: "神話・宗教/神話・宗教/共通20"
-system: "実世界参照・神話/現代系/占術神秘学"
+system: "実世界参照・神話/現代系/同系111"
 ---
 
 # 法王 (The Hierophant)（実世界参照 実体）

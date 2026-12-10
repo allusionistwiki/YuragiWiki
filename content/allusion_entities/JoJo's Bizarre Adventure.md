@@ -3,7 +3,7 @@ title: "JoJo's Bizarre Adventure"
 run: publish
 type: "文学"
 class: "文学/文学/ジョジョの奇妙な冒険"
-system: "実世界参照・文学/現代系/少年漫画"
+system: "実世界参照・文学/現代系/同系90・02"
 ---
 
 # JoJo's Bizarre Adventure（実世界参照 実体）

@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "地理・場所/メタ・コミュニティ/洞窟ダンジョン"
+system: "地理・場所/メタ・コミュニティ/PUNGEON"
 class: "設定資料/場所・地域設定/PUNGEON"
 title: "超絶の究極ダンジョンPUNGEON"
 work: "超絶の究極ダンジョンPUNGEON"
