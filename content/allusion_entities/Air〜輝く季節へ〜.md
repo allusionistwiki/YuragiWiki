@@ -3,7 +3,7 @@ title: "Air〜輝く季節へ〜"
 run: publish
 type: "ゲーム・遊戯"
 class: "ゲーム・遊戯/ゲーム・遊戯/共通00"
-system: "実世界参照・ゲーム/現代系/その他RPG"
+system: "実世界参照・ゲーム/現代系/TRPG"
 ---
 
 # Air〜輝く季節へ〜（実世界参照 実体）

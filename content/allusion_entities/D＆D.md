@@ -3,7 +3,7 @@ title: "D&D"
 run: publish
 type: "ゲーム・遊戯"
 class: "ゲーム・遊戯/ゲーム・遊戯/共通00"
-system: "実世界参照・ゲーム/現代系/その他RPG"
+system: "実世界参照・ゲーム/現代系/TRPG"
 ---
 
 # D&D（実世界参照 実体）
