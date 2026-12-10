@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "メタ・創作活動/メタ・コミュニティ/TCG要素・02"
+system: "メタ・創作活動/メタ・コミュニティ/TCG対戦戦略"
 class: "設定資料/TCG・ゲーム設定/TCG"
 title: "TCG風物語連動ゲーム案"
 work: "TCG風物語連動ゲーム案"

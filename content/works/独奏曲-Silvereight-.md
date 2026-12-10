@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "メタ・創作活動/メタ・コミュニティ/同系95・02"
+system: "メタ・創作活動/メタ・コミュニティ/独奏曲-Silvereight-"
 class: "韻文/歌曲・歌詞スレ/共通01"
 title: "独奏曲-Silver eight-"
 work: "独奏曲-Silver eight-"
