@@ -1,70 +1,36 @@
 ---
-
 tax_run: "20261205T1340_l1rcw"
-
 system: "メタ・創作活動/メタ・コミュニティ/ゆらぎラジオ"
-
 class: "メタ・議論/ゆらぎラジオ/共通00"
-
 subtype: "随筆"
-
 title: "無題_niv"
-
 work: "無題"
-
 author: "Niv"
-
 type: "メタ・議論"
-
 chains: 5
-
 run: 20261121T0743_l1works
-
 link_audit: "20261121T0743_l1works"
-
 ---
-
-
 
 # 無題
 
-
-
 （作者: Niv ／ 類型: その他創作 ／ 収録群: 5）
-
-
 
 ## ゆらぎラジオ（YJ-T107） 群 g126
 
-
-
 - 話題: 片耳ゴッホねこ
-
 - 掲載文脈: 記述投稿で片耳ゴッホとねこを結び付け、題を出す。
-
-
 
 **225** Niv 2007-04-01T01:39:28+09:00 [#225](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T107/p3#post-225)
 
-
-
 【片耳ゴッホねこ】
-
-
 
 ## 神話企画部（YJ-T108） 群 g087
 
-
-
 - 話題: —
-
 - 掲載文脈: Nivが自分の催しを宣伝し参加者と締切を案内する。
 
-
-
 **187** Niv 2007-06-20T21:52:09+09:00 [#187](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T108/p2#post-187)
-
-
 
 http://flicker.g.hatena.ne.jp/Niv-Mizzet/20070618/p1
 
@@ -84,21 +50,12 @@ http://flicker.g.hatena.ne.jp/Niv-Mizzet/20070618/p1
 
 投稿数が多すぎた場合、途中で締め切る場合もあります。
 
-
-
 ## ゆらぎ実況スレッド4（YJ-T174） 群 g192
 
-
-
 - 話題: —
-
 - 掲載文脈: Nivが掲示板の書き込みを百冊の食い違う本棚にたとえる記述投稿
 
-
-
 **293** Niv 2007-07-28T22:56:37+09:00 [#293](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T174/p3#post-293)
-
-
 
 本が100冊あってそのすべてで世界観が食い違ってても誰も気にしない、というのを、
 
@@ -110,21 +67,12 @@ http://flicker.g.hatena.ne.jp/Niv-Mizzet/20070618/p1
 
 統一した世界観じゃなくてアレの本棚を作ってる感じ。
 
-
-
 ## ゆらぎ実況スレッド3（YJ-T175） 群 g265
 
-
-
 - 話題: —
-
 - 掲載文脈: Nivがボブ・ロスの教えで人生の失敗を肯定する記述投稿
 
-
-
 **647** Niv 2007-06-24T01:30:20+09:00 [#647](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T175/p7#post-647)
-
-
 
 確かに守り守りみたいな雰囲気はちょっとありますね。
 
@@ -144,21 +92,12 @@ http://flicker.g.hatena.ne.jp/Niv-Mizzet/20070618/p1
 
 人生に失敗などありません。金ないしもてないし根暗だけどヘッチャラ。ぜんぶ楽しいハプニング。
 
-
-
 ## ゆらぎ実況スレッド3（YJ-T175） 群 g296
 
-
-
 - 話題: —
-
 - 掲載文脈: Nivがセラティスやクレアノーズの参戦構成を記述する
 
-
-
 **756** Niv 2007-06-24T23:02:06+09:00 [#756](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T175/p8#post-756)
-
-
 
 ポーン　　前列右：救世の少女セラティス　前列左：二刀無双　宵　後列：空虚公クレアノーズ
 
@@ -209,4 +148,3 @@ UG774　前列右　ナプラサプラス　前列左　シェロン　後列　
 
 
 nyancy1011 前列：救世の少女セラティス 後列右：忌み人メクセト 後列左：陽輝妃レストロオセ
-

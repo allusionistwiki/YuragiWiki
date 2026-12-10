@@ -14,7 +14,7 @@ system: "実世界参照・ゲーム/現代系/MTG"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「http://flicker.g.hatena.ne.jp/Niv-Mizzet/20071102/p1」 YJ-T166:470
+> 「http://flicker.g.hatena.ne.jp/Niv-Mizzet/20071102/p1」 [[full/YJ-T166#post-470|YJ-T166:470]]
 
 ---
 

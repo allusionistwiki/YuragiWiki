@@ -14,7 +14,7 @@ Keyの恋愛アドベンチャーゲーム作品名として、Kanon・Airと共
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「KanonもAirも（あとOneも）とても古いのに」 YJ-T171:139
+> 「KanonもAirも（あとOneも）とても古いのに」 [[full/YJ-T171#post-139|YJ-T171:139]]
 
 ---
 

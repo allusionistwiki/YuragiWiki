@@ -14,7 +14,7 @@ system: "実世界参照・文学/現代系/SF小説"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「2008/春 DRAGON BUSTER」 YJ-T166:314
+> 「2008/春 DRAGON BUSTER」 [[full/YJ-T166#post-314|YJ-T166:314]]
 
 ---
 

@@ -14,7 +14,7 @@ system: "実世界参照・社会/現代系/行政機関"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「tp://www.mext.go.jp/programin/share/?share_id=e03a39155725d3e875de0a04c72bb8ca」 YJ-T039:187
+> 「tp://www.mext.go.jp/programin/share/?share_id=e03a39155725d3e875de0a04c72bb8ca」 [[full/YJ-T039#post-187|YJ-T039:187]]
 
 ---
 

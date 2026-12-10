@@ -16,11 +16,11 @@ RMTが規約違反である実在オンラインゲームとしてFF11を明示�
 
 ### [[allusions/YJ-T132|YJ-T132]]
 
-> 「http://www5.plala.or.jp/SQR/ff11/archives/special/rmt.htmlによるとFF１１では規約違反にあたるそうです。」 YJ-T132:9
+> 「http://www5.plala.or.jp/SQR/ff11/archives/special/rmt.htmlによるとFF１１では規約違反にあたるそうです。」 [[full/YJ-T132#post-9|YJ-T132:9]]
 
 ### [[allusions/YJ-T135|YJ-T135]]
 
-> 「どう見てもアマンとノルドールじゃないか。しかもご丁寧にAvloniaなんて名前つけやがって」 YJ-T135:124
+> 「どう見てもアマンとノルドールじゃないか。しかもご丁寧にAvloniaなんて名前つけやがって」 [[full/YJ-T135#post-124|YJ-T135:124]]
 
 ---
 

@@ -24,11 +24,11 @@ system: "実世界参照・ゲーム/現代系/ゲーム作品群"
 
 ### [[allusions/YJ-T074|YJ-T074]]
 
-> 「積んである『Forest』や」 YJ-T074:13
+> 「積んである『Forest』や」 [[full/YJ-T074#post-13|YJ-T074:13]]
 
 ### [[allusions/YJ-T160|YJ-T160]]
 
-> 「とか言うとForestやひぐらしみたいな。」 YJ-T160:73
+> 「とか言うとForestやひぐらしみたいな。」 [[full/YJ-T160#post-73|YJ-T160:73]]
 
 ---
 

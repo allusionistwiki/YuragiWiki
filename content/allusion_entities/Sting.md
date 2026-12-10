@@ -14,7 +14,7 @@ system: "実世界参照・ブランド/現代系/Webサービス"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「http://www.sting.co.jp/riviera/psp/system/index.htm」 YJ-T107:364
+> 「http://www.sting.co.jp/riviera/psp/system/index.htm」 [[full/YJ-T107#post-364|YJ-T107:364]]
 
 ---
 

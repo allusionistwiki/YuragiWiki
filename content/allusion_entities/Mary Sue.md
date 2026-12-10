@@ -14,7 +14,7 @@ system: "実世界参照・文学/現代系/文学作品"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「rusymareでMary Sueのアナグラム」 YJ-T137:208
+> 「rusymareでMary Sueのアナグラム」 [[full/YJ-T137#post-208|YJ-T137:208]]
 
 ---
 

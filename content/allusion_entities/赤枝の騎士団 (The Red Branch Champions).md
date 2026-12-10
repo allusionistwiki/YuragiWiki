@@ -14,7 +14,7 @@ system: "実世界参照・神話/現代系/ケルト神話"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「赤枝の騎士団(The Red Branch Champions)というものもあったらしい。」 YJ-T136:522
+> 「赤枝の騎士団(The Red Branch Champions)というものもあったらしい。」 [[full/YJ-T136#post-522|YJ-T136:522]]
 
 ---
 

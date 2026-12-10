@@ -14,7 +14,7 @@ system: "実世界参照・ゲーム/現代系/実在ゲーム作品"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「Hammer of Witch-kingsによって回収・隠蔽されたからであろう。」 YJ-T031:113
+> 「Hammer of Witch-kingsによって回収・隠蔽されたからであろう。」 [[full/YJ-T031#post-113|YJ-T031:113]]
 
 ---
 

@@ -1,50 +1,26 @@
 ---
-
 tax_run: "20261205T1121_l1map"
-
 system: "メタ・創作活動/メタ・コミュニティ/無題"
-
 class: "物語/物語スレッド/共通10"
-
 title: "無題_qlairenose_fim_te_ers_9"
-
 work: "無題"
-
 author: "Qlairenose fim te Ers（9）"
-
 type: "物語"
-
 chains: 1
-
 run: 20261121T0743_l1works
-
 link_audit: "20261121T0743_l1works"
-
 ---
-
-
 
 # 無題
 
-
-
 （作者: Qlairenose fim te Ers（9） ／ 類型: 短編・小説 ／ 収録群: 1）
-
-
 
 ## 物語スレッド（YJ-T089） 群 g064
 
-
-
 - 話題: —
-
 - 掲載文脈: 記述投稿：アルセスがアコロアトの幻影計略に嵌まり腕を斬られる創作。
 
-
-
 **65** Qlairenose fim te Ers（9） 2006-08-09T00:29:18+09:00 [#65](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T089/#post-65)
-
-
 
 鮮血が飛散する。アルセスの槍はクレアノーズが突き出した右腕の掌から骨を粉砕して肘先までを貫いていた。クレアノーズが左手で持った刀を翳し、振り子を眼前に持ってくる。
 
@@ -211,4 +187,3 @@ link_audit: "20261121T0743_l1works"
 
 
 しかし、無常にも刃は振り下ろされる。クレアノーズの哄笑を耳に、アルセスは歯を食いしばって目を閉じた。
-

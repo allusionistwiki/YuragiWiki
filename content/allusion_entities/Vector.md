@@ -14,7 +14,7 @@ system: "実世界参照・科学/現代系/情報通信"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「ttp://www.vector.co.jp/soft/win95/game/se429490.html」 YJ-T172:133
+> 「ttp://www.vector.co.jp/soft/win95/game/se429490.html」 [[full/YJ-T172#post-133|YJ-T172:133]]
 
 ---
 

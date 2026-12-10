@@ -24,20 +24,20 @@ Internet Explorerは、作中において実世界のウェブブラウザとし
 
 ### [[allusions/YJ-T031|YJ-T031]]
 
-> 「何たることだInternet Explorerよ。お前ではあのファイルを落せないだと？」 YJ-T031:139
+> 「何たることだInternet Explorerよ。お前ではあのファイルを落せないだと？」 [[full/YJ-T031#post-139|YJ-T031:139]]
 
 ### [[allusions/YJ-T078|YJ-T078]]
 
-> 「青空がIEだとレイアウトぐちゃぐちゃな件」 YJ-T078:183
-> 「多分ユビーネ氏はアンチIEの熱狂的信徒。」 YJ-T078:184
+> 「青空がIEだとレイアウトぐちゃぐちゃな件」 [[full/YJ-T078#post-183|YJ-T078:183]]
+> 「多分ユビーネ氏はアンチIEの熱狂的信徒。」 [[full/YJ-T078#post-184|YJ-T078:184]]
 
 ### [[allusions/YJ-T125|YJ-T125]]
 
-> 「今日の天気から推測して、Internet Explorerを使っていると思うことにします。」 YJ-T125:28
+> 「今日の天気から推測して、Internet Explorerを使っていると思うことにします。」 [[full/YJ-T125#post-28|YJ-T125:28]]
 
 ### [[allusions/YJ-T162|YJ-T162]]
 
-> 「普通にIE使ってます」 YJ-T162:599
+> 「普通にIE使ってます」 [[full/YJ-T162#post-599|YJ-T162:599]]
 
 ---
 

@@ -1,50 +1,26 @@
 ---
-
 tax_run: "20261205T1121_l1map"
-
 system: "物語・文学/メタ・コミュニティ/悪魔地獄"
-
 class: "物語/物語スレッド/共通10"
-
 title: "無題_qlairenose_fim_te_ers_3"
-
 work: "無題"
-
 author: "Qlairenose fim te Ers（3）"
-
 type: "物語"
-
 chains: 1
-
 run: 20261121T0743_l1works
-
 link_audit: "20261121T0743_l1works"
-
 ---
-
-
 
 # 無題
 
-
-
 （作者: Qlairenose fim te Ers（3） ／ 類型: 短編・小説 ／ 収録群: 1）
-
-
 
 ## 物語スレッド（YJ-T089） 群 g055
 
-
-
 - 話題: —
-
 - 掲載文脈: 対話で、クレアノーズが妹ワレリィと最後の親愛を交わし出撃する。
 
-
-
 **56** Qlairenose fim te Ers（3） 2006-08-06T22:37:40+09:00 [#56](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T089/#post-56)
-
-
 
 「クレア姉様88」
 
@@ -199,4 +175,3 @@ link_audit: "20261121T0743_l1works"
 
 
 そして見た。　　　空中に、少年が立っていた。
-

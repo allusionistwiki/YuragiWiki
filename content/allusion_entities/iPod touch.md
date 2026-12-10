@@ -14,7 +14,7 @@ system: "実世界参照・ブランド/現代系/iPod"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「今年の冬にipod touchに変える」 YJ-T171:323
+> 「今年の冬にipod touchに変える」 [[full/YJ-T171#post-323|YJ-T171:323]]
 
 ---
 

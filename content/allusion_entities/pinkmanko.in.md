@@ -14,7 +14,7 @@ system: "実世界参照・ブランド/現代系/Webサービス"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「薫桜子pinkmanko.in」 YJ-T105:1
+> 「薫桜子pinkmanko.in」 [[full/YJ-T105#post-1|YJ-T105:1]]
 
 ---
 

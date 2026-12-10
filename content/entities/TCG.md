@@ -48,6 +48,13 @@ PHAEDRA氏（原文ではPHAERRAと表記される箇所あり）が主催する
 
 - [[entities/スロウリィ|スロウリィ]]（共起 2 篇）
 - [[entities/セラティス|セラティス]]（共起 2 篇）
+## 対応する実世界参照（allusion 側）
+
+- [[allusion_entities/TCG|TCG]]（同義の実世界参照ページ）
+
+## 同一名（別面）
+
+実世界参照面に同一名の独立記事: [[allusion_entities/TCG|TCG]]（作中作面と実世界参照面の住み分け）
 
 ## 言及篇
 
@@ -110,11 +117,3 @@ PHAEDRA氏（原文ではPHAERRAと表記される箇所あり）が主催する
 - [[works/【TCG】【神】ああああ|【TCG】【神】ああああ]]
 
 （全 349 作品・全一覧は[[entities_map/index|実体索引 体系版]]参照）
-
-## 対応する実世界参照（allusion 側）
-
-- [[allusion_entities/TCG|TCG]]（同義の実世界参照ページ）
-
-## 同一名（別面）
-
-実世界参照面に同一名の独立記事: [[allusion_entities/TCG|TCG]]（作中作面と実世界参照面の住み分け）

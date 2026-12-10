@@ -24,12 +24,12 @@ MMOは、作中において大規模多人数同時参加型オンラインゲ�
 
 ### [[allusions/YJ-T025|YJ-T025]]
 
-> 「MMO【魚人大戦】には、二種類の特殊通貨がある」 YJ-T025:395
+> 「MMO【魚人大戦】には、二種類の特殊通貨がある」 [[full/YJ-T025#post-395|YJ-T025:395]]
 
 ### [[allusions/YJ-T143|YJ-T143]]
 
-> 「「パンゲオン・ザ・ダンジョンってMMOですか？」」 YJ-T143:8
-> 「Massive Multi-player Onlineという意味でMMOだ。」 YJ-T143:9
+> 「「パンゲオン・ザ・ダンジョンってMMOですか？」」 [[full/YJ-T143#post-8|YJ-T143:8]]
+> 「Massive Multi-player Onlineという意味でMMOだ。」 [[full/YJ-T143#post-9|YJ-T143:9]]
 
 ---
 

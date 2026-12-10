@@ -18,7 +18,7 @@ system: "実世界参照・芸能/現代系/雑芸"
 
 Twilight Stage
 
-を視聴」 YJ-T078:406
+を視聴」 [[full/YJ-T078#post-406|YJ-T078:406]]
 
 ---
 
