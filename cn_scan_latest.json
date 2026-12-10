@@ -1,18 +1,59 @@
 {
+ "run_id": "cn_scan_20261211T0404_audit",
+ "ts": "20261211T0404",
  "scanned_files": 22491,
- "cn_total": 6476,
- "cn_strict_total": 6476,
- "non_jis_rare_total": 6476,
+ "cn_total": 6928,
+ "cn_strict_total": 6527,
+ "non_jis_rare_total": 401,
+ "warn_de_total": 22631,
  "char_counts": {
-  "别": 3,
-  "种": 3,
-  "处": 1,
   "类": 6447,
+  "�": 239,
+  "种": 66,
+  "螕": 24,
+  "睪": 15,
+  "ゔ": 10,
+  "孁": 9,
+  "ㇲ": 9,
+  "輭": 6,
+  "゙": 6,
+  "哪": 5,
+  "吒": 5,
+  "鄱": 5,
+  "捥": 5,
+  "徯": 4,
+  "ㄦ": 4,
+  "别": 3,
+  "駃": 3,
+  "騠": 3,
+  "唫": 2,
+  "🍆": 2,
+  "祅": 2,
+  "瀆": 2,
+  "鱓": 2,
+  "俱": 2,
+  "搔": 2,
+  "剝": 2,
   "变": 2,
-  "赖": 1,
-  "护": 1,
+  "ㄈ": 2,
+  "ㄌ": 2,
+  "ㄘ": 2,
+  "ㄑ": 2,
+  "ㄥ": 2,
+  "ㄜ": 2,
+  "蹰": 2,
+  "類": 2,
+  "唎": 2,
   "战": 2,
   "质": 2,
+  "鄴": 1,
+  "处": 1,
+  "𠀋": 1,
+  "蠊": 1,
+  "漚": 1,
+  "护": 1,
+  "說": 1,
+  "赖": 1,
   "纪": 1,
   "华": 1,
   "锅": 1,
@@ -21,7 +62,6 @@
   "纤": 1,
   "维": 1,
   "压": 1,
-  "蹰": 2,
   "绍": 1,
   "观": 1,
   "纳": 1,
@@ -29,8 +69,64 @@
  },
  "top_files": [
   [
+   13,
+   "works\\ガンディスシャニティアの最高神螕神と網鋼螕の巡礼路.md"
+  ],
+  [
+   12,
+   "works\\言理の妖精語りて曰く_2.md"
+  ],
+  [
+   10,
+   "works\\無題_言理の妖精語りて曰く_2.md"
+  ],
+  [
+   10,
+   "full\\YJ-T169\\p2.md"
+  ],
+  [
+   8,
+   "works\\角_羊_釆_睪.md"
+  ],
+  [
+   8,
+   "full\\YJ-T081\\p10.md"
+  ],
+  [
+   8,
+   "full\\YJ-T065\\p9.md"
+  ],
+  [
+   7,
+   "works\\キ神郷2.md"
+  ],
+  [
+   6,
+   "works\\猫の国とクリスタル合衆国.md"
+  ],
+  [
+   6,
+   "entities\\車輪の女王.md"
+  ],
+  [
+   6,
+   "categories\\works__設定資料.md"
+  ],
+  [
+   6,
+   "categories\\allusion_entities__神話・宗教.md"
+  ],
+  [
    5,
    "works\\偶然の三女神.md"
+  ],
+  [
+   5,
+   "works\\フィリスとナタク.md"
+  ],
+  [
+   5,
+   "works\\ゆらぎ.md"
   ],
   [
    4,
@@ -42,74 +138,20 @@
   ],
   [
    4,
-   "works\\ゆらぎ.md"
+   "works\\fragments_of_penguin.md"
   ],
   [
-   3,
-   "works\\魔法少女必殺鎖鎌.md"
+   4,
+   "full\\YJ-T169\\p1.md"
   ],
   [
-   2,
-   "works\\大長虫.md"
-  ],
-  [
-   2,
-   "works\\けっこんしたい_ダイコン.md"
-  ],
-  [
-   1,
-   "works\\龍牢会.md"
-  ],
-  [
-   1,
-   "works\\龍滅者.md"
-  ],
-  [
-   1,
-   "works\\齧る四肢.md"
-  ],
-  [
-   1,
-   "works\\鼠の秩序均一化.md"
-  ],
-  [
-   1,
-   "works\\黙示録(アポカリプス)の定義.md"
-  ],
-  [
-   1,
-   "works\\黒騎士ディーアンシー.md"
-  ],
-  [
-   1,
-   "works\\黒竜ディスタングスの生い立ち.md"
-  ],
-  [
-   1,
-   "works\\黒田速投.md"
-  ],
-  [
-   1,
-   "works\\黒猫_2.md"
-  ],
-  [
-   1,
-   "works\\黒江リタ.md"
-  ],
-  [
-   1,
-   "works\\黒歌子病.md"
-  ],
-  [
-   1,
-   "works\\黒川教授.md"
-  ],
-  [
-   1,
-   "works\\黒の碑文.md"
+   4,
+   "full\\YJ-T081\\p6.md"
   ]
  ],
- "files_with_hits": 6459,
- "method": "Unihan kSimplifiedVariant targets (Unicode 16.0.0) minus JP_SHARED(的了叶马乌风飞书东车); frontmatter+quoted(nested)+fenced/inline code+html comments/tags+URL+[[wiki]]+md link targets stripped",
- "scanned_at": "2026-12-11 03:14:55"
+ "prev_run": {
+  "id": "cn_scan_20261210T1041_audit",
+  "cn_total": 6479
+ },
+ "method": "cn_gate.find_cn (cp932 round-trip + JP_SHARED whitelist), quotes and excluded, quotes and JP-shared 的了叶马乌风飞书东车 excluded"
 }
