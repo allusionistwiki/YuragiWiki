@@ -3,7 +3,7 @@ title: "MUGEN"
 run: publish
 type: "ゲーム・遊戯"
 class: "ゲーム・遊戯/ゲーム・遊戯/共通01"
-system: "実世界参照・文学/現代系/同系90・02"
+system: "実世界参照・文学/現代系/名作文学"
 ---
 
 # MUGEN（実世界参照 実体）

@@ -3,7 +3,7 @@ title: "アーシュラ・K・ル＝グウィン (Ursula K. Le Guin)"
 run: publish
 type: "歴史・人物"
 class: "歴史・人物/歴史・人物/共通01"
-system: "実世界参照・歴史・人物/現代系/同系91・02"
+system: "実世界参照・歴史・人物/現代系/幻想文学"
 ---
 
 # アーシュラ・K・ル＝グウィン (Ursula K. Le Guin)（実世界参照 実体）

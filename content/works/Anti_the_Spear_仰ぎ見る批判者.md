@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "メタ・創作活動/メタ・コミュニティ/同系98・02"
+system: "メタ・創作活動/メタ・コミュニティ/創作の記録"
 class: "劇中作品文/一行記述スレッド(3)/共通00"
 title: "Anti-the Spear / 仰ぎ見る批判者"
 work: "Anti-the Spear / 仰ぎ見る批判者"

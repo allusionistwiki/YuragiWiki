@@ -3,7 +3,7 @@ title: "Mary Sue"
 run: publish
 type: "文学"
 class: "文学/文学/共通01"
-system: "実世界参照・文学/現代系/同系91"
+system: "実世界参照・文学/現代系/名作文学"
 ---
 
 # Mary Sue（実世界参照 実体）

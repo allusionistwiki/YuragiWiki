@@ -3,7 +3,7 @@ title: "DRAGON BUSTER"
 run: publish
 type: "文学"
 class: "文学/文学/共通00"
-system: "実世界参照・文学/現代系/同系90・01"
+system: "実世界参照・文学/現代系/近未来SF"
 ---
 
 # DRAGON BUSTER（実世界参照 実体）

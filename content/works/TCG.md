@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "メタ・創作活動/メタ・コミュニティ/TCG要素・01"
+system: "メタ・創作活動/メタ・コミュニティ/TCG基本"
 class: "メタ・議論/単発/g0"
 title: "TCG"
 work: "TCG"
