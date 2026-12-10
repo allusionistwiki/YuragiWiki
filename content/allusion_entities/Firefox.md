@@ -24,13 +24,13 @@ system: "実世界参照・ブランド/現代系/ブラウザ"
 
 ### [[allusions/YJ-T162|YJ-T162]]
 
-> 「Firefox使ってます」 [[full/YJ-T162#post-599|YJ-T162:599]]
-> 「FfにはIEタブがあるので」 [[full/YJ-T162#post-599|YJ-T162:599]]
+> 「Firefox使ってます」 YJ-T162:599
+> 「FfにはIEタブがあるので」 YJ-T162:599
 
 ### [[allusions/YJ-T166|YJ-T166]]
 
-> 「firefoxで見ると相当レイアウト崩れる」 [[full/YJ-T166#post-482|YJ-T166:482]]
-> 「firefoxは<div style="text-align: center;"></div>で真ん中寄せにならないから嫌いだー」 [[full/YJ-T166#post-491|YJ-T166:491]]
+> 「firefoxで見ると相当レイアウト崩れる」 YJ-T166:482
+> 「firefoxは<div style="text-align: center;"></div>で真ん中寄せにならないから嫌いだー」 YJ-T166:491
 
 ---
 

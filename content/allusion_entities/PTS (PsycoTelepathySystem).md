@@ -3,7 +3,7 @@ title: "PTS (PsycoTelepathySystem)"
 run: publish
 type: "科学・技術"
 class: "科学・技術/科学・技術/共通00"
-system: "実世界参照・科学/現代系/情報技術"
+system: "実世界参照・科学/現代系/通信技術"
 ---
 
 # PTS (PsycoTelepathySystem)（実世界参照 実体）
@@ -14,7 +14,7 @@ system: "実世界参照・科学/現代系/情報技術"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「PTS（PsycoTelepathySystem）とは人間の持つ遠感現象を機械的な支援で増強かつ制御したもので」 [[full/YJ-T089#post-146|YJ-T089:146]]
+> 「PTS（PsycoTelepathySystem）とは人間の持つ遠感現象を機械的な支援で増強かつ制御したもので」 YJ-T089:146
 
 ---
 

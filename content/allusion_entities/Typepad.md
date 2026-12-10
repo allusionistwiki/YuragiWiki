@@ -14,7 +14,7 @@ URLのドメインとして実在のブログプラットフォームを指す
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「http://storms.typepad.com/booklust/book_design/index.html」 [[full/YJ-T137#post-391|YJ-T137:391]]
+> 「http://storms.typepad.com/booklust/book_design/index.html」 YJ-T137:391
 
 ---
 

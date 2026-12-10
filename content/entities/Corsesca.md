@@ -33,7 +33,6 @@ link_audit: "20261122T2100_l1en_deterministic"
 - [[works/ジンバーブ_ラバースーツ|ジンバーブ・ラバースーツ]]
 - [[works/マイアパイアを名乗る無神論者|マイアパイアを名乗る無神論者]]
 - [[works/再会_再開_goldtwo|再会≠再開-Goldtwo-]]
-- [[works/壷_名称不明|壷（名称不明）]]
 - [[works/宝石キノコ|宝石キノコ]]
 - [[works/少女と少年-Silverone-|少女と少年-Silver one-]]
 - [[works/少女と少年_silverone|少女と少年-Silverone-]]

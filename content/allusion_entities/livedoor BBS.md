@@ -14,7 +14,7 @@ system: "実世界参照・ブランド/現代系/掲示板"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「http://jbbs.livedoor.jp/bbs/read.cgi/movie/7039/1187323901/」 [[full/YJ-T162#post-351|YJ-T162:351]]
+> 「http://jbbs.livedoor.jp/bbs/read.cgi/movie/7039/1187323901/」 YJ-T162:351
 
 ---
 

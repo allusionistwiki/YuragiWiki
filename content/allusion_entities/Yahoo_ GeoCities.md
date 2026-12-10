@@ -14,7 +14,7 @@ system: "実世界参照・ブランド/現代系/地理情報"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「http://www.geocities.jp/saiji5698/has/」 [[full/YJ-T077#post-12|YJ-T077:12]]
+> 「http://www.geocities.jp/saiji5698/has/」 YJ-T077:12
 
 ---
 

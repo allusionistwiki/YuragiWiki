@@ -14,8 +14,8 @@ system: "実世界参照・神話/現代系/雷の武器"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「―――Ukonvasara」 [[full/YJ-T084#post-376|YJ-T084:376]]
-> 「Ukonvasaraより喚起せしは【滅ぶべき鉄槌（アイアントゥーレジィ）】。」 [[full/YJ-T084#post-384|YJ-T084:384]]
+> 「―――Ukonvasara」 YJ-T084:376
+> 「Ukonvasaraより喚起せしは【滅ぶべき鉄槌（アイアントゥーレジィ）】。」 YJ-T084:384
 
 ---
 

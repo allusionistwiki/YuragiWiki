@@ -14,7 +14,7 @@ system: "実世界参照・ブランド/現代系/スマホ"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「This person has protected their updates.」 [[full/YJ-T146#post-50|YJ-T146:50]]
+> 「This person has protected their updates.」 YJ-T146:50
 
 ---
 

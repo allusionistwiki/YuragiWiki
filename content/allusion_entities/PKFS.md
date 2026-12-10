@@ -14,7 +14,7 @@ system: "実世界参照・科学/現代系/科学技術用語"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「PKFS(PsycoKinetic FroatingSystem)を搭載している」 [[full/YJ-T006#post-119|YJ-T006:119]]
+> 「PKFS(PsycoKinetic FroatingSystem)を搭載している」 YJ-T006:119
 
 ---
 

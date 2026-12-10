@@ -14,7 +14,7 @@ Internet Explorerのサポートページへのリンク先として、実在企
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「ttp://support.microsoft.com/kb/881055/ja」 [[full/YJ-T125#post-28|YJ-T125:28]]
+> 「ttp://support.microsoft.com/kb/881055/ja」 YJ-T125:28
 
 ---
 

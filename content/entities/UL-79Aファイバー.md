@@ -26,13 +26,6 @@ link_audit: "20261122T2100_l1en_deterministic"
 
 ※ 本記事は作中側抽出（Lane M）台帳からの決定論組立（v0.14 創作活動基準）。
 → [[entities_index|実体索引]] ／ [[entities_map/index|体系版索引]]
-## 対応する実世界参照（allusion 側）
-
-- [[allusion_entities/UL-79Aファイバー|UL-79Aファイバー]]（同義の実世界参照ページ）
-
-## 同一名（別面）
-
-実世界参照面に同一名の独立記事: [[allusion_entities/UL-79Aファイバー|UL-79Aファイバー]]（作中作面と実世界参照面の住み分け）
 
 ## 関連創作（作品ページ）
 
@@ -43,3 +36,11 @@ link_audit: "20261122T2100_l1en_deterministic"
 - [[works/第一次状況整理|第一次状況整理]]
 - [[works/第一次状況整理(グレンテルヒ側とファイバー側)|第一次状況整理（グレンテルヒ側とファイバー側）]]
 - [[works/義国関連wiki記述|義国関連Wiki記述]]
+
+## 対応する実世界参照（allusion 側）
+
+- [[allusion_entities/UL-79Aファイバー|UL-79Aファイバー]]（同義の実世界参照ページ）
+
+## 同一名（別面）
+
+実世界参照面に同一名の独立記事: [[allusion_entities/UL-79Aファイバー|UL-79Aファイバー]]（作中作面と実世界参照面の住み分け）

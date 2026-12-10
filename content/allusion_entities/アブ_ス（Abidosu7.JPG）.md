@@ -14,7 +14,7 @@ system: "実世界参照・地理/現代系/架空地理"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「http://www.y-asakawa.com/egypt-again/abidosu7.JPG」 [[full/YJ-T131#post-94|YJ-T131:94]]
+> 「http://www.y-asakawa.com/egypt-again/abidosu7.JPG」 YJ-T131:94
 
 ---
 

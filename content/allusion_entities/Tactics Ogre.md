@@ -14,7 +14,7 @@ system: "実世界参照・ゲーム/現代系/シミュレーションゲーム
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「Tactics Ogre de Endless Battle」 [[full/YJ-T137#post-204|YJ-T137:204]]
+> 「Tactics Ogre de Endless Battle」 YJ-T137:204
 
 ---
 

@@ -14,8 +14,8 @@ system: "実世界参照・ゲーム/現代系/実在ゲーム作品"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「Hello,Worldの歌詞がアリスピっぽい」 [[full/YJ-T056#post-379|YJ-T056:379]]
-> 「Hello,Worldの歌詞にアリスピを感じる」 [[full/YJ-T056#post-387|YJ-T056:387]]
+> 「Hello,Worldの歌詞がアリスピっぽい」 YJ-T056:379
+> 「Hello,Worldの歌詞にアリスピを感じる」 YJ-T056:387
 
 ---
 
