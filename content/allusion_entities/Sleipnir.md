@@ -3,7 +3,7 @@ title: "Sleipnir"
 run: publish
 type: "神話・宗教"
 class: "神話・宗教/神話・宗教/Sleipnir"
-system: "実世界参照・神話/現代系/神話兵器"
+system: "実世界参照・神話/現代系/北欧神話"
 ---
 
 # Sleipnir（実世界参照 実体）

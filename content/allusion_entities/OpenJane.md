@@ -3,7 +3,7 @@ title: "OpenJane"
 run: publish
 type: "ブランド・商品"
 class: "ブランド・商品/ブランド・商品/共通01"
-system: "実世界参照・ブランド/現代系/インターネット黎明期"
+system: "実世界参照・ブランド/現代系/掲示板黎明期"
 ---
 
 # OpenJane（実世界参照 実体）

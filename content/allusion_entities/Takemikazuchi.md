@@ -3,7 +3,7 @@ title: "Takemikazuchi"
 run: publish
 type: "神話・宗教"
 class: "神話・宗教/神話・宗教/共通00"
-system: "実世界参照・神話/現代系/神話兵器"
+system: "実世界参照・神話/現代系/鍛冶と剣"
 ---
 
 # Takemikazuchi（実世界参照 実体）

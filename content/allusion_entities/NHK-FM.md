@@ -3,7 +3,7 @@ title: "NHK-FM"
 run: publish
 type: "社会・制度"
 class: "社会・制度/社会・制度/共通00"
-system: "実世界参照・社会/現代系/英字略語"
+system: "実世界参照・社会/現代系/放送局"
 ---
 
 # NHK-FM（実世界参照 実体）
