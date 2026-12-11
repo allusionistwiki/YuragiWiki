@@ -1,0 +1,52 @@
+{
+ "run_id": "cn_scan_20261211T1116_audit",
+ "ts": "20261211T1116",
+ "scanned_files": 22491,
+ "cn_total": 8,
+ "cn_strict_total": 0,
+ "non_jis_rare_total": 8,
+ "warn_de_total": 22907,
+ "char_counts": {
+  "睪": 5,
+  "輭": 3
+ },
+ "top_files": [
+  [
+   1,
+   "works_index\\設定資料_11.md"
+  ],
+  [
+   1,
+   "widx_authors\\言理の妖精語りて曰く、.md"
+  ],
+  [
+   1,
+   "system\\概念・思想__01.md"
+  ],
+  [
+   1,
+   "system\\実世界参照・文学__00.md"
+  ],
+  [
+   1,
+   "entities_map\\index.md"
+  ],
+  [
+   1,
+   "categories\\works__設定資料.md"
+  ],
+  [
+   1,
+   "categories\\allusion_entities__文学.md"
+  ],
+  [
+   1,
+   "allusion_entities\\index.md"
+  ]
+ ],
+ "prev_run": {
+  "id": "cn_scan_20261210T1041_audit",
+  "cn_total": 6479
+ },
+ "method": "cn_gate.find_cn (cp932 round-trip + JP_SHARED whitelist), quotes and excluded, quotes and JP-shared 的了叶马乌风飞书东车 excluded"
+}
