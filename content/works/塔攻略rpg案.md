@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "メタ・創作活動/メタ・コミュニティ/塔攻略"
+system: "メタ・創作活動/メタ・コミュニティ/bigi"
 class: "設定資料/TCG・ゲーム設定/ニヴの怪発明"
 title: "塔攻略RPG案"
 work: "塔攻略RPG案"

@@ -109,7 +109,7 @@ PHAEDRA氏（原文ではPHAERRAと表記される箇所あり）が主催する
 - [[works/tcgバトルロイヤル団体戦募集|TCGバトルロイヤル団体戦募集]]
 - [[works/tcgプラン交換システム|TCGプラン交換システム]]
 
-（全 323 作品・全一覧は[[entities_map/index|実体索引 体系版]]参照）
+（全 324 作品・全一覧は[[entities_map/index|実体索引 体系版]]参照）
 
 ## 対応する実世界参照（allusion 側）
 
