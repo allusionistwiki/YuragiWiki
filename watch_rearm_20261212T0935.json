@@ -1,0 +1,8 @@
+{
+ "note": "v27 lane3 watcher rearm (原 watcher pid 2764 死亡検出・lane pid 15264 は生存 50/90)。次回監査は process(action='poll') session_id で完了取得。",
+ "session_id": "proc_ae79b565c2cb",
+ "script": "C:/Users/d5dx/AppData/Local/hermes/profiles/awiki2/scripts/watch_v27_lane3_rearm.sh",
+ "watched_pid": 15264,
+ "lane_progress_at_rearm": "50/90 (ledger audit_v27_read_3.json 65 entries, updated 09:33:51)",
+ "rearmed_at": "2026-12-12 09:37"
+}
