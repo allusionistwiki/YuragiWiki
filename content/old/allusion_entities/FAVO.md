@@ -3,7 +3,7 @@ title: "FAVO"
 run: publish
 type: "ブランド・商品"
 class: "ブランド・商品/ブランド・商品/共通00"
-system: "実世界参照・ブランド/現代系/EC・マーケット"
+system: "実世界参照・ブランド/現代系/同系90"
 ---
 
 # FAVO（実世界参照 実体）
@@ -24,11 +24,11 @@ FAVOは、WACOM社が実世界で展開するペンタブレットシリーズ�
 
 ### [[allusions/YJ-T033|YJ-T033]]
 
-> 「FAVOというシリーズっぽい。」 YJ-T033:461
+> 「FAVOというシリーズっぽい。」 [[full/YJ-T033/p5#post-461|YJ-T033:461]]
 
 ### [[allusions/YJ-T152|YJ-T152]]
 
-> 「機種はfavo？」 YJ-T152:468
+> 「機種はfavo？」 [[full/YJ-T152/p5#post-468|YJ-T152:468]]
 
 ---
 

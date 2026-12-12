@@ -3,7 +3,7 @@ title: "Sound Horizon"
 run: publish
 type: "芸能"
 class: "芸能/芸能/共通01"
-system: "実世界参照・芸能/現代系/音楽ジャンル"
+system: "実世界参照・芸能/現代系/同系91"
 ---
 
 # Sound Horizon（実世界参照 実体）
@@ -14,7 +14,7 @@ system: "実世界参照・芸能/現代系/音楽ジャンル"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「歌といえばこの辺がSound Horizonライク。」 YJ-T175:295
+> 「歌といえばこの辺がSound Horizonライク。」 [[full/YJ-T175/p3#post-295|YJ-T175:295]]
 
 ---
 

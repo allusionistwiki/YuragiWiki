@@ -3,7 +3,7 @@ title: "HAND OF GLORY"
 run: publish
 type: "ゲーム・遊戯"
 class: "ゲーム・遊戯/ゲーム・遊戯/共通00"
-system: "実世界参照・ゲーム/現代系/ストリートファイタ"
+system: "実世界参照・ゲーム/現代系/同系91"
 ---
 
 # HAND OF GLORY（実世界参照 実体）
@@ -14,7 +14,7 @@ system: "実世界参照・ゲーム/現代系/ストリートファイタ"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「「軍団（レギオン）」は「HAND OF GLORY(栄光の手)」。」 YJ-T025:257
+> 「「軍団（レギオン）」は「HAND OF GLORY(栄光の手)」。」 [[full/YJ-T025/p3#post-257|YJ-T025:257]]
 
 ---
 

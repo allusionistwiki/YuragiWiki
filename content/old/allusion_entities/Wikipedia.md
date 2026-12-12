@@ -3,7 +3,7 @@ title: "Wikipedia"
 run: publish
 type: "社会・制度"
 class: "社会・制度/社会・制度/共通01"
-system: "実世界参照・社会/現代系/Wiki文化"
+system: "実世界参照・社会/現代系/同系91"
 ---
 
 # Wikipedia（実世界参照 実体）
@@ -24,36 +24,36 @@ system: "実世界参照・社会/現代系/Wiki文化"
 
 ### [[allusions/YJ-T033|YJ-T033]]
 
-> 「百科事典の編集方針が、Wikipediaのパクリだもんで・・・」 YJ-T033:95
+> 「百科事典の編集方針が、Wikipediaのパクリだもんで・・・」 [[full/YJ-T033/p1#post-95|YJ-T033:95]]
 
 ### [[allusions/YJ-T035|YJ-T035]]
 
-> 「WIKIPEDIAに｢ゆらぎの神話」の項目を作る。」 YJ-T035:259
-> 「あそこのやつらはネット上というだけで凄く査定が厳しくなって、ページを消しにかかるからな。」 YJ-T035:261
+> 「WIKIPEDIAに｢ゆらぎの神話」の項目を作る。」 [[full/YJ-T035/p3#post-259|YJ-T035:259]]
+> 「あそこのやつらはネット上というだけで凄く査定が厳しくなって、ページを消しにかかるからな。」 [[full/YJ-T035/p3#post-261|YJ-T035:261]]
 
 ### [[allusions/YJ-T056|YJ-T056]]
 
-> 「wikiped見ると木こりが誘惑されるのが基本ストーリーなのな」 YJ-T056:336
+> 「wikiped見ると木こりが誘惑されるのが基本ストーリーなのな」 [[full/YJ-T056/p4#post-336|YJ-T056:336]]
 
 ### [[allusions/YJ-T102|YJ-T102]]
 
-> 「http://ja.wikipedia.org/wiki/%e4%ba%ba%e5%b7%a5%e8%a8%80%e8%aa%9e」 YJ-T102:2
+> 「http://ja.wikipedia.org/wiki/%e4%ba%ba%e5%b7%a5%e8%a8%80%e8%aa%9e」 [[full/YJ-T102/p1#post-2|YJ-T102:2]]
 
 ### [[allusions/YJ-T135|YJ-T135]]
 
-> 「ってWikipediaに書いてあった」 YJ-T135:392
+> 「ってWikipediaに書いてあった」 [[full/YJ-T135/p4#post-392|YJ-T135:392]]
 
 ### [[allusions/YJ-T137|YJ-T137]]
 
-> 「http://ja.wikipedia.org/wiki/%E3%83%AB%E3%82%A4%E3%82%B9_%28%E3%83%8D%E3%82%B3%29」 YJ-T137:165
+> 「http://ja.wikipedia.org/wiki/%E3%83%AB%E3%82%A4%E3%82%B9_%28%E3%83%8D%E3%82%B3%29」 [[full/YJ-T137/p2#post-165|YJ-T137:165]]
 
 ### [[allusions/YJ-T152|YJ-T152]]
 
-> 「商標問題 - Wikipedia」 YJ-T152:520
+> 「商標問題 - Wikipedia」 [[full/YJ-T152/p6#post-520|YJ-T152:520]]
 
 ### [[allusions/YJ-T166|YJ-T166]]
 
-> 「蛇スラックとか、権利者でもないのに横槍刺すってのはあるじゃん。そんなんじゃないかな。＞Wikipedia」 YJ-T166:188
+> 「蛇スラックとか、権利者でもないのに横槍刺すってのはあるじゃん。そんなんじゃないかな。＞Wikipedia」 [[full/YJ-T166/p2#post-188|YJ-T166:188]]
 
 ---
 

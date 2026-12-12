@@ -11,477 +11,477 @@ run: publish
 
 ### アルベルト・アインシュタイン（2 件）
 
-- アインシュタイン
-- [[subjects/アリス_アインシュタイン|アリス_アインシュタイン]]
+- [[allusion_entities/アインシュタイン|アインシュタイン]]
+- [[allusion_entities/アリス_アインシュタイン|アリス_アインシュタイン]]
 
 ### フリードリヒ・ローゼンベルク（2 件）
 
-- フリードリヒ_ローゼンベルク
-- フリードリヒ_ローゼンベルグ
+- [[allusion_entities/フリードリヒ_ローゼンベルク|フリードリヒ_ローゼンベルク]]
+- [[allusion_entities/フリードリヒ_ローゼンベルグ|フリードリヒ_ローゼンベルグ]]
 
 ### 共通00（20 件）
 
-- 20世紀末
-- Committee of 72
-- Frederica Bernkastel
-- Henry Lee Lucas
-- [[subjects/I_リビングストン|I_リビングストン]]
-- Italo Calvino
-- Kazuto Nakazawa
-- Suzaku Tenno
-- Torihada Minoru
-- World War III
-- あずまきよひこ
-- くノ一
-- [[subjects/おるう_ぁのご隠居|ご隠居]]
-- [[subjects/ひろゆき|ひろゆき]]
-- ますむらひろし
-- [[subjects/やくしまるえつこ|やくしまるえつこ]]
-- [[subjects/アイアンメイデン|アイアンメイデン]]
-- [[subjects/アカンバロの恐竜土偶|アカンバロの恐竜土偶]]
-- アキオ_トシオ（高橋直樹）
-- アクエンアテン
+- [[allusion_entities/20世紀末|20世紀末]]
+- [[allusion_entities/Committee of 72|Committee of 72]]
+- [[allusion_entities/Frederica Bernkastel|Frederica Bernkastel]]
+- [[allusion_entities/Henry Lee Lucas|Henry Lee Lucas]]
+- [[allusion_entities/I_リビングストン|I_リビングストン]]
+- [[allusion_entities/Italo Calvino|Italo Calvino]]
+- [[allusion_entities/Kazuto Nakazawa|Kazuto Nakazawa]]
+- [[allusion_entities/Suzaku Tenno|Suzaku Tenno]]
+- [[allusion_entities/Torihada Minoru|Torihada Minoru]]
+- [[allusion_entities/World War III|World War III]]
+- [[allusion_entities/あずまきよひこ|あずまきよひこ]]
+- [[allusion_entities/くノ一|くノ一]]
+- [[allusion_entities/ご隠居|ご隠居]]
+- [[allusion_entities/ひろゆき|ひろゆき]]
+- [[allusion_entities/ますむらひろし|ますむらひろし]]
+- [[allusion_entities/やくしまるえつこ|やくしまるえつこ]]
+- [[allusion_entities/アイアンメイデン|アイアンメイデン]]
+- [[allusion_entities/アカンバロの恐竜土偶|アカンバロの恐竜土偶]]
+- [[allusion_entities/アキオ_トシオ（高橋直樹）|アキオ_トシオ（高橋直樹）]]
+- [[allusion_entities/アクエンアテン|アクエンアテン]]
 
 ### 共通01（20 件）
 
-- [[subjects/アケルナ_エリル|アケルナ_エリル]]
-- アドルフ_ヒトラー
-- アニメ店長
-- アボリジニ
-- [[subjects/アポロ計画|アポロ計画]]
-- アメリカ先住民
-- [[subjects/アラキとウォレス|アラキ]]
-- アリストテレス
-- [[subjects/アレイスター_クロウリー|アレイスター_クロウリー]]
-- アレクサンダー_フレミング
-- [[subjects/アレクサンドル_イワノフ|アレクサンドル_イワノフ]]
-- アレクサンドル_カレリン
-- [[subjects/アンクル_サム|アンクル_サム]]
-- [[subjects/アンリ_マユ|アンリ_マユ]]
-- アーサー_P_マクドナルド
-- [[subjects/アーサー王伝説|アーサー王]]
-- アーシュラ_K_ル＝グウィン (Ursula K. Le Guin)
-- アーノ_ペンジアス
-- [[subjects/イタロ_カルヴィーノ|イタロ_カルヴィーノ]]
-- [[subjects/インディアン|インディアン]]
+- [[allusion_entities/アケルナ_エリル|アケルナ_エリル]]
+- [[allusion_entities/アドルフ_ヒトラー|アドルフ_ヒトラー]]
+- [[allusion_entities/アニメ店長|アニメ店長]]
+- [[allusion_entities/アボリジニ|アボリジニ]]
+- [[allusion_entities/アポロ計画|アポロ計画]]
+- [[allusion_entities/アメリカ先住民|アメリカ先住民]]
+- [[allusion_entities/アラキ|アラキ]]
+- [[allusion_entities/アリストテレス|アリストテレス]]
+- [[allusion_entities/アレイスター_クロウリー|アレイスター_クロウリー]]
+- [[allusion_entities/アレクサンダー_フレミング|アレクサンダー_フレミング]]
+- [[allusion_entities/アレクサンドル_イワノフ|アレクサンドル_イワノフ]]
+- [[allusion_entities/アレクサンドル_カレリン|アレクサンドル_カレリン]]
+- [[allusion_entities/アンクル_サム|アンクル_サム]]
+- [[allusion_entities/アンリ_マユ|アンリ_マユ]]
+- [[allusion_entities/アーサー_P_マクドナルド|アーサー_P_マクドナルド]]
+- [[allusion_entities/アーサー王|アーサー王]]
+- [[allusion_entities/アーシュラ_K_ル＝グウィン (Ursula K. Le Guin)|アーシュラ_K_ル＝グウィン (Ursula K. Le Guin)]]
+- [[allusion_entities/アーノ_ペンジアス|アーノ_ペンジアス]]
+- [[allusion_entities/イタロ_カルヴィーノ|イタロ_カルヴィーノ]]
+- [[allusion_entities/インディアン|インディアン]]
 
 ### 共通02（20 件）
 
-- [[subjects/インマヌエル|インマヌエル]]
-- イーストウッド
-- イーロン_マスク
-- [[subjects/ウィッカーマン|ウィッカーマン]]
-- [[subjects/ウィリア_マクドナルド|ウィリア_マクドナルド]]
-- [[widx_authors/不死者ウォレス・ザ・ウィルレスの捕獲|ウォレス]]
-- [[subjects/ウォレス_ザ_ウィルレス|ウォレス_ザ_ウィルレス]]
-- [[subjects/ウンベルト_エーコ|ウンベルト_エーコ]]
-- エドワード黒太子
-- カノッサの屈辱
-- [[subjects/カミカゼ|カミカゼ]]
-- [[subjects/カーター|カーター]]
-- ガッツ石松
-- [[subjects/ガリレオ|ガリレオ]]
-- キアヌ_リーブス
-- [[subjects/クーデター|クーデター]]
-- グリーンベレー
-- [[subjects/グレゴリウス|グレゴリウス]]
-- ケルト
-- ゲイリー_オールドマン
+- [[allusion_entities/インマヌエル|インマヌエル]]
+- [[allusion_entities/イーストウッド|イーストウッド]]
+- [[allusion_entities/イーロン_マスク|イーロン_マスク]]
+- [[allusion_entities/ウィッカーマン|ウィッカーマン]]
+- [[allusion_entities/ウィリア_マクドナルド|ウィリア_マクドナルド]]
+- [[allusion_entities/ウォレス|ウォレス]]
+- [[allusion_entities/ウォレス_ザ_ウィルレス|ウォレス_ザ_ウィルレス]]
+- [[allusion_entities/ウンベルト_エーコ|ウンベルト_エーコ]]
+- [[allusion_entities/エドワード黒太子|エドワード黒太子]]
+- [[allusion_entities/カノッサの屈辱|カノッサの屈辱]]
+- [[allusion_entities/カミカゼ|カミカゼ]]
+- [[allusion_entities/カーター|カーター]]
+- [[allusion_entities/ガッツ石松|ガッツ石松]]
+- [[allusion_entities/ガリレオ|ガリレオ]]
+- [[allusion_entities/キアヌ_リーブス|キアヌ_リーブス]]
+- [[allusion_entities/クーデター|クーデター]]
+- [[allusion_entities/グリーンベレー|グリーンベレー]]
+- [[allusion_entities/グレゴリウス|グレゴリウス]]
+- [[allusion_entities/ケルト|ケルト]]
+- [[allusion_entities/ゲイリー_オールドマン|ゲイリー_オールドマン]]
 
 ### 共通03（20 件）
 
-- [[subjects/ゲルマン|ゲルマン]]
-- ゲーテ (Johann Wolfgang von Goethe)
-- コリン_ウィルソン
-- コールット_アヴィタル
-- [[subjects/ゴッホ|ゴッホ]]
-- ゴート人
-- [[subjects/サッダン_アリ|サッダン_アリ]]
-- サトゥルナーリア
-- サリッサ
-- サリンジャー
-- [[subjects/サルトル|サルトル]]
-- [[subjects/ザール博士|ザール博士]]
-- [[subjects/シナモリアキラ|シナモリ_アキラ]]
-- [[subjects/シュメール|シュメール]]
-- シルバーバーチ
-- [[subjects/ジャック_バウアー|ジャック_バウアー]]
-- [[subjects/ジャック_ラカン|ジャック_ラカン]]
-- ジャン_ジュバル
-- ジャンヌ_ダルク
-- ジュネーブ協定
+- [[allusion_entities/ゲルマン|ゲルマン]]
+- [[allusion_entities/ゲーテ (Johann Wolfgang von Goethe)|ゲーテ (Johann Wolfgang von Goethe)]]
+- [[allusion_entities/コリン_ウィルソン|コリン_ウィルソン]]
+- [[allusion_entities/コールット_アヴィタル|コールット_アヴィタル]]
+- [[allusion_entities/ゴッホ|ゴッホ]]
+- [[allusion_entities/ゴート人|ゴート人]]
+- [[allusion_entities/サッダン_アリ|サッダン_アリ]]
+- [[allusion_entities/サトゥルナーリア|サトゥルナーリア]]
+- [[allusion_entities/サリッサ|サリッサ]]
+- [[allusion_entities/サリンジャー|サリンジャー]]
+- [[allusion_entities/サルトル|サルトル]]
+- [[allusion_entities/ザール博士|ザール博士]]
+- [[allusion_entities/シナモリ_アキラ|シナモリ_アキラ]]
+- [[allusion_entities/シュメール|シュメール]]
+- [[allusion_entities/シルバーバーチ|シルバーバーチ]]
+- [[allusion_entities/ジャック_バウアー|ジャック_バウアー]]
+- [[allusion_entities/ジャック_ラカン|ジャック_ラカン]]
+- [[allusion_entities/ジャン_ジュバル|ジャン_ジュバル]]
+- [[allusion_entities/ジャンヌ_ダルク|ジャンヌ_ダルク]]
+- [[allusion_entities/ジュネーブ協定|ジュネーブ協定]]
 
 ### 共通04（20 件）
 
-- [[subjects/ジュール_ルナール|ジュール_ルナール]]
-- ジョニー_デップ
-- ジンギスカン
-- スタンリー_キューブリック
-- スターリン
-- [[subjects/スティーブ_ジョブズ|スティーブ_ジョブズ]]
-- [[subjects/ソクラテス|ソクラテス]]
-- [[subjects/ソルダ_グラム|ソルダ_グラム]]
-- ソロモン
-- [[subjects/ソロモン王|ソロモン王]]
-- ダウンタウン
-- [[subjects/ダン_T_ライオネル|ダン_T_ライオネル]]
-- チャールズ1世
-- チャールズ_ロバート_ダーウィン
-- [[subjects/ティムジョーンズ|ティム_ジョーンズ]]
-- [[subjects/ディアナ_ソレルへの忠誠|ディアナ_ソレル]]
-- [[subjects/デカルト|デカルト]]
-- [[subjects/デンゼル_ワシントン|デンゼル_ワシントン]]
-- [[subjects/トゥー_アーリ|トゥー_アーリ]]
-- [[subjects/ドラッカー|ドラッカー]]
+- [[allusion_entities/ジュール_ルナール|ジュール_ルナール]]
+- [[allusion_entities/ジョニー_デップ|ジョニー_デップ]]
+- [[allusion_entities/ジンギスカン|ジンギスカン]]
+- [[allusion_entities/スタンリー_キューブリック|スタンリー_キューブリック]]
+- [[allusion_entities/スターリン|スターリン]]
+- [[allusion_entities/スティーブ_ジョブズ|スティーブ_ジョブズ]]
+- [[allusion_entities/ソクラテス|ソクラテス]]
+- [[allusion_entities/ソルダ_グラム|ソルダ_グラム]]
+- [[allusion_entities/ソロモン|ソロモン]]
+- [[allusion_entities/ソロモン王|ソロモン王]]
+- [[allusion_entities/ダウンタウン|ダウンタウン]]
+- [[allusion_entities/ダン_T_ライオネル|ダン_T_ライオネル]]
+- [[allusion_entities/チャールズ1世|チャールズ1世]]
+- [[allusion_entities/チャールズ_ロバート_ダーウィン|チャールズ_ロバート_ダーウィン]]
+- [[allusion_entities/ティム_ジョーンズ|ティム_ジョーンズ]]
+- [[allusion_entities/ディアナ_ソレル|ディアナ_ソレル]]
+- [[allusion_entities/デカルト|デカルト]]
+- [[allusion_entities/デンゼル_ワシントン|デンゼル_ワシントン]]
+- [[allusion_entities/トゥー_アーリ|トゥー_アーリ]]
+- [[allusion_entities/ドラッカー|ドラッカー]]
 
 ### 共通05（20 件）
 
-- [[subjects/ナイト|ナイト]]
-- [[subjects/ナタリエル|ナタリエル]]
-- [[subjects/ナチス軍人の転生譚|ナチス]]
-- ナチスドイツ
-- [[subjects/ナッサウ公国|ナッサウ公国]]
-- [[subjects/ナポレオン|ナポレオン]]
-- [[widx_authors/ニヴ|ニヴ]]
-- ネイティブアメリカン
-- [[subjects/ネオナチ|ネオナチ]]
-- ネオ江戸期
-- ノストラダムス
-- [[subjects/ハサン_アリ|ハサン_アリ]]
-- バッファロー
-- [[subjects/バークリー|バークリー]]
-- パルチザン
-- [[subjects/パルメニデス|パルメニデス]]
-- [[subjects/ヒッポクラテス|ヒッポクラテス]]
-- ビリー_ザ_ブート_キャンプ
-- [[subjects/ビレリア|ビレリア]]
-- [[subjects/ピタゴラス|ピタゴラス]]
+- [[allusion_entities/ナイト|ナイト]]
+- [[allusion_entities/ナタリエル|ナタリエル]]
+- [[allusion_entities/ナチス|ナチス]]
+- [[allusion_entities/ナチスドイツ|ナチスドイツ]]
+- [[allusion_entities/ナッサウ公国|ナッサウ公国]]
+- [[allusion_entities/ナポレオン|ナポレオン]]
+- [[allusion_entities/ニヴ|ニヴ]]
+- [[allusion_entities/ネイティブアメリカン|ネイティブアメリカン]]
+- [[allusion_entities/ネオナチ|ネオナチ]]
+- [[allusion_entities/ネオ江戸期|ネオ江戸期]]
+- [[allusion_entities/ノストラダムス|ノストラダムス]]
+- [[allusion_entities/ハサン_アリ|ハサン_アリ]]
+- [[allusion_entities/バッファロー|バッファロー]]
+- [[allusion_entities/バークリー|バークリー]]
+- [[allusion_entities/パルチザン|パルチザン]]
+- [[allusion_entities/パルメニデス|パルメニデス]]
+- [[allusion_entities/ヒッポクラテス|ヒッポクラテス]]
+- [[allusion_entities/ビリー_ザ_ブート_キャンプ|ビリー_ザ_ブート_キャンプ]]
+- [[allusion_entities/ビレリア|ビレリア]]
+- [[allusion_entities/ピタゴラス|ピタゴラス]]
 
 ### 共通06（20 件）
 
-- [[subjects/ファルノーの法則|ファルノー]]
-- フランシスコ_ザビエル
-- [[subjects/フランベルジュ|フランベルジュ]]
-- フリードリヒ_フランベルク
-- [[subjects/フロイト|フロイト]]
-- [[subjects/ブルート|ブルート]]
-- [[subjects/プリニウス|プリニウス]]
-- [[subjects/プリルヴィッツの偶像|プリルヴィッツの偶像]]
-- プーチン
-- ヘレン_ケラー
-- [[subjects/ヘンリー_ダイアー|ヘンリー_ダイアー]]
-- ベトナム戦争
-- [[subjects/ベルクソン|ベルクソン]]
-- ベルリンの壁
-- [[subjects/ホロコースト|ホロコースト]]
-- [[subjects/ボブ_サップ|ボブ_サップ]]
-- [[subjects/ポール_ディラック|ポール_ディラック]]
-- マイケル_ジャクソン
-- マイケル_ジョーダン
-- マイケル_ムアコック
+- [[allusion_entities/ファルノー|ファルノー]]
+- [[allusion_entities/フランシスコ_ザビエル|フランシスコ_ザビエル]]
+- [[allusion_entities/フランベルジュ|フランベルジュ]]
+- [[allusion_entities/フリードリヒ_フランベルク|フリードリヒ_フランベルク]]
+- [[allusion_entities/フロイト|フロイト]]
+- [[allusion_entities/ブルート|ブルート]]
+- [[allusion_entities/プリニウス|プリニウス]]
+- [[allusion_entities/プリルヴィッツの偶像|プリルヴィッツの偶像]]
+- [[allusion_entities/プーチン|プーチン]]
+- [[allusion_entities/ヘレン_ケラー|ヘレン_ケラー]]
+- [[allusion_entities/ヘンリー_ダイアー|ヘンリー_ダイアー]]
+- [[allusion_entities/ベトナム戦争|ベトナム戦争]]
+- [[allusion_entities/ベルクソン|ベルクソン]]
+- [[allusion_entities/ベルリンの壁|ベルリンの壁]]
+- [[allusion_entities/ホロコースト|ホロコースト]]
+- [[allusion_entities/ボブ_サップ|ボブ_サップ]]
+- [[allusion_entities/ポール_ディラック|ポール_ディラック]]
+- [[allusion_entities/マイケル_ジャクソン|マイケル_ジャクソン]]
+- [[allusion_entities/マイケル_ジョーダン|マイケル_ジョーダン]]
+- [[allusion_entities/マイケル_ムアコック|マイケル_ムアコック]]
 
 ### 共通07（20 件）
 
-- マザー_テレサ
-- マニフェスト_デスティニー
-- マーティン_ルーサー_キング_ジュニア
-- [[subjects/ミケランジェロ|ミケランジェロ]]
-- [[subjects/ミシェル_ケアン|ミシェル_ケアン]]
-- [[subjects/ミシェル_フーコー|ミシェル_フーコー]]
-- ミハエル_ローゼンクランツ
-- ミヤザワ
-- ムハンマド_アリ
-- [[subjects/メスメル|メスメル]]
-- メンサーブ
-- [[subjects/モハメド_アリ|モハメド_アリ]]
-- モヒカン族
-- [[subjects/南アジェカのモレ族|モレ族]]
-- [[subjects/ヤコーブ_グーテンベルク|ヤコーブ_グーテンベルク]]
-- ヤマダエリコ
-- ユダヤ人
-- ユリアン
-- ラスプーチン
-- ラッダイト運動
+- [[allusion_entities/マザー_テレサ|マザー_テレサ]]
+- [[allusion_entities/マニフェスト_デスティニー|マニフェスト_デスティニー]]
+- [[allusion_entities/マーティン_ルーサー_キング_ジュニア|マーティン_ルーサー_キング_ジュニア]]
+- [[allusion_entities/ミケランジェロ|ミケランジェロ]]
+- [[allusion_entities/ミシェル_ケアン|ミシェル_ケアン]]
+- [[allusion_entities/ミシェル_フーコー|ミシェル_フーコー]]
+- [[allusion_entities/ミハエル_ローゼンクランツ|ミハエル_ローゼンクランツ]]
+- [[allusion_entities/ミヤザワ|ミヤザワ]]
+- [[allusion_entities/ムハンマド_アリ|ムハンマド_アリ]]
+- [[allusion_entities/メスメル|メスメル]]
+- [[allusion_entities/メンサーブ|メンサーブ]]
+- [[allusion_entities/モハメド_アリ|モハメド_アリ]]
+- [[allusion_entities/モヒカン族|モヒカン族]]
+- [[allusion_entities/モレ族|モレ族]]
+- [[allusion_entities/ヤコーブ_グーテンベルク|ヤコーブ_グーテンベルク]]
+- [[allusion_entities/ヤマダエリコ|ヤマダエリコ]]
+- [[allusion_entities/ユダヤ人|ユダヤ人]]
+- [[allusion_entities/ユリアン|ユリアン]]
+- [[allusion_entities/ラスプーチン|ラスプーチン]]
+- [[allusion_entities/ラッダイト運動|ラッダイト運動]]
 
 ### 共通08（20 件）
 
-- [[authors/上井ラナ|ラナ]]
-- [[subjects/ラブクラフト|ラブクラフト]]
-- リ_アリー
-- リリー_フランキー
-- [[subjects/ルソー|ルソー]]
-- [[subjects/ルチアーノ一家|ルチアーノ一家]]
-- ルネッサンス
-- [[subjects/レイチェル_シモンズ|レイチェル_シモンズ]]
-- [[subjects/レオ_レックス|レオ_レックス]]
-- レオナルド_ダ_ヴィンチ
-- [[subjects/レヴィナス|レヴィナス]]
-- レーニン
-- [[subjects/ロスチャイルド|ロスチャイルド]]
-- ロバート_A_ハインライン
-- [[subjects/ロバート_ウィルソン|ロバート_ウィルソン]]
-- ワトソン
-- [[subjects/一休宗純|一休宗純]]
-- 一向一揆
-- [[subjects/七支刀|七支刀]]
-- 三浦建太郎
+- [[allusion_entities/ラナ|ラナ]]
+- [[allusion_entities/ラブクラフト|ラブクラフト]]
+- [[allusion_entities/リ_アリー|リ_アリー]]
+- [[allusion_entities/リリー_フランキー|リリー_フランキー]]
+- [[allusion_entities/ルソー|ルソー]]
+- [[allusion_entities/ルチアーノ一家|ルチアーノ一家]]
+- [[allusion_entities/ルネッサンス|ルネッサンス]]
+- [[allusion_entities/レイチェル_シモンズ|レイチェル_シモンズ]]
+- [[allusion_entities/レオ_レックス|レオ_レックス]]
+- [[allusion_entities/レオナルド_ダ_ヴィンチ|レオナルド_ダ_ヴィンチ]]
+- [[allusion_entities/レヴィナス|レヴィナス]]
+- [[allusion_entities/レーニン|レーニン]]
+- [[allusion_entities/ロスチャイルド|ロスチャイルド]]
+- [[allusion_entities/ロバート_A_ハインライン|ロバート_A_ハインライン]]
+- [[allusion_entities/ロバート_ウィルソン|ロバート_ウィルソン]]
+- [[allusion_entities/ワトソン|ワトソン]]
+- [[allusion_entities/一休宗純|一休宗純]]
+- [[allusion_entities/一向一揆|一向一揆]]
+- [[allusion_entities/七支刀|七支刀]]
+- [[allusion_entities/三浦建太郎|三浦建太郎]]
 
 ### 共通09（20 件）
 
-- [[authors/上井ラナ|上井ラナ]]
-- [[subjects/上遠野浩平|上遠野浩平]]
-- [[subjects/与謝野鉄幹|与謝野鉄幹]]
-- 世界史の人物を数値化してみるスレ
-- 世界恐慌
-- [[subjects/魔女狩り時代の中世|中世]]
-- 中村博文
-- [[subjects/久保帯人|久保帯人]]
-- 乙一
-- [[authors/井上|井上]]
-- 京極夏彦
-- 伊達公子
-- 佐藤友哉
-- 侍
-- 保志総一朗
-- [[widx_authors/集落に逃げ帰ってきた傭兵|傭兵]]
-- [[subjects/先の大戦|先の大戦]]
-- [[subjects/先住民|先住民]]
-- 具志堅用高
-- 冬将軍
+- [[allusion_entities/上井ラナ|上井ラナ]]
+- [[allusion_entities/上遠野浩平|上遠野浩平]]
+- [[allusion_entities/与謝野鉄幹|与謝野鉄幹]]
+- [[allusion_entities/世界史の人物を数値化してみるスレ|世界史の人物を数値化してみるスレ]]
+- [[allusion_entities/世界恐慌|世界恐慌]]
+- [[allusion_entities/中世|中世]]
+- [[allusion_entities/中村博文|中村博文]]
+- [[allusion_entities/久保帯人|久保帯人]]
+- [[allusion_entities/乙一|乙一]]
+- [[allusion_entities/井上|井上]]
+- [[allusion_entities/京極夏彦|京極夏彦]]
+- [[allusion_entities/伊達公子|伊達公子]]
+- [[allusion_entities/佐藤友哉|佐藤友哉]]
+- [[allusion_entities/侍|侍]]
+- [[allusion_entities/保志総一朗|保志総一朗]]
+- [[allusion_entities/傭兵|傭兵]]
+- [[allusion_entities/先の大戦|先の大戦]]
+- [[allusion_entities/先住民|先住民]]
+- [[allusion_entities/具志堅用高|具志堅用高]]
+- [[allusion_entities/冬将軍|冬将軍]]
 
 ### 共通10（20 件）
 
-- [[subjects/冷戦|冷戦]]
-- 別役実
-- [[subjects/則天武后|則天武后]]
-- 前島賢
-- [[subjects/剣聖一刀斎|剣聖一刀斎]]
-- 古代エジプト
-- 古墳時代
-- [[subjects/古橋秀之|古橋秀之]]
-- [[subjects/合田一人|合田一人]]
-- [[subjects/吉冨昭仁|吉冨昭仁]]
-- 名護屋城
-- 四国戦役
-- 土偶
-- [[subjects/地球は青かった|地球は青かった]]
-- 坂本真綾
-- [[subjects/坂本龍馬|坂本龍馬]]
-- [[subjects/埴輪|埴輪]]
-- [[subjects/堀口大學|堀口大學]]
-- 堀江貴文
-- [[subjects/墾田永年私財法|墾田永年私財法]]
+- [[allusion_entities/冷戦|冷戦]]
+- [[allusion_entities/別役実|別役実]]
+- [[allusion_entities/則天武后|則天武后]]
+- [[allusion_entities/前島賢|前島賢]]
+- [[allusion_entities/剣聖一刀斎|剣聖一刀斎]]
+- [[allusion_entities/古代エジプト|古代エジプト]]
+- [[allusion_entities/古墳時代|古墳時代]]
+- [[allusion_entities/古橋秀之|古橋秀之]]
+- [[allusion_entities/合田一人|合田一人]]
+- [[allusion_entities/吉冨昭仁|吉冨昭仁]]
+- [[allusion_entities/名護屋城|名護屋城]]
+- [[allusion_entities/四国戦役|四国戦役]]
+- [[allusion_entities/土偶|土偶]]
+- [[allusion_entities/地球は青かった|地球は青かった]]
+- [[allusion_entities/坂本真綾|坂本真綾]]
+- [[allusion_entities/坂本龍馬|坂本龍馬]]
+- [[allusion_entities/埴輪|埴輪]]
+- [[allusion_entities/堀口大學|堀口大學]]
+- [[allusion_entities/堀江貴文|堀江貴文]]
+- [[allusion_entities/墾田永年私財法|墾田永年私財法]]
 
 ### 共通11（20 件）
 
-- [[subjects/外山恒一|外山恒一]]
-- [[subjects/大塚英志|大塚英志]]
-- 大槻ケンヂ
-- 大航海時代
-- [[subjects/天野喜孝|天野喜孝]]
-- [[subjects/奈須きのこ|奈須きのこ]]
-- [[subjects/子安武人|子安武人]]
-- [[subjects/孔明の罠|孔明]]
-- [[subjects/学徒動員|学徒動員]]
-- [[subjects/安倍晴明|安倍晴明]]
-- [[subjects/宮村優子|宮村優子]]
-- 宮部みゆき
-- 富国強兵策
-- 富竹真治
-- 対テロ戦争
-- [[widx_authors/ある元将軍の老人|将軍]]
-- 小林よしのり
-- [[subjects/小林恭二|小林恭二]]
-- 小林泰三
-- [[subjects/小森半左衛門|小森半左衛門]]
+- [[allusion_entities/外山恒一|外山恒一]]
+- [[allusion_entities/大塚英志|大塚英志]]
+- [[allusion_entities/大槻ケンヂ|大槻ケンヂ]]
+- [[allusion_entities/大航海時代|大航海時代]]
+- [[allusion_entities/天野喜孝|天野喜孝]]
+- [[allusion_entities/奈須きのこ|奈須きのこ]]
+- [[allusion_entities/子安武人|子安武人]]
+- [[allusion_entities/孔明|孔明]]
+- [[allusion_entities/学徒動員|学徒動員]]
+- [[allusion_entities/安倍晴明|安倍晴明]]
+- [[allusion_entities/宮村優子|宮村優子]]
+- [[allusion_entities/宮部みゆき|宮部みゆき]]
+- [[allusion_entities/富国強兵策|富国強兵策]]
+- [[allusion_entities/富竹真治|富竹真治]]
+- [[allusion_entities/対テロ戦争|対テロ戦争]]
+- [[allusion_entities/将軍|将軍]]
+- [[allusion_entities/小林よしのり|小林よしのり]]
+- [[allusion_entities/小林恭二|小林恭二]]
+- [[allusion_entities/小林泰三|小林泰三]]
+- [[allusion_entities/小森半左衛門|小森半左衛門]]
 
 ### 共通12（20 件）
 
-- 小池朝雄
-- [[subjects/小沢一郎|小沢一郎]]
-- 小野妹子
-- 尾村徳太郎
-- [[subjects/山田悠介|山田悠介]]
-- 岐阜元光武
-- [[subjects/岐阜本光健|岐阜本光健]]
-- 岩井俊二
-- [[subjects/川上稔|川上稔]]
-- [[subjects/川西こずえ|川西こずえ]]
-- [[subjects/帝国|帝国]]
-- 常備軍
-- [[subjects/平井久司|平井久司]]
-- 平安時代
-- 平成
-- 平野耕太
-- 庄司薫
-- [[subjects/引き摺りの刑|引き摺りの刑]]
-- 征夷大将軍
-- 後醍醐天皇
+- [[allusion_entities/小池朝雄|小池朝雄]]
+- [[allusion_entities/小沢一郎|小沢一郎]]
+- [[allusion_entities/小野妹子|小野妹子]]
+- [[allusion_entities/尾村徳太郎|尾村徳太郎]]
+- [[allusion_entities/山田悠介|山田悠介]]
+- [[allusion_entities/岐阜元光武|岐阜元光武]]
+- [[allusion_entities/岐阜本光健|岐阜本光健]]
+- [[allusion_entities/岩井俊二|岩井俊二]]
+- [[allusion_entities/川上稔|川上稔]]
+- [[allusion_entities/川西こずえ|川西こずえ]]
+- [[allusion_entities/帝国|帝国]]
+- [[allusion_entities/常備軍|常備軍]]
+- [[allusion_entities/平井久司|平井久司]]
+- [[allusion_entities/平安時代|平安時代]]
+- [[allusion_entities/平成|平成]]
+- [[allusion_entities/平野耕太|平野耕太]]
+- [[allusion_entities/庄司薫|庄司薫]]
+- [[allusion_entities/引き摺りの刑|引き摺りの刑]]
+- [[allusion_entities/征夷大将軍|征夷大将軍]]
+- [[allusion_entities/後醍醐天皇|後醍醐天皇]]
 
 ### 共通13（20 件）
 
-- 忍び居茶臼
-- [[subjects/戊辰戦争|戊辰戦争]]
-- 戦国時代
-- [[subjects/戦艦大和|戦艦大和]]
-- [[subjects/文明開化|文明開化]]
-- 新城カズマ
-- 日ユ同祖論
-- 日高のり子
-- 明智光秀
-- [[subjects/明智呈三|明智呈三]]
-- 明治
-- 明治28年
-- 星新一
-- [[authors/若い頃の木戸野|木戸野]]
-- [[subjects/木村さなえの自己紹介|木村さなえ]]
-- 東亜六カ国時代
-- [[subjects/東京大崩落|東京大崩落]]
-- 東浩紀
-- 松本零士
-- 柳田国男
+- [[allusion_entities/忍び居茶臼|忍び居茶臼]]
+- [[allusion_entities/戊辰戦争|戊辰戦争]]
+- [[allusion_entities/戦国時代|戦国時代]]
+- [[allusion_entities/戦艦大和|戦艦大和]]
+- [[allusion_entities/文明開化|文明開化]]
+- [[allusion_entities/新城カズマ|新城カズマ]]
+- [[allusion_entities/日ユ同祖論|日ユ同祖論]]
+- [[allusion_entities/日高のり子|日高のり子]]
+- [[allusion_entities/明智光秀|明智光秀]]
+- [[allusion_entities/明智呈三|明智呈三]]
+- [[allusion_entities/明治|明治]]
+- [[allusion_entities/明治28年|明治28年]]
+- [[allusion_entities/星新一|星新一]]
+- [[allusion_entities/木戸野|木戸野]]
+- [[allusion_entities/木村さなえ|木村さなえ]]
+- [[allusion_entities/東亜六カ国時代|東亜六カ国時代]]
+- [[allusion_entities/東京大崩落|東京大崩落]]
+- [[allusion_entities/東浩紀|東浩紀]]
+- [[allusion_entities/松本零士|松本零士]]
+- [[allusion_entities/柳田国男|柳田国男]]
 
 ### 共通14（20 件）
 
-- 栗本薫
-- 核爆弾
-- 桂正和
-- [[subjects/桂米朝|桂米朝]]
-- [[subjects/桜庭統|桜庭統]]
-- [[subjects/梅原克文|梅原克文]]
-- 森三中
-- [[subjects/森蘭丸|森蘭丸]]
-- 椎名林檎
-- 椎名誠
-- 榊一郎
-- 榊原良子
-- 榎本秋
-- 槇原敬之
-- [[subjects/横山光輝|横山光輝]]
-- 正親町天皇
-- [[subjects/武士道|武士道]]
-- 武田信玄
-- 殷周伝説
-- 殷王朝
+- [[allusion_entities/栗本薫|栗本薫]]
+- [[allusion_entities/核爆弾|核爆弾]]
+- [[allusion_entities/桂正和|桂正和]]
+- [[allusion_entities/桂米朝|桂米朝]]
+- [[allusion_entities/桜庭統|桜庭統]]
+- [[allusion_entities/梅原克文|梅原克文]]
+- [[allusion_entities/森三中|森三中]]
+- [[allusion_entities/森蘭丸|森蘭丸]]
+- [[allusion_entities/椎名林檎|椎名林檎]]
+- [[allusion_entities/椎名誠|椎名誠]]
+- [[allusion_entities/榊一郎|榊一郎]]
+- [[allusion_entities/榊原良子|榊原良子]]
+- [[allusion_entities/榎本秋|榎本秋]]
+- [[allusion_entities/槇原敬之|槇原敬之]]
+- [[allusion_entities/横山光輝|横山光輝]]
+- [[allusion_entities/正親町天皇|正親町天皇]]
+- [[allusion_entities/武士道|武士道]]
+- [[allusion_entities/武田信玄|武田信玄]]
+- [[allusion_entities/殷周伝説|殷周伝説]]
+- [[allusion_entities/殷王朝|殷王朝]]
 
 ### 共通15（20 件）
 
-- 氏賀Y太
-- [[subjects/池上遼一|池上遼一]]
-- 池田秀一
-- 浦沢直樹
-- 清教徒革命
-- 清涼院流水
-- [[subjects/湯黒まこも|湯黒まこも]]
-- [[subjects/源義経|源義経]]
-- 煬帝
-- 爆撃
-- [[subjects/片山愁|片山愁]]
-- 狡兎死して走狗烹らる
-- 独裁
-- 独裁者
-- [[subjects/猫の国|猫の国]]
-- 猿岩石
-- [[subjects/産業革命|産業革命]]
-- [[widx_authors/田中|田中]]
-- 田中芳樹
-- 田島昭宇
+- [[allusion_entities/氏賀Y太|氏賀Y太]]
+- [[allusion_entities/池上遼一|池上遼一]]
+- [[allusion_entities/池田秀一|池田秀一]]
+- [[allusion_entities/浦沢直樹|浦沢直樹]]
+- [[allusion_entities/清教徒革命|清教徒革命]]
+- [[allusion_entities/清涼院流水|清涼院流水]]
+- [[allusion_entities/湯黒まこも|湯黒まこも]]
+- [[allusion_entities/源義経|源義経]]
+- [[allusion_entities/煬帝|煬帝]]
+- [[allusion_entities/爆撃|爆撃]]
+- [[allusion_entities/片山愁|片山愁]]
+- [[allusion_entities/狡兎死して走狗烹らる|狡兎死して走狗烹らる]]
+- [[allusion_entities/独裁|独裁]]
+- [[allusion_entities/独裁者|独裁者]]
+- [[allusion_entities/猫の国|猫の国]]
+- [[allusion_entities/猿岩石|猿岩石]]
+- [[allusion_entities/産業革命|産業革命]]
+- [[allusion_entities/田中|田中]]
+- [[allusion_entities/田中芳樹|田中芳樹]]
+- [[allusion_entities/田島昭宇|田島昭宇]]
 
 ### 共通16（20 件）
 
-- [[subjects/田村ゆかり|田村ゆかり]]
-- [[subjects/田沼意次|田沼意次]]
-- 百目鬼恭三郎
-- 皇帝 (The Emperor)
-- 矢立肇
-- 石田彰
-- [[subjects/砂漠文明|砂漠文明]]
-- [[subjects/神坂一|神坂一]]
-- 禁酒令
-- [[subjects/禁酒法|禁酒法]]
-- 福井晴敏
-- 福井由美子
-- 福本伸行
-- 秋山瑞人
-- 稲森光香
-- 稲田徹
-- [[subjects/竹本泉|竹本泉]]
-- [[subjects/第六天魔王|第六天魔王]]
-- [[subjects/筒井康隆|筒井康隆]]
-- [[subjects/紀鶺鴒|紀鶺鴒]]
+- [[allusion_entities/田村ゆかり|田村ゆかり]]
+- [[allusion_entities/田沼意次|田沼意次]]
+- [[allusion_entities/百目鬼恭三郎|百目鬼恭三郎]]
+- [[allusion_entities/皇帝 (The Emperor)|皇帝 (The Emperor)]]
+- [[allusion_entities/矢立肇|矢立肇]]
+- [[allusion_entities/石田彰|石田彰]]
+- [[allusion_entities/砂漠文明|砂漠文明]]
+- [[allusion_entities/神坂一|神坂一]]
+- [[allusion_entities/禁酒令|禁酒令]]
+- [[allusion_entities/禁酒法|禁酒法]]
+- [[allusion_entities/福井晴敏|福井晴敏]]
+- [[allusion_entities/福井由美子|福井由美子]]
+- [[allusion_entities/福本伸行|福本伸行]]
+- [[allusion_entities/秋山瑞人|秋山瑞人]]
+- [[allusion_entities/稲森光香|稲森光香]]
+- [[allusion_entities/稲田徹|稲田徹]]
+- [[allusion_entities/竹本泉|竹本泉]]
+- [[allusion_entities/第六天魔王|第六天魔王]]
+- [[allusion_entities/筒井康隆|筒井康隆]]
+- [[allusion_entities/紀鶺鴒|紀鶺鴒]]
 
 ### 共通17（20 件）
 
-- [[subjects/紅葉卸|紅葉卸]]
-- [[subjects/絨毯爆撃|絨毯爆撃]]
-- 総裁選
-- 緑川光
-- [[subjects/織田信長|織田信長]]
-- [[subjects/義国|義国]]
-- 聴声照夫
-- 自爆テロ
-- [[subjects/芦屋道満|芦屋道満]]
-- 花京院典明
-- 若本規夫
-- 葵の御紋
-- 蒼井優
-- [[subjects/虎眼流|虎眼流]]
-- 西原理恵子
-- [[subjects/西尾維新|西尾維新]]
-- 西暦三千年代
-- 西田幾多郎
-- [[subjects/諸星えりかの眼鏡探検|諸星えりか]]
-- 豊臣秀吉
+- [[allusion_entities/紅葉卸|紅葉卸]]
+- [[allusion_entities/絨毯爆撃|絨毯爆撃]]
+- [[allusion_entities/総裁選|総裁選]]
+- [[allusion_entities/緑川光|緑川光]]
+- [[allusion_entities/織田信長|織田信長]]
+- [[allusion_entities/義国|義国]]
+- [[allusion_entities/聴声照夫|聴声照夫]]
+- [[allusion_entities/自爆テロ|自爆テロ]]
+- [[allusion_entities/芦屋道満|芦屋道満]]
+- [[allusion_entities/花京院典明|花京院典明]]
+- [[allusion_entities/若本規夫|若本規夫]]
+- [[allusion_entities/葵の御紋|葵の御紋]]
+- [[allusion_entities/蒼井優|蒼井優]]
+- [[allusion_entities/虎眼流|虎眼流]]
+- [[allusion_entities/西原理恵子|西原理恵子]]
+- [[allusion_entities/西尾維新|西尾維新]]
+- [[allusion_entities/西暦三千年代|西暦三千年代]]
+- [[allusion_entities/西田幾多郎|西田幾多郎]]
+- [[allusion_entities/諸星えりか|諸星えりか]]
+- [[allusion_entities/豊臣秀吉|豊臣秀吉]]
 
 ### 共通18（20 件）
 
-- [[subjects/貴族|貴族]]
-- 赤狩り
-- 車田正美
-- [[subjects/辻斬り|辻斬り]]
-- [[subjects/近代|近代]]
-- [[subjects/近衛大爆笑|近衛大爆笑]]
-- [[subjects/速水御舟|速水御舟]]
-- [[subjects/遮光器土偶|遮光器土偶]]
-- [[subjects/郷里大輔|郷里大輔]]
-- 酒鬼薔薇聖斗事件
-- [[subjects/金の鯱|金の鯱]]
-- [[widx_authors/金城博士|金城]]
-- 金城ひろし
-- 金城みかん
-- [[subjects/鈴国|鈴国]]
-- [[subjects/鈴木さん|鈴木]]
-- 鈴木土下座衛門
-- [[subjects/長征|長征]]
-- [[subjects/長野まゆみ|長野まゆみ]]
-- 開国
+- [[allusion_entities/貴族|貴族]]
+- [[allusion_entities/赤狩り|赤狩り]]
+- [[allusion_entities/車田正美|車田正美]]
+- [[allusion_entities/辻斬り|辻斬り]]
+- [[allusion_entities/近代|近代]]
+- [[allusion_entities/近衛大爆笑|近衛大爆笑]]
+- [[allusion_entities/速水御舟|速水御舟]]
+- [[allusion_entities/遮光器土偶|遮光器土偶]]
+- [[allusion_entities/郷里大輔|郷里大輔]]
+- [[allusion_entities/酒鬼薔薇聖斗事件|酒鬼薔薇聖斗事件]]
+- [[allusion_entities/金の鯱|金の鯱]]
+- [[allusion_entities/金城|金城]]
+- [[allusion_entities/金城ひろし|金城ひろし]]
+- [[allusion_entities/金城みかん|金城みかん]]
+- [[allusion_entities/鈴国|鈴国]]
+- [[allusion_entities/鈴木|鈴木]]
+- [[allusion_entities/鈴木土下座衛門|鈴木土下座衛門]]
+- [[allusion_entities/長征|長征]]
+- [[allusion_entities/長野まゆみ|長野まゆみ]]
+- [[allusion_entities/開国|開国]]
 
 ### 共通19（7 件）
 
-- 革命
-- 韓国人俳優
-- 項羽と劉邦
-- 高麗結界
-- [[subjects/魔女狩り|魔女狩り]]
-- 黄帝
-- 黒船
+- [[allusion_entities/革命|革命]]
+- [[allusion_entities/韓国人俳優|韓国人俳優]]
+- [[allusion_entities/項羽と劉邦|項羽と劉邦]]
+- [[allusion_entities/高麗結界|高麗結界]]
+- [[allusion_entities/魔女狩り|魔女狩り]]
+- [[allusion_entities/黄帝|黄帝]]
+- [[allusion_entities/黒船|黒船]]
 
 ### 宮崎瑞樹（2 件）
 
-- [[subjects/宮崎瑞樹|宮崎瑞樹]]
-- [[subjects/岐阜本瑞樹|岐阜本瑞樹]]
+- [[allusion_entities/宮崎瑞樹|宮崎瑞樹]]
+- [[allusion_entities/岐阜本瑞樹|岐阜本瑞樹]]
 
 ### 菅原道真（2 件）
 
-- Sugawara no Michizane
-- 菅原道真
+- [[allusion_entities/Sugawara no Michizane|Sugawara no Michizane]]
+- [[allusion_entities/菅原道真|菅原道真]]
 
 ### 辺見庸（2 件）
 
-- 辺見庸
-- 辺見氏
+- [[allusion_entities/辺見庸|辺見庸]]
+- [[allusion_entities/辺見氏|辺見氏]]
 
 ### 鳥居みゆき（2 件）
 
-- Torii Miyuki
-- 鳥居みゆき
+- [[allusion_entities/Torii Miyuki|Torii Miyuki]]
+- [[allusion_entities/鳥居みゆき|鳥居みゆき]]

@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "物語・文学/キュトス世界/言理の妖精語り"
+system: "物語・文学/キュトス世界/同系95・02"
 class: "韻文/二次裏/g0"
 title: "輝くペレケテンヌル（Shining Pelekautennur）"
 work: "輝くペレケテンヌル（Shining Pelekautennur）"

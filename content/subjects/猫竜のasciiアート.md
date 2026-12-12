@@ -53,7 +53,7 @@ sources: "works/猫竜のasciiアート"
 
 
 
-　　　　　　　　　　 ､jw从v,.,
+　　　　　　　　　　 ､jw従v,.,
 
 
 

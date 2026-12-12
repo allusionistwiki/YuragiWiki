@@ -3,7 +3,7 @@ title: "DUNGEON"
 run: publish
 type: "ゲーム・遊戯"
 class: "ゲーム・遊戯/ゲーム・遊戯/共通00"
-system: "実世界参照・ゲーム/現代系/TRPG"
+system: "実世界参照・ゲーム/現代系/同系90"
 ---
 
 # DUNGEON（実世界参照 実体）
@@ -14,7 +14,7 @@ system: "実世界参照・ゲーム/現代系/TRPG"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「丁度DUNGEONが長い年月を経る内にPUNGEONと誤記されて広まったように」 YJ-M2706511:245
+> 「丁度DUNGEONが長い年月を経る内にPUNGEONと誤記されて広まったように」 [[full/YJ-M2706511/p3#post-245|YJ-M2706511:245]]
 
 ---
 

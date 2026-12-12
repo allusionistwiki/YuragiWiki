@@ -3,7 +3,7 @@ title: "BLACK CAT"
 run: publish
 type: "文学"
 class: "文学/文学/共通00"
-system: "実世界参照・文学/現代系/近未来SF"
+system: "実世界参照・文学/現代系/同系90・01"
 ---
 
 # BLACK CAT（実世界参照 実体）
@@ -14,8 +14,8 @@ system: "実世界参照・文学/現代系/近未来SF"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「「HUNTER×HUNETR」との類似が指摘された「BLACK CAT」に対し、「HUNTER×HUNTER」作者・冨樫 義博が何の抗議もしていないのは当然である。」 YJ-T065:548
-> 「「HUNTER×HUNETR」との類似が指摘された「BLACK CAT」に対し、「HUNTER×HUNTER」作者・冨樫 義博が何の抗議もしていないのは当然である。」 YJ-T065:549
+> 「「HUNTER×HUNETR」との類似が指摘された「BLACK CAT」に対し、「HUNTER×HUNTER」作者・冨樫 義博が何の抗議もしていないのは当然である。」 [[full/YJ-T065/p6#post-548|YJ-T065:548]]
+> 「「HUNTER×HUNETR」との類似が指摘された「BLACK CAT」に対し、「HUNTER×HUNTER」作者・冨樫 義博が何の抗議もしていないのは当然である。」 [[full/YJ-T065/p6#post-549|YJ-T065:549]]
 
 ---
 

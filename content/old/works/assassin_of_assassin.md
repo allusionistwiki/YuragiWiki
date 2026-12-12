@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "物語・文学/キュトス世界/魍魎魔類抄"
+system: "物語・文学/キュトス世界/同系93・02"
 class: "設定資料/技能・戦闘設定/共通00"
 title: "Assassin of Assassin"
 work: "Assassin of Assassin"

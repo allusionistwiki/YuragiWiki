@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "物語・文学/現代系/TCG要素"
+system: "物語・文学/現代系/同系95"
 class: "物語/汎用記述スレッド 2/共通02"
 title: "決闘記述 屠殺彦vsNiv-Mizzet"
 work: "決闘記述 屠殺彦vsNiv-Mizzet"

@@ -84,7 +84,7 @@ sources: "works/ascii劇の一場面"
 
 
 
-　　　　　　　　　　 ､jw从v,.,
+　　　　　　　　　　 ､jw従v,.,
 
 
 

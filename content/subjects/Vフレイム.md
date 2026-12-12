@@ -1,6 +1,6 @@
 ---
-title: "Vフレイム"
-aliases: ""
+title: "vフレイム"
+aliases: "Vフレイム"
 world: "メタ・コミュニティ"
 system: "人物/メタ・コミュニティ/数式"
 units: 3
@@ -8,7 +8,7 @@ quotes: 4
 sources: "entities/Vフレイム works/vフレイム"
 ---
 
-# Vフレイム
+# vフレイム
 
 ## 定義
 

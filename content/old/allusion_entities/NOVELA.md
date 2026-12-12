@@ -3,7 +3,7 @@ title: "NOVELA"
 run: publish
 type: "芸能"
 class: "芸能/芸能/共通00"
-system: "実世界参照・芸能/現代系/洋画"
+system: "実世界参照・芸能/現代系/同系90"
 ---
 
 # NOVELA（実世界参照 実体）
@@ -14,7 +14,7 @@ system: "実世界参照・芸能/現代系/洋画"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「BGMはNOVELAでお送りしています」 YJ-T179:152
+> 「BGMはNOVELAでお送りしています」 [[full/YJ-T179/p2#post-152|YJ-T179:152]]
 
 ---
 

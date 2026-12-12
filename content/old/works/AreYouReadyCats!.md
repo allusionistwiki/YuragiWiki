@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "メタ・創作活動/メタ・コミュニティ/Angband系"
+system: "物語・文学/キュトス世界/同系93・01"
 class: "韻文/必殺技・大魔法・特殊アイテム/g0"
 title: "Are You Ready Cats！"
 work: "Are You Ready Cats！"

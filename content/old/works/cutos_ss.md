@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "魔術・科学の仕組み/キュトス世界/融血呪"
+system: "魔術・科学の仕組み/キュトス世界/同系94"
 class: "設定資料/技術・科学設定/共通00"
 title: "CUTOS ss"
 work: "CUTOS ss"

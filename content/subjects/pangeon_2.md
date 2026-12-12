@@ -3,8 +3,8 @@ title: "pangeon"
 aliases: "PANGEONで夢を見続ける彼女（ファーゾナー事件）、PANGEON、Pangeon"
 world: "横断・普遍"
 system: "物語・文学/メタ・コミュニティ/ファーゾナー"
-units: 2
-quotes: 4
+units: 1
+quotes: 1
 sources: "works/PANGEONで夢を見続ける彼女(ファーゾナー事件) works/pangeon works/pangeon_2"
 ---
 
@@ -16,17 +16,11 @@ sources: "works/PANGEONで夢を見続ける彼女(ファーゾナー事件) wor
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）
 
-（2 篇・4 引用。引用は L0 原文への逐語照合を通過したものだけ。）
-
-### YJ-T065
-
-> 「六本木ヒルズの１Ｆに最近オープンしたフレッシュメイドケーキ店「Pangeon」。」 ([YJ-T065:525](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T065/p6#post-525))
-> 「春にはさらに新作ケーキのバイキング形式の試食会も企画中とかで、これからも「Pangeon」からはますます目が離せません！」 ([YJ-T065:525](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T065/p6#post-525))
+（1 篇・1 引用。引用は L0 原文への逐語照合を通過したものだけ。）
 
 ### YJ-T127
 
-> 「「PANGEON」、それがそのシステムの、そしてその世界の名前。」 ([YJ-T127:16](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T127/p1#post-16))
-> 「だから、「PANGEON」のようなシステムも自前で開発できたわけだ。」 ([YJ-T127:16](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T127/p1#post-16))
+> 「PANGEONで夢を見続ける彼女。」 ([YJ-T127:35](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T127/p1#post-35))
 
 ## 系譜リンク
 

@@ -11,228 +11,228 @@ run: publish
 
 ### コミックマーケット（2 件）
 
-- コミケ
-- [[subjects/コミックマーケット|コミックマーケット]]
+- [[allusion_entities/コミケ|コミケ]]
+- [[allusion_entities/コミックマーケット|コミックマーケット]]
 
 ### 共通00（20 件）
 
-- @BBS
-- @wiki
-- BBS
-- CC-BY-SA 4.0
-- CGM
-- [[subjects/CIA|CIA]]
-- DIA
-- [[subjects/FBI|FBI]]
-- [[subjects/FSW|FSW]]
-- GNU Free Documentation License
-- GNU GPL
-- Happy New Year
-- JBBS
-- [[subjects/NATO|NATO]]
-- NGO
-- NHK-FM
-- NHK
-- [[subjects/NSA|NSA]]
-- PISA
-- [[subjects/PTA|PTA]]
+- [[allusion_entities/@BBS|@BBS]]
+- [[allusion_entities/@wiki|@wiki]]
+- [[allusion_entities/BBS|BBS]]
+- [[allusion_entities/CC-BY-SA 4.0|CC-BY-SA 4.0]]
+- [[allusion_entities/CGM|CGM]]
+- [[allusion_entities/CIA|CIA]]
+- [[allusion_entities/DIA|DIA]]
+- [[allusion_entities/FBI|FBI]]
+- [[allusion_entities/FSW|FSW]]
+- [[allusion_entities/GNU Free Documentation License|GNU Free Documentation License]]
+- [[allusion_entities/GNU GPL|GNU GPL]]
+- [[allusion_entities/Happy New Year|Happy New Year]]
+- [[allusion_entities/JBBS|JBBS]]
+- [[allusion_entities/NATO|NATO]]
+- [[allusion_entities/NGO|NGO]]
+- [[allusion_entities/NHK-FM|NHK-FM]]
+- [[allusion_entities/NHK|NHK]]
+- [[allusion_entities/NSA|NSA]]
+- [[allusion_entities/PISA|PISA]]
+- [[allusion_entities/PTA|PTA]]
 
 ### 共通01（20 件）
 
-- PTA概論
-- [[subjects/RSS|RSS]]
-- SF_FT板
-- SUMO
-- VIP
-- Wiki
-- Wikipedia
-- お祈りメール
-- きのこたけのこ戦争
-- なりきり板
-- [[subjects/みんなで貧乏になろう作戦|なろう]]
-- [[subjects/やくざ|やくざ]]
-- [[subjects/ゆとり教育|ゆとり教育]]
-- [[subjects/アカデミー|アカデミー]]
-- アップロー
-- アルファブロガー
-- アンサイクロペディア
-- イメクラ
-- インテリ階級
-- エイジズム
+- [[allusion_entities/PTA概論|PTA概論]]
+- [[allusion_entities/RSS|RSS]]
+- [[allusion_entities/SF_FT板|SF_FT板]]
+- [[allusion_entities/SUMO|SUMO]]
+- [[allusion_entities/VIP|VIP]]
+- [[allusion_entities/Wiki|Wiki]]
+- [[allusion_entities/Wikipedia|Wikipedia]]
+- [[allusion_entities/お祈りメール|お祈りメール]]
+- [[allusion_entities/きのこたけのこ戦争|きのこたけのこ戦争]]
+- [[allusion_entities/なりきり板|なりきり板]]
+- [[allusion_entities/なろう|なろう]]
+- [[allusion_entities/やくざ|やくざ]]
+- [[allusion_entities/ゆとり教育|ゆとり教育]]
+- [[allusion_entities/アカデミー|アカデミー]]
+- [[allusion_entities/アップロー|アップロー]]
+- [[allusion_entities/アルファブロガー|アルファブロガー]]
+- [[allusion_entities/アンサイクロペディア|アンサイクロペディア]]
+- [[allusion_entities/イメクラ|イメクラ]]
+- [[allusion_entities/インテリ階級|インテリ階級]]
+- [[allusion_entities/エイジズム|エイジズム]]
 
 ### 共通02（20 件）
 
-- エルサレム_プライド
-- [[subjects/オメガブロガー|オメガブロガー]]
-- [[subjects/オレオレ詐欺|オレオレ詐欺]]
-- オーガニゼーション
-- カルト
-- ギネスブック
-- ギルド
-- クリエイティブ_コモンズ
-- コピー＆ペースト
-- コミティア
-- コンビニ
-- [[subjects/サイレントマジョリティ|サイレントマジョリティ]]
-- サラ金
-- ザ_掲示板
-- シリアルキラー
-- [[subjects/ジェネレーションギャップ|ジェネレーションギャップ]]
-- ジャンプ盗作問題
-- スケバン
-- ストライキ
-- ストリートチルドレン
+- [[allusion_entities/エルサレム_プライド|エルサレム_プライド]]
+- [[allusion_entities/オメガブロガー|オメガブロガー]]
+- [[allusion_entities/オレオレ詐欺|オレオレ詐欺]]
+- [[allusion_entities/オーガニゼーション|オーガニゼーション]]
+- [[allusion_entities/カルト|カルト]]
+- [[allusion_entities/ギネスブック|ギネスブック]]
+- [[allusion_entities/ギルド|ギルド]]
+- [[allusion_entities/クリエイティブ_コモンズ|クリエイティブ_コモンズ]]
+- [[allusion_entities/コピー＆ペースト|コピー＆ペースト]]
+- [[allusion_entities/コミティア|コミティア]]
+- [[allusion_entities/コンビニ|コンビニ]]
+- [[allusion_entities/サイレントマジョリティ|サイレントマジョリティ]]
+- [[allusion_entities/サラ金|サラ金]]
+- [[allusion_entities/ザ_掲示板|ザ_掲示板]]
+- [[allusion_entities/シリアルキラー|シリアルキラー]]
+- [[allusion_entities/ジェネレーションギャップ|ジェネレーションギャップ]]
+- [[allusion_entities/ジャンプ盗作問題|ジャンプ盗作問題]]
+- [[allusion_entities/スケバン|スケバン]]
+- [[allusion_entities/ストライキ|ストライキ]]
+- [[allusion_entities/ストリートチルドレン|ストリートチルドレン]]
 
 ### 共通03（20 件）
 
-- スペシャルフォース
-- ディベート
-- [[subjects/ゲーパート|デパート]]
-- ドゲザ
-- ドラゴン_ヘッズ_ソサエティ
-- ドラッグストア
-- ニュー速
-- ニュー速VIP
-- [[subjects/ニート|ニート]]
-- ネズミ講
-- ノーベル賞
-- [[subjects/ハローワーク|ハローワーク]]
-- ハンガーストライキ
-- [[subjects/バリアフリー規格法|バリアフリー]]
-- [[subjects/バリアフリー規格法|バリアフリー規格法]]
-- パトカー
-- パラミリタリー
-- [[subjects/パラリンピック|パラリンピック]]
-- ヒッピー
-- フェイクニュース
+- [[allusion_entities/スペシャルフォース|スペシャルフォース]]
+- [[allusion_entities/ディベート|ディベート]]
+- [[allusion_entities/デパート|デパート]]
+- [[allusion_entities/ドゲザ|ドゲザ]]
+- [[allusion_entities/ドラゴン_ヘッズ_ソサエティ|ドラゴン_ヘッズ_ソサエティ]]
+- [[allusion_entities/ドラッグストア|ドラッグストア]]
+- [[allusion_entities/ニュー速|ニュー速]]
+- [[allusion_entities/ニュー速VIP|ニュー速VIP]]
+- [[allusion_entities/ニート|ニート]]
+- [[allusion_entities/ネズミ講|ネズミ講]]
+- [[allusion_entities/ノーベル賞|ノーベル賞]]
+- [[allusion_entities/ハローワーク|ハローワーク]]
+- [[allusion_entities/ハンガーストライキ|ハンガーストライキ]]
+- [[allusion_entities/バリアフリー|バリアフリー]]
+- [[allusion_entities/バリアフリー規格法|バリアフリー規格法]]
+- [[allusion_entities/パトカー|パトカー]]
+- [[allusion_entities/パラミリタリー|パラミリタリー]]
+- [[allusion_entities/パラリンピック|パラリンピック]]
+- [[allusion_entities/ヒッピー|ヒッピー]]
+- [[allusion_entities/フェイクニュース|フェイクニュース]]
 
 ### 共通04（20 件）
 
-- フェミニズム
-- [[subjects/フリーシェアワールド|フリーシェアワールド]]
-- [[subjects/巨槍オベリスク|フリースクール]]
-- [[subjects/フリーメーソン|フリーメーソン]]
-- ブレインストーミング
-- [[subjects/ペルセウス|ペセタ]]
-- ホスト
-- ポリティカルコレクトネス
-- マッチ
-- [[subjects/マフィア|マフィア]]
-- マルク
-- マンモス学校
-- ミッキーマウス保護法
-- メキシコ人
-- [[subjects/ヤクザ小説|ヤクザ]]
-- ヨハン_ヤンセン賞
-- ルッキズム
-- レイシズム
-- [[subjects/レガリア|レガリア]]
-- レギュレーション
+- [[allusion_entities/フェミニズム|フェミニズム]]
+- [[allusion_entities/フリーシェアワールド|フリーシェアワールド]]
+- [[allusion_entities/フリースクール|フリースクール]]
+- [[allusion_entities/フリーメーソン|フリーメーソン]]
+- [[allusion_entities/ブレインストーミング|ブレインストーミング]]
+- [[allusion_entities/ペセタ|ペセタ]]
+- [[allusion_entities/ホスト|ホスト]]
+- [[allusion_entities/ポリティカルコレクトネス|ポリティカルコレクトネス]]
+- [[allusion_entities/マッチ|マッチ]]
+- [[allusion_entities/マフィア|マフィア]]
+- [[allusion_entities/マルク|マルク]]
+- [[allusion_entities/マンモス学校|マンモス学校]]
+- [[allusion_entities/ミッキーマウス保護法|ミッキーマウス保護法]]
+- [[allusion_entities/メキシコ人|メキシコ人]]
+- [[allusion_entities/ヤクザ|ヤクザ]]
+- [[allusion_entities/ヨハン_ヤンセン賞|ヨハン_ヤンセン賞]]
+- [[allusion_entities/ルッキズム|ルッキズム]]
+- [[allusion_entities/レイシズム|レイシズム]]
+- [[allusion_entities/レガリア|レガリア]]
+- [[allusion_entities/レギュレーション|レギュレーション]]
 
 ### 共通05（20 件）
 
-- ワシントン条約
-- ワーキングプア
-- 両性愛者
-- 中産階級
-- 人身売買
-- 俗人
-- 僕らの民明書房
-- 公共広告機構
-- 公務員
-- 公務員試験
-- [[subjects/公安|公安]]
-- 公然猥褻罪
-- [[subjects/共和制|共和制]]
-- [[subjects/共産主義|共産主義]]
-- 内調
-- [[subjects/医療刑務所|刑務所]]
-- 労働基準監督署
-- 北海道新聞
-- [[subjects/医療刑務所|医療刑務所]]
-- 司法書士
+- [[allusion_entities/ワシントン条約|ワシントン条約]]
+- [[allusion_entities/ワーキングプア|ワーキングプア]]
+- [[allusion_entities/両性愛者|両性愛者]]
+- [[allusion_entities/中産階級|中産階級]]
+- [[allusion_entities/人身売買|人身売買]]
+- [[allusion_entities/俗人|俗人]]
+- [[allusion_entities/僕らの民明書房|僕らの民明書房]]
+- [[allusion_entities/公共広告機構|公共広告機構]]
+- [[allusion_entities/公務員|公務員]]
+- [[allusion_entities/公務員試験|公務員試験]]
+- [[allusion_entities/公安|公安]]
+- [[allusion_entities/公然猥褻罪|公然猥褻罪]]
+- [[allusion_entities/共和制|共和制]]
+- [[allusion_entities/共産主義|共産主義]]
+- [[allusion_entities/内調|内調]]
+- [[allusion_entities/刑務所|刑務所]]
+- [[allusion_entities/労働基準監督署|労働基準監督署]]
+- [[allusion_entities/北海道新聞|北海道新聞]]
+- [[allusion_entities/医療刑務所|医療刑務所]]
+- [[allusion_entities/司法書士|司法書士]]
 
 ### 共通06（20 件）
 
-- 同一性保持権
-- [[subjects/同性愛者の英雄|同性愛]]
-- [[subjects/同性愛者の英雄|同性愛者]]
-- 四柱推命
-- 国会図書館
-- [[subjects/国旗_国歌法|国旗_国歌法]]
-- 国民総幸福量
-- 国連
-- 堕胎
-- 奨学金
-- [[subjects/孤児院|孤児院]]
-- 学級裁判
-- 安価
-- 宝くじ
-- 家父長制
-- 少年法
-- 少年院
-- 工務店
-- 年金
-- [[subjects/弱肉強食の論理記述|弱肉強食]]
+- [[allusion_entities/同一性保持権|同一性保持権]]
+- [[allusion_entities/同性愛|同性愛]]
+- [[allusion_entities/同性愛者|同性愛者]]
+- [[allusion_entities/四柱推命|四柱推命]]
+- [[allusion_entities/国会図書館|国会図書館]]
+- [[allusion_entities/国旗_国歌法|国旗_国歌法]]
+- [[allusion_entities/国民総幸福量|国民総幸福量]]
+- [[allusion_entities/国連|国連]]
+- [[allusion_entities/堕胎|堕胎]]
+- [[allusion_entities/奨学金|奨学金]]
+- [[allusion_entities/孤児院|孤児院]]
+- [[allusion_entities/学級裁判|学級裁判]]
+- [[allusion_entities/安価|安価]]
+- [[allusion_entities/宝くじ|宝くじ]]
+- [[allusion_entities/家父長制|家父長制]]
+- [[allusion_entities/少年法|少年法]]
+- [[allusion_entities/少年院|少年院]]
+- [[allusion_entities/工務店|工務店]]
+- [[allusion_entities/年金|年金]]
+- [[allusion_entities/弱肉強食|弱肉強食]]
 
 ### 共通07（20 件）
 
-- [[subjects/連続放火犯|放火]]
-- [[subjects/政治資金規正法|政治資金規正法]]
-- 文学フリマ
-- 文部科学省 (mext.go.jp)
-- 新成人
-- 日刊スポーツ
-- 日本政府
-- 書記長
-- 東京大学メイド研究会
-- 核家族化
-- 桶屋が儲かる
-- [[subjects/民主主義|民主主義]]
-- 民主党
-- 法学部
-- 派遣社員
-- [[subjects/流行語大賞|流行語大賞]]
-- [[subjects/漫才日本一決定戦|漫才日本一決定戦]]
-- 無記名投票
-- [[subjects/爵位|爵位]]
-- 現代詩フォーラム
+- [[allusion_entities/放火|放火]]
+- [[allusion_entities/政治資金規正法|政治資金規正法]]
+- [[allusion_entities/文学フリマ|文学フリマ]]
+- [[allusion_entities/文部科学省 (mext.go.jp)|文部科学省 (mext.go.jp)]]
+- [[allusion_entities/新成人|新成人]]
+- [[allusion_entities/日刊スポーツ|日刊スポーツ]]
+- [[allusion_entities/日本政府|日本政府]]
+- [[allusion_entities/書記長|書記長]]
+- [[allusion_entities/東京大学メイド研究会|東京大学メイド研究会]]
+- [[allusion_entities/核家族化|核家族化]]
+- [[allusion_entities/桶屋が儲かる|桶屋が儲かる]]
+- [[allusion_entities/民主主義|民主主義]]
+- [[allusion_entities/民主党|民主党]]
+- [[allusion_entities/法学部|法学部]]
+- [[allusion_entities/派遣社員|派遣社員]]
+- [[allusion_entities/流行語大賞|流行語大賞]]
+- [[allusion_entities/漫才日本一決定戦|漫才日本一決定戦]]
+- [[allusion_entities/無記名投票|無記名投票]]
+- [[allusion_entities/爵位|爵位]]
+- [[allusion_entities/現代詩フォーラム|現代詩フォーラム]]
 
 ### 共通08（20 件）
 
-- [[subjects/痛いニュース|痛いニュース]]
-- [[subjects/白人優位主義|白人優位主義]]
-- 百科事典
-- 知的財産権
-- 研修医
-- [[subjects/社会主義国家|社会主義国家]]
-- 秘密結社
-- [[subjects/税法|税法]]
-- 立憲君主制
-- 米軍
-- [[subjects/紅白戦_烏兎合戦|紅白戦]]
-- [[subjects/自衛隊|自衛隊]]
-- 茨城県警察
-- 著作権法
-- [[subjects/衆道|衆道]]
-- [[subjects/認定眼鏡士|認定眼鏡士]]
-- 警察
-- [[subjects/象牙の塔|象牙の塔]]
-- [[subjects/資本主義|資本主義]]
-- [[subjects/農学博士|農学博士]]
+- [[allusion_entities/痛いニュース|痛いニュース]]
+- [[allusion_entities/白人優位主義|白人優位主義]]
+- [[allusion_entities/百科事典|百科事典]]
+- [[allusion_entities/知的財産権|知的財産権]]
+- [[allusion_entities/研修医|研修医]]
+- [[allusion_entities/社会主義国家|社会主義国家]]
+- [[allusion_entities/秘密結社|秘密結社]]
+- [[allusion_entities/税法|税法]]
+- [[allusion_entities/立憲君主制|立憲君主制]]
+- [[allusion_entities/米軍|米軍]]
+- [[allusion_entities/紅白戦|紅白戦]]
+- [[allusion_entities/自衛隊|自衛隊]]
+- [[allusion_entities/茨城県警察|茨城県警察]]
+- [[allusion_entities/著作権法|著作権法]]
+- [[allusion_entities/衆道|衆道]]
+- [[allusion_entities/認定眼鏡士|認定眼鏡士]]
+- [[allusion_entities/警察|警察]]
+- [[allusion_entities/象牙の塔|象牙の塔]]
+- [[allusion_entities/資本主義|資本主義]]
+- [[allusion_entities/農学博士|農学博士]]
 
 ### 共通09（8 件）
 
-- 連邦国家
-- 過去ログ倉庫
-- 郵政民営化
-- 銀行強盗
-- 銃刀法
-- [[subjects/防衛省諜報対策本部|防衛省]]
-- 電子通貨
-- [[subjects/電通|電通]]
+- [[allusion_entities/連邦国家|連邦国家]]
+- [[allusion_entities/過去ログ倉庫|過去ログ倉庫]]
+- [[allusion_entities/郵政民営化|郵政民営化]]
+- [[allusion_entities/銀行強盗|銀行強盗]]
+- [[allusion_entities/銃刀法|銃刀法]]
+- [[allusion_entities/防衛省|防衛省]]
+- [[allusion_entities/電子通貨|電子通貨]]
+- [[allusion_entities/電通|電通]]
 
 ### 忘れられる権利（2 件）
 
-- [[subjects/忘れられる権利|忘れられる権利]]
-- 忘却の権利
+- [[allusion_entities/忘れられる権利|忘れられる権利]]
+- [[allusion_entities/忘却の権利|忘却の権利]]

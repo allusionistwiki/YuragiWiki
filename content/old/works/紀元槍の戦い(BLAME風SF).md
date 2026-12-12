@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "メタ・創作活動/メタ・コミュニティ/紀元槍"
+system: "物語・文学/キュトス世界/紀元槍"
 class: "物語/物語スレッド/g0・紀"
 title: "紀元槍の戦い（BLAME風SF）"
 work: "紀元槍の戦い（BLAME風SF）"

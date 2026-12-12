@@ -3,7 +3,7 @@ title: "ufotable.com"
 run: publish
 type: "ブランド・商品"
 class: "ブランド・商品/ブランド・商品/共通03"
-system: "実世界参照・ブランド/現代系/ネット文化"
+system: "実世界参照・芸能/現代系/同系91"
 ---
 
 # ufotable.com（実世界参照 実体）
@@ -14,7 +14,7 @@ system: "実世界参照・ブランド/現代系/ネット文化"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「http://www.ufotable.com/manabi/character/mika.htm」 YJ-T105:14
+> 「http://www.ufotable.com/manabi/character/mika.htm」 [[full/YJ-T105/p1#post-14|YJ-T105:14]]
 
 ---
 

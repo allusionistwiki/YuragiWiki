@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "生活・文化/現代系/ゆらぎ市生活"
+system: "生活・文化/キュトス世界/同系93"
 class: "設定資料/雑設定/共通00"
 title: "yarranayka"
 work: "yarranayka"

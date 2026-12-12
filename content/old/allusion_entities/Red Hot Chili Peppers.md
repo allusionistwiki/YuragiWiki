@@ -3,7 +3,7 @@ title: "Red Hot Chili Peppers"
 run: publish
 type: "芸能"
 class: "芸能/芸能/共通01"
-system: "実世界参照・芸能/現代系/バンド"
+system: "実世界参照・芸能/現代系/同系91"
 ---
 
 # Red Hot Chili Peppers（実世界参照 実体）
@@ -14,7 +14,7 @@ system: "実世界参照・芸能/現代系/バンド"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「レッチリってデスノートのテーマ歌ったんですよね？」 YJ-T166:184
+> 「レッチリってデスノートのテーマ歌ったんですよね？」 [[full/YJ-T166/p2#post-184|YJ-T166:184]]
 
 ---
 

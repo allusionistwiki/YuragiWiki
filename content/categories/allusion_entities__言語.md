@@ -11,27 +11,27 @@ run: publish
 
 ### ドイツ語（2 件）
 
-- ドイツ語
-- 独乙語
+- [[allusion_entities/ドイツ語|ドイツ語]]
+- [[allusion_entities/独乙語|独乙語]]
 
 ### 共通00（19 件）
 
-- Engrish
-- [[subjects/アジ演説|アジ演説]]
-- [[subjects/アラビア語|アラビア語]]
-- イスラム語
-- [[subjects/オレ|オレ]]
-- ヒンディー語
-- [[subjects/ピンイン|ピンイン]]
-- フィンランド語
-- [[subjects/フランス語|フランス語]]
-- [[subjects/ヘブライ語|ヘブライ語]]
-- [[subjects/ラテン語|ラテン語]]
-- ロマンス諸語
-- [[subjects/坊主憎けりゃ袈裟まで憎い|坊主憎けりゃ袈裟まで憎い]]
-- 大辞林
-- [[subjects/好奇心は猫をも殺す|好奇心は猫をも殺す]]
-- 漢字
-- [[subjects/語源俗解|語源俗解]]
-- 豆腐_納豆（語源説）
-- [[subjects/馬耳東風|馬耳東風]]
+- [[allusion_entities/Engrish|Engrish]]
+- [[allusion_entities/アジ演説|アジ演説]]
+- [[allusion_entities/アラビア語|アラビア語]]
+- [[allusion_entities/イスラム語|イスラム語]]
+- [[allusion_entities/オレ|オレ]]
+- [[allusion_entities/ヒンディー語|ヒンディー語]]
+- [[allusion_entities/ピンイン|ピンイン]]
+- [[allusion_entities/フィンランド語|フィンランド語]]
+- [[allusion_entities/フランス語|フランス語]]
+- [[allusion_entities/ヘブライ語|ヘブライ語]]
+- [[allusion_entities/ラテン語|ラテン語]]
+- [[allusion_entities/ロマンス諸語|ロマンス諸語]]
+- [[allusion_entities/坊主憎けりゃ袈裟まで憎い|坊主憎けりゃ袈裟まで憎い]]
+- [[allusion_entities/大辞林|大辞林]]
+- [[allusion_entities/好奇心は猫をも殺す|好奇心は猫をも殺す]]
+- [[allusion_entities/漢字|漢字]]
+- [[allusion_entities/語源俗解|語源俗解]]
+- [[allusion_entities/豆腐_納豆（語源説）|豆腐_納豆（語源説）]]
+- [[allusion_entities/馬耳東風|馬耳東風]]

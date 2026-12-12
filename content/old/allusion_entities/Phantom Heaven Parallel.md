@@ -3,7 +3,7 @@ title: "Phantom Heaven Parallel"
 run: publish
 type: "芸能"
 class: "芸能/芸能/共通01"
-system: "実世界参照・芸能/現代系/ゲーム"
+system: "実世界参照・芸能/現代系/同系91"
 ---
 
 # Phantom Heaven Parallel（実世界参照 実体）
@@ -14,7 +14,7 @@ system: "実世界参照・芸能/現代系/ゲーム"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「Phantom　Heaven　Pararelとか聞くと「ゆらぎは繰り返す」というアレ爺さんの言葉が思い返されるぜ・・・」 YJ-T035:472
+> 「Phantom　Heaven　Pararelとか聞くと「ゆらぎは繰り返す」というアレ爺さんの言葉が思い返されるぜ・・・」 [[full/YJ-T035/p5#post-472|YJ-T035:472]]
 
 ---
 

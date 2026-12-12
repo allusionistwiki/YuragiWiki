@@ -3,7 +3,7 @@ title: "Unindentified Mythological Anormaly"
 run: publish
 type: "神話・宗教"
 class: "神話・宗教/神話・宗教/共通"
-system: "実世界参照・神話/現代系/未確認現象"
+system: "実世界参照・神話/現代系/同系90"
 ---
 
 # Unindentified Mythological Anormaly（実世界参照 実体）
@@ -14,7 +14,7 @@ system: "実世界参照・神話/現代系/未確認現象"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「Unindentified Mythological Anormaly」 YJ-T062:25
+> 「Unindentified Mythological Anormaly」 [[full/YJ-T062/p1#post-25|YJ-T062:25]]
 
 ---
 

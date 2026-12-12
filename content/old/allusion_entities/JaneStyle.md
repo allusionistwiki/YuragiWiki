@@ -3,7 +3,7 @@ title: "JaneStyle"
 run: publish
 type: "文学"
 class: "文学/文学/共通00"
-system: "実世界参照・文学/現代系/ブラウザソフト"
+system: "実世界参照・ブランド/現代系/同系90"
 ---
 
 # JaneStyle（実世界参照 実体）
@@ -14,8 +14,8 @@ system: "実世界参照・文学/現代系/ブラウザソフト"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「専ブラJaneStyleですが問題ありません」 YJ-T035:474
-> 「俺もJaneStyleだけど普通に読み込めないな…」 YJ-T035:475
+> 「専ブラJaneStyleですが問題ありません」 [[full/YJ-T035/p5#post-474|YJ-T035:474]]
+> 「俺もJaneStyleだけど普通に読み込めないな…」 [[full/YJ-T035/p5#post-475|YJ-T035:475]]
 
 ---
 

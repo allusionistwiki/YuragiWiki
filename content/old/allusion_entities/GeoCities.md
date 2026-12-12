@@ -3,7 +3,7 @@ title: "GeoCities"
 run: publish
 type: "ブランド・商品"
 class: "ブランド・商品/ブランド・商品/共通00"
-system: "実世界参照・ブランド/現代系/ソフトウェア"
+system: "実世界参照・ブランド/現代系/同系90"
 ---
 
 # GeoCities（実世界参照 実体）
@@ -14,7 +14,7 @@ system: "実世界参照・ブランド/現代系/ソフトウェア"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「http://www.geocities.jp/kunji628d/has/」 YJ-T009:35
+> 「http://www.geocities.jp/kunji628d/has/」 [[full/YJ-T009/p1#post-35|YJ-T009:35]]
 
 ---
 

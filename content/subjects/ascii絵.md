@@ -32,7 +32,7 @@ sources: "works/ascii絵"
 
 
 
-　从iﾉﾘﾉ　）))ﾘ　　　　　　|　>>342 そうですか
+　従iﾉﾘﾉ　）))ﾘ　　　　　　|　>>342 そうですか
 
 
 
@@ -80,7 +80,7 @@ http://ip.tosp.co.jp/i.asp?i=miminaga2007&amp;P=0」 ([YJ-T152:212](https://allu
 
 
 
-　　　　　　　　　　 ､jw从v,.,
+　　　　　　　　　　 ､jw従v,.,
 
 
 

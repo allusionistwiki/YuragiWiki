@@ -3,7 +3,7 @@ title: "Sleipnir"
 run: publish
 type: "神話・宗教"
 class: "神話・宗教/神話・宗教/Sleipnir"
-system: "実世界参照・神話/現代系/北欧神話"
+system: "実世界参照・ブランド/現代系/同系91"
 ---
 
 # Sleipnir（実世界参照 実体）
@@ -14,7 +14,7 @@ system: "実世界参照・神話/現代系/北欧神話"
 
 ## 使用状況（引用逐語・ref 付き）
 
-> 「それ、OperaとSleipnirにしかないんですよね」 YJ-T162:599
+> 「それ、OperaとSleipnirにしかないんですよね」 [[full/YJ-T162/p6#post-599|YJ-T162:599]]
 
 ---
 

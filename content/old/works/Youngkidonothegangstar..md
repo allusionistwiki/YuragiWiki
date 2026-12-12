@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "物語・文学/キュトス世界/魍魎魔類抄"
+system: "物語・文学/キュトス世界/同系93・01"
 class: "劇中作品文/共通90"
 title: "Young kidono the gangstar."
 work: "Young kidono the gangstar."
