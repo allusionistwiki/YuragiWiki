@@ -11,427 +11,427 @@ run: publish
 
 ### Final Fantasy XI（3 件）
 
-- [[allusion_entities/Avlonia|Avlonia]]
-- [[allusion_entities/Final Fantasy XI|Final Fantasy XI]]
-- [[allusion_entities/アマン|アマン]]
+- [[subjects/Avlonia|Avlonia]]
+- Final Fantasy XI
+- [[authors/エーラマーン|アマン]]
 
 ### Magic: The Gathering（2 件）
 
-- [[allusion_entities/M_TG|M_TG]]
-- [[allusion_entities/Magic_ The Gathering|Magic_ The Gathering]]
+- [[subjects/MTG|M_TG]]
+- Magic_ The Gathering
 
 ### Wizardry（2 件）
 
-- [[allusion_entities/Wizardry|Wizardry]]
-- [[allusion_entities/ウィザードリィ|ウィザードリィ]]
+- Wizardry
+- ウィザードリィ
 
 ### じゃんけん（4 件）
 
-- [[allusion_entities/Rock-Paper-Scissors (Janken)|Rock-Paper-Scissors (Janken)]]
-- [[allusion_entities/じゃんけん|じゃんけん]]
-- [[allusion_entities/ジャンケン|ジャンケン]]
-- [[allusion_entities/ジャンケン（三すくみ）|ジャンケン（三すくみ）]]
+- Rock-Paper-Scissors (Janken)
+- [[subjects/じゃんけん|じゃんけん]]
+- ジャンケン
+- ジャンケン（三すくみ）
 
 ### ひぐらしのなく頃に（2 件）
 
-- [[allusion_entities/きゆらぎのなく頃に|きゆらぎのなく頃に]]
-- [[allusion_entities/ひぐらしのなく頃に|ひぐらしのなく頃に]]
+- [[subjects/きゆらぎのなく頃に|きゆらぎのなく頃に]]
+- ひぐらしのなく頃に
 
 ### アイドルマスター（2 件）
 
-- [[allusion_entities/アイドルマスター|アイドルマスター]]
-- [[allusion_entities/アイマス|アイマス]]
+- アイドルマスター
+- アイマス
 
 ### グレイルクエスト（2 件）
 
-- [[allusion_entities/グレイルクエスト|グレイルクエスト]]
-- [[allusion_entities/ドラゴン_ファンタジー|ドラゴン_ファンタジー]]
+- グレイルクエスト
+- [[subjects/ドラゴン_ファンタジー|ドラゴン_ファンタジー]]
 
 ### シャドウラン（2 件）
 
-- [[allusion_entities/シャドウラン|シャドウラン]]
-- [[allusion_entities/ダークネス_オブ_ザ_ワールド|ダークネス_オブ_ザ_ワールド]]
+- シャドウラン
+- ダークネス_オブ_ザ_ワールド
 
 ### ストリートファイター（7 件）
 
-- [[allusion_entities/ガーディアン_ナイン|ガーディアン_ナイン]]
-- [[allusion_entities/サンダーストーム|サンダーストーム]]
-- [[allusion_entities/デュラハニックス_ギロチン|デュラハニックス_ギロチン]]
-- [[allusion_entities/パンテオンストライク|パンテオンストライク]]
-- [[allusion_entities/ポイズン|ポイズン]]
-- [[allusion_entities/ラ_ヨダソウ_スティアーナ|ラ_ヨダソウ_スティアーナ]]
-- [[allusion_entities/レーヴァテインAce|レーヴァテインAce]]
+- [[subjects/ガーディアン_ナイン|ガーディアン_ナイン]]
+- サンダーストーム
+- デュラハニックス_ギロチン
+- パンテオンストライク
+- ポイズン
+- ラ_ヨダソウ_スティアーナ
+- レーヴァテインAce
 
 ### テイルズ オブ サーキット（2 件）
 
-- [[allusion_entities/テイル_オブ_サーキット|テイル_オブ_サーキット]]
-- [[allusion_entities/テイルズ オブ サーカス|テイルズ オブ サーカス]]
+- テイル_オブ_サーキット
+- テイルズ オブ サーカス
 
 ### ドラゴンクエスト（4 件）
 
-- [[allusion_entities/DQ|DQ]]
-- [[allusion_entities/ドラクエ|ドラクエ]]
-- [[allusion_entities/ファイヤーフレイム|ファイヤーフレイム]]
-- [[allusion_entities/メタルスライム|メタルスライム]]
+- DQ
+- [[subjects/ドラクエII|ドラクエ]]
+- ファイヤーフレイム
+- [[subjects/メタルスライム|メタルスライム]]
 
 ### ドラゴンクエストII 悪霊の神々（2 件）
 
-- [[allusion_entities/ドラクエ2|ドラクエ2]]
-- [[allusion_entities/ドラゴンクエストII 悪霊の神々|ドラゴンクエストII 悪霊の神々]]
+- ドラクエ2
+- ドラゴンクエストII 悪霊の神々
 
 ### ファイナルファンタジー（2 件）
 
-- [[allusion_entities/FF|FF]]
-- [[allusion_entities/ファイナルファンタジー|ファイナルファンタジー]]
+- [[subjects/FF|FF]]
+- [[subjects/ファイナルファンタジー|ファイナルファンタジー]]
 
 ### マジック:ザ・ギャザリング（2 件）
 
-- [[allusion_entities/マジック_ザ_ギャザリング|マジック_ザ_ギャザリング]]
-- [[allusion_entities/マジック_ザ_ギャザリング_2|マジック_ザ_ギャザリング_2]]
+- マジック_ザ_ギャザリング
+- マジック_ザ_ギャザリング_2
 
 ### マジック：ザ・ギャザリング（3 件）
 
-- [[allusion_entities/MTG (Magic_ The Gathering)|MTG (Magic_ The Gathering)]]
-- [[allusion_entities/MTG|MTG]]
-- [[allusion_entities/ギャザリング|ギャザリング]]
+- MTG (Magic_ The Gathering)
+- [[subjects/MTG|MTG]]
+- ギャザリング
 
 ### メタルギアソリッド（2 件）
 
-- [[allusion_entities/スネーク|スネーク]]
-- [[allusion_entities/ソリッド_スネーク|ソリッド_スネーク]]
+- [[subjects/スネーク|スネーク]]
+- ソリッド_スネーク
 
 ### 人狼（2 件）
 
-- [[allusion_entities/人狼|人狼]]
-- [[allusion_entities/人狼ゲーム|人狼ゲーム]]
+- [[subjects/人狼|人狼]]
+- 人狼ゲーム
 
 ### 共通00（20 件）
 
-- [[allusion_entities/Air|Air]]
-- [[allusion_entities/Air〜輝く季節へ〜|Air〜輝く季節へ〜]]
-- [[allusion_entities/Angband|Angband]]
-- [[allusion_entities/BAROQUE|BAROQUE]]
-- [[allusion_entities/CGIゲーム|CGIゲーム]]
-- [[allusion_entities/Combat Mission Beyond Overlord|Combat Mission Beyond Overlord]]
-- [[allusion_entities/Confuse|Confuse]]
-- [[allusion_entities/DUNGEON|DUNGEON]]
-- [[allusion_entities/D＆D|D＆D]]
-- [[allusion_entities/FF3|FF3]]
-- [[allusion_entities/FF6|FF6]]
-- [[allusion_entities/FF8|FF8]]
-- [[allusion_entities/Fate|Fate]]
-- [[allusion_entities/Fate_Realta Nua|Fate_Realta Nua]]
-- [[allusion_entities/Fate_stay night|Fate_stay night]]
-- [[allusion_entities/Final Fantasy II|Final Fantasy II]]
-- [[allusion_entities/Final Fantasy IX (FF)|Final Fantasy IX (FF)]]
-- [[allusion_entities/Forest|Forest]]
-- [[allusion_entities/Forza 2|Forza 2]]
-- [[allusion_entities/HAND OF GLORY|HAND OF GLORY]]
+- [[subjects/TeraAirasis|Air]]
+- Air〜輝く季節へ〜
+- [[subjects/Angband|Angband]]
+- BAROQUE
+- CGIゲーム
+- Combat Mission Beyond Overlord
+- Confuse
+- [[widx_authors/【PUNGEONTHEDUNGEON】|DUNGEON]]
+- D＆D
+- FF3
+- [[subjects/FF6|FF6]]
+- [[subjects/FF8|FF8]]
+- Fate
+- Fate_Realta Nua
+- Fate_stay night
+- Final Fantasy II
+- Final Fantasy IX (FF)
+- Forest
+- Forza 2
+- HAND OF GLORY
 
 ### 共通01（20 件）
 
-- [[allusion_entities/Hammer of Witch-kings|Hammer of Witch-kings]]
-- [[allusion_entities/Hello, World_ (ゲーム)|Hello, World_ (ゲーム)]]
-- [[allusion_entities/Kanon|Kanon]]
-- [[allusion_entities/Knock the Door|Knock the Door]]
-- [[allusion_entities/Liar|Liar]]
-- [[allusion_entities/Limbo|Limbo]]
-- [[allusion_entities/MMO|MMO]]
-- [[allusion_entities/MUGEN|MUGEN]]
-- [[allusion_entities/Niv-Mizzet|Niv-Mizzet]]
-- [[allusion_entities/One|One]]
-- [[allusion_entities/RPG|RPG]]
-- [[allusion_entities/RPGゲーム「スィア_グーラ紀」|RPGゲーム「スィア_グーラ紀」]]
-- [[allusion_entities/RSミレニアム|RSミレニアム]]
-- [[allusion_entities/RTA|RTA]]
-- [[allusion_entities/RTSMG|RTSMG]]
-- [[allusion_entities/Runner Runna|Runner Runna]]
-- [[allusion_entities/SAGA2|SAGA2]]
-- [[allusion_entities/SPELLMASTER|SPELLMASTER]]
-- [[allusion_entities/SRC|SRC]]
-- [[allusion_entities/STG|STG]]
+- Hammer of Witch-kings
+- Hello, World_ (ゲーム)
+- Kanon
+- Knock the Door
+- Liar
+- Limbo
+- [[subjects/MMO|MMO]]
+- [[subjects/MUGEN|MUGEN]]
+- [[widx_authors/Niv-Mizzet|Niv-Mizzet]]
+- [[subjects/One|One]]
+- [[widx_authors/それなんてRPG_|RPG]]
+- RPGゲーム「スィア_グーラ紀」
+- RSミレニアム
+- [[subjects/error_tales|RTA]]
+- [[subjects/RTSMG|RTSMG]]
+- Runner Runna
+- [[subjects/SAGA2|SAGA2]]
+- [[subjects/SPELLMASTER|SPELLMASTER]]
+- [[subjects/SRC|SRC]]
+- [[subjects/STG|STG]]
 
 ### 共通02（20 件）
 
-- [[allusion_entities/TCG|TCG]]
-- [[allusion_entities/THIRD EXCALIBUR|THIRD EXCALIBUR]]
-- [[allusion_entities/TRPG|TRPG]]
-- [[allusion_entities/TRPGシステム「Aの魔法陣」|TRPGシステム「Aの魔法陣」]]
-- [[allusion_entities/Tactics Ogre|Tactics Ogre]]
-- [[allusion_entities/Trading Card Game (TCG)|Trading Card Game (TCG)]]
-- [[allusion_entities/VR|VR]]
-- [[allusion_entities/ZOE2|ZOE2]]
-- [[allusion_entities/ZOEアヌビス|ZOEアヌビス]]
-- [[allusion_entities/eスポーツ|eスポーツ]]
-- [[allusion_entities/いつか、届く、あの空に。|いつか、届く、あの空に。]]
-- [[allusion_entities/うみねこのなく頃に|うみねこのなく頃に]]
-- [[allusion_entities/うるるとさらら|うるるとさらら]]
-- [[allusion_entities/しゅぷれ〜むキャンディ|しゅぷれ〜むキャンディ]]
-- [[allusion_entities/しりとり|しりとり]]
-- [[allusion_entities/はぐれメタル|はぐれメタル]]
-- [[allusion_entities/ぱんげお_えくすてんど|ぱんげお_えくすてんど]]
-- [[allusion_entities/ひのきのぼう|ひのきのぼう]]
-- [[allusion_entities/ぷよぷよ|ぷよぷよ]]
-- [[allusion_entities/まもも|まもも]]
+- [[subjects/tcg|TCG]]
+- THIRD EXCALIBUR
+- [[subjects/TRPG|TRPG]]
+- TRPGシステム「Aの魔法陣」
+- Tactics Ogre
+- Trading Card Game (TCG)
+- [[subjects/vrきゆら学園|VR]]
+- ZOE2
+- ZOEアヌビス
+- eスポーツ
+- いつか、届く、あの空に。
+- [[subjects/うみねこのなく頃に|うみねこのなく頃に]]
+- [[subjects/うるるとさらら|うるるとさらら]]
+- しゅぷれ〜むキャンディ
+- [[subjects/しりとり|しりとり]]
+- [[subjects/はぐれメタル|はぐれメタル]]
+- ぱんげお_えくすてんど
+- [[subjects/ひのきのぼう|ひのきのぼう]]
+- ぷよぷよ
+- まもも
 
 ### 共通03（20 件）
 
-- [[allusion_entities/りゅうたま|りゅうたま]]
-- [[allusion_entities/アトゥムプリズム|アトゥムプリズム]]
-- [[allusion_entities/アリュージョニスト|アリュージョニスト]]
-- [[allusion_entities/アースシェイカー|アースシェイカー]]
-- [[allusion_entities/アーマードコア|アーマードコア]]
-- [[allusion_entities/イエスノークイズ|イエスノークイズ]]
-- [[allusion_entities/イストワール|イストワール]]
-- [[allusion_entities/イナズマイレブンシリーズ|イナズマイレブンシリーズ]]
-- [[allusion_entities/イース|イース]]
-- [[allusion_entities/ウォーシミュレーションゲーム|ウォーシミュレーションゲーム]]
-- [[allusion_entities/ウノ|ウノ]]
-- [[allusion_entities/ウミガメのスープ|ウミガメのスープ]]
-- [[allusion_entities/ウルティマ|ウルティマ]]
-- [[allusion_entities/エスパークス|エスパークス]]
-- [[allusion_entities/エターナルフォースブリザード|エターナルフォースブリザード]]
-- [[allusion_entities/エムブレム|エムブレム]]
-- [[allusion_entities/エロゲ|エロゲ]]
-- [[allusion_entities/エロゲー|エロゲー]]
-- [[allusion_entities/オクトパス_ブレイバーズ|オクトパス_ブレイバーズ]]
-- [[allusion_entities/オーシャンズホライズン|オーシャンズホライズン]]
+- [[subjects/りゅうたま|りゅうたま]]
+- アトゥムプリズム
+- [[subjects/アリュージョニストオフ|アリュージョニスト]]
+- [[subjects/アースシェイカー|アースシェイカー]]
+- アーマードコア
+- イエスノークイズ
+- イストワール
+- イナズマイレブンシリーズ
+- [[subjects/イース|イース]]
+- ウォーシミュレーションゲーム
+- [[subjects/ウノ|ウノ]]
+- ウミガメのスープ
+- [[subjects/ウルティマ|ウルティマ]]
+- エスパークス
+- エターナルフォースブリザード
+- エムブレム
+- エロゲ
+- エロゲー
+- [[subjects/オクトパス_ブレイバーズ|オクトパス_ブレイバーズ]]
+- [[subjects/オーシャンズホライズン|オーシャンズホライズン]]
 
 ### 共通04（20 件）
 
-- [[allusion_entities/カタン|カタン]]
-- [[allusion_entities/カルカブリーナ (ソイル)|カルカブリーナ (ソイル)]]
-- [[allusion_entities/カードゲーム|カードゲーム]]
-- [[allusion_entities/カードヒーロー2|カードヒーロー2]]
-- [[allusion_entities/ガンパレード_マーチ|ガンパレード_マーチ]]
-- [[allusion_entities/ガープス_ルナル|ガープス_ルナル]]
-- [[allusion_entities/キャット_オブ_ナイン_テイルズ|キャット_オブ_ナイン_テイルズ]]
-- [[allusion_entities/キャットイーター|キャットイーター]]
-- [[allusion_entities/キングスライム|キングスライム]]
-- [[allusion_entities/ギャルゲ|ギャルゲ]]
-- [[allusion_entities/ギャルゲーム|ギャルゲーム]]
-- [[allusion_entities/ギルティギア|ギルティギア]]
-- [[allusion_entities/クトゥルフ神話TRPG|クトゥルフ神話TRPG]]
-- [[allusion_entities/クレイジーヴィーナス|クレイジーヴィーナス]]
-- [[allusion_entities/クロウサー|クロウサー]]
-- [[allusion_entities/クロスチャンネル|クロスチャンネル]]
-- [[allusion_entities/クロノトリガー|クロノトリガー]]
-- [[allusion_entities/ゲーニッツ|ゲーニッツ]]
-- [[allusion_entities/ゲーマーズ_ギャザリング|ゲーマーズ_ギャザリング]]
-- [[allusion_entities/ゲームブック|ゲームブック]]
+- カタン
+- カルカブリーナ (ソイル)
+- カードゲーム
+- カードヒーロー2
+- [[subjects/ガンパレード_マーチ|ガンパレード_マーチ]]
+- [[subjects/ガープス_ルナル|ガープス_ルナル]]
+- キャット_オブ_ナイン_テイルズ
+- [[subjects/キャットイーター|キャットイーター]]
+- [[subjects/キングスライム|キングスライム]]
+- ギャルゲ
+- ギャルゲーム
+- ギルティギア
+- クトゥルフ神話TRPG
+- [[subjects/クレイジーヴィーナス|クレイジーヴィーナス]]
+- クロウサー
+- クロスチャンネル
+- クロノトリガー
+- ゲーニッツ
+- ゲーマーズ_ギャザリング
+- [[subjects/ゲームブック|ゲームブック]]
 
 ### 共通05（20 件）
 
-- [[allusion_entities/コズミック_エンカウンター|コズミック_エンカウンター]]
-- [[allusion_entities/コックローチ|コックローチ]]
-- [[allusion_entities/サイバーカラテ|サイバーカラテ]]
-- [[allusion_entities/サイバーカラテマン|サイバーカラテマン]]
-- [[allusion_entities/サイバースポーツ|サイバースポーツ]]
-- [[allusion_entities/サガ フロンティア|サガ フロンティア]]
-- [[allusion_entities/サガ2|サガ2]]
-- [[allusion_entities/サガ3|サガ3]]
-- [[allusion_entities/サガシリーズ|サガシリーズ]]
-- [[allusion_entities/サンクチュアリ|サンクチュアリ]]
-- [[allusion_entities/サードエクスカリバー|サードエクスカリバー]]
-- [[allusion_entities/ザオラル|ザオラル]]
-- [[allusion_entities/シノビガミ|シノビガミ]]
-- [[allusion_entities/シムシティ4|シムシティ4]]
-- [[allusion_entities/シューティングゲーム|シューティングゲーム]]
-- [[allusion_entities/シンフォニックレイン|シンフォニックレイン]]
-- [[allusion_entities/ジグソーパズル|ジグソーパズル]]
-- [[allusion_entities/ジャスティス学園|ジャスティス学園]]
-- [[allusion_entities/ジョブチェンジ|ジョブチェンジ]]
-- [[allusion_entities/スクロール|スクロール]]
+- コズミック_エンカウンター
+- コックローチ
+- [[subjects/サイバーカラテ|サイバーカラテ]]
+- [[subjects/サイバーカラテマン|サイバーカラテマン]]
+- サイバースポーツ
+- サガ フロンティア
+- サガ2
+- サガ3
+- [[subjects/サガシリーズ|サガシリーズ]]
+- [[subjects/サンクチュアリ|サンクチュアリ]]
+- サードエクスカリバー
+- ザオラル
+- シノビガミ
+- シムシティ4
+- シューティングゲーム
+- シンフォニックレイン
+- ジグソーパズル
+- ジャスティス学園
+- ジョブチェンジ
+- [[subjects/ディオスクロイ|スクロール]]
 
 ### 共通06（20 件）
 
-- [[allusion_entities/スケルトン|スケルトン]]
-- [[allusion_entities/ストZERO|ストZERO]]
-- [[allusion_entities/スライム|スライム]]
-- [[allusion_entities/スーパーロボット大戦|スーパーロボット大戦]]
-- [[allusion_entities/セカンドライフ|セカンドライフ]]
-- [[allusion_entities/ソシャゲ|ソシャゲ]]
-- [[allusion_entities/ソリティア|ソリティア]]
-- [[allusion_entities/ソード_ワールドRPG|ソード_ワールドRPG]]
-- [[allusion_entities/ソードワールド|ソードワールド]]
-- [[allusion_entities/タクティクスオウガ|タクティクスオウガ]]
-- [[allusion_entities/タロットカード|タロットカード]]
-- [[allusion_entities/ダルシム|ダルシム]]
-- [[allusion_entities/ダンジョンマスター|ダンジョンマスター]]
-- [[allusion_entities/チェス|チェス]]
-- [[allusion_entities/チンチロリン|チンチロリン]]
-- [[allusion_entities/チート能力|チート能力]]
-- [[allusion_entities/ティドロソフ|ティドロソフ]]
-- [[allusion_entities/ティルズ|ティルズ]]
-- [[allusion_entities/テイルズ_オブ_ファンタジア|テイルズ_オブ_ファンタジア]]
-- [[allusion_entities/テリーマン|テリーマン]]
+- スケルトン
+- ストZERO
+- スライム
+- [[subjects/スーパーロボット大戦|スーパーロボット大戦]]
+- [[subjects/セカンドライフ|セカンドライフ]]
+- ソシャゲ
+- ソリティア
+- ソード_ワールドRPG
+- ソードワールド
+- [[subjects/タクティクスオウガ|タクティクスオウガ]]
+- [[subjects/タロットカード|タロットカード]]
+- ダルシム
+- ダンジョンマスター
+- [[subjects/チェス|チェス]]
+- チンチロリン
+- チート能力
+- ティドロソフ
+- ティルズ
+- テイルズ_オブ_ファンタジア
+- テリーマン
 
 ### 共通07（20 件）
 
-- [[allusion_entities/テーブルトークRPG|テーブルトークRPG]]
-- [[allusion_entities/テーブルトークロールプレイゲーム|テーブルトークロールプレイゲーム]]
-- [[allusion_entities/ディスガイア|ディスガイア]]
-- [[allusion_entities/デスペナルティ|デスペナルティ]]
-- [[allusion_entities/デッドオアアライブ|デッドオアアライブ]]
-- [[allusion_entities/デモンベイン|デモンベイン]]
-- [[allusion_entities/デュエル|デュエル]]
-- [[allusion_entities/トゥームレイダー|トゥームレイダー]]
-- [[allusion_entities/トトカルチョ|トトカルチョ]]
-- [[allusion_entities/トラップ|トラップ]]
-- [[allusion_entities/トラップカード|トラップカード]]
-- [[allusion_entities/トランプ|トランプ]]
-- [[allusion_entities/トルネコ|トルネコ]]
-- [[allusion_entities/トルネコの大冒険|トルネコの大冒険]]
-- [[allusion_entities/ドラクエ3|ドラクエ3]]
-- [[allusion_entities/ドラクエ4|ドラクエ4]]
-- [[allusion_entities/ドラゴンクエストIII|ドラゴンクエストIII]]
-- [[allusion_entities/ドラゴンブレイカー|ドラゴンブレイカー]]
-- [[allusion_entities/ドラゴンブレス|ドラゴンブレス]]
-- [[allusion_entities/ドルアーガ|ドルアーガ]]
+- [[subjects/テーブルトークRPG|テーブルトークRPG]]
+- テーブルトークロールプレイゲーム
+- [[subjects/ディスガイア|ディスガイア]]
+- デスペナルティ
+- デッドオアアライブ
+- [[subjects/デモンベイン|デモンベイン]]
+- [[subjects/二重唱_デュエット|デュエル]]
+- トゥームレイダー
+- トトカルチョ
+- トラップ
+- トラップカード
+- [[subjects/トランプ|トランプ]]
+- [[subjects/トルネコの大冒険|トルネコ]]
+- [[subjects/トルネコの大冒険|トルネコの大冒険]]
+- ドラクエ3
+- ドラクエ4
+- ドラゴンクエストIII
+- ドラゴンブレイカー
+- [[subjects/ドラゴンブレス|ドラゴンブレス]]
+- ドルアーガ
 
 ### 共通08（20 件）
 
-- [[allusion_entities/ナイトシュリーカー|ナイトシュリーカー]]
-- [[allusion_entities/ネオアトラス|ネオアトラス]]
-- [[allusion_entities/ノルドール|ノルドール]]
-- [[allusion_entities/バイオショック|バイオショック]]
-- [[allusion_entities/バイオハザード|バイオハザード]]
-- [[allusion_entities/バスケットボール|バスケットボール]]
-- [[allusion_entities/バトロワ|バトロワ]]
-- [[allusion_entities/バーサーカー|バーサーカー]]
-- [[allusion_entities/バーチャコップ|バーチャコップ]]
-- [[allusion_entities/パタポン|パタポン]]
-- [[allusion_entities/パチンコ|パチンコ]]
-- [[allusion_entities/パラノイア|パラノイア]]
-- [[allusion_entities/ビビ (Final Fantasy IX)|ビビ (Final Fantasy IX)]]
-- [[allusion_entities/ファイア_サンダー|ファイア_サンダー]]
-- [[allusion_entities/ファイアマインド|ファイアマインド]]
-- [[allusion_entities/ファントムソルジャー|ファントムソルジャー]]
-- [[allusion_entities/フィンガー_フレア_ボムズ|フィンガー_フレア_ボムズ]]
-- [[allusion_entities/フェイルノート|フェイルノート]]
-- [[allusion_entities/フェルティエイトロールプレイ|フェルティエイトロールプレイ]]
-- [[allusion_entities/フラフープ|フラフープ]]
+- [[subjects/ナイトシュリーカ|ナイトシュリーカー]]
+- ネオアトラス
+- ノルドール
+- バイオショック
+- バイオハザード
+- バスケットボール
+- バトロワ
+- [[subjects/バーサーカー|バーサーカー]]
+- [[subjects/バーチャコップ|バーチャコップ]]
+- パタポン
+- [[subjects/パチンコ|パチンコ]]
+- パラノイア
+- ビビ (Final Fantasy IX)
+- [[subjects/ファイア_サンダー|ファイア_サンダー]]
+- [[subjects/ファイアマインド|ファイアマインド]]
+- [[subjects/ファントムソルジャー|ファントムソルジャー]]
+- フィンガー_フレア_ボムズ
+- [[subjects/フェイルノート|フェイルノート]]
+- フェルティエイトロールプレイ
+- フラフープ
 
 ### 共通09（20 件）
 
-- [[allusion_entities/フルフル|フルフル]]
-- [[allusion_entities/ブランディッシュ|ブランディッシュ]]
-- [[allusion_entities/ブロゥクンハンマァ|ブロゥクンハンマァ]]
-- [[allusion_entities/プリンセスメーカー|プリンセスメーカー]]
-- [[allusion_entities/プレインズウォーカー|プレインズウォーカー]]
-- [[allusion_entities/ベガ (StarCraft)|ベガ (StarCraft)]]
-- [[allusion_entities/ベースボール|ベースボール]]
-- [[allusion_entities/ペルソナシリーズ|ペルソナシリーズ]]
-- [[allusion_entities/ポケモン|ポケモン]]
-- [[allusion_entities/ポケモンカードゲーム|ポケモンカードゲーム]]
-- [[allusion_entities/マインスイーパー|マインスイーパー]]
-- [[allusion_entities/マジックミサイル|マジックミサイル]]
-- [[allusion_entities/マナ|マナ]]
-- [[allusion_entities/マーガレット|マーガレット]]
-- [[allusion_entities/マーブルブラザーズ|マーブルブラザーズ]]
-- [[allusion_entities/ミニ四駆|ミニ四駆]]
-- [[allusion_entities/ムーンサルト|ムーンサルト]]
-- [[allusion_entities/メガマン2|メガマン2]]
-- [[allusion_entities/メガンテ|メガンテ]]
-- [[allusion_entities/メタルギアソリッド|メタルギアソリッド]]
+- [[authors/ルール|フルフル]]
+- [[subjects/ブランディッシュ|ブランディッシュ]]
+- [[subjects/ブロゥクンハンマァ|ブロゥクンハンマァ]]
+- [[subjects/プリンセスメーカー|プリンセスメーカー]]
+- プレインズウォーカー
+- ベガ (StarCraft)
+- ベースボール
+- ペルソナシリーズ
+- ポケモン
+- ポケモンカードゲーム
+- マインスイーパー
+- マジックミサイル
+- マナ
+- マーガレット
+- [[subjects/マーブルブラザーズ|マーブルブラザーズ]]
+- ミニ四駆
+- ムーンサルト
+- メガマン2
+- [[subjects/メガンテ|メガンテ]]
+- メタルギアソリッド
 
 ### 共通10（20 件）
 
-- [[allusion_entities/モダンアート|モダンアート]]
-- [[allusion_entities/モンスターハンターポータブル2|モンスターハンターポータブル2]]
-- [[allusion_entities/ランプ_サモン|ランプ_サモン]]
-- [[allusion_entities/リアルバウト|リアルバウト]]
-- [[allusion_entities/リカヴァリィハンマァ|リカヴァリィハンマァ]]
-- [[allusion_entities/リトバス|リトバス]]
-- [[allusion_entities/ルービックキューブ|ルービックキューブ]]
-- [[allusion_entities/レイクライシス|レイクライシス]]
-- [[allusion_entities/レミングス|レミングス]]
-- [[allusion_entities/ロックデッキ|ロックデッキ]]
-- [[allusion_entities/ロックマンエグゼシリーズ|ロックマンエグゼシリーズ]]
-- [[allusion_entities/ロト|ロト]]
-- [[allusion_entities/ロマサガ|ロマサガ]]
-- [[allusion_entities/ロンダルキア|ロンダルキア]]
-- [[allusion_entities/ローパー|ローパー]]
-- [[allusion_entities/ロールプレイング|ロールプレイング]]
-- [[allusion_entities/ワンツーフィニッシュ|ワンツーフィニッシュ]]
-- [[allusion_entities/ヴァルキリープロファイル|ヴァルキリープロファイル]]
-- [[allusion_entities/ヴァンパイア_ザ_マスカレード|ヴァンパイア_ザ_マスカレード]]
-- [[allusion_entities/世界樹の迷宮|世界樹の迷宮]]
+- [[subjects/モダンアート|モダンアート]]
+- モンスターハンターポータブル2
+- [[subjects/ランプ_サモン|ランプ_サモン]]
+- [[subjects/リアルバウト|リアルバウト]]
+- [[subjects/リカヴァリィハンマァ|リカヴァリィハンマァ]]
+- リトバス
+- ルービックキューブ
+- [[subjects/レイクライシス|レイクライシス]]
+- レミングス
+- ロックデッキ
+- ロックマンエグゼシリーズ
+- [[subjects/ロト|ロト]]
+- [[subjects/ロマサガ|ロマサガ]]
+- [[subjects/ロンダルキア|ロンダルキア]]
+- [[subjects/ローパー|ローパー]]
+- ロールプレイング
+- ワンツーフィニッシュ
+- ヴァルキリープロファイル
+- ヴァンパイア_ザ_マスカレード
+- 世界樹の迷宮
 
 ### 共通11（20 件）
 
-- [[allusion_entities/伝奇バトル|伝奇バトル]]
-- [[allusion_entities/侍魂|侍魂]]
-- [[allusion_entities/光の魔法剣|光の魔法剣]]
-- [[allusion_entities/古今東西山手線ゲーム|古今東西山手線ゲーム]]
-- [[allusion_entities/囲碁|囲碁]]
-- [[allusion_entities/固有結界|固有結界]]
-- [[allusion_entities/地球防衛軍|地球防衛軍]]
-- [[allusion_entities/変愚蛮怒|変愚蛮怒]]
-- [[allusion_entities/夜明けの口笛吹き|夜明けの口笛吹き]]
-- [[allusion_entities/天和|天和]]
-- [[allusion_entities/天羅万象|天羅万象]]
-- [[allusion_entities/太鼓の達人|太鼓の達人]]
-- [[allusion_entities/女教皇 (The High Priestess)|女教皇 (The High Priestess)]]
-- [[allusion_entities/女神転生|女神転生]]
-- [[allusion_entities/完クリ|完クリ]]
-- [[allusion_entities/対抗呪文|対抗呪文]]
-- [[allusion_entities/山の手線ゲーム|山の手線ゲーム]]
-- [[allusion_entities/山手線ゲーム|山手線ゲーム]]
-- [[allusion_entities/岐阜本家サーガ|岐阜本家サーガ]]
-- [[allusion_entities/幻想再起のアリュージョニスト|幻想再起のアリュージョニスト]]
+- [[subjects/伝奇バトル|伝奇バトル]]
+- 侍魂
+- [[subjects/光の魔法剣|光の魔法剣]]
+- 古今東西山手線ゲーム
+- 囲碁
+- [[subjects/固有結界|固有結界]]
+- 地球防衛軍
+- [[subjects/変愚蛮怒|変愚蛮怒]]
+- [[subjects/夜明けの口笛吹き|夜明けの口笛吹き]]
+- 天和
+- 天羅万象
+- 太鼓の達人
+- 女教皇 (The High Priestess)
+- [[subjects/女神転生|女神転生]]
+- 完クリ
+- [[subjects/対抗呪文|対抗呪文]]
+- 山の手線ゲーム
+- [[subjects/山手線ゲーム|山手線ゲーム]]
+- 岐阜本家サーガ
+- 幻想再起のアリュージョニスト
 
 ### 共通12（20 件）
 
-- [[allusion_entities/弾幕シューティングゲーム|弾幕シューティングゲーム]]
-- [[allusion_entities/影分身|影分身]]
-- [[allusion_entities/情壊|情壊]]
-- [[allusion_entities/愚者 (The Fool)|愚者 (The Fool)]]
-- [[allusion_entities/戦国ランス|戦国ランス]]
-- [[allusion_entities/投了|投了]]
-- [[allusion_entities/拳皇伝説|拳皇伝説]]
-- [[allusion_entities/旋風 〔ワールウィンド〕|旋風 〔ワールウィンド〕]]
-- [[allusion_entities/旋風|旋風]]
-- [[allusion_entities/星のカービィ|星のカービィ]]
-- [[allusion_entities/智代アフター|智代アフター]]
-- [[allusion_entities/最果てのイマ|最果てのイマ]]
-- [[allusion_entities/月姫|月姫]]
-- [[allusion_entities/東方Project|東方Project]]
-- [[allusion_entities/松明の騎士|松明の騎士]]
-- [[allusion_entities/格闘ゲーム|格闘ゲーム]]
-- [[allusion_entities/横スクロール|横スクロール]]
-- [[allusion_entities/殺スケ|殺スケ]]
-- [[allusion_entities/毒牙 〔ポイゾナスファング〕|毒牙 〔ポイゾナスファング〕]]
-- [[allusion_entities/洞窟物語|洞窟物語]]
+- [[subjects/弾幕シューティングゲーム|弾幕シューティングゲーム]]
+- 影分身
+- 情壊
+- 愚者 (The Fool)
+- 戦国ランス
+- 投了
+- [[subjects/拳皇伝説|拳皇伝説]]
+- 旋風 〔ワールウィンド〕
+- [[subjects/旋風_ワールウィンド|旋風]]
+- 星のカービィ
+- 智代アフター
+- 最果てのイマ
+- [[subjects/月姫|月姫]]
+- [[subjects/東方Project|東方Project]]
+- [[subjects/松明の騎士|松明の騎士]]
+- [[subjects/ゆらぎの格闘ゲーム|格闘ゲーム]]
+- 横スクロール
+- 殺スケ
+- 毒牙 〔ポイゾナスファング〕
+- [[subjects/洞窟物語|洞窟物語]]
 
 ### 共通13（19 件）
 
-- [[allusion_entities/澪音の世界|澪音の世界]]
-- [[allusion_entities/神無ノ鳥|神無ノ鳥]]
-- [[allusion_entities/空と海と大地と呪われし者たち|空と海と大地と呪われし者たち]]
-- [[allusion_entities/纏燐闘姫フラムキュリア|纏燐闘姫フラムキュリア]]
-- [[allusion_entities/舞おう！１４歳オンライン|舞おう！１４歳オンライン]]
-- [[allusion_entities/草サッカー|草サッカー]]
-- [[allusion_entities/草薙|草薙]]
-- [[allusion_entities/草野球|草野球]]
-- [[allusion_entities/詰め将棋|詰め将棋]]
-- [[allusion_entities/輪投げ|輪投げ]]
-- [[allusion_entities/逆転裁判|逆転裁判]]
-- [[allusion_entities/遊戯王|遊戯王]]
-- [[allusion_entities/面雀|面雀]]
-- [[allusion_entities/風雲たけし城|風雲たけし城]]
-- [[allusion_entities/鬼畜王ランス|鬼畜王ランス]]
-- [[allusion_entities/魔女狩りゲーム|魔女狩りゲーム]]
-- [[allusion_entities/魔法のMD5|魔法のMD5]]
-- [[allusion_entities/魔竜の巫女 (カード)|魔竜の巫女 (カード)]]
-- [[allusion_entities/麻雀|麻雀]]
+- [[subjects/澪音の世界|澪音の世界]]
+- 神無ノ鳥
+- 空と海と大地と呪われし者たち
+- [[subjects/纏燐闘姫フラムキュリア|纏燐闘姫フラムキュリア]]
+- 舞おう！１４歳オンライン
+- 草サッカー
+- 草薙
+- 草野球
+- 詰め将棋
+- 輪投げ
+- 逆転裁判
+- [[subjects/遊戯王|遊戯王]]
+- [[subjects/面雀|面雀]]
+- [[subjects/風雲たけし城|風雲たけし城]]
+- [[subjects/鬼畜王ランス|鬼畜王ランス]]
+- 魔女狩りゲーム
+- 魔法のMD5
+- 魔竜の巫女 (カード)
+- [[subjects/麻雀|麻雀]]
 
 ### 将棋（2 件）
 
-- [[allusion_entities/将棋|将棋]]
-- [[allusion_entities/東国式チェス盤|東国式チェス盤]]
+- [[subjects/将棋|将棋]]
+- [[subjects/東国式チェス盤|東国式チェス盤]]
 
 ### 真・女神転生（2 件）
 
-- [[allusion_entities/メガテン|メガテン]]
-- [[allusion_entities/真_女神転生|真_女神転生]]
+- [[subjects/ゆらぎ版メガテン|メガテン]]
+- 真_女神転生

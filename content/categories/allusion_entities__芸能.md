@@ -11,399 +11,399 @@ run: publish
 
 ### ぼくらの（2 件）
 
-- [[allusion_entities/ぼくらの|ぼくらの]]
-- [[allusion_entities/ぼくらの。|ぼくらの。]]
+- [[subjects/ぼくらの|ぼくらの]]
+- ぼくらの。
 
 ### もってけ!セーラーふく（2 件）
 
-- [[allusion_entities/もってけ_セーラーふく|もってけ_セーラーふく]]
-- [[allusion_entities/もってけ！セーラーふく|もってけ！セーラーふく]]
+- もってけ_セーラーふく
+- もってけ！セーラーふく
 
 ### ウルトラシリーズ（3 件）
 
-- [[allusion_entities/ウルトラシリーズ|ウルトラシリーズ]]
-- [[allusion_entities/カプセル怪獣|カプセル怪獣]]
-- [[allusion_entities/科学特捜隊|科学特捜隊]]
+- [[subjects/ウルトラシリーズ|ウルトラシリーズ]]
+- カプセル怪獣
+- [[subjects/科学特捜隊|科学特捜隊]]
 
 ### ウルトラマンメビウス（2 件）
 
-- [[allusion_entities/ウルトラマンメビウス|ウルトラマンメビウス]]
-- [[allusion_entities/メビウス_ゼロマシン|メビウス_ゼロマシン]]
+- ウルトラマンメビウス
+- メビウス_ゼロマシン
 
 ### キル・ビル（2 件）
 
-- [[allusion_entities/Kill Bill|Kill Bill]]
-- [[allusion_entities/キルビル|キルビル]]
+- Kill Bill
+- [[subjects/桃太郎とキビ団子|キルビル]]
 
 ### ゴジラ（2 件）
 
-- [[allusion_entities/ゴジラ|ゴジラ]]
-- [[allusion_entities/怪獣王|怪獣王]]
+- ゴジラ
+- [[subjects/怪獣王|怪獣王]]
 
 ### シャドウハンターズ（2 件）
 
-- [[allusion_entities/シャドウハンターズ|シャドウハンターズ]]
-- [[allusion_entities/レイジのハワード|レイジのハワード]]
+- シャドウハンターズ
+- [[subjects/レイジのハワード|レイジのハワード]]
 
 ### フルメタル・ジャケット（2 件）
 
-- [[allusion_entities/ハートマン軍曹|ハートマン軍曹]]
-- [[allusion_entities/フルメタル_ジャケット|フルメタル_ジャケット]]
+- ハートマン軍曹
+- フルメタル_ジャケット
 
 ### マクロス（2 件）
 
-- [[allusion_entities/Macross|Macross]]
-- [[allusion_entities/マクロス|マクロス]]
+- Macross
+- マクロス
 
 ### レクイエム（2 件）
 
-- [[allusion_entities/ディエス_イレ|ディエス_イレ]]
-- [[allusion_entities/レクイエム|レクイエム]]
+- ディエス_イレ
+- [[subjects/レクイエム|レクイエム]]
 
 ### 仮面ライダー（2 件）
 
-- [[allusion_entities/Kamen Rider|Kamen Rider]]
-- [[allusion_entities/仮面ライダー|仮面ライダー]]
+- Kamen Rider
+- [[subjects/仮面ライダー|仮面ライダー]]
 
 ### 共通00（20 件）
 
-- [[allusion_entities/007|007]]
-- [[allusion_entities/24|24]]
-- [[allusion_entities/80年代ロック|80年代ロック]]
-- [[allusion_entities/Abyss_in_Heaven|Abyss_in_Heaven]]
-- [[allusion_entities/Andy Mente|Andy Mente]]
-- [[allusion_entities/CROSS LIFE|CROSS LIFE]]
-- [[allusion_entities/Cowboy Bebop|Cowboy Bebop]]
-- [[allusion_entities/Death Note|Death Note]]
-- [[allusion_entities/FLOW|FLOW]]
-- [[allusion_entities/FPM|FPM]]
-- [[allusion_entities/Future is Wild|Future is Wild]]
-- [[allusion_entities/Gun x Sword|Gun x Sword]]
-- [[allusion_entities/K-219|K-219]]
-- [[allusion_entities/LCL|LCL]]
-- [[allusion_entities/MCU|MCU]]
-- [[allusion_entities/Melancholia (映画)|Melancholia (映画)]]
-- [[allusion_entities/NOVELA|NOVELA]]
-- [[allusion_entities/Nice Boat|Nice Boat]]
-- [[allusion_entities/OVА|OVА]]
-- [[allusion_entities/Opera|Opera]]
+- [[allusions/YJ-T007|007]]
+- [[entities_map/登場人物_24|24]]
+- 80年代ロック
+- Abyss_in_Heaven
+- Andy Mente
+- CROSS LIFE
+- Cowboy Bebop
+- Death Note
+- FLOW
+- FPM
+- Future is Wild
+- Gun x Sword
+- K-219
+- LCL
+- [[subjects/MCU|MCU]]
+- Melancholia (映画)
+- [[subjects/NOVELA|NOVELA]]
+- Nice Boat
+- OVА
+- Opera
 
 ### 共通01（20 件）
 
-- [[allusion_entities/PSYCHO-PASS サイコパス|PSYCHO-PASS サイコパス]]
-- [[allusion_entities/Packaged|Packaged]]
-- [[allusion_entities/Phantom Heaven Parallel|Phantom Heaven Parallel]]
-- [[allusion_entities/PiCNiC|PiCNiC]]
-- [[allusion_entities/Red Hot Chili Peppers|Red Hot Chili Peppers]]
-- [[allusion_entities/SISMIC|SISMIC]]
-- [[allusion_entities/SKILL|SKILL]]
-- [[allusion_entities/Samurai Champloo|Samurai Champloo]]
-- [[allusion_entities/Sound Horizon|Sound Horizon]]
-- [[allusion_entities/Symphony|Symphony]]
-- [[allusion_entities/TPぼん|TPぼん]]
-- [[allusion_entities/TRICK|TRICK]]
-- [[allusion_entities/Twilight Stage|Twilight Stage]]
-- [[allusion_entities/YMO|YMO]]
-- [[allusion_entities/あずまんが大王|あずまんが大王]]
-- [[allusion_entities/あんなに一緒だったのに|あんなに一緒だったのに]]
-- [[allusion_entities/うたばん|うたばん]]
-- [[allusion_entities/お笑い|お笑い]]
-- [[allusion_entities/かりアゲくん|かりアゲくん]]
-- [[allusion_entities/こげよマイケル|こげよマイケル]]
+- PSYCHO-PASS サイコパス
+- [[subjects/Packaged|Packaged]]
+- Phantom Heaven Parallel
+- PiCNiC
+- Red Hot Chili Peppers
+- SISMIC
+- SKILL
+- Samurai Champloo
+- Sound Horizon
+- [[subjects/Symphony|Symphony]]
+- TPぼん
+- TRICK
+- Twilight Stage
+- YMO
+- [[subjects/あずまんが大王|あずまんが大王]]
+- あんなに一緒だったのに
+- うたばん
+- [[subjects/お笑い|お笑い]]
+- かりアゲくん
+- こげよマイケル
 
 ### 共通02（20 件）
 
-- [[allusion_entities/さくらん|さくらん]]
-- [[allusion_entities/さよなら絶望先生|さよなら絶望先生]]
-- [[allusion_entities/ちびまる子ちゃん|ちびまる子ちゃん]]
-- [[allusion_entities/どろろ|どろろ]]
-- [[allusion_entities/どんだけ〜|どんだけ〜]]
-- [[allusion_entities/ぬーべー|ぬーべー]]
-- [[allusion_entities/ねぎマ|ねぎマ]]
-- [[allusion_entities/ねとらじ|ねとらじ]]
-- [[allusion_entities/はじめてのおてつだいビジュアルファンブック|はじめてのおてつだいビジュアルファンブック]]
-- [[allusion_entities/ぱにぽにだっしゅ_|ぱにぽにだっしゅ_]]
-- [[allusion_entities/ふたりはプリキュア|ふたりはプリキュア]]
-- [[allusion_entities/まつざきしげる色|まつざきしげる色]]
-- [[allusion_entities/みんなで渡れば怖くない|みんなで渡れば怖くない]]
-- [[allusion_entities/ゆるキャラ|ゆるキャラ]]
-- [[allusion_entities/らき☆すた|らき☆すた]]
-- [[allusion_entities/アイドル|アイドル]]
-- [[allusion_entities/アウトサイダー_アート|アウトサイダー_アート]]
-- [[allusion_entities/アキハバラ電脳組|アキハバラ電脳組]]
-- [[allusion_entities/アニメ|アニメ]]
-- [[allusion_entities/アニメ_漫画 (ジャンル)|アニメ_漫画 (ジャンル)]]
+- さくらん
+- さよなら絶望先生
+- [[subjects/ちびまる子ちゃん|ちびまる子ちゃん]]
+- どろろ
+- どんだけ〜
+- [[subjects/ぬーべー|ぬーべー]]
+- ねぎマ
+- ねとらじ
+- はじめてのおてつだいビジュアルファンブック
+- ぱにぽにだっしゅ_
+- ふたりはプリキュア
+- まつざきしげる色
+- [[subjects/みんなで渡れば怖くない|みんなで渡れば怖くない]]
+- [[subjects/ゆるキャラ|ゆるキャラ]]
+- らき☆すた
+- アイドル
+- アウトサイダー_アート
+- アキハバラ電脳組
+- アニメ
+- アニメ_漫画 (ジャンル)
 
 ### 共通03（20 件）
 
-- [[allusion_entities/アメリカンパイ|アメリカンパイ]]
-- [[allusion_entities/アリプロジェクト|アリプロジェクト]]
-- [[allusion_entities/アンインストール|アンインストール]]
-- [[allusion_entities/アンディー_メンテ|アンディー_メンテ]]
-- [[allusion_entities/アンディーメンテ大好きラジオ|アンディーメンテ大好きラジオ]]
-- [[allusion_entities/アンパンマン|アンパンマン]]
-- [[allusion_entities/アンビエント|アンビエント]]
-- [[allusion_entities/イチゴショート|イチゴショート]]
-- [[allusion_entities/インパクト_エイプ|インパクト_エイプ]]
-- [[allusion_entities/ウメスター|ウメスター]]
-- [[allusion_entities/ウルトラマン|ウルトラマン]]
-- [[allusion_entities/ウルトラマンセブン|ウルトラマンセブン]]
-- [[allusion_entities/エアギター|エアギター]]
-- [[allusion_entities/エイリアン|エイリアン]]
-- [[allusion_entities/エレファントカシマシ|エレファントカシマシ]]
-- [[allusion_entities/エロ_グロ_ナンセンス|エロ_グロ_ナンセンス]]
-- [[allusion_entities/オペラ|オペラ]]
-- [[allusion_entities/オリオンをなぞる|オリオンをなぞる]]
-- [[allusion_entities/オレンジレンジ|オレンジレンジ]]
-- [[allusion_entities/オー○ンゲット (オーガスト)|オー○ンゲット (オーガスト)]]
+- [[subjects/アメリカンパイ|アメリカンパイ]]
+- アリプロジェクト
+- アンインストール
+- アンディー_メンテ
+- アンディーメンテ大好きラジオ
+- アンパンマン
+- アンビエント
+- イチゴショート
+- [[subjects/インパクト_エイプ|インパクト_エイプ]]
+- [[subjects/ウメスター|ウメスター]]
+- [[subjects/ウルトラマン|ウルトラマン]]
+- [[subjects/ウルトラマンセブン|ウルトラマンセブン]]
+- [[subjects/エアギター|エアギター]]
+- [[subjects/エイリアン|エイリアン]]
+- エレファントカシマシ
+- エロ_グロ_ナンセンス
+- オペラ
+- オリオンをなぞる
+- [[subjects/オレンジレンジ|オレンジレンジ]]
+- オー○ンゲット (オーガスト)
 
 ### 共通04（20 件）
 
-- [[allusion_entities/オーケストラ|オーケストラ]]
-- [[allusion_entities/オーラバトラー戦記|オーラバトラー戦記]]
-- [[allusion_entities/カクテル|カクテル]]
-- [[allusion_entities/カトゆー家断絶|カトゆー家断絶]]
-- [[allusion_entities/カノン|カノン]]
-- [[allusion_entities/カヒミ_カリィ|カヒミ_カリィ]]
-- [[allusion_entities/カーチェイス|カーチェイス]]
-- [[allusion_entities/ガッチャマン クラウズ|ガッチャマン クラウズ]]
-- [[allusion_entities/ガンスミス|ガンスミス]]
-- [[allusion_entities/ガンダム00|ガンダム00]]
-- [[allusion_entities/ガンダムOO|ガンダムOO]]
-- [[allusion_entities/ガンダムSEED|ガンダムSEED]]
-- [[allusion_entities/ガンダムX|ガンダムX]]
-- [[allusion_entities/ガンバラNEET|ガンバラNEET]]
-- [[allusion_entities/キカイダー|キカイダー]]
-- [[allusion_entities/キューティーライダー|キューティーライダー]]
-- [[allusion_entities/ギャグマンガ日和|ギャグマンガ日和]]
-- [[allusion_entities/クラリネット|クラリネット]]
-- [[allusion_entities/クレヨンしんちゃん|クレヨンしんちゃん]]
-- [[allusion_entities/グエムル-漢江の怪物-|グエムル-漢江の怪物-]]
+- オーケストラ
+- オーラバトラー戦記
+- カクテル
+- カトゆー家断絶
+- [[subjects/カノン|カノン]]
+- カヒミ_カリィ
+- カーチェイス
+- ガッチャマン クラウズ
+- ガンスミス
+- [[subjects/ガンダム00|ガンダム00]]
+- ガンダムOO
+- ガンダムSEED
+- ガンダムX
+- ガンバラNEET
+- [[subjects/キカイダー|キカイダー]]
+- [[subjects/キューティーライダー|キューティーライダー]]
+- ギャグマンガ日和
+- クラリネット
+- クレヨンしんちゃん
+- グエムル-漢江の怪物-
 
 ### 共通05（20 件）
 
-- [[allusion_entities/グレイトフル_デッド|グレイトフル_デッド]]
-- [[allusion_entities/ゲッターロボ|ゲッターロボ]]
-- [[allusion_entities/コブラ|コブラ]]
-- [[allusion_entities/コマネチ|コマネチ]]
-- [[allusion_entities/コンスタンティン|コンスタンティン]]
-- [[allusion_entities/コンタクト|コンタクト]]
-- [[allusion_entities/コードギアス 反逆のルルーシュ|コードギアス 反逆のルルーシュ]]
-- [[allusion_entities/ゴッサム_シティ|ゴッサム_シティ]]
-- [[allusion_entities/サイレントメビウス|サイレントメビウス]]
-- [[allusion_entities/サザエさん|サザエさん]]
-- [[allusion_entities/サメ映画|サメ映画]]
-- [[allusion_entities/サンデー|サンデー]]
-- [[allusion_entities/シグルイ|シグルイ]]
-- [[allusion_entities/シックス_センス|シックス_センス]]
-- [[allusion_entities/シャミセン|シャミセン]]
-- [[allusion_entities/ショパン|ショパン]]
-- [[allusion_entities/ショーシャンクの空に|ショーシャンクの空に]]
-- [[allusion_entities/ジャスティスリーグ|ジャスティスリーグ]]
-- [[allusion_entities/ジャニーズ|ジャニーズ]]
-- [[allusion_entities/ジャミラ|ジャミラ]]
+- グレイトフル_デッド
+- ゲッターロボ
+- コブラ
+- コマネチ
+- コンスタンティン
+- [[subjects/コンタクト|コンタクト]]
+- コードギアス 反逆のルルーシュ
+- [[subjects/ゴッサム_シティ|ゴッサム_シティ]]
+- [[subjects/サイレントメビウス|サイレントメビウス]]
+- サザエさん
+- [[subjects/サメ映画|サメ映画]]
+- サンデー
+- シグルイ
+- シックス_センス
+- [[subjects/シャミセン|シャミセン]]
+- [[subjects/ショパン|ショパン]]
+- ショーシャンクの空に
+- [[subjects/ジャスティスリーグ|ジャスティスリーグ]]
+- ジャニーズ
+- [[subjects/ジャミラ|ジャミラ]]
 
 ### 共通06（20 件）
 
-- [[allusion_entities/ジャングル大帝|ジャングル大帝]]
-- [[allusion_entities/スクールデイズ|スクールデイズ]]
-- [[allusion_entities/スク水ウォーズ|スク水ウォーズ]]
-- [[allusion_entities/スタンド_バイ_ミー|スタンド_バイ_ミー]]
-- [[allusion_entities/スター_ウォーズ|スター_ウォーズ]]
-- [[allusion_entities/スナッフビデオ|スナッフビデオ]]
-- [[allusion_entities/スパイダーマン|スパイダーマン]]
-- [[allusion_entities/スパイポッド|スパイポッド]]
-- [[allusion_entities/スパロボ|スパロボ]]
-- [[allusion_entities/スメタナ|スメタナ]]
-- [[allusion_entities/スーパーモデル|スーパーモデル]]
-- [[allusion_entities/ソードマスターヤマト|ソードマスターヤマト]]
-- [[allusion_entities/タキシード仮面|タキシード仮面]]
-- [[allusion_entities/ターミネーター|ターミネーター]]
-- [[allusion_entities/ターンエー|ターンエー]]
-- [[allusion_entities/ダダ|ダダ]]
-- [[allusion_entities/ダダイズム|ダダイズム]]
-- [[allusion_entities/ダークヒーロー|ダークヒーロー]]
-- [[allusion_entities/チューバ|チューバ]]
-- [[allusion_entities/テクノ|テクノ]]
+- ジャングル大帝
+- [[subjects/スクールデイズ|スクールデイズ]]
+- スク水ウォーズ
+- スタンド_バイ_ミー
+- スター_ウォーズ
+- [[subjects/スナッフビデオ|スナッフビデオ]]
+- [[subjects/スパイダーマン|スパイダーマン]]
+- [[subjects/スパイポッド|スパイポッド]]
+- [[subjects/スパロボ|スパロボ]]
+- [[subjects/スメタナ|スメタナ]]
+- [[subjects/スーパーモデル|スーパーモデル]]
+- [[subjects/ソードマスターヤマト|ソードマスターヤマト]]
+- タキシード仮面
+- [[subjects/ターミネーター|ターミネーター]]
+- ターンエー
+- [[subjects/ダダ|ダダ]]
+- ダダイズム
+- [[subjects/ダークヒーロー|ダークヒーロー]]
+- チューバ
+- テクノ
 
 ### 共通07（20 件）
 
-- [[allusion_entities/テレビ|テレビ]]
-- [[allusion_entities/デザフェス|デザフェス]]
-- [[allusion_entities/デジキャラット|デジキャラット]]
-- [[allusion_entities/デビルガンダム|デビルガンダム]]
-- [[allusion_entities/トーマス|トーマス]]
-- [[allusion_entities/ドナドナ|ドナドナ]]
-- [[allusion_entities/ドミネーター|ドミネーター]]
-- [[allusion_entities/ドラえもん|ドラえもん]]
-- [[allusion_entities/ナイト_ウォッチ|ナイト_ウォッチ]]
-- [[allusion_entities/ニコマス|ニコマス]]
-- [[allusion_entities/バイオリン|バイオリン]]
-- [[allusion_entities/バトントワリング|バトントワリング]]
-- [[allusion_entities/パイレーツ_オブ_カリビアン|パイレーツ_オブ_カリビアン]]
-- [[allusion_entities/パトレイバー|パトレイバー]]
-- [[allusion_entities/パントマイム|パントマイム]]
-- [[allusion_entities/ビグ_ザム|ビグ_ザム]]
-- [[allusion_entities/ピエロ|ピエロ]]
-- [[allusion_entities/ファンタジア|ファンタジア]]
-- [[allusion_entities/フェルナンド_デ_サアベドラ|フェルナンド_デ_サアベドラ]]
-- [[allusion_entities/フラガール|フラガール]]
+- [[subjects/テレビたまさか取材班|テレビ]]
+- デザフェス
+- デジキャラット
+- デビルガンダム
+- [[subjects/トーマス|トーマス]]
+- [[subjects/ドナドナ|ドナドナ]]
+- ドミネーター
+- ドラえもん
+- [[subjects/ナイト_ウォッチ|ナイト_ウォッチ]]
+- ニコマス
+- [[subjects/バイオリン|バイオリン]]
+- [[subjects/バトントワリング|バトントワリング]]
+- パイレーツ_オブ_カリビアン
+- [[subjects/パトレイバー|パトレイバー]]
+- パントマイム
+- [[subjects/ビグ_ザム|ビグ_ザム]]
+- [[subjects/ピエロ|ピエロ]]
+- [[subjects/ファンタジア|ファンタジア]]
+- フェルナンド_デ_サアベドラ
+- フラガール
 
 ### 共通08（20 件）
 
-- [[allusion_entities/フリクリ|フリクリ]]
-- [[allusion_entities/フルート|フルート]]
-- [[allusion_entities/フンファンネル|フンファンネル]]
-- [[allusion_entities/ブラックイーグル|ブラックイーグル]]
-- [[allusion_entities/ブレードランナー|ブレードランナー]]
-- [[allusion_entities/プリキュア|プリキュア]]
-- [[allusion_entities/プリンセスチュチュ|プリンセスチュチュ]]
-- [[allusion_entities/プレデター|プレデター]]
-- [[allusion_entities/プログレッシブ_ロック|プログレッシブ_ロック]]
-- [[allusion_entities/ヘルシング|ヘルシング]]
-- [[allusion_entities/ペイント_イット_ブラック|ペイント_イット_ブラック]]
-- [[allusion_entities/マイジャスティス|マイジャスティス]]
-- [[allusion_entities/マタイ受難曲|マタイ受難曲]]
-- [[allusion_entities/マトリックス|マトリックス]]
-- [[allusion_entities/マネのオリンピア|マネのオリンピア]]
-- [[allusion_entities/ママは小学四年生|ママは小学四年生]]
-- [[allusion_entities/ミザリー|ミザリー]]
-- [[allusion_entities/ミスティック_リバー|ミスティック_リバー]]
-- [[allusion_entities/ミュータント_タートルズ|ミュータント_タートルズ]]
-- [[allusion_entities/メタル|メタル]]
+- フリクリ
+- フルート
+- [[subjects/フンファンネル|フンファンネル]]
+- ブラックイーグル
+- ブレードランナー
+- プリキュア
+- プリンセスチュチュ
+- [[subjects/プレデター|プレデター]]
+- プログレッシブ_ロック
+- ヘルシング
+- ペイント_イット_ブラック
+- [[subjects/マイジャスティス|マイジャスティス]]
+- [[subjects/マタイ受難曲|マタイ受難曲]]
+- [[subjects/マトリックス|マトリックス]]
+- マネのオリンピア
+- [[subjects/ママは小学四年生|ママは小学四年生]]
+- ミザリー
+- ミスティック_リバー
+- ミュータント_タートルズ
+- [[entities_map/作品_メタ|メタル]]
 
 ### 共通09（20 件）
 
-- [[allusion_entities/メッセージ (映画)|メッセージ (映画)]]
-- [[allusion_entities/メビウス_ザ_ファースト|メビウス_ザ_ファースト]]
-- [[allusion_entities/メン_イン_ブラック|メン_イン_ブラック]]
-- [[allusion_entities/モルダウ|モルダウ]]
-- [[allusion_entities/モーニング娘。|モーニング娘。]]
-- [[allusion_entities/ユラレンジャー|ユラレンジャー]]
-- [[allusion_entities/ライオンキング|ライオンキング]]
-- [[allusion_entities/ラッパ|ラッパ]]
-- [[allusion_entities/ラップバトル|ラップバトル]]
-- [[allusion_entities/ランボー|ランボー]]
-- [[allusion_entities/リズム_メロディ_ハーモニー|リズム_メロディ_ハーモニー]]
-- [[allusion_entities/リュート|リュート]]
-- [[allusion_entities/リンキン_パーク|リンキン_パーク]]
-- [[allusion_entities/リヴァイアス_スクライド|リヴァイアス_スクライド]]
-- [[allusion_entities/リーンの翼|リーンの翼]]
-- [[allusion_entities/レコード|レコード]]
-- [[allusion_entities/レッド_ホット_チリ_ペッパーズ|レッド_ホット_チリ_ペッパーズ]]
-- [[allusion_entities/ロボコップ|ロボコップ]]
-- [[allusion_entities/ロボコン|ロボコン]]
-- [[allusion_entities/ロンドン橋は落ちた|ロンドン橋は落ちた]]
+- メッセージ (映画)
+- [[authors/メビウス_ザ_ファースト|メビウス_ザ_ファースト]]
+- メン_イン_ブラック
+- モルダウ
+- モーニング娘。
+- ユラレンジャー
+- ライオンキング
+- [[subjects/ラッパ|ラッパ]]
+- [[subjects/ラップバトル|ラップバトル]]
+- ランボー
+- リズム_メロディ_ハーモニー
+- [[subjects/リュート|リュート]]
+- [[subjects/リンキン_パーク|リンキン_パーク]]
+- リヴァイアス_スクライド
+- リーンの翼
+- [[subjects/アカシックレコード|レコード]]
+- レッド_ホット_チリ_ペッパーズ
+- ロボコップ
+- ロボコン
+- ロンドン橋は落ちた
 
 ### 共通10（20 件）
 
-- [[allusion_entities/ワイドショー|ワイドショー]]
-- [[allusion_entities/ヴァイラス|ヴァイラス]]
-- [[allusion_entities/一休さん|一休さん]]
-- [[allusion_entities/三弦|三弦]]
-- [[allusion_entities/世にも奇妙な物語|世にも奇妙な物語]]
-- [[allusion_entities/九相図|九相図]]
-- [[allusion_entities/人類補完計画|人類補完計画]]
-- [[allusion_entities/仮面|仮面]]
-- [[allusion_entities/冬ソナ|冬ソナ]]
-- [[allusion_entities/初音ミク|初音ミク]]
-- [[allusion_entities/初音型依存症|初音型依存症]]
-- [[allusion_entities/古泉|古泉]]
-- [[allusion_entities/合体変形ロボット|合体変形ロボット]]
-- [[allusion_entities/君が代|君が代]]
-- [[allusion_entities/哭きの竜|哭きの竜]]
-- [[allusion_entities/喪黒福造|喪黒福造]]
-- [[allusion_entities/四月物語|四月物語]]
-- [[allusion_entities/地下アイドル|地下アイドル]]
-- [[allusion_entities/外郎売|外郎売]]
-- [[allusion_entities/大誘拐|大誘拐]]
+- ワイドショー
+- [[subjects/ヴァイラス|ヴァイラス]]
+- 一休さん
+- 三弦
+- [[subjects/世にも奇妙な物語|世にも奇妙な物語]]
+- [[subjects/九相図|九相図]]
+- [[subjects/人類補完計画|人類補完計画]]
+- [[subjects/仮面|仮面]]
+- 冬ソナ
+- [[subjects/初音ミク|初音ミク]]
+- 初音型依存症
+- 古泉
+- [[subjects/合体変形ロボット|合体変形ロボット]]
+- 君が代
+- 哭きの竜
+- [[subjects/喪黒福造|喪黒福造]]
+- 四月物語
+- 地下アイドル
+- [[subjects/外郎売り|外郎売]]
+- 大誘拐
 
 ### 共通11（20 件）
 
-- [[allusion_entities/天元突破グレンラガン|天元突破グレンラガン]]
-- [[allusion_entities/天国に連れてって|天国に連れてって]]
-- [[allusion_entities/天地魔闘（漫画『幽☆遊☆白書』）|天地魔闘（漫画『幽☆遊☆白書』）]]
-- [[allusion_entities/天然ボケ|天然ボケ]]
-- [[allusion_entities/如月きゆら|如月きゆら]]
-- [[allusion_entities/妄想代理人|妄想代理人]]
-- [[allusion_entities/宇宙戦艦|宇宙戦艦]]
-- [[allusion_entities/宝塚歌劇団|宝塚歌劇団]]
-- [[allusion_entities/家電芸人|家電芸人]]
-- [[allusion_entities/少女革命ウテナ|少女革命ウテナ]]
-- [[allusion_entities/少林サッカー|少林サッカー]]
-- [[allusion_entities/尺八|尺八]]
-- [[allusion_entities/恐怖新聞|恐怖新聞]]
-- [[allusion_entities/悪魔地獄|悪魔地獄]]
-- [[allusion_entities/戦場カメラマン|戦場カメラマン]]
-- [[allusion_entities/戦闘美少女|戦闘美少女]]
-- [[allusion_entities/戦隊ものアニメ|戦隊ものアニメ]]
-- [[allusion_entities/戦隊物|戦隊物]]
-- [[allusion_entities/抱かれたい男No.1|抱かれたい男No.1]]
-- [[allusion_entities/攻殻機動隊|攻殻機動隊]]
+- 天元突破グレンラガン
+- 天国に連れてって
+- 天地魔闘（漫画『幽☆遊☆白書』）
+- 天然ボケ
+- [[subjects/如月きゆら|如月きゆら]]
+- 妄想代理人
+- [[widx_authors/【宇宙戦艦セラテリス】チャットより転載_微修正|宇宙戦艦]]
+- 宝塚歌劇団
+- 家電芸人
+- [[subjects/少女革命ウテナ|少女革命ウテナ]]
+- [[subjects/少林サッカー|少林サッカー]]
+- [[subjects/尺八|尺八]]
+- [[subjects/恐怖新聞|恐怖新聞]]
+- [[subjects/悪魔地獄|悪魔地獄]]
+- [[subjects/戦場カメラマン|戦場カメラマン]]
+- 戦闘美少女
+- [[subjects/戦隊ものアニメ|戦隊ものアニメ]]
+- 戦隊物
+- 抱かれたい男No.1
+- 攻殻機動隊
 
 ### 共通12（20 件）
 
-- [[allusion_entities/日曜洋画劇場|日曜洋画劇場]]
-- [[allusion_entities/春香さん大回転！|春香さん大回転！]]
-- [[allusion_entities/時をかける少女|時をかける少女]]
-- [[allusion_entities/月のワルツ|月のワルツ]]
-- [[allusion_entities/月姫 -A piece of blue glass moon-|月姫 -A piece of blue glass moon-]]
-- [[allusion_entities/朝のアニメ|朝のアニメ]]
-- [[allusion_entities/未来日記|未来日記]]
-- [[allusion_entities/来迎図|来迎図]]
-- [[allusion_entities/機動戦士ガンダムユニコーン|機動戦士ガンダムユニコーン]]
-- [[allusion_entities/機動戦艦アルセス|機動戦艦アルセス]]
-- [[allusion_entities/残酷な天使のテーゼ|残酷な天使のテーゼ]]
-- [[allusion_entities/浮世絵|浮世絵]]
-- [[allusion_entities/海賊ラジオ|海賊ラジオ]]
-- [[allusion_entities/淫夢|淫夢]]
-- [[allusion_entities/深夜アニメ|深夜アニメ]]
-- [[allusion_entities/漫才|漫才]]
-- [[allusion_entities/特撮|特撮]]
-- [[allusion_entities/狂言回し|狂言回し]]
-- [[allusion_entities/獅子王|獅子王]]
-- [[allusion_entities/王立宇宙軍 オネアミスの翼|王立宇宙軍 オネアミスの翼]]
+- [[subjects/日曜洋画劇場|日曜洋画劇場]]
+- 春香さん大回転！
+- [[subjects/時をかける少女|時をかける少女]]
+- 月のワルツ
+- 月姫 -A piece of blue glass moon-
+- [[subjects/朝のアニメ|朝のアニメ]]
+- 未来日記
+- [[subjects/来迎図|来迎図]]
+- 機動戦士ガンダムユニコーン
+- [[subjects/機動戦艦アルセス|機動戦艦アルセス]]
+- [[subjects/残酷な天使のテーゼ|残酷な天使のテーゼ]]
+- [[subjects/浮世絵|浮世絵]]
+- 海賊ラジオ
+- 淫夢
+- 深夜アニメ
+- 漫才
+- [[subjects/特撮|特撮]]
+- [[subjects/狂言回し|狂言回し]]
+- [[subjects/獅子王|獅子王]]
+- 王立宇宙軍 オネアミスの翼
 
 ### 共通13（20 件）
 
-- [[allusion_entities/秒速5センチメートル|秒速5センチメートル]]
-- [[allusion_entities/空色デイズ|空色デイズ]]
-- [[allusion_entities/笑ゥせぇるすまん|笑ゥせぇるすまん]]
-- [[allusion_entities/笑点|笑点]]
-- [[allusion_entities/羊達の沈黙|羊達の沈黙]]
-- [[allusion_entities/美少女戦隊|美少女戦隊]]
-- [[allusion_entities/翠星石|翠星石]]
-- [[allusion_entities/耳をすませば|耳をすませば]]
-- [[allusion_entities/脳内彼女|脳内彼女]]
-- [[allusion_entities/舞-HiME|舞-HiME]]
-- [[allusion_entities/花とアリス|花とアリス]]
-- [[allusion_entities/芸人|芸人]]
-- [[allusion_entities/落語|落語]]
-- [[allusion_entities/虫プロダクション|虫プロダクション]]
-- [[allusion_entities/蟷螂拳|蟷螂拳]]
-- [[allusion_entities/貞子|貞子]]
-- [[allusion_entities/遊星からの物体X|遊星からの物体X]]
-- [[allusion_entities/邪気眼|邪気眼]]
-- [[allusion_entities/金剛番長|金剛番長]]
-- [[allusion_entities/鉄の処女 (Iron Maiden)|鉄の処女 (Iron Maiden)]]
+- 秒速5センチメートル
+- [[subjects/空色デイズ|空色デイズ]]
+- [[subjects/笑ゥせぇるすまん|笑ゥせぇるすまん]]
+- 笑点
+- 羊達の沈黙
+- 美少女戦隊
+- 翠星石
+- 耳をすませば
+- [[subjects/信仰神募集の脳内彼女|脳内彼女]]
+- 舞-HiME
+- 花とアリス
+- 芸人
+- [[subjects/落語|落語]]
+- [[subjects/虫プロダクション|虫プロダクション]]
+- [[subjects/蟷螂拳|蟷螂拳]]
+- [[subjects/貞子|貞子]]
+- [[subjects/遊星からの物体X|遊星からの物体X]]
+- 邪気眼
+- 金剛番長
+- 鉄の処女 (Iron Maiden)
 
 ### 共通14（8 件）
 
-- [[allusion_entities/鉄人28号|鉄人28号]]
-- [[allusion_entities/銀河鉄道999|銀河鉄道999]]
-- [[allusion_entities/電王|電王]]
-- [[allusion_entities/韓流ドラマ|韓流ドラマ]]
-- [[allusion_entities/鬼束ちひろ|鬼束ちひろ]]
-- [[allusion_entities/魁！クロマティ高校|魁！クロマティ高校]]
-- [[allusion_entities/魔女の宅急便|魔女の宅急便]]
-- [[allusion_entities/魔法少女リリカルなのは|魔法少女リリカルなのは]]
+- [[subjects/鉄人28号|鉄人28号]]
+- 銀河鉄道999
+- 電王
+- [[subjects/韓流ドラマ|韓流ドラマ]]
+- [[subjects/鬼束ちひろ|鬼束ちひろ]]
+- 魁！クロマティ高校
+- 魔女の宅急便
+- 魔法少女リリカルなのは
 
 ### 新世紀エヴァンゲリオン（2 件）
 
-- [[allusion_entities/エヴァンゲリオン|エヴァンゲリオン]]
-- [[allusion_entities/新世紀エヴァンゲリオン|新世紀エヴァンゲリオン]]
+- [[subjects/エヴァンゲリオン|エヴァンゲリオン]]
+- [[subjects/新世紀エヴァンゲリオン|新世紀エヴァンゲリオン]]
 
 ### 機動戦士ガンダム（2 件）
 
-- [[allusion_entities/ガンダム|ガンダム]]
-- [[allusion_entities/機動戦士ガンダム|機動戦士ガンダム]]
+- ガンダム
+- [[subjects/機動戦士ガンダム|機動戦士ガンダム]]

@@ -1,11 +1,38 @@
 {
- "scanned_files": 22491,
- "cn_total": 0,
+ "scanned_files": 32407,
+ "cn_total": 10,
  "cn_strict_total": 0,
- "non_jis_rare_total": 0,
- "char_counts": {},
- "top_files": [],
- "files_with_hits": 0,
+ "non_jis_rare_total": 10,
+ "char_counts": {
+  "哪": 2,
+  "吒": 2,
+  "孁": 2,
+  "゙": 2,
+  "睪": 2
+ },
+ "top_files": [
+  {
+   "file": "subjects\\index.md",
+   "hits": 5
+  },
+  {
+   "file": "subjects\\哪吒太子.md",
+   "hits": 2
+  },
+  {
+   "file": "subjects\\おるう_ぁのご隠居.md",
+   "hits": 1
+  },
+  {
+   "file": "subjects\\大日孁貴神.md",
+   "hits": 1
+  },
+  {
+   "file": "subjects\\角_羊_釆_睪.md",
+   "hits": 1
+  }
+ ],
+ "files_with_hits": 5,
  "method": "cn_gate._CN_STRICT + cp932 round-trip; frontmatter+quoted(nested)+fenced/inline code+html comments/tags+URL+[[wiki]]+md link targets stripped; JP_SHARED excluded",
- "scanned_at": "2026-12-12 14:01:37"
+ "scanned_at": "2026-12-12 14:37:04"
 }
