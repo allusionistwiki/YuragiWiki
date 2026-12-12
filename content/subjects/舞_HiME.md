@@ -2,7 +2,7 @@
 title: "舞-HiME"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・芸能/現代系/実世界作品参照"
+system: "実世界参照・芸能/現代系/同系106"
 units: 1
 quotes: 1
 sources: "allusion_entities/舞-HiME"
@@ -20,7 +20,7 @@ sources: "allusion_entities/舞-HiME"
 
 ### YJ-T174
 
-> 「ガチレズでレイープしたうえ心中まで図るひとが舞-HiMEにいましたね。」 ([YJ-T174:521](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T174/p6#post-521))
+> 「ガチレズでレイープしたうえ心中まで図るひとが舞-HiMEにいましたね。」 ([YJ-T174:6](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T174/p1#post-6))
 
 ## 由来・実世界参照
 

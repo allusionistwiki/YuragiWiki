@@ -2,7 +2,7 @@
 title: "MMO"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・ゲーム/現代系/ゲームジャン"
+system: "実世界参照・ゲーム/現代系/同系91"
 units: 2
 quotes: 3
 sources: "allusion_entities/MMO"
@@ -23,12 +23,12 @@ MMOは、作中において大規模多人数同時参加型オンラインゲ�
 
 ### YJ-T143
 
-> 「「パンゲオン・ザ・ダンジョンってMMOですか？」」 ([YJ-T143:8](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T143/p1#post-8))
-> 「Massive Multi-player Onlineという意味でMMOだ。」 ([YJ-T143:9](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T143/p1#post-9))
+> 「Massive Multi-player Onlineという意味でMMOだ。」 ([YJ-T143:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T143/p1#post-1))
+> 「「パンゲオン・ザ・ダンジョンってMMOですか？」」 ([YJ-T143:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T143/p1#post-1))
 
 ### YJ-T025
 
-> 「MMO【魚人大戦】には、二種類の特殊通貨がある」 ([YJ-T025:395](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T025/p4#post-395))
+> 「MMO【魚人大戦】には、二種類の特殊通貨がある」 ([YJ-T025:4](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T025/p1#post-4))
 
 ## 由来・実世界参照
 

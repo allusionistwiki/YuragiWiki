@@ -2,7 +2,7 @@
 title: "ARHGAP11B"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・科学/現代系/科学技術"
+system: "実世界参照・科学/現代系/同系90"
 units: 1
 quotes: 1
 sources: "allusion_entities/ARHGAP11B"
@@ -20,7 +20,7 @@ sources: "allusion_entities/ARHGAP11B"
 
 ### YJ-T031
 
-> 「旧人類を探す勢力が求めているのはARHGAP11BやMCPH1という名称の遺伝子である」 ([YJ-T031:517](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T031/p6#post-517))
+> 「旧人類を探す勢力が求めているのはARHGAP11BやMCPH1という名称の遺伝子である」 ([YJ-T031:6](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T031/p1#post-6))
 
 ## 由来・実世界参照
 

@@ -2,9 +2,9 @@
 title: "R_サーティーン"
 aliases: "R・サーティーン"
 world: "メタ・コミュニティ"
-system: "人物/メタ・コミュニティ/数式"
-units: 2
-quotes: 3
+system: "人物/キュトス世界/同系90・01"
+units: 1
+quotes: 1
 sources: "entities/R_サーティーン"
 ---
 
@@ -16,16 +16,11 @@ sources: "entities/R_サーティーン"
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）
 
-（2 篇・3 引用。引用は L0 原文への逐語照合を通過したものだけ。）
-
-### YJ-T012
-
-> 「それに対抗するため、R・サーティーンは、今こそ立ち上がった！」 ([YJ-T012:149](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T012/p2#post-149))
-> 「女性社長R・サーティーンによって、女性解放を目的として開発された動作補助追加外骨格（エクステリア・ウェア）＝【リベルタシリーズ】」 ([YJ-T012:149](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T012/p2#post-149))
+（1 篇・1 引用。引用は L0 原文への逐語照合を通過したものだけ。）
 
 ### YJ-T086
 
-> 「本当の名はR・サーティーンといった。」 ([YJ-T086:13](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T086/p1#post-13))
+> 「本当の名はR・サーティーンといった。彼は名前を変え、都市グリザンで商人として」 ([YJ-T086:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T086/p1#post-1))
 
 ## 系譜リンク
 

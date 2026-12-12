@@ -2,7 +2,7 @@
 title: "Skype"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・ブランド/現代系/通信黎明期"
+system: "実世界参照・ブランド/現代系/同系91"
 units: 3
 quotes: 4
 sources: "allusion_entities/Skype"
@@ -23,16 +23,16 @@ Skypeは、作中において多人数による雑談ラジオを配信するた
 
 ### YJ-T163
 
-> 「スカイプですか…おれもおれも←」 ([YJ-T163:56](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T163/p1#post-56))
-> 「>>56の人をスカイプに混ぜれば良いじゃない」 ([YJ-T163:57](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T163/p1#post-57))
+> 「>>56の人をスカイプに混ぜれば良いじゃない」 ([YJ-T163:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T163/p1#post-1))
+> 「スカイプですか…おれもおれも←」 ([YJ-T163:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T163/p1#post-1))
 
 ### YJ-T107
 
-> 「本日21時からスカイプを使用して多人数雑談ラジオをします。」 ([YJ-T107:526](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T107/p6#post-526))
+> 「本日21時からスカイプを使用して多人数雑談ラジオをします。」 ([YJ-T107:6](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T107/p1#post-6))
 
 ### YJ-T178
 
-> 「せっかくなのでスカイプでからすとうさぎさんが凸するとかどうですか？」 ([YJ-T178:332](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T178/p4#post-332))
+> 「せっかくなのでスカイプでからすとうさぎさんが凸するとかどうですか？」 ([YJ-T178:4](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T178/p1#post-4))
 
 ## 由来・実世界参照
 

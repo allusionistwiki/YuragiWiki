@@ -2,7 +2,7 @@
 title: "STG"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・ゲーム/現代系/ゲームジャン"
+system: "実世界参照・ゲーム/現代系/同系92"
 units: 4
 quotes: 5
 sources: "allusion_entities/STG"
@@ -23,20 +23,20 @@ STGはシューティングゲームという実在のゲームジャンルを�
 
 ### YJ-T161
 
-> 「うはｗSTGｷﾀｺﾚ！」 ([YJ-T161:214](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T161/p3#post-214))
-> 「ならないってww＞STG強くなるには「連射王」」 ([YJ-T161:390](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T161/p4#post-390))
+> 「うはｗSTGｷﾀｺﾚ！」 ([YJ-T161:3](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T161/p1#post-3))
+> 「ならないってww＞STG強くなるには「連射王」」 ([YJ-T161:4](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T161/p1#post-4))
 
 ### YJ-T081
 
-> 「SLG、STG」 ([YJ-T081:197](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T081/p2#post-197))
+> 「SLG、STG」 ([YJ-T081:2](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T081/p1#post-2))
 
 ### YJ-T121
 
-> 「ＳＴＧっぽい記事を発見。」 ([YJ-T121:49](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T121/p1#post-49))
+> 「ＳＴＧっぽい記事を発見。」 ([YJ-T121:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T121/p1#post-1))
 
 ### YJ-T152
 
-> 「でもSTGどころかゲーム自体ここ一年やってません」 ([YJ-T152:225](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T152/p3#post-225))
+> 「でもSTGどころかゲーム自体ここ一年やってません」 ([YJ-T152:3](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T152/p1#post-3))
 
 ## 由来・実世界参照
 

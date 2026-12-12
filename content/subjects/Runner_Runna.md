@@ -2,7 +2,7 @@
 title: "Runner Runna"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・ゲーム/現代系/ゲーム作品"
+system: "実世界参照・ゲーム/現代系/同系92"
 units: 1
 quotes: 1
 sources: "allusion_entities/Runner Runna"
@@ -20,7 +20,7 @@ sources: "allusion_entities/Runner Runna"
 
 ### YJ-T095
 
-> 「１面のボスがRunner Runnaでした。」 ([YJ-T095:428](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T095/p5#post-428))
+> 「１面のボスがRunner Runnaでした。」 ([YJ-T095:5](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T095/p1#post-5))
 
 ## 由来・実世界参照
 

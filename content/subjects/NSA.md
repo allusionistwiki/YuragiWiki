@@ -2,7 +2,7 @@
 title: "NSA"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・社会/現代系/国際機関"
+system: "実世界参照・社会/現代系/同系91"
 units: 1
 quotes: 2
 sources: "allusion_entities/NSA"
@@ -20,8 +20,8 @@ sources: "allusion_entities/NSA"
 
 ### YJ-T091
 
-> 「「ＦＢⅠ」 「ＮＳＡ」のような・・・」 ([YJ-T091:17](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T091/p1#post-17))
-> 「日本版ＮＳＡがどうしても浮かばないんですよね。」 ([YJ-T091:43](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T091/p1#post-43))
+> 「「ＦＢⅠ」 「ＮＳＡ」のような・・・」 ([YJ-T091:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T091/p1#post-1))
+> 「日本版ＮＳＡがどうしても浮かばないんですよね。」 ([YJ-T091:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T091/p1#post-1))
 
 ## 由来・実世界参照
 

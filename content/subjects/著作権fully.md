@@ -2,7 +2,7 @@
 title: "著作権fully"
 aliases: ""
 world: "横断・普遍"
-system: "メタ・創作活動/メタ・コミュニティ/同人創作設定集"
+system: "メタ・創作活動/メタ・コミュニティ/同系139"
 units: 1
 quotes: 1
 sources: "works/著作権fully"

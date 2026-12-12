@@ -2,7 +2,7 @@
 title: "心羅_G_フランベルジュ"
 aliases: "心羅・G・フランベルジュ"
 world: "メタ・コミュニティ"
-system: "人物/メタ・コミュニティ/天使猫"
+system: "人物/キュトス世界/同系121"
 units: 4
 quotes: 4
 sources: "entities/心羅_G_フランベルジュ"

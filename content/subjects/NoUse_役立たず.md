@@ -3,7 +3,7 @@ title: "NoUse“役立たず”"
 aliases: ""
 world: "横断・普遍"
 units: 1
-quotes: 1
+quotes: 2
 sources: "entities/NoUse“役立たず”"
 ---
 
@@ -15,11 +15,12 @@ sources: "entities/NoUse“役立たず”"
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）
 
-（1 篇・1 引用。引用は L0 原文への逐語照合を通過したものだけ。）
+（1 篇・2 引用。引用は L0 原文への逐語照合を通過したものだけ。）
 
 ### YJ-T093
 
-> 「ただ、皆からは「ＮｏＵｓｅ“役立たず”」と呼ばれている。」 ([YJ-T093:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T093/p1#post-1))
+> 「ゆえに「NoUse」なのだと言われている。」 ([YJ-T093:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T093/p1#post-1))
+> 「皆からは「ＮｏＵｓｅ“役立たず”」と呼ばれている。」 ([YJ-T093:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T093/p1#post-1))
 
 ## 系譜リンク
 

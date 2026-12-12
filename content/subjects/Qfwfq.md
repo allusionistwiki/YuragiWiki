@@ -2,7 +2,7 @@
 title: "Qfwfq"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・文学/現代系/実在文学作品"
+system: "実世界参照・文学/現代系/同系91"
 units: 1
 quotes: 1
 sources: "allusion_entities/Qfwfq"
@@ -20,7 +20,7 @@ sources: "allusion_entities/Qfwfq"
 
 ### YJ-T163
 
-> 「そのQfwfqとやらを殺せばいいのか？」 ([YJ-T163:9](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T163/p1#post-9))
+> 「そのQfwfqとやらを殺せばいいのか？」 ([YJ-T163:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T163/p1#post-1))
 
 ## 由来・実世界参照
 

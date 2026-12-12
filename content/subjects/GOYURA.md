@@ -2,7 +2,7 @@
 title: "GOYURA"
 aliases: "先代魔法少女戦隊GOYURA"
 world: "現代系"
-system: "組織・勢力/現代系/魔法少女系"
+system: "組織・勢力/現代系/同系90"
 units: 1
 quotes: 1
 sources: "entities/先代魔法少女戦隊GOYURA"
@@ -20,7 +20,7 @@ sources: "entities/先代魔法少女戦隊GOYURA"
 
 ### YJ-T059
 
-> 「先代魔法少女戦隊GOYURAと敵対。」 ([YJ-T059:55](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T059/p1#post-55))
+> 「先代魔法少女戦隊GOYURAと敵対。」 ([YJ-T059:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T059/p1#post-1))
 
 ## 系譜リンク
 

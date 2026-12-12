@@ -2,7 +2,7 @@
 title: "Jane系"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・文学/現代系/ブラウザソフト"
+system: "実世界参照・ブランド/現代系/同系90"
 units: 1
 quotes: 1
 sources: "allusion_entities/Jane系"
@@ -20,7 +20,7 @@ sources: "allusion_entities/Jane系"
 
 ### YJ-T095
 
-> 「Jane系がおすすめ。」 ([YJ-T095:285](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T095/p3#post-285))
+> 「Jane系がおすすめ。」 ([YJ-T095:3](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T095/p1#post-3))
 
 ## 由来・実世界参照
 

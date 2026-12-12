@@ -2,7 +2,7 @@
 title: "Gramr"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・文学/現代系/神話伝承"
+system: "実世界参照・文学/現代系/同系90・02"
 units: 1
 quotes: 1
 sources: "allusion_entities/Gramr entities/Gramr"
@@ -21,7 +21,7 @@ sources: "allusion_entities/Gramr entities/Gramr"
 
 ### YJ-T168
 
-> 「第一は剣は、英雄の刃(Gramr)」 ([YJ-T168:12](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T168/p1#post-12))
+> 「第一は剣は、英雄の刃(Gramr)」 ([YJ-T168:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T168/p1#post-1))
 
 ## 由来・実世界参照
 

@@ -2,7 +2,7 @@
 title: "YHVH"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・神話/現代系/至高神"
+system: "実世界参照・神話/現代系/同系90"
 units: 1
 quotes: 1
 sources: "allusion_entities/YHVH"
@@ -20,7 +20,7 @@ sources: "allusion_entities/YHVH"
 
 ### YJ-T112
 
-> 「>>82 ずばりYHVHですね」 ([YJ-T112:87](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T112/p1#post-87))
+> 「>>82 ずばりYHVHですね」 ([YJ-T112:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T112/p1#post-1))
 
 ## 由来・実世界参照
 

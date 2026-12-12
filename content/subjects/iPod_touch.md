@@ -2,7 +2,7 @@
 title: "iPod touch"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・ブランド/現代系/スマホ"
+system: "実世界参照・ブランド/現代系/同系92"
 units: 1
 quotes: 1
 sources: "allusion_entities/iPod touch"
@@ -20,7 +20,7 @@ sources: "allusion_entities/iPod touch"
 
 ### YJ-T171
 
-> 「今年の冬にipod touchに変える」 ([YJ-T171:323](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T171/p4#post-323))
+> 「今年の冬にipod touchに変える」 ([YJ-T171:4](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T171/p1#post-4))
 
 ## 由来・実世界参照
 

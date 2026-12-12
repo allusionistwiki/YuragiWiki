@@ -2,7 +2,7 @@
 title: "tcg"
 aliases: "TCG"
 world: "横断・普遍"
-system: "メタ・創作活動/メタ・コミュニティ/TCG基本"
+system: "メタ・創作活動/メタ・コミュニティ/TCG要素・02"
 units: 3
 quotes: 5
 sources: "works/tcg"

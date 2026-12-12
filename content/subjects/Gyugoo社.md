@@ -2,7 +2,7 @@
 title: "Gyugoo社"
 aliases: ""
 world: "メタ・コミュニティ"
-system: "組織・勢力/メタ・コミュニティ/企業・出版"
+system: "組織・勢力/キュトス世界/同系90"
 units: 1
 quotes: 1
 sources: "entities/Gyugoo社"
@@ -21,7 +21,7 @@ sources: "entities/Gyugoo社"
 
 ### YJ-T005
 
-> 「Gyugoo社は蒸気船の動力としてスチームキューブを完璧に制御している。」 ([YJ-T005:58](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T005/p1#post-58))
+> 「Gyugoo社は蒸気船の動力としてスチームキューブを完璧に制御している。」 ([YJ-T005:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T005/p1#post-1))
 
 ## 系譜リンク
 

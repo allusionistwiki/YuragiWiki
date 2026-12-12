@@ -2,7 +2,7 @@
 title: "Angband"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・ゲーム/現代系/クラシックRPG"
+system: "実世界参照・ゲーム/現代系/同系90"
 units: 1
 quotes: 2
 sources: "allusion_entities/Angband"
@@ -20,8 +20,8 @@ sources: "allusion_entities/Angband"
 
 ### YJ-T099
 
-> 「Angband系用データ」 ([YJ-T099:147](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T099/p2#post-147))
-> 「ちなみにAngband系で今プレイヤー数が多い変愚蛮怒はこんなゲームです↓」 ([YJ-T099:151](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T099/p2#post-151))
+> 「Angband系用データ」 ([YJ-T099:2](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T099/p1#post-2))
+> 「ちなみにAngband系で今プレイヤー数が多い変愚蛮怒はこんなゲームです↓」 ([YJ-T099:2](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T099/p1#post-2))
 
 ## 由来・実世界参照
 

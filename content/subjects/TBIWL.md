@@ -2,7 +2,7 @@
 title: "TBIWL"
 aliases: ""
 world: "メタ・コミュニティ"
-system: "実世界参照・科学/現代系/天文学・宇宙"
+system: "実世界参照・科学/現代系/同系91"
 units: 1
 quotes: 2
 sources: "allusion_entities/TBIWL entities/TBIWL"
@@ -22,8 +22,8 @@ sources: "allusion_entities/TBIWL entities/TBIWL"
 
 ### YJ-T125
 
-> 「TBIWLの概念が理解できません。」 ([YJ-T125:112](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T125/p2#post-112))
-> 「2004年にウィリア・マクドナルドが提唱した概念のことな。」 ([YJ-T125:117](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T125/p2#post-117))
+> 「2004年にウィリア・マクドナルドが提唱した概念のことな。」 ([YJ-T125:2](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T125/p1#post-2))
+> 「TBIWLの概念が理解できません。」 ([YJ-T125:2](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T125/p1#post-2))
 
 ## 由来・実世界参照
 

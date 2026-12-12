@@ -2,7 +2,7 @@
 title: "RSS"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・社会/現代系/情報技術"
+system: "実世界参照・社会/現代系/同系91"
 units: 3
 quotes: 5
 sources: "allusion_entities/RSS"
@@ -24,17 +24,17 @@ RSSはWeb技術規格としての実世界参照実体として、3篇にわた�
 
 ### YJ-T059
 
-> 「「……RSSって知ってる？ RSSを使うとネットがとても便利になるんだよ……」」 ([YJ-T059:102](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T059/p2#post-102))
-> 「【強いRSS】は地獄の閻魔の使いである……。」 ([YJ-T059:103](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T059/p2#post-103))
+> 「「……RSSって知ってる？ RSSを使うとネットがとても便利になるんだよ……」」 ([YJ-T059:2](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T059/p1#post-2))
+> 「【強いRSS】は地獄の閻魔の使いである……。」 ([YJ-T059:2](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T059/p1#post-2))
 
 ### YJ-T128
 
-> 「これにwikiのRSSを入れるといい感じやも。」 ([YJ-T128:38](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T128/p1#post-38))
-> 「したらばはRSS吐いてますよ。metaタグにちゃんとリンクあります。」 ([YJ-T128:42](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T128/p1#post-42))
+> 「これにwikiのRSSを入れるといい感じやも。」 ([YJ-T128:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T128/p1#post-1))
+> 「したらばはRSS吐いてますよ。metaタグにちゃんとリンクあります。」 ([YJ-T128:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T128/p1#post-1))
 
 ### YJ-T108
 
-> 「スレのフィードをRSSリーダーに登録すれば解決するとオモ。」 ([YJ-T108:241](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T108/p3#post-241))
+> 「スレのフィードをRSSリーダーに登録すれば解決するとオモ。」 ([YJ-T108:3](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T108/p1#post-3))
 
 ## 由来・実世界参照
 

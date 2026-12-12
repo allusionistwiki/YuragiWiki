@@ -2,7 +2,7 @@
 title: "MUGEN"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・文学/現代系/名作文学"
+system: "実世界参照・文学/現代系/同系90・02"
 units: 2
 quotes: 2
 sources: "allusion_entities/MUGEN"
@@ -21,11 +21,11 @@ sources: "allusion_entities/MUGEN"
 
 ### YJ-T009
 
-> 「「今度はmugenキャラに挑戦です」」 ([YJ-T009:54](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T009/p1#post-54))
+> 「「今度はmugenキャラに挑戦です」」 ([YJ-T009:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T009/p1#post-1))
 
 ### YJ-T025
 
-> 「雪華掌(ゆきげしょう／せっかしょう)とは、ＭＵＧＥＮな格闘ゲームキャラクター「コルセスカ」の必殺技である。」 ([YJ-T025:297](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T025/p3#post-297))
+> 「雪華掌(ゆきげしょう／せっかしょう)とは、ＭＵＧＥＮな格闘ゲームキャラクター「コルセスカ」の必殺技である。」 ([YJ-T025:3](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T025/p1#post-3))
 
 ## 由来・実世界参照
 

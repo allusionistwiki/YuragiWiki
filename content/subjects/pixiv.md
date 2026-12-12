@@ -2,7 +2,7 @@
 title: "pixiv"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・ブランド/現代系/ネット文化"
+system: "実世界参照・ブランド/現代系/同系92"
 units: 4
 quotes: 4
 sources: "allusion_entities/pixiv"
@@ -23,19 +23,19 @@ pixivは、作中において実在する画像共有サイトとして参照さ
 
 ### YJ-T035
 
-> 「TikTokで創作ダンスをしたり、Pixivでイラストを描いたりしても」 ([YJ-T035:538](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T035/p6#post-538))
+> 「TikTokで創作ダンスをしたり、Pixivでイラストを描いたりしても」 ([YJ-T035:6](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T035/p1#post-6))
 
 ### YJ-T059
 
-> 「みんなpixivに絵をあげろォォォ！」 ([YJ-T059:553](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T059/p6#post-553))
+> 「みんなpixivに絵をあげろォォォ！」 ([YJ-T059:6](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T059/p1#post-6))
 
 ### YJ-T088
 
-> 「本当はpixivみたいに、タグ編集機能があればいいんだけど」 ([YJ-T088:2](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T088/p1#post-2))
+> 「本当はpixivみたいに、タグ編集機能があればいいんだけど」 ([YJ-T088:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T088/p1#post-1))
 
 ### YJ-T106
 
-> 「本当はpixivみたいに、タグ編集機能があればいいんだけど」 ([YJ-T106:2](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T106/p1#post-2))
+> 「本当はpixivみたいに、タグ編集機能があればいいんだけど」 ([YJ-T106:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T106/p1#post-1))
 
 ## 由来・実世界参照
 

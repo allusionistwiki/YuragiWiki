@@ -2,7 +2,7 @@
 title: "WWW"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・科学/現代系/情報技術"
+system: "実世界参照・科学/現代系/同系91"
 units: 1
 quotes: 2
 sources: "allusion_entities/WWW"
@@ -20,8 +20,8 @@ World Wide Webの仕組みを参照し、ゴーストの技術的な参考例と
 
 ### YJ-T128
 
-> 「そうか、wikiだとＷＷＷの仕組みを参考にできるのか。」 ([YJ-T128:39](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T128/p1#post-39))
-> 「WWWは取得した文章・単語のつなげ方に関連性がないので」 ([YJ-T128:40](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T128/p1#post-40))
+> 「WWWは取得した文章・単語のつなげ方に関連性がないので」 ([YJ-T128:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T128/p1#post-1))
+> 「そうか、wikiだとＷＷＷの仕組みを参考にできるのか。」 ([YJ-T128:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T128/p1#post-1))
 
 ## 由来・実世界参照
 

@@ -2,7 +2,7 @@
 title: "corsesca"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・生活/現代系/日本の年中行事"
+system: "実世界参照・生活/現代系/同系90"
 units: 1
 quotes: 1
 sources: "allusion_entities/corsesca"
@@ -20,7 +20,7 @@ sources: "allusion_entities/corsesca"
 
 ### YJ-T061
 
-> 「コルセスカはcorsescaというスペルで、穂先の左右に2枚の刃を付けた槍らしい。」 ([YJ-T061:60](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T061/p1#post-60))
+> 「コルセスカはcorsescaというスペルで、穂先の左右に2枚の刃を付けた槍らしい。」 ([YJ-T061:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T061/p1#post-1))
 
 ## 由来・実世界参照
 

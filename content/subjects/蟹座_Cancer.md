@@ -2,7 +2,7 @@
 title: "蟹座 (Cancer)"
 aliases: "蟹"
 world: "現代系"
-system: "実世界参照・科学/現代系/自然科学"
+system: "実世界参照・科学/現代系/同系110"
 units: 2
 quotes: 2
 sources: "allusion_entities/蟹 allusion_entities/蟹座 (Cancer) entities/蟹"
@@ -21,11 +21,11 @@ sources: "allusion_entities/蟹 allusion_entities/蟹座 (Cancer) entities/蟹"
 
 ### YJ-T015
 
-> 「「存在」「不在」「蟹」のことです。」 ([YJ-T015:184](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T015/p2#post-184))
+> 「「存在」「不在」「蟹」のことです。」 ([YJ-T015:2](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T015/p1#post-2))
 
 ### YJ-T114
 
-> 「キャンサーってのは、巨大なカニのことだ。」 ([YJ-T114:28](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T114/p1#post-28))
+> 「キャンサーってのは、巨大なカニのことだ。」 ([YJ-T114:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T114/p1#post-1))
 
 ## 由来・実世界参照
 

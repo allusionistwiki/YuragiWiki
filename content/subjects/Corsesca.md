@@ -2,7 +2,7 @@
 title: "Corsesca"
 aliases: ""
 world: "メタ・コミュニティ"
-system: "物品・道具/メタ・コミュニティ/武器"
+system: "物品・道具/キュトス世界/同系90・01"
 units: 1
 quotes: 2
 sources: "entities/Corsesca"

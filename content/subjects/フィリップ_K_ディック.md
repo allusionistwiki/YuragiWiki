@@ -2,7 +2,7 @@
 title: "フィリップ_K_ディック"
 aliases: "フィリップ・K・ディック"
 world: "横断・普遍"
-system: "実世界参照・文学/現代系/フィリップ・K・ディック"
+system: "実世界参照・文学/現代系/同系103"
 units: 1
 quotes: 1
 sources: "allusion_entities/フィリップ_K_ディック"
@@ -20,7 +20,7 @@ sources: "allusion_entities/フィリップ_K_ディック"
 
 ### YJ-T064
 
-> 「フィリップ・ Ｋ・ ディックの人間の定義が【親切さ】」 ([YJ-T064:203](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T064/p3#post-203))
+> 「フィリップ・ Ｋ・ ディックの人間の定義が【親切さ】」 ([YJ-T064:3](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T064/p1#post-3))
 
 ## 由来・実世界参照
 

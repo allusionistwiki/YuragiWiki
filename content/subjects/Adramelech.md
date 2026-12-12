@@ -2,7 +2,7 @@
 title: "Adramelech"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・神話/現代系/キリスト教悪魔"
+system: "実世界参照・神話/現代系/同系90"
 units: 1
 quotes: 1
 sources: "allusion_entities/Adramelech"
@@ -20,7 +20,7 @@ sources: "allusion_entities/Adramelech"
 
 ### YJ-T059
 
-> 「正体が闇孔雀アドラメルク（Adramelech）であることを暴露されてしまった」 ([YJ-T059:271](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T059/p3#post-271))
+> 「正体が闇孔雀アドラメルク（Adramelech）であることを暴露されてしまった」 ([YJ-T059:3](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T059/p1#post-3))
 
 ## 由来・実世界参照
 

@@ -2,7 +2,7 @@
 title: "yarranayka"
 aliases: ""
 world: "横断・普遍"
-system: "生活・文化/現代系/ゆらぎ市生活"
+system: "生活・文化/キュトス世界/同系93"
 units: 1
 quotes: 1
 sources: "works/yarranayka"

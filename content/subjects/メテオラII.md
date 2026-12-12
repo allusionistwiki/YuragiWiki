@@ -2,9 +2,9 @@
 title: "メテオラII"
 aliases: ""
 world: "キュトス世界"
-system: "人物/キュトス世界/TCGキャラクタ"
-units: 2
-quotes: 4
+system: "人物/キュトス世界/同系111"
+units: 1
+quotes: 2
 sources: "entities/メテオラII"
 ---
 
@@ -17,17 +17,12 @@ TCGキャラクター「メテオラ」の強化版・別個体。バトルロ�
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）
 
-（2 篇・4 引用。引用は L0 原文への逐語照合を通過したものだけ。）
-
-### YJ-T098
-
-> 「メテオラⅡきたーーー！」 ([YJ-T098:613](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T098/p7#post-613))
-> 「正確には、メテオラⅡだ。」 ([YJ-T098:751](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T098/p8#post-751))
+（1 篇・2 引用。引用は L0 原文への逐語照合を通過したものだけ。）
 
 ### YJ-T165
 
-> 「niv > 実は敗者復活参加者あとふたりだけなので、メテオラⅡ逃げ切りそうですね。」 ([YJ-T165:26](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T165/p1#post-26))
-> 「あががが > 全部ナーナー対メテオラⅡだったからネタなのかと思ってしまった (12/13 00:05)」 ([YJ-T165:47](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T165/p1#post-47))
+> 「今の所メテオラⅡとティムのカードが決定しましたね。」 ([YJ-T165:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T165/p1#post-1))
+> 「終了。メテオラⅡは覆らず。」 ([YJ-T165:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T165/p1#post-1))
 
 ## 系譜リンク
 

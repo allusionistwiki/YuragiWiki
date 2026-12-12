@@ -1,14 +1,14 @@
 ---
-title: "Packaged"
-aliases: ""
+title: "packaged"
+aliases: "Packaged"
 world: "横断・普遍"
-system: "実世界参照・芸能/現代系/ゲーム"
+system: "実世界参照・芸能/現代系/同系91"
 units: 1
 quotes: 2
 sources: "allusion_entities/Packaged works/packaged"
 ---
 
-# Packaged
+# packaged
 
 ## 定義
 
@@ -20,8 +20,8 @@ sources: "allusion_entities/Packaged works/packaged"
 
 ### YJ-T166
 
-> 「初音ミクだと「Packaged」というオリジナル曲ばっかり聴いてます。」 ([YJ-T166:168](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T166/p2#post-168))
-> 「ぱ、ぱっけーじど、ですぅ…。」 ([YJ-T166:178](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T166/p2#post-178))
+> 「ぱ、ぱっけーじど、ですぅ…。」 ([YJ-T166:2](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T166/p1#post-2))
+> 「初音ミクだと「Packaged」というオリジナル曲ばっかり聴いてます。」 ([YJ-T166:2](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T166/p1#post-2))
 
 ## 由来・実世界参照
 

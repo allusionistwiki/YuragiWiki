@@ -2,7 +2,7 @@
 title: "NARUTO (ナルト)"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・文学/現代系/少年漫画"
+system: "実世界参照・文学/現代系/同系91"
 units: 1
 quotes: 1
 sources: "allusion_entities/NARUTO (ナルト)"
@@ -20,7 +20,7 @@ sources: "allusion_entities/NARUTO (ナルト)"
 
 ### YJ-T056
 
-> 「3章は後半がNARUTOの忍界大戦的な視点移動の連続でダレてるけど」 ([YJ-T056:169](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T056/p2#post-169))
+> 「3章は後半がNARUTOの忍界大戦的な視点移動の連続でダレてるけど」 ([YJ-T056:2](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T056/p1#post-2))
 
 ## 由来・実世界参照
 

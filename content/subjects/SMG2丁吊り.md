@@ -2,7 +2,7 @@
 title: "SMG2丁吊り"
 aliases: ""
 world: "メタ・コミュニティ"
-system: "メタ・創作活動/メタ・コミュニティ/同人創作"
+system: "メタ・創作活動/メタ・コミュニティ/同系90・02"
 units: 1
 quotes: 1
 sources: "entities/SMG2丁吊り"

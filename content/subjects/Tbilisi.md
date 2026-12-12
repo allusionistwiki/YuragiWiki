@@ -2,7 +2,7 @@
 title: "Tbilisi"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・地理/現代系/架空都市"
+system: "実世界参照・地理/現代系/同系90・01"
 units: 1
 quotes: 1
 sources: "allusion_entities/Tbilisi"
@@ -20,7 +20,7 @@ sources: "allusion_entities/Tbilisi"
 
 ### YJ-T060
 
-> 「この国の正式な名称はTbilisi、あるいはTiflisとするところなのだが」 ([YJ-T060:68](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T060/p1#post-68))
+> 「この国の正式な名称はTbilisi、あるいはTiflisとするところなのだが」 ([YJ-T060:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T060/p1#post-1))
 
 ## 由来・実世界参照
 

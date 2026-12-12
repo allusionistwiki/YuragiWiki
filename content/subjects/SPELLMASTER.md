@@ -2,7 +2,7 @@
 title: "SPELLMASTER"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・ゲーム/現代系/実在ゲーム作品"
+system: "実世界参照・ゲーム/現代系/同系92"
 units: 1
 quotes: 1
 sources: "allusion_entities/SPELLMASTER"
@@ -20,7 +20,7 @@ sources: "allusion_entities/SPELLMASTER"
 
 ### YJ-T165
 
-> 「トレカゲーム風PBeM作ろうと思ったのは昨日の晩にチャットでSPELLMASTER@wikiの存在を知ったのがきっかけです」 ([YJ-T165:4](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T165/p1#post-4))
+> 「トレカゲーム風PBeM作ろうと思ったのは昨日の晩にチャットでSPELLMASTER@wikiの存在を知ったのがきっかけです」 ([YJ-T165:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T165/p1#post-1))
 
 ## 由来・実世界参照
 

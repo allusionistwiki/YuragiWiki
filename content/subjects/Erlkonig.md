@@ -2,7 +2,7 @@
 title: "Erlkonig"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・文学/現代系/神話伝承"
+system: "実世界参照・文学/現代系/同系90・02"
 units: 1
 quotes: 1
 sources: "allusion_entities/Erlkonig"
@@ -20,7 +20,7 @@ sources: "allusion_entities/Erlkonig"
 
 ### YJ-T177
 
-> 「こんにちはid:Erlkonigです」 ([YJ-T177:549](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T177/p6#post-549))
+> 「こんにちはid:Erlkonigです」 ([YJ-T177:6](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T177/p1#post-6))
 
 ## 由来・実世界参照
 

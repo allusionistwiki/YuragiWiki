@@ -2,7 +2,7 @@
 title: "村人のHP"
 aliases: ""
 world: "横断・普遍"
-system: "概念・思想/キュトス世界/悪霊の秩序"
+system: "概念・思想/メタ・コミュニティ/同系90"
 units: 1
 quotes: 1
 sources: "entities/村人のHP"
@@ -20,7 +20,7 @@ sources: "entities/村人のHP"
 
 ### YJ-T029
 
-> 「ローブの女が教えてくれたルールによれば、村人のHPは3点。」 ([YJ-T029:84](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T029/p1#post-84))
+> 「ローブの女が教えてくれたルールによれば、村人のHPは3点。」 ([YJ-T029:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T029/p1#post-1))
 
 ## 系譜リンク
 

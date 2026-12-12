@@ -2,7 +2,7 @@
 title: "【TCG】【神】ああああ"
 aliases: "ああああ、暫定神ああああの設定"
 world: "横断・普遍"
-system: "神格・信仰/メタ・コミュニティ/ビルエ_ルナス"
+system: "メタ・創作活動/メタ・コミュニティ/TCG要素・02"
 units: 29
 quotes: 45
 sources: "entities/ああああ works/【TCG】【神】ああああ works/暫定神ああああの設定"

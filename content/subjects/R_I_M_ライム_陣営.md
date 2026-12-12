@@ -2,7 +2,7 @@
 title: "R.I.M(ライム)陣営"
 aliases: ""
 world: "メタ・コミュニティ"
-system: "組織・勢力/現代系/アルセス"
+system: "組織・勢力/キュトス世界/同系90"
 units: 1
 quotes: 1
 sources: "entities/R.I.M(ライム)陣営"
@@ -20,7 +20,7 @@ sources: "entities/R.I.M(ライム)陣営"
 
 ### YJ-T005
 
-> 「じゃあ、埃やバグが入り込んだから、R.I.M（ライム）陣営はスチームキューブの脱走を許したと？」 ([YJ-T005:58](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T005/p1#post-58))
+> 「じゃあ、埃やバグが入り込んだから、R.I.M（ライム）陣営はスチームキューブの脱走を許したと？」 ([YJ-T005:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T005/p1#post-1))
 
 ## 系譜リンク
 

@@ -2,7 +2,7 @@
 title: "雑誌PBM"
 aliases: ""
 world: "現代系"
-system: "実世界参照・社会/現代系/現代日本"
+system: "実世界参照・社会/現代系/同系105"
 units: 1
 quotes: 1
 sources: "entities/雑誌PBM"
@@ -20,7 +20,7 @@ sources: "entities/雑誌PBM"
 
 ### YJ-T165
 
-> 「雑誌PBMみたくシナリオつくって行動するか…… (12/16 06:58)」 ([YJ-T165:118](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T165/p2#post-118))
+> 「雑誌PBMみたくシナリオつくって行動するか…… (12/16 06:58)」 ([YJ-T165:2](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T165/p1#post-2))
 
 ## 系譜リンク
 

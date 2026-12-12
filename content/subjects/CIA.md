@@ -2,7 +2,7 @@
 title: "CIA"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・社会/現代系/国際機関"
+system: "実世界参照・社会/現代系/同系90"
 units: 2
 quotes: 2
 sources: "allusion_entities/CIA"
@@ -23,11 +23,11 @@ sources: "allusion_entities/CIA"
 
 ### YJ-T083
 
-> 「あの後CIAのエージェントが来てあの石けんをよこせって脅すし死ぬかと思いましたよ」 ([YJ-T083:53](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T083/p1#post-53))
+> 「あの後CIAのエージェントが来てあの石けんをよこせって脅すし死ぬかと思いましたよ」 ([YJ-T083:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T083/p1#post-1))
 
 ### YJ-T091
 
-> 「ＣＩＡは「内閣情報局」(略ＣＩＢ)」 ([YJ-T091:43](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T091/p1#post-43))
+> 「ＣＩＡは「内閣情報局」(略ＣＩＢ)」 ([YJ-T091:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T091/p1#post-1))
 
 ## 由来・実世界参照
 

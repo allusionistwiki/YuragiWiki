@@ -2,7 +2,7 @@
 title: "Erehwon"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・文学/現代系/近未来SF"
+system: "実世界参照・文学/現代系/同系90・01"
 units: 1
 quotes: 1
 sources: "allusion_entities/Erehwon"
@@ -20,7 +20,7 @@ sources: "allusion_entities/Erehwon"
 
 ### YJ-T034
 
-> 「それはいつも人では触れえぬ外の世界【Erehwon】におり」 ([YJ-T034:29](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T034/p1#post-29))
+> 「それはいつも人では触れえぬ外の世界【Erehwon】におり」 ([YJ-T034:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T034/p1#post-1))
 
 ## 由来・実世界参照
 

@@ -2,7 +2,7 @@
 title: "PTA聖都カバチン"
 aliases: "PTA聖都カバチン大司教の聖戦"
 world: "キュトス世界"
-system: "地理・場所/キュトス世界/カバチン"
+system: "地理・場所/キュトス世界/同系90・01"
 units: 1
 quotes: 1
 sources: "entities/PTA聖都カバチン works/pta聖都カバチン大司教の聖戦"

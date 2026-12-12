@@ -2,7 +2,7 @@
 title: "MTG2"
 aliases: "マジック・ザ・ギャザリング"
 world: "横断・普遍"
-system: "実世界参照・ゲーム/現代系/トレーディングカード"
+system: "実世界参照・ゲーム/現代系/同系100"
 units: 3
 quotes: 3
 sources: "allusion_entities/マジック_ザ_ギャザリング_2"
@@ -23,15 +23,15 @@ sources: "allusion_entities/マジック_ザ_ギャザリング_2"
 
 ### YJ-T028
 
-> 「マジック・ザ・ギャザリングに「ブルームバロウ」というセットが追加される。」 ([YJ-T028:92](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T028/p1#post-92))
+> 「マジック・ザ・ギャザリングに「ブルームバロウ」というセットが追加される。」 ([YJ-T028:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T028/p1#post-1))
 
 ### YJ-T098
 
-> 「マジック・ザ・ギャザリングのカードテキストのデザインのようなもので、」 ([YJ-T098:580](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T098/p6#post-580))
+> 「マジック・ザ・ギャザリングのカードテキストのデザインのようなもので、」 ([YJ-T098:6](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T098/p1#post-6))
 
 ### YJ-T137
 
-> 「メクセトはマジック・ザ・ギャザリングの「暗黒の儀式」(第五版)というカードのイラストのおっさん。」 ([YJ-T137:355](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T137/p4#post-355))
+> 「メクセトはマジック・ザ・ギャザリングの「暗黒の儀式」(第五版)というカードのイラストのおっさん。」 ([YJ-T137:4](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T137/p1#post-4))
 
 ## 由来・実世界参照
 

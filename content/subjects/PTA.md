@@ -2,7 +2,7 @@
 title: "PTA"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・社会/現代系/社会現象"
+system: "実世界参照・社会/現代系/同系91"
 units: 3
 quotes: 5
 sources: "allusion_entities/PTA"
@@ -23,17 +23,17 @@ PTAは、実世界に存在する組織名を借用し、作中ではゴブリ�
 
 ### YJ-T051
 
-> 「元来ゆらぎの世界の外にその起源を持つPTAの位置相対的観測座としては」 ([YJ-T051:491](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T051/p5#post-491))
-> 「PTAは救済を与えるだろうか。」 ([YJ-T051:542](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T051/p6#post-542))
+> 「元来ゆらぎの世界の外にその起源を持つPTAの位置相対的観測座としては」 ([YJ-T051:5](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T051/p1#post-5))
+> 「PTAは救済を与えるだろうか。」 ([YJ-T051:6](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T051/p1#post-6))
 
 ### YJ-T175
 
-> 「ＰＴＡ概念→ＳＦ的、メタ小説的」 ([YJ-T175:209](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T175/p3#post-209))
-> 「ＰＴＡ概論→評論的、宗教的な印象」 ([YJ-T175:209](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T175/p3#post-209))
+> 「ＰＴＡ概念→ＳＦ的、メタ小説的」 ([YJ-T175:3](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T175/p1#post-3))
+> 「ＰＴＡ概論→評論的、宗教的な印象」 ([YJ-T175:3](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T175/p1#post-3))
 
 ### YJ-T012
 
-> 「これに対し【PTA列車】を企画」 ([YJ-T012:155](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T012/p2#post-155))
+> 「これに対し【PTA列車】を企画」 ([YJ-T012:2](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T012/p1#post-2))
 
 ## 由来・実世界参照
 

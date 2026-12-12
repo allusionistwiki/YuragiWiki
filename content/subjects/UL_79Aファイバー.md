@@ -2,7 +2,7 @@
 title: "UL-79Aファイバー"
 aliases: ""
 world: "キュトス世界"
-system: "実世界参照・科学/現代系/物理学・材料科学"
+system: "実世界参照・科学/現代系/同系91"
 units: 1
 quotes: 1
 sources: "allusion_entities/UL-79Aファイバー entities/UL-79Aファイバー"
@@ -21,7 +21,7 @@ sources: "allusion_entities/UL-79Aファイバー entities/UL-79Aファイバー
 
 ### YJ-T132
 
-> 「誰かUL-79Aファイバーを20Ｍツンデレで売ってくれる人いませんか？」 ([YJ-T132:62](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T132/p1#post-62))
+> 「誰かUL-79Aファイバーを20Ｍツンデレで売ってくれる人いませんか？」 ([YJ-T132:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T132/p1#post-1))
 
 ## 由来・実世界参照
 

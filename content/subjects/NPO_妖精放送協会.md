@@ -2,7 +2,7 @@
 title: "NPO_妖精放送協会"
 aliases: "ＮＰＯ・妖精放送協会"
 world: "メタ・コミュニティ"
-system: "組織・勢力/メタ・コミュニティ/架空組織"
+system: "組織・勢力/言語魔術世界/同系90"
 units: 1
 quotes: 1
 sources: "entities/NPO_妖精放送協会"
@@ -20,7 +20,7 @@ sources: "entities/NPO_妖精放送協会"
 
 ### YJ-T012
 
-> 「放送内容へのお問合せ、ご質問などは【ＮＰＯ・妖精放送協会】へチャネリングにて、ご連絡下さい。」 ([YJ-T012:64](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T012/p1#post-64))
+> 「放送内容へのお問合せ、ご質問などは【ＮＰＯ・妖精放送協会】へチャネリングにて、ご連絡下さい。」 ([YJ-T012:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T012/p1#post-1))
 
 ## 系譜リンク
 

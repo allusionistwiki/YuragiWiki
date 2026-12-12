@@ -3,8 +3,8 @@ title: "魔王14歳Online"
 aliases: ""
 world: "メタ・コミュニティ"
 system: "メタ・創作活動/メタ・コミュニティ/魔王14歳Online"
-units: 3
-quotes: 4
+units: 2
+quotes: 2
 sources: "entities/魔王14歳Online"
 ---
 
@@ -20,20 +20,15 @@ sources: "entities/魔王14歳Online"
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）
 
-（3 篇・4 引用。引用は L0 原文への逐語照合を通過したものだけ。）
-
-### YJ-T076
-
-> 「『魔王14歳Online』のシステムがいかに穴だらけか分かりそうなものである。」 ([YJ-T076:10](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T076/p1#post-10))
-> 「幸いにも魔王14歳Onlineにおいて「死」はまだ「存在喪失」ではない。」 ([YJ-T076:108](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T076/p2#post-108))
-
-### YJ-T041
-
-> 「【魔王14歳Online】や【魔法少女きゆら -鏖殺伝説-】のデータとも互換可能だ！」 ([YJ-T041:99](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T041/p1#post-99))
+（2 篇・2 引用。引用は L0 原文への逐語照合を通過したものだけ。）
 
 ### YJ-T062
 
-> 「【魔王14歳Online】で初めて採用されたシステム。」 ([YJ-T062:17](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T062/p1#post-17))
+> 「【魔王14歳Online】で初めて採用されたシステム。」 ([YJ-T062:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T062/p1#post-1))
+
+### YJ-T076
+
+> 「幸いにも魔王14歳Onlineにおいて「死」はまだ「存在喪失」ではない。」 ([YJ-T076:2](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T076/p1#post-2))
 
 ## 系譜リンク
 

@@ -2,7 +2,7 @@
 title: "PKFS"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・科学/現代系/情報科学技術"
+system: "実世界参照・科学/現代系/同系90"
 units: 1
 quotes: 1
 sources: "allusion_entities/PKFS"
@@ -20,7 +20,7 @@ sources: "allusion_entities/PKFS"
 
 ### YJ-T006
 
-> 「PKFS(PsycoKinetic FroatingSystem)を搭載している」 ([YJ-T006:119](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T006/p2#post-119))
+> 「PKFS(PsycoKinetic FroatingSystem)を搭載している」 ([YJ-T006:2](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T006/p1#post-2))
 
 ## 由来・実世界参照
 

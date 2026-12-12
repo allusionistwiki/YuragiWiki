@@ -2,7 +2,7 @@
 title: "FF2"
 aliases: "Final Fantasy II"
 world: "横断・普遍"
-system: "実世界参照・ゲーム/現代系/ファイナルファンタジー"
+system: "実世界参照・ゲーム/現代系/同系90"
 units: 1
 quotes: 1
 sources: "allusion_entities/Final Fantasy II"
@@ -20,7 +20,7 @@ sources: "allusion_entities/Final Fantasy II"
 
 ### YJ-T163
 
-> 「街の曲と言えば、FF2の「町」」 ([YJ-T163:299](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T163/p3#post-299))
+> 「街の曲と言えば、FF2の「町」」 ([YJ-T163:3](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T163/p1#post-3))
 
 ## 由来・実世界参照
 

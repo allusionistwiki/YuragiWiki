@@ -2,7 +2,7 @@
 title: "The God"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・神話/現代系/至高神"
+system: "実世界参照・神話/現代系/同系90"
 units: 1
 quotes: 1
 sources: "allusion_entities/The God"
@@ -20,7 +20,7 @@ sources: "allusion_entities/The God"
 
 ### YJ-T033
 
-> 「いますね。The Godとgodみたいなもんです。」 ([YJ-T033:500](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T033/p5#post-500))
+> 「いますね。The Godとgodみたいなもんです。」 ([YJ-T033:5](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T033/p1#post-5))
 
 ## 由来・実世界参照
 

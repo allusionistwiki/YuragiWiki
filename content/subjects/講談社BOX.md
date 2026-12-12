@@ -2,7 +2,7 @@
 title: "講談社BOX"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・文学/現代系/文学的想像力"
+system: "実世界参照・社会/現代系/同系104"
 units: 2
 quotes: 2
 sources: "allusion_entities/講談社BOX"
@@ -23,11 +23,11 @@ sources: "allusion_entities/講談社BOX"
 
 ### YJ-T163
 
-> 「講談社BOXだってさ＜ノベライズ」 ([YJ-T163:203](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T163/p3#post-203))
+> 「講談社BOXだってさ＜ノベライズ」 ([YJ-T163:3](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T163/p1#post-3))
 
 ### YJ-T171
 
-> 「この秋講談社BOXから創刊される新雑誌に一挙全文掲載されるらしいですね。」 ([YJ-T171:161](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T171/p2#post-161))
+> 「この秋講談社BOXから創刊される新雑誌に一挙全文掲載されるらしいですね。」 ([YJ-T171:2](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T171/p1#post-2))
 
 ## 由来・実世界参照
 

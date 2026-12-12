@@ -2,7 +2,7 @@
 title: "Keraunos"
 aliases: "敷設した路の牙（ドンナァシュトラーセ）"
 world: "メタ・コミュニティ"
-system: "実世界参照・神話/現代系/雷の権化"
+system: "実世界参照・神話/現代系/同系90"
 units: 1
 quotes: 2
 sources: "allusion_entities/Keraunos entities/敷設した路の牙(ドンナァシュトラーセ)"
@@ -20,8 +20,8 @@ sources: "allusion_entities/Keraunos entities/敷設した路の牙(ドンナァ
 
 ### YJ-T084
 
-> 「通ぜよ雷門･･････―――Keraunos」 ([YJ-T084:379](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T084/p4#post-379))
-> 「Keraunosより喚起せしは【敷設した路の牙（ドンナァシュトラーセ）】。」 ([YJ-T084:384](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T084/p4#post-384))
+> 「Keraunosより喚起せしは【敷設した路の牙（ドンナァシュトラーセ）】。」 ([YJ-T084:4](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T084/p1#post-4))
+> 「通ぜよ雷門･･････―――Keraunos」 ([YJ-T084:4](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T084/p1#post-4))
 
 ## 由来・実世界参照
 

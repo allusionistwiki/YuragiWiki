@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1340_l1rcw"
-system: "メタ・創作活動/メタ・コミュニティ/魔王14歳Online"
+system: "メタ・創作活動/メタ・コミュニティ/魔王14歳"
 class: "メタ・議論/【魔王14歳Online】/共通00"
 subtype: "企画・構想"
 title: "魔王14歳Online"

@@ -2,7 +2,7 @@
 title: "ターゲットD号"
 aliases: ""
 world: "横断・普遍"
-system: "人物/現代系/私立ゆらぎ学園"
+system: "人物/キュトス世界/同系102"
 units: 1
 quotes: 1
 sources: "entities/ターゲットD号"
@@ -20,7 +20,7 @@ sources: "entities/ターゲットD号"
 
 ### YJ-T169
 
-> 「ターゲットD号は二階のバスルームだ。」 ([YJ-T169:18](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T169/p1#post-18))
+> 「ターゲットD号は二階のバスルームだ。」 ([YJ-T169:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T169/p1#post-1))
 
 ## 系譜リンク
 

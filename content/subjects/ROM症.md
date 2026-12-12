@@ -2,7 +2,7 @@
 title: "ROM症"
 aliases: ""
 world: "メタ・コミュニティ"
-system: "概念・思想/メタ・コミュニティ/カビお嬢様"
+system: "概念・思想/キュトス世界/同系90・01"
 units: 1
 quotes: 1
 sources: "entities/ROM症"

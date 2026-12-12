@@ -2,7 +2,7 @@
 title: "FF8"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・ゲーム/現代系/ファイナルファンタジー"
+system: "実世界参照・ゲーム/現代系/同系90"
 units: 1
 quotes: 1
 sources: "allusion_entities/FF8"
@@ -20,7 +20,7 @@ sources: "allusion_entities/FF8"
 
 ### YJ-T056
 
-> 「FF8でラグナにスコールがジャンクションするやつみたいなイメージだった」 ([YJ-T056:79](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T056/p1#post-79))
+> 「FF8でラグナにスコールがジャンクションするやつみたいなイメージだった」 ([YJ-T056:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T056/p1#post-1))
 
 ## 由来・実世界参照
 

@@ -2,7 +2,7 @@
 title: "SeeStars"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・ブランド/現代系/ソフト黎明期"
+system: "実世界参照・ブランド/現代系/同系91"
 units: 1
 quotes: 1
 sources: "allusion_entities/SeeStars"
@@ -20,7 +20,7 @@ sources: "allusion_entities/SeeStars"
 
 ### YJ-T053
 
-> 「隣接する唯一のコンビニ「SeeStars（しすたーず）」は黒字続きです。」 ([YJ-T053:247](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T053/p3#post-247))
+> 「隣接する唯一のコンビニ「SeeStars（しすたーず）」は黒字続きです。」 ([YJ-T053:3](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T053/p1#post-3))
 
 ## 由来・実世界参照
 

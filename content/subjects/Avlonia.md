@@ -2,7 +2,7 @@
 title: "Avlonia"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・ゲーム/現代系/クラシックRPG"
+system: "実世界参照・ゲーム/現代系/同系90"
 units: 1
 quotes: 1
 sources: "allusion_entities/Avlonia"
@@ -20,7 +20,7 @@ sources: "allusion_entities/Avlonia"
 
 ### YJ-T135
 
-> 「ご丁寧にAvloniaなんて名前つけやがって」 ([YJ-T135:124](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T135/p2#post-124))
+> 「ご丁寧にAvloniaなんて名前つけやがって」 ([YJ-T135:2](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T135/p1#post-2))
 
 ## 由来・実世界参照
 

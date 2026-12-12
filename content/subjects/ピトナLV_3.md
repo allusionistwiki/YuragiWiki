@@ -2,7 +2,7 @@
 title: "ピトナLV.3"
 aliases: ""
 world: "メタ・コミュニティ"
-system: "人物/メタ・コミュニティ/ベルンシュタイン"
+system: "人物/キュトス世界/同系107"
 units: 1
 quotes: 1
 sources: "entities/ピトナLV.3"

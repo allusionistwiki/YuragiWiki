@@ -2,7 +2,7 @@
 title: "Night John"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・文学/現代系/実在文学作品"
+system: "実世界参照・文学/現代系/同系91"
 units: 1
 quotes: 2
 sources: "allusion_entities/Night John"
@@ -13,7 +13,7 @@ sources: "allusion_entities/Night John"
 ## 定義
 
 実在の英字小説タイトルを夜彦という名前の語源・訳出として明示的に参照
-Night Johnをそう訳すとは、お前も愉快なことをやってくれるな」 YJ-T068:42
+Night Johnをそう訳すとは、お前も愉快なことをやってくれるな」 [[full/YJ-T068/p1#post-42|YJ-T068:42]]
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）
 

@@ -23,29 +23,29 @@ MTGは、作中においてトレーディングカードゲームの設計思�
 
 ### YJ-T035
 
-> 「カードデザインに激しくMtG臭がするのは愛嬌か」 ([YJ-T035:433](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T035/p5#post-433))
-> 「MtGではパワーとタフネスを2/2のように表記する。」 ([YJ-T035:434](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T035/p5#post-434))
+> 「MtGではパワーとタフネスを2/2のように表記する。」 ([YJ-T035:5](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T035/p1#post-5))
+> 「カードデザインに激しくMtG臭がするのは愛嬌か」 ([YJ-T035:5](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T035/p1#post-5))
 
 ### YJ-T108
 
-> 「アルセスとかハルバンデフはともかく、MTGはギリギリな気がする。」 ([YJ-T108:20](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T108/p1#post-20))
-> 「MTGみたいなカードゲームっていいなぁとか思います。」 ([YJ-T108:56](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T108/p1#post-56))
+> 「MTGみたいなカードゲームっていいなぁとか思います。」 ([YJ-T108:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T108/p1#post-1))
+> 「アルセスとかハルバンデフはともかく、MTGはギリギリな気がする。」 ([YJ-T108:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T108/p1#post-1))
 
 ### YJ-T078
 
-> 「たしかＭＴＧのとかもあるんだよなー」 ([YJ-T078:399](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T078/p4#post-399))
+> 「たしかＭＴＧのとかもあるんだよなー」 ([YJ-T078:4](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T078/p1#post-4))
 
 ### YJ-T098
 
-> 「MtGで言うと、防御力を犠牲にして組んだ赤単の焼殺デッキより攻守両面いける赤緑デッキのほうが攻撃力高くなっちゃった、みたいな。」 ([YJ-T098:403](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T098/p5#post-403))
+> 「MtGで言うと、防御力を犠牲にして組んだ赤単の焼殺デッキより攻守両面いける赤緑デッキのほうが攻撃力高くなっちゃった、みたいな。」 ([YJ-T098:5](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T098/p1#post-5))
 
 ### YJ-T152
 
-> 「MtG知ってた主催が見過ごしてたら、SS投下しても誰も何もいわなかったんじゃないかな。」 ([YJ-T152:343](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T152/p4#post-343))
+> 「MtG知ってた主催が見過ごしてたら、SS投下しても誰も何もいわなかったんじゃないかな。」 ([YJ-T152:4](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T152/p1#post-4))
 
 ### YJ-T179
 
-> 「ネットラジオでMtG語りとは場末感が漂ってますね」 ([YJ-T179:301](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T179/p4#post-301))
+> 「ネットラジオでMtG語りとは場末感が漂ってますね」 ([YJ-T179:4](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T179/p1#post-4))
 
 ## 由来・実世界参照
 

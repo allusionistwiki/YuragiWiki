@@ -2,7 +2,7 @@
 title: "One"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・ゲーム/現代系/Key作品"
+system: "実世界参照・ゲーム/現代系/同系91"
 units: 1
 quotes: 1
 sources: "allusion_entities/One"
@@ -20,7 +20,7 @@ Keyの恋愛アドベンチャーゲーム作品名として、Kanon・Airと共
 
 ### YJ-T171
 
-> 「KanonもAirも（あとOneも）とても古いのに」 ([YJ-T171:139](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T171/p2#post-139))
+> 「KanonもAirも（あとOneも）とても古いのに」 ([YJ-T171:2](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T171/p1#post-2))
 
 ## 由来・実世界参照
 

@@ -2,7 +2,7 @@
 title: "SRC"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・ゲーム/現代系/ゲーム実体参照"
+system: "実世界参照・社会/現代系/同系91"
 units: 2
 quotes: 3
 sources: "allusion_entities/SRC"
@@ -13,7 +13,7 @@ sources: "allusion_entities/SRC"
 ## 定義
 
 シナリオ作成ツール（システム）として実在する名称を挙げ、神話のゲーム化企画の基盤として提案している。
-作って公開したら認知度が高まるかもしれないです。」 YJ-T108:15
+作って公開したら認知度が高まるかもしれないです。」 [[full/YJ-T108/p1#post-15|YJ-T108:15]]
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）
 

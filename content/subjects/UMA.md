@@ -2,7 +2,7 @@
 title: "UMA"
 aliases: "Unindentified Mythological Anormaly、UMA（未確認神話性異常）"
 world: "横断・普遍"
-system: "実世界参照・科学/現代系/天文学・宇宙"
+system: "実世界参照・科学/現代系/同系91"
 units: 2
 quotes: 2
 sources: "allusion_entities/UMA allusion_entities/Unindentified Mythological Anormaly works/UMA(未確認神話性異常) works/uma"
@@ -20,11 +20,11 @@ sources: "allusion_entities/UMA allusion_entities/Unindentified Mythological Ano
 
 ### YJ-T017
 
-> 「ちなみにヌアランダーラとナルマミンガの呼称は、旧地球で語られた未確定生物（猫の国でいうUMA）からとられている。」 ([YJ-T017:117](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T017/p2#post-117))
+> 「ちなみにヌアランダーラとナルマミンガの呼称は、旧地球で語られた未確定生物（猫の国でいうUMA）からとられている。」 ([YJ-T017:2](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T017/p1#post-2))
 
 ### YJ-T062
 
-> 「Unindentified Mythological Anormaly」 ([YJ-T062:25](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T062/p1#post-25))
+> 「Unindentified Mythological Anormaly」 ([YJ-T062:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T062/p1#post-1))
 
 ## 由来・実世界参照
 

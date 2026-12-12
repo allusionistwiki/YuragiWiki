@@ -2,7 +2,7 @@
 title: "東方Project"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・ゲーム/現代系/ゲーム実体参照"
+system: "実世界参照・ゲーム/現代系/同系104"
 units: 7
 quotes: 10
 sources: "allusion_entities/東方Project"
@@ -23,34 +23,34 @@ sources: "allusion_entities/東方Project"
 
 ### YJ-T001
 
-> 「白助って変換されたからこれ本名。東方系とのハーフ」 ([YJ-T001:223](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T001/p3#post-223))
-> 「東方の文化圏で「黄金色のお菓子」と言えばソイップルパイのことである。」 ([YJ-T001:313](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T001/p4#post-313))
+> 「白助って変換されたからこれ本名。東方系とのハーフ」 ([YJ-T001:3](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T001/p1#post-3))
+> 「東方の文化圏で「黄金色のお菓子」と言えばソイップルパイのことである。」 ([YJ-T001:4](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T001/p1#post-4))
 
 ### YJ-T176
 
-> 「東方のキャラ付けって２次が広まったのが多いんじゃない？」 ([YJ-T176:462](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T176/p5#post-462))
-> 「東方でいえば「中国きたーｗｗｗｗ」とか「ちょｗｗｗ⑨ｗｗｗｗｗｗ」」 ([YJ-T176:474](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T176/p5#post-474))
+> 「東方でいえば「中国きたーｗｗｗｗ」とか「ちょｗｗｗ⑨ｗｗｗｗｗｗ」」 ([YJ-T176:5](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T176/p1#post-5))
+> 「東方のキャラ付けって２次が広まったのが多いんじゃない？」 ([YJ-T176:5](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T176/p1#post-5))
 
 ### YJ-T178
 
-> 「東方で聞きたい曲があればかける、と言われても曲名分からない件。」 ([YJ-T178:15](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T178/p1#post-15))
-> 「東方の二次創作みたいな広がり方が、ひとつの理想ではありますね。」 ([YJ-T178:259](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T178/p3#post-259))
+> 「東方で聞きたい曲があればかける、と言われても曲名分からない件。」 ([YJ-T178:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T178/p1#post-1))
+> 「東方の二次創作みたいな広がり方が、ひとつの理想ではありますね。」 ([YJ-T178:3](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T178/p1#post-3))
 
 ### YJ-T037
 
-> 「やや東方風の悪い冗談のようなこの名前は、しだいに誰の口にも脳裏にも上らなくなった。」 ([YJ-T037:203](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T037/p3#post-203))
+> 「やや東方風の悪い冗談のようなこの名前は、しだいに誰の口にも脳裏にも上らなくなった。」 ([YJ-T037:3](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T037/p1#post-3))
 
 ### YJ-T076
 
-> 「たとえば東方・ミッションちゃん・あずまんが大王・ちびまる子ちゃん的空間を醸成できればと。」 ([YJ-T076:283](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T076/p3#post-283))
+> 「たとえば東方・ミッションちゃん・あずまんが大王・ちびまる子ちゃん的空間を醸成できればと。」 ([YJ-T076:3](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T076/p1#post-3))
 
 ### YJ-T122
 
-> 「その発想は単に東方と比較してもの言ってるだけだぞ！」 ([YJ-T122:180](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T122/p2#post-180))
+> 「その発想は単に東方と比較してもの言ってるだけだぞ！」 ([YJ-T122:2](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T122/p1#post-2))
 
 ### YJ-T144
 
-> 「東方名産の食中植物アンテナを煮込んでアクを取り、」 ([YJ-T144:5](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T144/p1#post-5))
+> 「東方名産の食中植物アンテナを煮込んでアクを取り、」 ([YJ-T144:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T144/p1#post-1))
 
 ## 由来・実世界参照
 

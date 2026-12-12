@@ -20,8 +20,8 @@ sources: "entities/TCG-C1"
 
 ### YJ-T165
 
-> 「気がついたらTCG-C１の絵を全くかいていないという現実」 ([YJ-T165:12](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T165/p1#post-12))
-> 「今まさに描いています＜Ｃ１絵」 ([YJ-T165:17](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T165/p1#post-17))
+> 「今まさに描いています＜Ｃ１絵」 ([YJ-T165:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T165/p1#post-1))
+> 「気がついたらTCG-C１の絵を全くかいていないという現実」 ([YJ-T165:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T165/p1#post-1))
 
 ## 系譜リンク
 

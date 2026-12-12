@@ -2,7 +2,7 @@
 title: "みらくるV"
 aliases: ""
 world: "メタ・コミュニティ"
-system: "メタ・創作活動/メタ・コミュニティ/ゆらぎ"
+system: "メタ・創作活動/メタ・コミュニティ/同系91・01"
 units: 1
 quotes: 1
 sources: "entities/みらくるV"

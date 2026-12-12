@@ -2,7 +2,7 @@
 title: "BLAME_"
 aliases: "BLAME!"
 world: "横断・普遍"
-system: "実世界参照・文学/現代系/近未来SF"
+system: "実世界参照・文学/現代系/同系90・01"
 units: 1
 quotes: 1
 sources: "allusion_entities/BLAME_"
@@ -20,7 +20,7 @@ sources: "allusion_entities/BLAME_"
 
 ### YJ-T089
 
-> 「『ＢＬＡＭＥ！』になってしまいました」 ([YJ-T089:239](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T089/p3#post-239))
+> 「『ＢＬＡＭＥ！』になってしまいました」 ([YJ-T089:3](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T089/p1#post-3))
 
 ## 由来・実世界参照
 

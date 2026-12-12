@@ -2,7 +2,7 @@
 title: "D＆D"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・ゲーム/現代系/TRPG"
+system: "実世界参照・ゲーム/現代系/同系90"
 units: 2
 quotes: 3
 sources: "allusion_entities/D＆D"
@@ -24,12 +24,12 @@ sources: "allusion_entities/D＆D"
 
 ### YJ-T003
 
-> 「セルフ突っ込み、ローパーってD&Dのモンスターなんだけど良かったかな？」 ([YJ-T003:123](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T003/p2#post-123))
-> 「ローパーってD&Dのモンスターなんだけど」 ([YJ-T003:123](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T003/p2#post-123))
+> 「セルフ突っ込み、ローパーってD&Dのモンスターなんだけど良かったかな？」 ([YJ-T003:2](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T003/p1#post-2))
+> 「ローパーってD&Dのモンスターなんだけど」 ([YJ-T003:2](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T003/p1#post-2))
 
 ### YJ-T147
 
-> 「D&DやFFのせいで竜の化物だと思われてるし」 ([YJ-T147:27](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T147/p1#post-27))
+> 「D&DやFFのせいで竜の化物だと思われてるし」 ([YJ-T147:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T147/p1#post-1))
 
 ## 由来・実世界参照
 

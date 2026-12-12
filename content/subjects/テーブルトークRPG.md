@@ -2,7 +2,7 @@
 title: "テーブルトークRPG"
 aliases: "テーブルトークロールプレイゲーム"
 world: "横断・普遍"
-system: "実世界参照・ゲーム/現代系/TRPG"
+system: "実世界参照・ゲーム/現代系/同系98"
 units: 1
 quotes: 1
 sources: "allusion_entities/テーブルトークロールプレイゲーム"
@@ -20,7 +20,7 @@ sources: "allusion_entities/テーブルトークロールプレイゲーム"
 
 ### YJ-T097
 
-> 「ところで彼はテーブルトークロールプレイゲームのプレーヤーだった。」 ([YJ-T097:240](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T097/p3#post-240))
+> 「ところで彼はテーブルトークロールプレイゲームのプレーヤーだった。」 ([YJ-T097:3](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T097/p1#post-3))
 
 ## 由来・実世界参照
 

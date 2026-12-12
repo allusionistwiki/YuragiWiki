@@ -2,7 +2,7 @@
 title: "Mary Sue"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・文学/現代系/名作文学"
+system: "実世界参照・文学/現代系/同系91"
 units: 1
 quotes: 1
 sources: "allusion_entities/Mary Sue"
@@ -20,7 +20,7 @@ sources: "allusion_entities/Mary Sue"
 
 ### YJ-T137
 
-> 「rusymareでMary Sueのアナグラム」 ([YJ-T137:208](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T137/p3#post-208))
+> 「rusymareでMary Sueのアナグラム」 ([YJ-T137:3](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T137/p1#post-3))
 
 ## 由来・実世界参照
 

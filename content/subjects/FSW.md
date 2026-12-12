@@ -2,7 +2,7 @@
 title: "FSW"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・社会/現代系/英字略語"
+system: "実世界参照・社会/現代系/同系90"
 units: 2
 quotes: 2
 sources: "allusion_entities/FSW"
@@ -22,11 +22,11 @@ FSWは実在のゲームシステムを指す用語として、作中におい�
 
 ### YJ-T065
 
-> 「たいていのFSW作品の設定はここで集約できるし。」 ([YJ-T065:354](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T065/p4#post-354))
+> 「たいていのFSW作品の設定はここで集約できるし。」 ([YJ-T065:4](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T065/p1#post-4))
 
 ### YJ-T179
 
-> 「萌理あたり巻き込んでFSW合同誌とか出せばいいんじゃね？」 ([YJ-T179:333](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T179/p4#post-333))
+> 「萌理あたり巻き込んでFSW合同誌とか出せばいいんじゃね？」 ([YJ-T179:4](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T179/p1#post-4))
 
 ## 由来・実世界参照
 

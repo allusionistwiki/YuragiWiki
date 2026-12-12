@@ -2,7 +2,7 @@
 title: "PUNGEON"
 aliases: ""
 world: "メタ・コミュニティ"
-system: "地理・場所/メタ・コミュニティ/PUNGEON"
+system: "地理・場所/キュトス世界/PUNGEON"
 units: 5
 quotes: 6
 sources: "entities/PUNGEON"

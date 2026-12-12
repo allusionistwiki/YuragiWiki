@@ -2,7 +2,7 @@
 title: "QWAGATA"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・ブランド/現代系/インターネット黎明期"
+system: "実世界参照・ブランド/現代系/同系91"
 units: 1
 quotes: 1
 sources: "allusion_entities/QWAGATA"
@@ -20,7 +20,7 @@ sources: "allusion_entities/QWAGATA"
 
 ### YJ-T026
 
-> 「実在する会社で株式会社QWAGATAっていうのがあって名前が似てると思ったからスペル変更」 ([YJ-T026:573](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T026/p6#post-573))
+> 「実在する会社で株式会社QWAGATAっていうのがあって名前が似てると思ったからスペル変更」 ([YJ-T026:6](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T026/p1#post-6))
 
 ## 由来・実世界参照
 

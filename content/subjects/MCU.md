@@ -2,7 +2,7 @@
 title: "MCU"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・芸能/現代系/洋画"
+system: "実世界参照・芸能/現代系/同系90"
 units: 1
 quotes: 1
 sources: "allusion_entities/MCU"
@@ -20,7 +20,7 @@ sources: "allusion_entities/MCU"
 
 ### YJ-T015
 
-> 「「MCU連盟」も、他の大陸からの侵略の際には協力する」 ([YJ-T015:108](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T015/p2#post-108))
+> 「「MCU連盟」も、他の大陸からの侵略の際には協力する」 ([YJ-T015:2](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T015/p1#post-2))
 
 ## 由来・実世界参照
 

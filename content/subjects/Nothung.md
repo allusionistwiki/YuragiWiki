@@ -2,7 +2,7 @@
 title: "Nothung"
 aliases: "再会≠再開-Goldtwo-、再会≠再開-Gold two-"
 world: "横断・普遍"
-system: "物語・文学/キュトス世界/約束と再会"
+system: "メタ・創作活動/メタ・コミュニティ/言理の妖精語りて曰く"
 units: 1
 quotes: 1
 sources: "allusion_entities/Nothung entities/Nothung works/再会_再開_goldtwo works/再会≠再開-Goldtwo-"
@@ -21,7 +21,7 @@ sources: "allusion_entities/Nothung entities/Nothung works/再会_再開_goldtwo
 
 ### YJ-T168
 
-> 「第二は剣は、再生の刃(Nothung)」 ([YJ-T168:12](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T168/p1#post-12))
+> 「第二は剣は、再生の刃(Nothung)」 ([YJ-T168:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T168/p1#post-1))
 
 ## 由来・実世界参照
 

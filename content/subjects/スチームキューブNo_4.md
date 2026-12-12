@@ -4,7 +4,7 @@ aliases: "スチームキューブ、スチームキューブNo.7"
 world: "キュトス世界"
 system: "物品・道具/キュトス世界/スチームキューブ"
 units: 1
-quotes: 4
+quotes: 7
 sources: "entities/スチームキューブ entities/スチームキューブNo.4 entities/スチームキューブNo.7"
 ---
 
@@ -17,14 +17,17 @@ sources: "entities/スチームキューブ entities/スチームキューブNo.
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）
 
-（1 篇・4 引用。引用は L0 原文への逐語照合を通過したものだけ。）
+（1 篇・7 引用。引用は L0 原文への逐語照合を通過したものだけ。）
 
 ### YJ-T005
 
-> 「『あれ？　No.7じゃん。お久しぶりー』」 ([YJ-T005:83](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T005/p1#post-83))
-> 「『そういうお前はNo.4か。久しいな』」 ([YJ-T005:83](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T005/p1#post-83))
-> 「しれっとGyugoo社の機密を暴露するNo.4」 ([YJ-T005:83](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T005/p1#post-83))
-> 「スチームキューブNo.4は起動、いや覚醒した。」 ([YJ-T005:83](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T005/p1#post-83))
+> 「3個あればエンドミットが、7個あれば理論上、世界が滅ぶ。」 ([YJ-T005:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T005/p1#post-1))
+> 「「スチームキューブどころじゃない。私たちは今、神話を見ているんだ……」」 ([YJ-T005:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T005/p1#post-1))
+> 「『あれ？　No.7じゃん。お久しぶりー』」 ([YJ-T005:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T005/p1#post-1))
+> 「『そういうお前はNo.4か。久しいな』」 ([YJ-T005:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T005/p1#post-1))
+> 「しれっとGyugoo社の機密を暴露するNo.4」 ([YJ-T005:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T005/p1#post-1))
+> 「スチームキューブNo.4は起動、いや覚醒した。」 ([YJ-T005:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T005/p1#post-1))
+> 「スチームキューブを6個製造した、と信じられている。」 ([YJ-T005:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T005/p1#post-1))
 
 ## 系譜リンク
 

@@ -2,7 +2,7 @@
 title: "アルメ_L_グラム"
 aliases: "アルメ・Ｌ・グラム"
 world: "キュトス世界"
-system: "人物/キュトス世界/アルメ"
+system: "人物/キュトス世界/同系92"
 units: 1
 quotes: 1
 sources: "entities/アルメ_L_グラム"
@@ -20,7 +20,7 @@ sources: "entities/アルメ_L_グラム"
 
 ### YJ-T177
 
-> 「ケーニッヒの姫アルメ・Ｌ・グラムと出会い、親友となる」 ([YJ-T177:706](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T177/p8#post-706))
+> 「ケーニッヒの姫アルメ・Ｌ・グラムと出会い、親友となる」 ([YJ-T177:8](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T177/p1#post-8))
 
 ## 系譜リンク
 

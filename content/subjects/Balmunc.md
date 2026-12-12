@@ -2,7 +2,7 @@
 title: "Balmunc"
 aliases: "バルムンク"
 world: "メタ・コミュニティ"
-system: "実世界参照・文学/メタ・コミュニティ/ファンタジー"
+system: "実世界参照・文学/メタ・コミュニティ/同系90"
 units: 3
 quotes: 4
 sources: "allusion_entities/Balmunc allusion_entities/バルムンク entities/Balmunc"
@@ -23,16 +23,16 @@ sources: "allusion_entities/Balmunc allusion_entities/バルムンク entities/B
 
 ### YJ-T053
 
-> 「バルムンク「お〜お〜、またやっとるの…ソル坊、止めんで良いのか？」」 ([YJ-T053:35](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T053/p1#post-35))
-> 「《ブリュンヒルデ第三隊隊長 "三本目の剣"バルムンク》」 ([YJ-T053:57](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T053/p1#post-57))
+> 「《ブリュンヒルデ第三隊隊長 "三本目の剣"バルムンク》」 ([YJ-T053:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T053/p1#post-1))
+> 「バルムンク「お〜お〜、またやっとるの…ソル坊、止めんで良いのか？」」 ([YJ-T053:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T053/p1#post-1))
 
 ### YJ-T168
 
-> 「第三の剣は、破壊の刃(Balmunc)」 ([YJ-T168:12](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T168/p1#post-12))
+> 「第三の剣は、破壊の刃(Balmunc)」 ([YJ-T168:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T168/p1#post-1))
 
 ### YJ-T175
 
-> 「ノートゥングとかバルムンクとか北欧神話か。」 ([YJ-T175:324](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T175/p4#post-324))
+> 「ノートゥングとかバルムンクとか北欧神話か。」 ([YJ-T175:4](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T175/p1#post-4))
 
 ## 由来・実世界参照
 

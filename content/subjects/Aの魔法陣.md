@@ -2,9 +2,9 @@
 title: "Aの魔法陣"
 aliases: ""
 world: "現代系"
-system: "メタ・創作活動/メタ・コミュニティ/同人創作"
-units: 7
-quotes: 10
+system: "メタ・創作活動/メタ・コミュニティ/同系90・01"
+units: 1
+quotes: 1
 sources: "entities/Aの魔法陣"
 ---
 
@@ -20,38 +20,11 @@ Aの魔法陣は、ゆらぎ市においてプレイされるテーブルトー�
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）
 
-（7 篇・10 引用。引用は L0 原文への逐語照合を通過したものだけ。）
-
-### YJ-T108
-
-> 「お祭りに便乗してAの魔法陣をまたやります。」 ([YJ-T108:222](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T108/p3#post-222))
-> 「内容は第２回記述大会でやったAの魔法陣でゆらぎ市住民をやるというものです。」 ([YJ-T108:230](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T108/p3#post-230))
-
-### YJ-T137
-
-> 「Aの魔法陣というTRPGをBBS上で遊ぼうとおもいます。」 ([YJ-T137:952](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T137/p10#post-952))
-> 「なお、Aの魔法陣のルールは以下のサイトにあります。」 ([YJ-T137:953](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T137/p10#post-953))
-
-### YJ-T178
-
-> 「Aの魔法陣の公式サイトです。」 ([YJ-T178:799](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T178/p8#post-799))
-> 「Aの魔法陣はゲームの展開の大部分をプレイヤーに依存しています。」 ([YJ-T178:826](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T178/p9#post-826))
+（1 篇・1 引用。引用は L0 原文への逐語照合を通過したものだけ。）
 
 ### YJ-T139
 
-> 「Aの魔法陣という青い表紙の攻略本みたいなサイズのTRPGだった。」 ([YJ-T139:29](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T139/p1#post-29))
-
-### YJ-T152
-
-> 「Aの魔法陣的な何かが……」 ([YJ-T152:139](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T152/p2#post-139))
-
-### YJ-T172
-
-> 「今夜２２時からAの魔法陣をやりますので参加者を募集します。」 ([YJ-T172:71](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T172/p1#post-71))
-
-### YJ-T176
-
-> 「そういやAの魔法陣どうだったん？」 ([YJ-T176:220](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T176/p3#post-220))
+> 「Aの魔法陣という青い表紙の攻略本みたいなサイズのTRPGだった。」 ([YJ-T139:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T139/p1#post-1))
 
 ## 系譜リンク
 

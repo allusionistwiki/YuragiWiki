@@ -2,7 +2,7 @@
 title: "bit"
 aliases: ""
 world: "メタ・コミュニティ"
-system: "魔術・科学の仕組み/キュトス世界/ゲヘナの魔術"
+system: "魔術・科学の仕組み/キュトス世界/同系90・01"
 units: 1
 quotes: 1
 sources: "entities/bit"

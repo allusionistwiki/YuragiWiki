@@ -2,7 +2,7 @@
 title: "I_リビングストン"
 aliases: "I・リビングストン"
 world: "横断・普遍"
-system: "実世界参照・歴史・人物/現代系/実世界参照"
+system: "実世界参照・歴史・人物/現代系/同系90"
 units: 1
 quotes: 1
 sources: "allusion_entities/I_リビングストン"
@@ -20,7 +20,7 @@ sources: "allusion_entities/I_リビングストン"
 
 ### YJ-T165
 
-> 「同名のＩ・リビングストンのゲームブックからです」 ([YJ-T165:145](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T165/p2#post-145))
+> 「同名のＩ・リビングストンのゲームブックからです」 ([YJ-T165:2](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T165/p1#post-2))
 
 ## 由来・実世界参照
 

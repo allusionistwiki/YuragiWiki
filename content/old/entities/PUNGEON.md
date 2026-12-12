@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1219_l1rc"
-system: "地理・場所/キュトス世界/PUNGEON"
+system: "地理・場所/キュトス世界/超絶の究極ダンジョン"
 class: "場所/場所/パンゲオン・ザ・ダンジョン"
 world: "メタ・コミュニティ"
 subtype: "建造物・施設"
@@ -28,7 +28,6 @@ link_audit: "20261122T2100_l1en_deterministic"
 
 ## 関連創作（作品ページ）
 
-- [[works/ptd基本説明|PtD基本説明]]
 - [[works/pungeon|PUNGEON]]
 - [[works/pungeon_the_dungeon|PUNGEON THE DUNGEON]]
 - [[works/pungeon_オルガンローデ|PUNGEON / オルガンローデ]]

@@ -3,7 +3,7 @@ title: "悪魔の辞典 (The Devil's Dictionary)"
 run: publish
 type: "文学"
 class: "文学/文学/共通21"
-system: "実世界参照・文学/現代系/同系111"
+system: "実世界参照・文学/現代系/日本幻想文学"
 ---
 
 # 悪魔の辞典 (The Devil's Dictionary)（実世界参照 実体）

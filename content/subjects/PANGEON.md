@@ -2,7 +2,7 @@
 title: "PANGEON"
 aliases: ""
 world: "メタ・コミュニティ"
-system: "地理・場所/メタ・コミュニティ/世界構造"
+system: "地理・場所/キュトス世界/同系90・01"
 units: 1
 quotes: 1
 sources: "entities/PANGEON"
@@ -21,7 +21,7 @@ sources: "entities/PANGEON"
 
 ### YJ-T127
 
-> 「行き着いた先がこのPANGEON。仰々しい機関の中で、彼女は今も夢を見続けている。」 ([YJ-T127:35](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T127/p1#post-35))
+> 「行き着いた先がこのPANGEON。仰々しい機関の中で、彼女は今も夢を見続けている。」 ([YJ-T127:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T127/p1#post-1))
 
 ## 系譜リンク
 

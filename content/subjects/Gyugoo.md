@@ -2,7 +2,7 @@
 title: "Gyugoo"
 aliases: "Gyugoo蒸気船"
 world: "メタ・コミュニティ"
-system: "組織・勢力/メタ・コミュニティ/架空組織"
+system: "組織・勢力/キュトス世界/同系90"
 units: 1
 quotes: 2
 sources: "entities/Gyugoo entities/Gyugoo蒸気船"
@@ -21,8 +21,8 @@ sources: "entities/Gyugoo entities/Gyugoo蒸気船"
 
 ### YJ-T005
 
-> 「そう言って、彼女はGyugoo蒸気船へと目を向けた。」 ([YJ-T005:81](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T005/p1#post-81))
-> 「技術長アーサー・ルクヒが言うと、Gyugoo蒸気船の中から声が聞こえる。」 ([YJ-T005:86](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T005/p1#post-86))
+> 「そう言って、彼女はGyugoo蒸気船へと目を向けた。」 ([YJ-T005:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T005/p1#post-1))
+> 「技術長アーサー・ルクヒが言うと、Gyugoo蒸気船の中から声が聞こえる。」 ([YJ-T005:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T005/p1#post-1))
 
 ## 系譜リンク
 

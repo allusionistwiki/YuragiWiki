@@ -2,7 +2,7 @@
 title: "遊星からの物体X"
 aliases: "Code：Hi-chan.、Code：Hi-chan.の定義"
 world: "横断・普遍"
-system: "実世界参照・芸能/現代系/実世界作品参照"
+system: "実世界参照・芸能/現代系/同系106"
 units: 1
 quotes: 1
 sources: "allusion_entities/遊星からの物体X entities/Code_Hi-chan. works/Code_Hi-chan.の定義"
@@ -20,7 +20,7 @@ sources: "allusion_entities/遊星からの物体X entities/Code_Hi-chan. works/
 
 ### YJ-T169
 
-> 「通商Code：Hi-chan.遊星からの物体Ｘ、恐怖の大王は忘れてた約束を律儀に果たしにくるいい子だった。」 ([YJ-T169:79](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T169/p1#post-79))
+> 「通商Code：Hi-chan.遊星からの物体Ｘ、恐怖の大王は忘れてた約束を律儀に果たしにくるいい子だった。」 ([YJ-T169:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T169/p1#post-1))
 
 ## 由来・実世界参照
 

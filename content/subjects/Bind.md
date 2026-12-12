@@ -2,9 +2,9 @@
 title: "Bind"
 aliases: ""
 world: "メタ・コミュニティ"
-system: "技・武具/メタ・コミュニティ/特殊な現象"
-units: 4
-quotes: 6
+system: "技・武具/メタ・コミュニティ/同系90"
+units: 1
+quotes: 1
 sources: "entities/Bind"
 ---
 
@@ -16,25 +16,11 @@ sources: "entities/Bind"
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）
 
-（4 篇・6 引用。引用は L0 原文への逐語照合を通過したものだけ。）
+（1 篇・1 引用。引用は L0 原文への逐語照合を通過したものだけ。）
 
 ### YJ-T098
 
-> 「使用中のプランがBindされた場合、そのターンは何も出来ないのでしょうか？」 ([YJ-T098:25](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T098/p1#post-25))
-> 「プランがすべてBindになった場合、持っているスキルを上から順に、使える回数だけ使用するという動作になります。」 ([YJ-T098:30](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T098/p1#post-30))
-
-### YJ-T165
-
-> 「RAY > Bindに屈しないストリート根性 (12/09 01:39)」 ([YJ-T165:18](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T165/p1#post-18))
-> 「そもそもBind対策の二重とりですし (12/20 00:49)」 ([YJ-T165:134](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T165/p2#post-134))
-
-### YJ-T025
-
-> 「イア＝テムの呪いの剣によってこのスキルがBindされた時、空圧によって必要な水パネルが空費されたとき、」 ([YJ-T025:274](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T025/p3#post-274))
-
-### YJ-T121
-
-> 「丈夫＆吸収生命体　屠殺彦のスキル1はBindを得た」 ([YJ-T121:20](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T121/p1#post-20))
+> 「使用中のプランがBindされた場合、そのターンは何も出来ないのでしょうか？」 ([YJ-T098:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T098/p1#post-1))
 
 ## 系譜リンク
 

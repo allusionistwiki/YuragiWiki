@@ -3,7 +3,7 @@ title: "Firefox"
 run: publish
 type: "ブランド・商品"
 class: "ブランド・商品/ブランド・商品/共通00"
-system: "実世界参照・ブランド/現代系/同系90"
+system: "実世界参照・ブランド/現代系/ブラウザ"
 ---
 
 # Firefox（実世界参照 実体）

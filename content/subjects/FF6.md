@@ -2,7 +2,7 @@
 title: "FF6"
 aliases: "魔列車"
 world: "キュトス世界"
-system: "実世界参照・ゲーム/現代系/ファイナルファンタジー"
+system: "実世界参照・ゲーム/現代系/同系90"
 units: 1
 quotes: 3
 sources: "allusion_entities/FF6 entities/魔列車"
@@ -20,9 +20,9 @@ FF6（実世界作品）内の敵として言及されているが、作中の�
 
 ### YJ-M6948914
 
+> 「FF6の魔列車の影響もあるだろう」 ([YJ-M6948914:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-M6948914/p1#post-1))
 > 「このゲームでは何故か主人公たちは「魔列車」と戦うことになり、この巨大な「魔列車」を、パイルドライバーのような技で逆さ向きに投げ飛ばしたり、犬をけしかけたりして正面から争う。」 ([YJ-M6948914:4](https://allusionistwiki.github.io/YuragiWiki/full/YJ-M6948914/p1#post-4))
 > 「相手は「魔列車」とはいえ列車なので、人間を攻撃するような設計ではそもそもなく、いったいどうダメージを与えてくるのかわからないが」 ([YJ-M6948914:4](https://allusionistwiki.github.io/YuragiWiki/full/YJ-M6948914/p1#post-4))
-> 「FF6の魔列車の影響もあるだろう」 ([YJ-M6948914:12](https://allusionistwiki.github.io/YuragiWiki/full/YJ-M6948914/p1#post-12))
 
 ## 由来・実世界参照
 

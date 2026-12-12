@@ -2,7 +2,7 @@
 title: "FF"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・ゲーム/現代系/ファイナルファンタジー"
+system: "実世界参照・ゲーム/現代系/同系90"
 units: 2
 quotes: 2
 sources: "allusion_entities/FF"
@@ -23,11 +23,11 @@ sources: "allusion_entities/FF"
 
 ### YJ-T147
 
-> 「D&DやFFのせいで竜の化物だと思われてるし」 ([YJ-T147:27](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T147/p1#post-27))
+> 「D&DやFFのせいで竜の化物だと思われてるし」 ([YJ-T147:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T147/p1#post-1))
 
 ### YJ-T178
 
-> 「FFの場合は次に使われる召喚獣がゆらぎから折り込められればという意味で」 ([YJ-T178:456](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T178/p5#post-456))
+> 「FFの場合は次に使われる召喚獣がゆらぎから折り込められればという意味で」 ([YJ-T178:5](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T178/p1#post-5))
 
 ## 由来・実世界参照
 

@@ -2,7 +2,7 @@
 title: "meta ogre"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・文学/現代系/記号と語源"
+system: "実世界参照・文学/現代系/同系91"
 units: 1
 quotes: 1
 sources: "allusion_entities/meta ogre"
@@ -20,7 +20,7 @@ sources: "allusion_entities/meta ogre"
 
 ### YJ-T121
 
-> 「メテオラはmeta ogreの読みが変化したものである。」 ([YJ-T121:50](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T121/p1#post-50))
+> 「メテオラはmeta ogreの読みが変化したものである。」 ([YJ-T121:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T121/p1#post-1))
 
 ## 由来・実世界参照
 

@@ -2,7 +2,7 @@
 title: "システムPTA"
 aliases: ""
 world: "現代系"
-system: "メタ・創作活動/現代系/懐中電灯とバールのようなもの"
+system: "メタ・創作活動/メタ・コミュニティ/同系92・01"
 units: 1
 quotes: 1
 sources: "entities/システムPTA"

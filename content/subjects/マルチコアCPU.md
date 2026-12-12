@@ -2,7 +2,7 @@
 title: "マルチコアCPU"
 aliases: ""
 world: "現代系"
-system: "物品・道具/現代系/変態"
+system: "物品・道具/現代系/同系90"
 units: 1
 quotes: 1
 sources: "entities/マルチコアCPU"
@@ -20,7 +20,7 @@ sources: "entities/マルチコアCPU"
 
 ### YJ-T091
 
-> 「マルチコアCPUとかテラバイトHDDとか当たり前になってそう。」 ([YJ-T091:22](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T091/p1#post-22))
+> 「マルチコアCPUとかテラバイトHDDとか当たり前になってそう。」 ([YJ-T091:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T091/p1#post-1))
 
 ## 系譜リンク
 

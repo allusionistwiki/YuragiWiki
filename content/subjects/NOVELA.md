@@ -2,7 +2,7 @@
 title: "NOVELA"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・芸能/現代系/洋画"
+system: "実世界参照・芸能/現代系/同系90"
 units: 1
 quotes: 1
 sources: "allusion_entities/NOVELA"
@@ -20,7 +20,7 @@ sources: "allusion_entities/NOVELA"
 
 ### YJ-T179
 
-> 「BGMはNOVELAでお送りしています」 ([YJ-T179:152](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T179/p2#post-152))
+> 「BGMはNOVELAでお送りしています」 ([YJ-T179:2](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T179/p1#post-2))
 
 ## 由来・実世界参照
 

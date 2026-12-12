@@ -19,7 +19,7 @@ sources: "allusion_entities/Maelific"
 
 ### YJ-T098
 
-> 「マルのあたりはMaelificかなにかと関係がある。」 ([YJ-T098:168](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T098/p2#post-168))
+> 「マルのあたりはMaelificかなにかと関係がある。」 ([YJ-T098:2](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T098/p1#post-2))
 
 ## 由来・実世界参照
 

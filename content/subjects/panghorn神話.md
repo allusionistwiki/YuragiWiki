@@ -2,7 +2,7 @@
 title: "panghorn神話"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・神話/現代系/未確認現象"
+system: "実世界参照・神話/現代系/同系90"
 units: 1
 quotes: 1
 sources: "allusion_entities/panghorn神話"
@@ -20,7 +20,7 @@ sources: "allusion_entities/panghorn神話"
 
 ### YJ-T058
 
-> 「「panghorn神話の事か。あんなマイナーなもの、よく知っているな」」 ([YJ-T058:93](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T058/p1#post-93))
+> 「「panghorn神話の事か。あんなマイナーなもの、よく知っているな」」 ([YJ-T058:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T058/p1#post-1))
 
 ## 由来・実世界参照
 

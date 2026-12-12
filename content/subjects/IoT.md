@@ -2,7 +2,7 @@
 title: "IoT"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・科学/現代系/通信技術"
+system: "実世界参照・科学/現代系/同系90"
 units: 1
 quotes: 1
 sources: "allusion_entities/IoT"
@@ -20,7 +20,7 @@ sources: "allusion_entities/IoT"
 
 ### YJ-T019
 
-> 「多腕、多脚、車両や家電との一体化や連動といったIoT、祭壇や神殿・墓などの体内収納や合体などに始まり」 ([YJ-T019:172](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T019/p2#post-172))
+> 「多腕、多脚、車両や家電との一体化や連動といったIoT、祭壇や神殿・墓などの体内収納や合体などに始まり」 ([YJ-T019:2](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T019/p1#post-2))
 
 ## 由来・実世界参照
 

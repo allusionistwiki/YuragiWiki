@@ -2,7 +2,7 @@
 title: "ルウフェウス_獅のvii"
 aliases: "ルウフェウス「獅のＶＩＩ」、ルキール・ルウフェウス"
 world: "横断・普遍"
-system: "劇中文献/キュトス世界/マロゾロンドとルウフェウス"
+system: "メタ・創作活動/メタ・コミュニティ/TCG要素・03"
 units: 1
 quotes: 1
 sources: "works/ルウフェウス_獅のvii works/ルキール_ルウフェウス"

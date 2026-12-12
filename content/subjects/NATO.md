@@ -2,7 +2,7 @@
 title: "NATO"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・社会/現代系/国際機関"
+system: "実世界参照・社会/現代系/同系90"
 units: 1
 quotes: 1
 sources: "allusion_entities/NATO"
@@ -20,7 +20,7 @@ sources: "allusion_entities/NATO"
 
 ### YJ-T110
 
-> 「「国連停戦監視団」もNATOを中心とする多国籍軍によって展開されている」 ([YJ-T110:3](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T110/p1#post-3))
+> 「「国連停戦監視団」もNATOを中心とする多国籍軍によって展開されている」 ([YJ-T110:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T110/p1#post-1))
 
 ## 由来・実世界参照
 

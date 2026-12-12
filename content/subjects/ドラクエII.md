@@ -2,7 +2,7 @@
 title: "ドラクエII"
 aliases: "ドラゴンクエストII 悪霊の神々"
 world: "横断・普遍"
-system: "実世界参照・ゲーム/現代系/ドラクエ"
+system: "実世界参照・ゲーム/現代系/同系99"
 units: 2
 quotes: 4
 sources: "allusion_entities/ドラゴンクエストII 悪霊の神々"
@@ -23,13 +23,13 @@ sources: "allusion_entities/ドラゴンクエストII 悪霊の神々"
 
 ### YJ-T122
 
-> 「呪文はゲームブック版ドラクエ２が好きです。」 ([YJ-T122:21](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T122/p1#post-21))
-> 「ベギラマ、マホトーン、ルカナン、敵ザオリクの素直なかっこよさのほか、サマルトリアの王子の」 ([YJ-T122:23](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T122/p1#post-23))
+> 「ベギラマ、マホトーン、ルカナン、敵ザオリクの素直なかっこよさのほか、サマルトリアの王子の」 ([YJ-T122:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T122/p1#post-1))
+> 「呪文はゲームブック版ドラクエ２が好きです。」 ([YJ-T122:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T122/p1#post-1))
 
 ### YJ-T137
 
-> 「「かかったな アポロン！さいごの ひほう めがみのしんぞうは ここにある！！」」 ([YJ-T137:28](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T137/p1#post-28))
-> 「SAGA2のアポロン戦。」 ([YJ-T137:29](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T137/p1#post-29))
+> 「SAGA2のアポロン戦。」 ([YJ-T137:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T137/p1#post-1))
+> 「「かかったな アポロン！さいごの ひほう めがみのしんぞうは ここにある！！」」 ([YJ-T137:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T137/p1#post-1))
 
 ## 由来・実世界参照
 

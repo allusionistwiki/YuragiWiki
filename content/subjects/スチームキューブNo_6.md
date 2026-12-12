@@ -2,7 +2,7 @@
 title: "スチームキューブNo.6"
 aliases: ""
 world: "横断・普遍"
-system: "物品・道具/キュトス世界/スチームキューブ"
+system: "物品・道具/キュトス世界/同系94"
 units: 1
 quotes: 1
 sources: "entities/スチームキューブNo.6"
@@ -20,7 +20,7 @@ sources: "entities/スチームキューブNo.6"
 
 ### YJ-T005
 
-> 「『No.6はまだ映画を見てるのかな……。あいつ映画好きだから映画と蒸気ポップコーンがあると」 ([YJ-T005:83](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T005/p1#post-83))
+> 「『No.6はまだ映画を見てるのかな……。あいつ映画好きだから映画と蒸気ポップコーンがあると」 ([YJ-T005:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T005/p1#post-1))
 
 ## 系譜リンク
 

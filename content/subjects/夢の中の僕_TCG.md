@@ -2,7 +2,7 @@
 title: "夢の中の僕(TCG)"
 aliases: ""
 world: "横断・普遍"
-system: "物語・文学/横断・普遍/世界と言語"
+system: "メタ・創作活動/メタ・コミュニティ/同系118"
 units: 1
 quotes: 2
 sources: "works/夢の中の僕(TCG)"

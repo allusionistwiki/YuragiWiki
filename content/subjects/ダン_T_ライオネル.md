@@ -2,7 +2,7 @@
 title: "ダン_T_ライオネル"
 aliases: "ダン・T・ライオネル"
 world: "横断・普遍"
-system: "実世界参照・歴史・人物/現代系/宗教霊媒"
+system: "実世界参照・歴史・人物/現代系/同系94"
 units: 1
 quotes: 1
 sources: "allusion_entities/ダン_T_ライオネル"
@@ -20,7 +20,7 @@ sources: "allusion_entities/ダン_T_ライオネル"
 
 ### YJ-T086
 
-> 「事実ダン・T・ライオネルのような研究者は、霊団の中でかつて行っていた探求を再開した。」 ([YJ-T086:51](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T086/p1#post-51))
+> 「事実ダン・T・ライオネルのような研究者は、霊団の中でかつて行っていた探求を再開した。」 ([YJ-T086:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T086/p1#post-1))
 
 ## 由来・実世界参照
 

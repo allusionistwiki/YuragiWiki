@@ -2,7 +2,7 @@
 title: "X線"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・科学/現代系/物理学・材料科学"
+system: "実世界参照・科学/現代系/同系91"
 units: 1
 quotes: 2
 sources: "allusion_entities/X線"
@@ -20,8 +20,8 @@ sources: "allusion_entities/X線"
 
 ### YJ-T039
 
-> 「Ⅹ線の目でもあるんじゃ」 ([YJ-T039:136](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T039/p2#post-136))
-> 「ペレケテンヌルはX線の眼を持つと。透徹たるペレケテンヌル。」 ([YJ-T039:137](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T039/p2#post-137))
+> 「Ⅹ線の目でもあるんじゃ」 ([YJ-T039:2](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T039/p1#post-2))
+> 「ペレケテンヌルはX線の眼を持つと。透徹たるペレケテンヌル。」 ([YJ-T039:2](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T039/p1#post-2))
 
 ## 由来・実世界参照
 

@@ -2,7 +2,7 @@
 title: "飛来神群tomoe"
 aliases: ""
 world: "キュトス世界"
-system: "神格・信仰/キュトス世界/飛来神群"
+system: "人物/キュトス世界/同系134"
 units: 1
 quotes: 2
 sources: "entities/飛来神群tomoe"

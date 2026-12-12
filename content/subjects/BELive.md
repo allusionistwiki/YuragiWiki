@@ -2,7 +2,7 @@
 title: "BELive"
 aliases: ""
 world: "メタ・コミュニティ"
-system: "人物/メタ・コミュニティ/ラ＝リスキャニア"
+system: "人物/キュトス世界/同系90・01"
 units: 7
 quotes: 10
 sources: "entities/BELive"

@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "生活・文化/メタ・コミュニティ/同系90"
+system: "生活・文化/メタ・コミュニティ/東方二次創作"
 class: "韻文/ポニーにならいて/共通00"
 title: "Fragments of Penguin"
 work: "Fragments of Penguin"

@@ -2,7 +2,7 @@
 title: "RTSMG"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・ゲーム/現代系/ゲームジャン"
+system: "実世界参照・ゲーム/現代系/同系92"
 units: 1
 quotes: 1
 sources: "allusion_entities/RTSMG"
@@ -20,7 +20,7 @@ sources: "allusion_entities/RTSMG"
 
 ### YJ-T053
 
-> 「RTSMG（リアルタイム・シミュレーションゲーム）に分類されている」 ([YJ-T053:269](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T053/p3#post-269))
+> 「RTSMG（リアルタイム・シミュレーションゲーム）に分類されている」 ([YJ-T053:3](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T053/p1#post-3))
 
 ## 由来・実世界参照
 

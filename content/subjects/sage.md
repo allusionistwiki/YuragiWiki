@@ -2,7 +2,7 @@
 title: "sage"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・文学/現代系/ネット文化"
+system: "実世界参照・社会/現代系/同系91"
 units: 3
 quotes: 3
 sources: "allusion_entities/sage"
@@ -23,15 +23,15 @@ sources: "allusion_entities/sage"
 
 ### YJ-T065
 
-> 「ばらけてるうえにSageだったりすると気付けないうちに埋まっていったりして投稿の意味自体わからなくなる。」 ([YJ-T065:358](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T065/p4#post-358))
+> 「ばらけてるうえにSageだったりすると気付けないうちに埋まっていったりして投稿の意味自体わからなくなる。」 ([YJ-T065:4](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T065/p1#post-4))
 
 ### YJ-T074
 
-> 「sageを自重する。」 ([YJ-T074:20](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T074/p1#post-20))
+> 「sageを自重する。」 ([YJ-T074:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T074/p1#post-1))
 
 ### YJ-T125
 
-> 「それ以前にSageで書き込んでるくせに会話も■■もあるかお前。」 ([YJ-T125:104](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T125/p2#post-104))
+> 「それ以前にSageで書き込んでるくせに会話も■■もあるかお前。」 ([YJ-T125:2](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T125/p1#post-2))
 
 ## 由来・実世界参照
 

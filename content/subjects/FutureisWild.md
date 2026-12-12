@@ -2,7 +2,7 @@
 title: "FutureisWild"
 aliases: ""
 world: "横断・普遍"
-system: "実世界参照・芸能/現代系/洋画"
+system: "実世界参照・芸能/現代系/同系90"
 units: 1
 quotes: 1
 sources: "allusion_entities/Future is Wild"
@@ -20,7 +20,7 @@ URL付きで実在の未来生物予測番組（作品）を参照し、創作�
 
 ### YJ-T003
 
-> 「http://www.futureiswild.jp/characters.html」 ([YJ-T003:127](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T003/p2#post-127))
+> 「http://www.futureiswild.jp/characters.html」 ([YJ-T003:2](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T003/p1#post-2))
 
 ## 由来・実世界参照
 

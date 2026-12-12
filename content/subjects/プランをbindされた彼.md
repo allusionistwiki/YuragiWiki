@@ -2,7 +2,7 @@
 title: "プランをbindされた彼"
 aliases: ""
 world: "メタ・コミュニティ"
-system: "メタ・創作活動/メタ・コミュニティ/パンゲオンザダンジョン"
+system: "メタ・創作活動/メタ・コミュニティ/同系94・01"
 units: 1
 quotes: 1
 sources: "entities/プランをbindされた彼"

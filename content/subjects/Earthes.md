@@ -2,7 +2,7 @@
 title: "Earthes"
 aliases: "Earth"
 world: "メタ・コミュニティ"
-system: "実世界参照・地理/現代系/地球"
+system: "実世界参照・地理/現代系/同系90・01"
 units: 1
 quotes: 1
 sources: "allusion_entities/Earth entities/Earthes"
@@ -24,7 +24,7 @@ Earthesは、作中世界において神として位置づけられる実体で�
 
 ### YJ-T172
 
-> 「幾多の大地を渡り歩いた旅する少年神Earthesは、大地Earthの語源ともなっている。」 ([YJ-T172:417](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T172/p5#post-417))
+> 「幾多の大地を渡り歩いた旅する少年神Earthesは、大地Earthの語源ともなっている。」 ([YJ-T172:5](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T172/p1#post-5))
 
 ## 由来・実世界参照
 

@@ -2,7 +2,7 @@
 title: "M男"
 aliases: ""
 world: "現代系"
-system: "種族・生物/現代系/動物"
+system: "種族・生物/キュトス世界/M男"
 units: 1
 quotes: 1
 sources: "entities/M男 entities/Ｍ男 works/M男"
