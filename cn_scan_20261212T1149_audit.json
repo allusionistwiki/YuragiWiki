@@ -1,0 +1,48 @@
+{
+ "ts": "2026-12-12T11:49+09:00",
+ "type": "cn_rescan_audit",
+ "verdict": "GATE_CLEAN",
+ "cn_scan": {
+  "scanned_files": 22491,
+  "cn_total": 0,
+  "files_with_hits": 0,
+  "method": "yuragi_cn_scan.py（Unihan kSimplifiedVariant − JP_SHARED(的了叶马乌风飞书东车)；frontmatter/引用「」嵌套/fenced+inline code/HTML/URL/wiki link/md link target 除去）",
+  "note": "11:26-11:28 の全量再生成（run 20261212T1126_8015, 9,912 頁）後の content を再スキャン → 0。12-12 05:15 基線復帰以来 0 基調継続。"
+ },
+ "site": {
+  "head": "a3c3a7d88",
+  "sync": "main==origin/main",
+  "uncommitted_before_audit": 1,
+  "note": "cn_scan_latest.json のみ（本スキャン生成）→ 本証跡コミットで解消"
+ },
+ "work": {
+  "head": "19a33cd57",
+  "sync": "main==origin/main",
+  "uncommitted": 5,
+  "items": [
+   "data/short_names.jsonl(1217 件)",
+   "work/yuragi/newwiki/progress.json",
+   "subject_pages/latest.txt -> 20261212T1126_8015",
+   "work/yuragi/system_index/audit_v27_read_3.json(100 entries 完)",
+   "runs/20261212T1126_8015/(9914 ファイル・untracked)"
+  ],
+  "assessment": "chain_shorten(→SHORTEN_EXIT 0 11:26:51)→stage B regen(rc_gen=0 11:28:28) の産出物がchain にコミット工程なしで未コミット 21 分。生成 job は完走済みのため「稼働中の live 書込」ではなくコミット遺漏。'L1: run 20261212T1126_8015' でのコミットを chain 側へ再提出。"
+ },
+ "strata": "health ok（127.0.0.1:8080 /health status=ok model=swift-1.5-iq3_xxs max_context 262144 loaded=true、単一スロット）",
+ "jobs": {
+  "lane3": "DONE 11:15（AUDIT_LANE_DONE lane=3 total=100 ok=76 major=0）",
+  "shorten_lane": "DONE 11:26:51（short_names.jsonl 1217 件）",
+  "stage_b_regen": "DONE 11:28:28（CHAIN_SHORTEN_ALL_DONE rc_gen=0）",
+  "lane1": "running 11:45:59〜（PID 14412 audit_v27_lanes.py --lane 1、sheet items=100 todo=100、YJ_CTX/RAG 付き）。audit_v27_read_1.json は未作成（バッチ書き込み待ち）",
+  "lane2": "lanes12b 内で lane1 完了後直列起動（配線済）",
+  "chains_dead": "chain_v27_lanes12(25608)/chain_shorten(25032)/lane3(15264)/watch_v27_lane3_rearm(proc_ae79b565c2cb) は収束・消滅",
+  "processes_json": "awiki2 processes.json は空＝Hermes 追跡 job なし（現行レーンは detached bash のみ）→ lanes12b 完走を通知する notify watcher 未配線",
+  "stagnation": "検出なし（lane1 log mtm 11:45:59 fresh・Strata 直列レーン正常）"
+ },
+ "anomalies": [
+  "RC127 事故: chain_v27_lanes12.sh の PY= 変数に沙汰済表記の interpreter パス（'*' 4 字を字面のまま含む）がハードコードされ、11:29:24 に lane1/lane2 起動が rc=127（No such file or directory）で全滅。恒久教訓: スクリプトに interpreter 絶対パスをLLMコンテキストから写すな、PY=\"$(echo C:/Users/d5dx/AppData/Local/hermes/tools/python-*/python)\" か PATH の python を使え。chain 側は 11:45 に chain_v27_lanes12b.run.sh（echo-glob 解決・lock 別名）で自己修復し lane1 起動済＝修復確認済み、旧スクリプトは退役扱い。",
+  "生成 stats 退行（再提出）: run 20261212T1126_8015 で no_quotes 408→1,534（+1,126）、quote_unref 2,231→2,707、quote_unverified 5,705→5,827（subject_name_reject 1,390→173 は改善）。LLM 略称適用で表示名が変わり gkey/name 照合の逐語ゲート（L0/RAG 台帳供給）が外れた群が増えた兆候。short_name_llm=1217 適用後の name→quote 照合経路の照合キー点検が必要。",
+  "未コミット: work の完走産出物 5 件（run 20261212T1126_8015 / latest.txt / short_names.jsonl / progress.json / audit_v27_read_3.json）— 生成 job 完走後 21 分コミット無し。chain 側で 'L1: run 20261212T1126_8015' を commits へ。",
+  "通知配線: lanes12b（lane1→lane2）に Hermes notify watcher が無い（processes.json 空）。完走検知は chain_v27_lanes12b.log の CHAIN_V27_LANES12B_DONE 行の poll が必要。"
+ ]
+}
