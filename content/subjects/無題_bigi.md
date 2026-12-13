@@ -1,6 +1,5 @@
 ---
 title: "無題_bigi"
-aliases: ""
 world: "横断・普遍"
 system: "メタ・創作活動/メタ・コミュニティ/記号と無名"
 units: 3

@@ -1,6 +1,6 @@
 ---
 title: "pangeon"
-aliases: "PANGEONで夢を見続ける彼女（ファーゾナー事件）、PANGEON、Pangeon"
+aliases: ["PANGEONで夢を見続ける彼女（ファーゾナー事件）", "PANGEON", "Pangeon"]
 world: "横断・普遍"
 system: "物語・文学/メタ・コミュニティ/同系90"
 units: 1

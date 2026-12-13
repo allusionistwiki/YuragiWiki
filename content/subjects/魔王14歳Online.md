@@ -1,6 +1,5 @@
 ---
 title: "魔王14歳Online"
-aliases: ""
 world: "メタ・コミュニティ"
 system: "メタ・創作活動/メタ・コミュニティ/魔王14歳Online"
 units: 2

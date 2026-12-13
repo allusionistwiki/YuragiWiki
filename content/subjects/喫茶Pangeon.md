@@ -1,6 +1,6 @@
 ---
 title: "喫茶Pangeon"
-aliases: "喫茶ぱんげら"
+aliases: ["喫茶ぱんげら"]
 world: "現代系"
 system: "地理・場所/現代系/ゆらぎ市"
 units: 2

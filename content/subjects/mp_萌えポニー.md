@@ -1,6 +1,6 @@
 ---
 title: "mp_萌えポニー"
-aliases: "MP（萌えポニー）、萌えポニー（MP）"
+aliases: ["MP（萌えポニー）", "萌えポニー（MP）"]
 world: "横断・普遍"
 system: "現象・出来事/キュトス世界/ポニーテール現象"
 units: 2

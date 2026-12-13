@@ -1,6 +1,5 @@
 ---
 title: "雑誌PBM"
-aliases: ""
 world: "現代系"
 system: "実世界参照・社会/現代系/同系105"
 units: 1

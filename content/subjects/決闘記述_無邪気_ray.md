@@ -1,6 +1,6 @@
 ---
 title: "決闘記述_無邪気_ray"
-aliases: "決闘記述 無邪気／RAY"
+aliases: ["決闘記述 無邪気／RAY"]
 world: "横断・普遍"
 system: "物語・文学/キュトス世界/決闘記述"
 units: 2

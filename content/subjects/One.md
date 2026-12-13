@@ -1,6 +1,5 @@
 ---
 title: "One"
-aliases: ""
 world: "横断・普遍"
 system: "実世界参照・ゲーム/現代系/同系91"
 units: 1

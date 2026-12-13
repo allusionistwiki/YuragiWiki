@@ -1,6 +1,6 @@
 ---
 title: "超_敏感usbメモリ"
-aliases: "超☆敏感USBメモリ"
+aliases: ["超☆敏感USBメモリ"]
 world: "横断・普遍"
 units: 1
 quotes: 2

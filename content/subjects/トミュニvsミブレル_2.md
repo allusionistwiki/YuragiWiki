@@ -1,6 +1,6 @@
 ---
 title: "トミュニvsミブレル"
-aliases: "トミュニVSミブレル（2）"
+aliases: ["トミュニVSミブレル（2）"]
 world: "横断・普遍"
 system: "物語・文学/キュトス世界/トミュニvsミブレル"
 units: 1

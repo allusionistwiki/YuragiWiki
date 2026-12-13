@@ -15,6 +15,13 @@ async function* processFile(ctx: BuildCtx, file: VFile) {
         : aliasTarget
     ) as FullSlug
 
+    // YURAGI-ALIAS-GUARD: alias stubs are written raw as <alias>.html — skip targets that exceed the
+    // FS basename budget (ENAMETOOLONG on CI) or carry Windows-hostile glyphs.
+    {
+      const fname = (aliasTargetSlug as string) + ".html"
+      if (Buffer.byteLength(fname, "utf8") > 200 || /[<>|?*"\\]/.test(fname)) continue
+    }
+
     const redirUrl = resolveRelative(aliasTargetSlug, ogSlug)
     yield write({
       ctx,

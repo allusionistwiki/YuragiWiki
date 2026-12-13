@@ -1,6 +1,6 @@
 ---
 title: "cutos_ss"
-aliases: "CUTOS ss"
+aliases: ["CUTOS ss"]
 world: "横断・普遍"
 system: "魔術・科学の仕組み/キュトス世界/融血呪"
 units: 1

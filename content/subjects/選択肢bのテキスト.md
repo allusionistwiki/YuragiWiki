@@ -1,6 +1,6 @@
 ---
 title: "選択肢bのテキスト"
-aliases: "選択肢Bのテキスト"
+aliases: ["選択肢Bのテキスト"]
 world: "横断・普遍"
 system: "劇中文献/キュトス世界/架空世界設定集"
 units: 1

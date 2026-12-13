@@ -1,6 +1,5 @@
 ---
 title: "無題_t_t"
-aliases: ""
 world: "横断・普遍"
 system: "メタ・創作活動/メタ・コミュニティ/レストロオセと四十四士"
 units: 3

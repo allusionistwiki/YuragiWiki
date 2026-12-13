@@ -1,6 +1,5 @@
 ---
 title: "TCG-C1"
-aliases: ""
 world: "メタ・コミュニティ"
 system: "メタ・創作活動/メタ・コミュニティ/TCG-C1"
 units: 1

@@ -1,6 +1,5 @@
 ---
 title: "メテオラII"
-aliases: ""
 world: "キュトス世界"
 system: "人物/キュトス世界/同系111"
 units: 1

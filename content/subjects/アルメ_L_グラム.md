@@ -1,6 +1,6 @@
 ---
 title: "アルメ_L_グラム"
-aliases: "アルメ・Ｌ・グラム"
+aliases: ["アルメ・Ｌ・グラム"]
 world: "キュトス世界"
 system: "人物/キュトス世界/同系92"
 units: 1

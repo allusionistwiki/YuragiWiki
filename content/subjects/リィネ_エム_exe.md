@@ -1,6 +1,6 @@
 ---
 title: "リィネ_エム_exe"
-aliases: "リィネ・エム.exe"
+aliases: ["リィネ・エム.exe"]
 world: "横断・普遍"
 system: "魔術・科学の仕組み/キュトス世界/写心術"
 units: 1

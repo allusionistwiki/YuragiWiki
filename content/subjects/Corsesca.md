@@ -1,6 +1,5 @@
 ---
 title: "Corsesca"
-aliases: ""
 world: "メタ・コミュニティ"
 system: "物品・道具/キュトス世界/同系90・01"
 units: 1

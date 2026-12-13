@@ -1,6 +1,6 @@
 ---
 title: "HF(フッ化水素)"
-aliases: "フッ化水素"
+aliases: ["フッ化水素"]
 world: "横断・普遍"
 system: "実世界参照・科学/現代系/同系99"
 units: 1

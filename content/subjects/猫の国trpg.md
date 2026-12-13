@@ -1,6 +1,6 @@
 ---
 title: "猫の国trpg"
-aliases: "猫の国TRPG"
+aliases: ["猫の国TRPG"]
 world: "横断・普遍"
 system: "メタ・創作活動/メタ・コミュニティ/猫と犬"
 units: 1

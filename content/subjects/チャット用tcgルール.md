@@ -1,6 +1,6 @@
 ---
 title: "チャット用tcgルール"
-aliases: "チャット用TCGルール"
+aliases: ["チャット用TCGルール"]
 world: "横断・普遍"
 system: "メタ・創作活動/メタ・コミュニティ/チャットゲーム"
 units: 1

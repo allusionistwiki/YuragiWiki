@@ -1,6 +1,6 @@
 ---
 title: "Gyugoo社襲撃事件"
-aliases: "Gyugoo航空ドック、航空ドック、Gyugoo航空ドックの戦闘、Gyugoo航空ドックの襲撃"
+aliases: ["Gyugoo航空ドック", "航空ドック", "Gyugoo航空ドックの戦闘", "Gyugoo航空ドックの襲撃"]
 world: "メタ・コミュニティ"
 system: "物語・文学/キュトス世界/同系93・01"
 units: 1

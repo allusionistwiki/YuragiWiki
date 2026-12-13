@@ -1,6 +1,6 @@
 ---
 title: "ザ_ワールドusbメモリ"
-aliases: "ザ・ワールドUSBメモリ"
+aliases: ["ザ・ワールドUSBメモリ"]
 world: "横断・普遍"
 system: "物語・文学/現代系/ゆらぎ市物語"
 units: 1

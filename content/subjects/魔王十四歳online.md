@@ -1,6 +1,6 @@
 ---
 title: "魔王十四歳online"
-aliases: "三匹の嘘つきについてのガイド、魔王十四歳Online"
+aliases: ["三匹の嘘つきについてのガイド", "魔王十四歳Online"]
 world: "横断・普遍"
 system: "概念・思想/メタ・コミュニティ/虚構神学"
 units: 1

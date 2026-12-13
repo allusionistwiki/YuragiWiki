@@ -1,6 +1,5 @@
 ---
 title: "ROM症"
-aliases: ""
 world: "メタ・コミュニティ"
 system: "概念・思想/キュトス世界/同系90・01"
 units: 1

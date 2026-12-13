@@ -1,6 +1,5 @@
 ---
 title: "PUNGEON"
-aliases: ""
 world: "メタ・コミュニティ"
 system: "地理・場所/キュトス世界/PUNGEON"
 units: 5

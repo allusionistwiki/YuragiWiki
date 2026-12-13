@@ -1,6 +1,5 @@
 ---
 title: "Doppelgänger"
-aliases: ""
 world: "横断・普遍"
 system: "実世界参照・科学/現代系/生物学進化論"
 units: 4

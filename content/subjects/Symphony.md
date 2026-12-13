@@ -1,6 +1,6 @@
 ---
 title: "Symphony"
-aliases: "ネオ・ポニイズム"
+aliases: ["ネオ・ポニイズム"]
 world: "横断・普遍"
 system: "実世界参照・芸能/現代系/音楽ジャンル"
 units: 1

@@ -1,6 +1,5 @@
 ---
 title: "ターゲットD号"
-aliases: ""
 world: "横断・普遍"
 system: "人物/キュトス世界/同系102"
 units: 1

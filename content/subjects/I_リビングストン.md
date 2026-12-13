@@ -1,6 +1,6 @@
 ---
 title: "I_リビングストン"
-aliases: "I・リビングストン"
+aliases: ["I・リビングストン"]
 world: "横断・普遍"
 system: "実世界参照・歴史・人物/現代系/同系90"
 units: 1

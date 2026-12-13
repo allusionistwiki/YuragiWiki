@@ -1,6 +1,6 @@
 ---
 title: "kiyura"
-aliases: "KIYURA"
+aliases: ["KIYURA"]
 world: "横断・普遍"
 system: "概念・思想/メタ・コミュニティ/外汚物"
 units: 1

@@ -1,6 +1,6 @@
 ---
 title: "塔攻略rpg案"
-aliases: "塔攻略RPG案"
+aliases: ["塔攻略RPG案"]
 world: "横断・普遍"
 system: "メタ・創作活動/メタ・コミュニティ/bigi"
 units: 3

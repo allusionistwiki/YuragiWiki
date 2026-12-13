@@ -1,6 +1,6 @@
 ---
 title: "謝罪代行ai"
-aliases: "謝罪代行ＡＩ、謝罪砲"
+aliases: ["謝罪代行ＡＩ", "謝罪砲"]
 world: "横断・普遍"
 system: "物品・道具/キュトス世界/機械・AI装置"
 units: 1

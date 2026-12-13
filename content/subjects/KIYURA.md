@@ -1,6 +1,5 @@
 ---
 title: "KIYURA"
-aliases: ""
 world: "メタ・コミュニティ"
 system: "概念・思想/現代系/同系90"
 units: 1

@@ -1,6 +1,6 @@
 ---
 title: "ガロアンディアンとsv嬢"
-aliases: "ガロアンディアンとSV嬢"
+aliases: ["ガロアンディアンとSV嬢"]
 world: "横断・普遍"
 system: "物語・文学/キュトス世界/カレイドスコープ"
 units: 2

@@ -1,6 +1,6 @@
 ---
 title: "地獄usbメモリ"
-aliases: "地獄USBメモリ"
+aliases: ["地獄USBメモリ"]
 world: "横断・普遍"
 system: "メタ・創作活動/メタ・コミュニティ/四元素説"
 units: 2

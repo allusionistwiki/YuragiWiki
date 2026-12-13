@@ -1,6 +1,6 @@
 ---
 title: "ザリスvsロワスガーグ"
-aliases: "ザリスVSロワスガーグ"
+aliases: ["ザリスVSロワスガーグ"]
 world: "横断・普遍"
 system: "物語・文学/言語魔術世界/ザリス"
 units: 1

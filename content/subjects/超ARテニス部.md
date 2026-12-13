@@ -1,6 +1,5 @@
 ---
 title: "超ARテニス部"
-aliases: ""
 world: "現代系"
 system: "組織・勢力/現代系/同系91"
 units: 1

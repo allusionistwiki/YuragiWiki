@@ -1,6 +1,6 @@
 ---
 title: "tcg_c1開催告知"
-aliases: "TCG-C1開催告知"
+aliases: ["TCG-C1開催告知"]
 world: "横断・普遍"
 system: "メタ・創作活動/メタ・コミュニティ/TCG-C1"
 units: 4

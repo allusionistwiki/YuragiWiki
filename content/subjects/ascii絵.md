@@ -1,6 +1,6 @@
 ---
 title: "ascii絵"
-aliases: "ASCII絵"
+aliases: ["ASCII絵"]
 world: "横断・普遍"
 system: "メタ・創作活動/メタ・コミュニティ/創作の記録"
 units: 4

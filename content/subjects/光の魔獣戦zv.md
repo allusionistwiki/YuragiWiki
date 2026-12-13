@@ -1,6 +1,6 @@
 ---
 title: "光の魔獣戦zv"
-aliases: "光の魔獣戦ＺＶ 1"
+aliases: ["光の魔獣戦ＺＶ 1"]
 world: "横断・普遍"
 system: "メタ・創作活動/メタ・コミュニティ/俺ルール"
 units: 1

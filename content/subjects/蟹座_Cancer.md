@@ -1,6 +1,6 @@
 ---
 title: "蟹座 (Cancer)"
-aliases: "蟹"
+aliases: ["蟹"]
 world: "現代系"
 system: "実世界参照・科学/現代系/同系110"
 units: 2

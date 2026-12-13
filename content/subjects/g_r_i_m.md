@@ -1,6 +1,6 @@
 ---
 title: "g_r_i_m"
-aliases: "G.R.I.M"
+aliases: ["G.R.I.M"]
 world: "メタ・コミュニティ"
 system: "組織・勢力/メタ・コミュニティ/陣営・同盟"
 units: 2

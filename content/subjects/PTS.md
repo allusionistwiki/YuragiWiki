@@ -1,6 +1,5 @@
 ---
 title: "PTS"
-aliases: ""
 world: "メタ・コミュニティ"
 system: "魔術・科学の仕組み/キュトス世界/同系90・01"
 units: 1

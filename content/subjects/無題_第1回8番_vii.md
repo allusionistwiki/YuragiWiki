@@ -1,6 +1,5 @@
 ---
 title: "無題_第1回8番_vii"
-aliases: ""
 world: "横断・普遍"
 system: "メタ・創作活動/メタ・コミュニティ/マグドール"
 units: 1

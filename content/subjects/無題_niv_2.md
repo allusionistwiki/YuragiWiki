@@ -1,6 +1,6 @@
 ---
 title: "無題_niv"
-aliases: "無題_niv_2"
+aliases: ["無題_niv_2"]
 world: "横断・普遍"
 system: "メタ・創作活動/メタ・コミュニティ/世界の終わり"
 units: 2

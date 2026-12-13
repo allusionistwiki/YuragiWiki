@@ -1,6 +1,6 @@
 ---
 title: "人鉄機w_ラング"
-aliases: "人鉄機W=ラング"
+aliases: ["人鉄機W=ラング"]
 world: "横断・普遍"
 system: "種族・生物/キュトス世界/人外"
 units: 2

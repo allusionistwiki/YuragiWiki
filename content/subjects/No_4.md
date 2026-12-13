@@ -1,6 +1,6 @@
 ---
 title: "No.4"
-aliases: "No.4の起動"
+aliases: ["No.4の起動"]
 world: "メタ・コミュニティ"
 system: "物品・道具/メタ・コミュニティ/はてなの剣"
 units: 1

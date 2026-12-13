@@ -1,6 +1,6 @@
 ---
 title: "騎士と商人のss"
-aliases: "騎士と商人のSS"
+aliases: ["騎士と商人のSS"]
 world: "横断・普遍"
 system: "メタ・創作活動/メタ・コミュニティ/霊団内宇宙意識"
 units: 1

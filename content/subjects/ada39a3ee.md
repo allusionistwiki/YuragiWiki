@@ -1,6 +1,5 @@
 ---
 title: "ada39a3ee"
-aliases: ""
 world: "メタ・コミュニティ"
 system: "概念・思想/メタ・コミュニティ/カビお嬢様"
 units: 2

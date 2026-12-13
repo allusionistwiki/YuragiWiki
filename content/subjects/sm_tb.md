@@ -1,6 +1,6 @@
 ---
 title: "sm_tb"
-aliases: "SM-TB-4"
+aliases: ["SM-TB-4"]
 world: "横断・普遍"
 system: "メタ・創作活動/メタ・コミュニティ/同人創作構想集"
 units: 4

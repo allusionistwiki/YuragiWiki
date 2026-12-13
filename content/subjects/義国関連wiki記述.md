@@ -1,6 +1,6 @@
 ---
 title: "義国関連wiki記述"
-aliases: "義国関連Wiki記述"
+aliases: ["義国関連Wiki記述"]
 world: "横断・普遍"
 system: "神格・信仰/現代系/呉玉神"
 units: 1

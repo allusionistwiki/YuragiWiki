@@ -1,6 +1,6 @@
 ---
 title: "bd"
-aliases: "BD"
+aliases: ["BD"]
 world: "横断・普遍"
 system: "現象・出来事/キュトス世界/魔法少女きゆら"
 units: 4

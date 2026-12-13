@@ -1,6 +1,6 @@
 ---
 title: "GOYURA"
-aliases: "先代魔法少女戦隊GOYURA"
+aliases: ["先代魔法少女戦隊GOYURA"]
 world: "現代系"
 system: "組織・勢力/現代系/同系90"
 units: 1

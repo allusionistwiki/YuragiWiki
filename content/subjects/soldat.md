@@ -1,6 +1,5 @@
 ---
 title: "soldat"
-aliases: ""
 world: "メタ・コミュニティ"
 system: "技・武具/キュトス世界/同系90・01"
 units: 1

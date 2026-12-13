@@ -1,6 +1,6 @@
 ---
 title: "tcg"
-aliases: "TCG"
+aliases: ["TCG"]
 world: "横断・普遍"
 system: "メタ・創作活動/メタ・コミュニティ/TCG要素・02"
 units: 3

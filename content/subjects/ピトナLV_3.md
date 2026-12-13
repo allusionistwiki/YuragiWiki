@@ -1,6 +1,5 @@
 ---
 title: "ピトナLV.3"
-aliases: ""
 world: "メタ・コミュニティ"
 system: "人物/キュトス世界/同系107"
 units: 1

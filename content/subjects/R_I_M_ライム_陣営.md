@@ -1,6 +1,5 @@
 ---
 title: "R.I.M(ライム)陣営"
-aliases: ""
 world: "メタ・コミュニティ"
 system: "組織・勢力/キュトス世界/同系90"
 units: 1

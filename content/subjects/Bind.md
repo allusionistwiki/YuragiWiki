@@ -1,6 +1,5 @@
 ---
 title: "Bind"
-aliases: ""
 world: "メタ・コミュニティ"
 system: "技・武具/メタ・コミュニティ/同系90"
 units: 1

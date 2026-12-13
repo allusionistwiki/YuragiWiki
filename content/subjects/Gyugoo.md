@@ -1,6 +1,6 @@
 ---
 title: "Gyugoo"
-aliases: "Gyugoo蒸気船"
+aliases: ["Gyugoo蒸気船"]
 world: "メタ・コミュニティ"
 system: "組織・勢力/キュトス世界/同系90"
 units: 1

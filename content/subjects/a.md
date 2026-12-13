@@ -1,6 +1,6 @@
 ---
 title: "a"
-aliases: "a_2"
+aliases: ["a_2"]
 world: "横断・普遍"
 system: "物語・文学/キュトス世界/東方Project"
 units: 1

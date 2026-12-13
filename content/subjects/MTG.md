@@ -1,6 +1,5 @@
 ---
 title: "MTG"
-aliases: ""
 world: "横断・普遍"
 system: "種族・生物/キュトス世界/モロレク"
 units: 6

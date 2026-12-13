@@ -1,6 +1,6 @@
 ---
 title: "MP"
-aliases: "MPとグランツェ"
+aliases: ["MPとグランツェ"]
 world: "横断・普遍"
 system: "物品・道具/キュトス世界/イア=テム"
 units: 4

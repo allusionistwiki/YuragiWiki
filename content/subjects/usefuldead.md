@@ -1,6 +1,5 @@
 ---
 title: "usefuldead"
-aliases: ""
 world: "横断・普遍"
 system: "物語・文学/キュトス世界/同系94・01"
 units: 1

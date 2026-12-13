@@ -1,6 +1,5 @@
 ---
 title: "マルチコアCPU"
-aliases: ""
 world: "現代系"
 system: "物品・道具/現代系/同系90"
 units: 1

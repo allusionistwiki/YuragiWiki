@@ -1,6 +1,6 @@
 ---
 title: "EIti_h"
-aliases: "EIti／h"
+aliases: ["EIti／h"]
 world: "メタ・コミュニティ"
 system: "言語・文字/メタ・コミュニティ/ボースト語族と造語"
 units: 4

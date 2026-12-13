@@ -1,6 +1,6 @@
 ---
 title: "イドsim"
-aliases: "イドSIM"
+aliases: ["イドSIM"]
 world: "横断・普遍"
 system: "物品・道具/キュトス世界/アミラージュ"
 units: 1

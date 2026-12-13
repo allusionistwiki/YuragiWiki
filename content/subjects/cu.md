@@ -1,6 +1,6 @@
 ---
 title: "cu"
-aliases: "Cu＝71"
+aliases: ["Cu＝71"]
 world: "横断・普遍"
 system: "世界観・宇宙論/キュトス世界/キュトス"
 units: 1

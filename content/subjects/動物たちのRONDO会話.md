@@ -1,6 +1,6 @@
 ---
 title: "動物たちのRONDO会話"
-aliases: "RONDО"
+aliases: ["RONDО"]
 world: "メタ・コミュニティ"
 system: "生活・文化/メタ・コミュニティ/同人気スレ解析"
 units: 3

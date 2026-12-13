@@ -1,6 +1,6 @@
 ---
 title: "tcgボイスドラマの試案"
-aliases: "TCGボイスドラマの試案"
+aliases: ["TCGボイスドラマの試案"]
 world: "横断・普遍"
 system: "メタ・創作活動/メタ・コミュニティ/TCGシステム"
 units: 1

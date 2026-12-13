@@ -1,6 +1,5 @@
 ---
 title: "無題_p_c"
-aliases: ""
 world: "横断・普遍"
 system: "メタ・創作活動/メタ・コミュニティ/創作の記録"
 units: 4

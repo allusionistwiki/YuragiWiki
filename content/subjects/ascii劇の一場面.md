@@ -1,6 +1,6 @@
 ---
 title: "ascii劇の一場面"
-aliases: "ASCII劇の一場面"
+aliases: ["ASCII劇の一場面"]
 world: "横断・普遍"
 system: "メタ・創作活動/メタ・コミュニティ/創作の記録"
 units: 4

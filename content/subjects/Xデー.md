@@ -1,6 +1,5 @@
 ---
 title: "Xデー"
-aliases: ""
 world: "キュトス世界"
 system: "現象・出来事/キュトス世界/Xデー"
 units: 6

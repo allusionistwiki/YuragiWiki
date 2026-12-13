@@ -1,6 +1,6 @@
 ---
 title: "コロンのハコnews"
-aliases: "コロンのハコNEWS"
+aliases: ["コロンのハコNEWS"]
 world: "横断・普遍"
 system: "メタ・創作活動/メタ・コミュニティ/異世界群像"
 units: 1

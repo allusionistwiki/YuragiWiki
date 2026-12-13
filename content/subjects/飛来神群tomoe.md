@@ -1,6 +1,5 @@
 ---
 title: "飛来神群tomoe"
-aliases: ""
 world: "キュトス世界"
 system: "人物/キュトス世界/同系134"
 units: 1

@@ -1,6 +1,6 @@
 ---
 title: "pta_観測庁"
-aliases: "PTA、観測庁"
+aliases: ["PTA", "観測庁"]
 world: "横断・普遍"
 system: "物語・文学/現代系/きゆら学園"
 units: 3

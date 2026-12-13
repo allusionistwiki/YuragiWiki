@@ -1,6 +1,6 @@
 ---
 title: "村人A"
-aliases: "村人神アルセス"
+aliases: ["村人神アルセス"]
 world: "メタ・コミュニティ"
 system: "人物/メタ・コミュニティ/同系91"
 units: 3

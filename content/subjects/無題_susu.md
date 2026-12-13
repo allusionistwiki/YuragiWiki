@@ -1,6 +1,5 @@
 ---
 title: "無題_susu"
-aliases: ""
 world: "横断・普遍"
 system: "物語・文学/メタ・コミュニティ/無題"
 units: 2

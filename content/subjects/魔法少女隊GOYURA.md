@@ -1,6 +1,5 @@
 ---
 title: "魔法少女隊GOYURA"
-aliases: ""
 world: "現代系"
 system: "組織・勢力/キュトス世界/同系104"
 units: 1

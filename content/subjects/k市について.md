@@ -1,6 +1,6 @@
 ---
 title: "k市について"
-aliases: "K市について"
+aliases: ["K市について"]
 world: "横断・普遍"
 system: "地理・場所/現代系/ゆらぎ市"
 units: 4

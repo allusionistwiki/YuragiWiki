@@ -1,6 +1,5 @@
 ---
 title: "NoUse“役立たず”"
-aliases: ""
 world: "横断・普遍"
 units: 1
 quotes: 2

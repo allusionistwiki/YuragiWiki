@@ -1,6 +1,6 @@
 ---
 title: "FF6"
-aliases: "魔列車"
+aliases: ["魔列車"]
 world: "キュトス世界"
 system: "実世界参照・ゲーム/現代系/同系90"
 units: 1

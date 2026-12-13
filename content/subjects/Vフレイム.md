@@ -1,6 +1,6 @@
 ---
 title: "vフレイム"
-aliases: "Vフレイム"
+aliases: ["Vフレイム"]
 world: "メタ・コミュニティ"
 system: "人物/キュトス世界/Vフレイム"
 units: 1

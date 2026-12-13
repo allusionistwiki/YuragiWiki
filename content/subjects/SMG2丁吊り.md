@@ -1,6 +1,5 @@
 ---
 title: "SMG2丁吊り"
-aliases: ""
 world: "メタ・コミュニティ"
 system: "メタ・創作活動/メタ・コミュニティ/同系90・02"
 units: 1

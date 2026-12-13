@@ -1,6 +1,6 @@
 ---
 title: "ビック電器_com"
-aliases: "ビック電器.com"
+aliases: ["ビック電器.com"]
 world: "横断・普遍"
 system: "メタ・創作活動/メタ・コミュニティ/ビークレット"
 units: 1

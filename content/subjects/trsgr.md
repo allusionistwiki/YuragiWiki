@@ -1,6 +1,5 @@
 ---
 title: "trsgr"
-aliases: ""
 world: "メタ・コミュニティ"
 system: "人物/言語魔術世界/同系90"
 units: 2

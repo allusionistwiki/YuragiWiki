@@ -1,6 +1,6 @@
 ---
 title: "tcg風物語連動ゲーム案"
-aliases: "TCG風物語連動ゲーム案"
+aliases: ["TCG風物語連動ゲーム案"]
 world: "横断・普遍"
 system: "メタ・創作活動/メタ・コミュニティ/ゲーム企画と募集"
 units: 3

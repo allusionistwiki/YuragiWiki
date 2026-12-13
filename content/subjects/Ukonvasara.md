@@ -1,6 +1,6 @@
 ---
 title: "Ukonvasara"
-aliases: "Mjölnir"
+aliases: ["Mjölnir"]
 world: "横断・普遍"
 system: "実世界参照・神話/現代系/雷神の武器"
 units: 1

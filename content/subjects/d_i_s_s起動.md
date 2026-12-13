@@ -1,6 +1,6 @@
 ---
 title: "d_i_s_s起動"
-aliases: "D.I.S.S起動"
+aliases: ["D.I.S.S起動"]
 world: "横断・普遍"
 system: "物語・文学/現代系/きゆらシリーズ物語"
 units: 2

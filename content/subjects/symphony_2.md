@@ -1,6 +1,6 @@
 ---
 title: "symphony"
-aliases: "Symphony"
+aliases: ["Symphony"]
 world: "横断・普遍"
 system: "概念・思想/キュトス世界/ポニー教"
 units: 1

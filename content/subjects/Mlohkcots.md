@@ -1,6 +1,6 @@
 ---
 title: "Mlohkcots"
-aliases: "ストックホルム症候群"
+aliases: ["ストックホルム症候群"]
 world: "メタ・コミュニティ"
 system: "実世界参照・科学/現代系/知覚と実在"
 units: 2

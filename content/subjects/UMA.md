@@ -1,6 +1,6 @@
 ---
 title: "UMA"
-aliases: "Unindentified Mythological Anormaly、UMA（未確認神話性異常）"
+aliases: ["Unindentified Mythological Anormaly", "UMA（未確認神話性異常）"]
 world: "横断・普遍"
 system: "実世界参照・科学/現代系/同系91"
 units: 2

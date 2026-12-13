@@ -1,6 +1,6 @@
 ---
 title: "Earth"
-aliases: "Earthes"
+aliases: ["Earthes"]
 world: "メタ・コミュニティ"
 system: "実世界参照・地理/現代系/地球"
 units: 1

@@ -1,6 +1,5 @@
 ---
 title: "神話大戦BAXTURE"
-aliases: ""
 world: "横断・普遍"
 system: "劇中文献/キュトス世界/同系96"
 units: 1

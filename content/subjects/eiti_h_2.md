@@ -1,6 +1,6 @@
 ---
 title: "eiti_h"
-aliases: "EIti／h"
+aliases: ["EIti／h"]
 world: "横断・普遍"
 system: "概念・思想/キュトス世界/キュトス71"
 units: 1

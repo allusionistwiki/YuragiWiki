@@ -1,6 +1,5 @@
 ---
 title: "無題_bothhands"
-aliases: ""
 world: "横断・普遍"
 system: "メタ・創作活動/メタ・コミュニティ/兵隊、点呼"
 units: 4

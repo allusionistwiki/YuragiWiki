@@ -1,6 +1,6 @@
 ---
 title: "Mjölnir"
-aliases: "Ukonvasara"
+aliases: ["Ukonvasara"]
 world: "横断・普遍"
 system: "実世界参照・神話/現代系/同系90"
 units: 1

@@ -1,6 +1,5 @@
 ---
 title: "Zeus"
-aliases: ""
 world: "横断・普遍"
 system: "実世界参照・神話/現代系/雷の権化"
 units: 3

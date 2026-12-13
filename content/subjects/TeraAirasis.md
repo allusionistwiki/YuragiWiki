@@ -1,6 +1,5 @@
 ---
 title: "TeraAirasis"
-aliases: ""
 world: "言語魔術世界"
 system: "概念・思想/キュトス世界/同系90・01"
 units: 1

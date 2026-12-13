@@ -1,6 +1,6 @@
 ---
 title: "ak"
-aliases: "AK"
+aliases: ["AK"]
 world: "横断・普遍"
 system: "言語・文字/キュトス世界/言語"
 units: 1

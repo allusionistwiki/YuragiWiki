@@ -1,6 +1,5 @@
 ---
 title: "Aの魔法陣"
-aliases: ""
 world: "現代系"
 system: "メタ・創作活動/メタ・コミュニティ/同系90・01"
 units: 1

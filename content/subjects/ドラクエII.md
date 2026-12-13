@@ -1,6 +1,6 @@
 ---
 title: "ドラクエII"
-aliases: "ドラゴンクエストII 悪霊の神々"
+aliases: ["ドラゴンクエストII 悪霊の神々"]
 world: "横断・普遍"
 system: "実世界参照・ゲーム/現代系/同系99"
 units: 2

@@ -1,6 +1,5 @@
 ---
 title: "PANGEON"
-aliases: ""
 world: "メタ・コミュニティ"
 system: "地理・場所/キュトス世界/同系90・01"
 units: 1

@@ -1,6 +1,6 @@
 ---
 title: "強いrss"
-aliases: "強いRSS"
+aliases: ["強いRSS"]
 world: "横断・普遍"
 units: 1
 quotes: 2

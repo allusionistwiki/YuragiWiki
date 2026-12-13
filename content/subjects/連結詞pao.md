@@ -1,6 +1,5 @@
 ---
 title: "連結詞pao"
-aliases: ""
 world: "言語魔術世界"
 system: "言語・文字/言語魔術世界/グラナリア語"
 units: 1

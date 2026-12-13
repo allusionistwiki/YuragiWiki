@@ -1,6 +1,5 @@
 ---
 title: "夢の中の僕(TCG)"
-aliases: ""
 world: "横断・普遍"
 system: "メタ・創作活動/メタ・コミュニティ/同系118"
 units: 1

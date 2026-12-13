@@ -1,6 +1,6 @@
 ---
 title: "Mjolnir"
-aliases: "Mistletoe"
+aliases: ["Mistletoe"]
 world: "横断・普遍"
 system: "実世界参照・生活/現代系/日本の年中行事"
 units: 3

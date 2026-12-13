@@ -1,6 +1,6 @@
 ---
 title: "ptd基本説明"
-aliases: "PtD基本説明"
+aliases: ["PtD基本説明"]
 world: "横断・普遍"
 system: "メタ・創作活動/メタ・コミュニティ/PUNGEON THE DUNGEON"
 units: 3

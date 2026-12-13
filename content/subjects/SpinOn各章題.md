@@ -1,6 +1,6 @@
 ---
 title: "SpinOn各章題"
-aliases: "Spin On"
+aliases: ["Spin On"]
 world: "横断・普遍"
 system: "物語・文学/キュトス世界/魍魎魔類抄"
 units: 1

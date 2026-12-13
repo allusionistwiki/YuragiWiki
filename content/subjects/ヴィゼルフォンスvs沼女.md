@@ -1,6 +1,6 @@
 ---
 title: "ヴィゼルフォンスvs沼女"
-aliases: "ヴィゼルフォンスVS沼女"
+aliases: ["ヴィゼルフォンスVS沼女"]
 world: "横断・普遍"
 system: "メタ・創作活動/メタ・コミュニティ/ヴィゼルフォンスvs沼女"
 units: 2

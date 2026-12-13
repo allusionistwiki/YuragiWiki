@@ -1,6 +1,6 @@
 ---
 title: "Balmunc"
-aliases: "バルムンク"
+aliases: ["バルムンク"]
 world: "メタ・コミュニティ"
 system: "実世界参照・文学/メタ・コミュニティ/同系90"
 units: 3

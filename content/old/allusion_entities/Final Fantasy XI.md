@@ -3,7 +3,7 @@ title: "Final Fantasy XI"
 run: publish
 type: "ゲーム・遊戯"
 class: "ゲーム・遊戯/ゲーム・遊戯/Final Fantasy XI"
-system: "実世界参照・ゲーム/現代系/洋ゲー雑纂"
+system: "実世界参照・ゲーム/現代系/MMORPG"
 ---
 
 # Final Fantasy XI（実世界参照 実体）

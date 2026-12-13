@@ -1,6 +1,6 @@
 ---
 title: "プランa"
-aliases: "プランA"
+aliases: ["プランA"]
 world: "横断・普遍"
 system: "メタ・創作活動/メタ・コミュニティ/怪発明企画"
 units: 3

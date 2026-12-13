@@ -1,6 +1,5 @@
 ---
 title: "SeeStars"
-aliases: ""
 world: "横断・普遍"
 system: "実世界参照・ブランド/現代系/同系91"
 units: 1

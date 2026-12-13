@@ -1,6 +1,6 @@
 ---
 title: "ロズゴールIII世"
-aliases: "ロズゴール"
+aliases: ["ロズゴール"]
 world: "キュトス世界"
 system: "地理・場所/キュトス世界/ヴアルンディニーニィ"
 units: 14

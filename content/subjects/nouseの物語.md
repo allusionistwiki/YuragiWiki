@@ -1,6 +1,6 @@
 ---
 title: "nouseの物語"
-aliases: "NoUseの物語"
+aliases: ["NoUseの物語"]
 world: "横断・普遍"
 system: "メタ・創作活動/メタ・コミュニティ/同人創作構想集"
 units: 1

@@ -1,6 +1,6 @@
 ---
 title: "mp議論"
-aliases: "MP議論"
+aliases: ["MP議論"]
 world: "横断・普遍"
 system: "魔術・科学の仕組み/キュトス世界/寝言士"
 units: 3

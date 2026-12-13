@@ -1,6 +1,6 @@
 ---
 title: "tcg非公式試合参加募集"
-aliases: "TCG野試合案内、TCG非公式試合参加募集"
+aliases: ["TCG野試合案内", "TCG非公式試合参加募集"]
 world: "横断・普遍"
 system: "メタ・創作活動/メタ・コミュニティ/TCGシステム"
 units: 3

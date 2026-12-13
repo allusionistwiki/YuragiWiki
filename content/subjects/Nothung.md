@@ -1,6 +1,6 @@
 ---
 title: "Nothung"
-aliases: "再会≠再開-Goldtwo-、再会≠再開-Gold two-"
+aliases: ["再会≠再開-Goldtwo-", "再会≠再開-Gold two-"]
 world: "横断・普遍"
 system: "メタ・創作活動/メタ・コミュニティ/言理の妖精語りて曰く"
 units: 1

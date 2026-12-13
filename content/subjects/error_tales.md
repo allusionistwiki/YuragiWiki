@@ -1,6 +1,6 @@
 ---
 title: "error_tales"
-aliases: "Error Tales"
+aliases: ["Error Tales"]
 world: "横断・普遍"
 system: "メタ・創作活動/メタ・コミュニティ/セルラテリス"
 units: 1

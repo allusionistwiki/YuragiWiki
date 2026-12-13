@@ -1,6 +1,6 @@
 ---
 title: "tcgプラン交換システム"
-aliases: "TCGプラン交換システム"
+aliases: ["TCGプラン交換システム"]
 world: "横断・普遍"
 system: "メタ・創作活動/メタ・コミュニティ/TCGシステム"
 units: 1

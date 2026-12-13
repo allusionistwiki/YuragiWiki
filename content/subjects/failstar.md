@@ -1,6 +1,5 @@
 ---
 title: "failstar"
-aliases: ""
 world: "メタ・コミュニティ"
 system: "人物/キュトス世界/アルセス関連人物"
 units: 1

@@ -1,6 +1,5 @@
 ---
 title: "M男"
-aliases: ""
 world: "現代系"
 system: "種族・生物/キュトス世界/M男"
 units: 1

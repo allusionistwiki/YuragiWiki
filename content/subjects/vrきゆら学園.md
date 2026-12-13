@@ -1,6 +1,6 @@
 ---
 title: "vrきゆら学園"
-aliases: "VRきゆら学園"
+aliases: ["VRきゆら学園"]
 world: "横断・普遍"
 system: "組織・勢力/キュトス世界/グリム"
 units: 1

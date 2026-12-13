@@ -1,6 +1,6 @@
 ---
 title: "staynight"
-aliases: "Fate／stay night"
+aliases: ["Fate／stay night"]
 world: "横断・普遍"
 system: "実世界参照・ゲーム/現代系/同系90"
 units: 4

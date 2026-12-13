@@ -1,6 +1,6 @@
 ---
 title: "PTA聖都カバチン"
-aliases: "PTA聖都カバチン大司教の聖戦"
+aliases: ["PTA聖都カバチン大司教の聖戦"]
 world: "キュトス世界"
 system: "地理・場所/キュトス世界/同系90・01"
 units: 1

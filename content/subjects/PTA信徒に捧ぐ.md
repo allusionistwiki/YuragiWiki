@@ -1,6 +1,5 @@
 ---
 title: "PTA信徒に捧ぐ。"
-aliases: ""
 world: "現代系"
 system: "物語・文学/メタ・コミュニティ/同系90"
 units: 1

@@ -1,6 +1,5 @@
 ---
 title: "Tbilisi"
-aliases: ""
 world: "横断・普遍"
 system: "実世界参照・地理/現代系/同系90・01"
 units: 1

@@ -1,6 +1,6 @@
 ---
 title: "OKAMAのカナリア"
-aliases: "オカマのカナリア"
+aliases: ["オカマのカナリア"]
 world: "メタ・コミュニティ"
 system: "実世界参照・文学/現代系/同系95"
 units: 1

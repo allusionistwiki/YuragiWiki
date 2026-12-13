@@ -1,6 +1,5 @@
 ---
 title: "MCPH1"
-aliases: ""
 world: "横断・普遍"
 system: "実世界参照・科学/現代系/同系90"
 units: 1

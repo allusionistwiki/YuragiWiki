@@ -1,6 +1,5 @@
 ---
 title: "無題_sillat"
-aliases: ""
 world: "横断・普遍"
 system: "物語・文学/メタ・コミュニティ/無題"
 units: 4

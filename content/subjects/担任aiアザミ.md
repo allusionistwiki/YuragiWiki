@@ -1,6 +1,6 @@
 ---
 title: "担任aiアザミ"
-aliases: "担任AIアザミ"
+aliases: ["担任AIアザミ"]
 world: "横断・普遍"
 system: "物語・文学/メタ・コミュニティ/無題"
 units: 2

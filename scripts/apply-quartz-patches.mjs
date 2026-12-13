@@ -18,6 +18,7 @@ const ROOT = process.env.QUARTZ_PATCH_ROOT
 const TARGETS = [
   ["build-diff-build.patch.mjs", "quartz/build.ts"],
   ["links-internalize-site-urls.patch.mjs", "quartz/plugins/transformers/links.ts"],
+  ["alias-redirect-guard.patch.mjs", "quartz/plugins/emitters/aliases.ts"],
 ]
 
 let changed = 0

@@ -1,6 +1,6 @@
 ---
 title: "MTG2"
-aliases: "マジック・ザ・ギャザリング"
+aliases: ["マジック・ザ・ギャザリング"]
 world: "横断・普遍"
 system: "実世界参照・ゲーム/現代系/同系100"
 units: 3

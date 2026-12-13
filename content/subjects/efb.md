@@ -1,6 +1,6 @@
 ---
 title: "efb"
-aliases: "EFB"
+aliases: ["EFB"]
 world: "横断・普遍"
 system: "現象・出来事/メタ・コミュニティ/虚構戦記"
 units: 1

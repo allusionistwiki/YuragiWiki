@@ -1,6 +1,5 @@
 ---
 title: "無題_hsy"
-aliases: ""
 world: "横断・普遍"
 system: "メタ・創作活動/メタ・コミュニティ/ゆらぎの神話"
 units: 4

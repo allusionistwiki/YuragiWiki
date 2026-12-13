@@ -1,6 +1,6 @@
 ---
 title: "R_サーティーン"
-aliases: "R・サーティーン"
+aliases: ["R・サーティーン"]
 world: "メタ・コミュニティ"
 system: "人物/キュトス世界/同系90・01"
 units: 1

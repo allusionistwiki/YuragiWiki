@@ -1,6 +1,6 @@
 ---
 title: "t_a_f"
-aliases: "T・A・F"
+aliases: ["T・A・F"]
 world: "横断・普遍"
 system: "現象・出来事/メタ・コミュニティ/虚構戦記"
 units: 1

@@ -1,6 +1,5 @@
 ---
 title: "UL-79Aファイバー"
-aliases: ""
 world: "キュトス世界"
 system: "実世界参照・科学/現代系/同系91"
 units: 1

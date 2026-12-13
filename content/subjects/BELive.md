@@ -1,6 +1,5 @@
 ---
 title: "BELive"
-aliases: ""
 world: "メタ・コミュニティ"
 system: "人物/キュトス世界/同系90・01"
 units: 7

@@ -3,7 +3,7 @@ title: "Hammer of Witch-kings"
 run: publish
 type: "ゲーム・遊戯"
 class: "ゲーム・遊戯/ゲーム・遊戯/共通01"
-system: "実世界参照・ゲーム/現代系/洋ゲー雑纂"
+system: "実世界参照・ゲーム/現代系/TRPG"
 ---
 
 # Hammer of Witch-kings（実世界参照 実体）

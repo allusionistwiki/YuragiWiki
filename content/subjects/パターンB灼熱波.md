@@ -1,6 +1,5 @@
 ---
 title: "パターンB灼熱波"
-aliases: ""
 world: "メタ・コミュニティ"
 system: "技・武具/キュトス世界/同系93"
 units: 1

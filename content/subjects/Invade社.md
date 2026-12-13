@@ -1,6 +1,5 @@
 ---
 title: "Invade社"
-aliases: ""
 world: "キュトス世界"
 system: "組織・勢力/キュトス世界/同系90"
 units: 1

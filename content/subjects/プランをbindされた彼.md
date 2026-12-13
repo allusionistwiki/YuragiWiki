@@ -1,6 +1,5 @@
 ---
 title: "プランをbindされた彼"
-aliases: ""
 world: "メタ・コミュニティ"
 system: "メタ・創作活動/メタ・コミュニティ/同系94・01"
 units: 1

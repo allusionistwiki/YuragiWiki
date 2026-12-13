@@ -1,6 +1,5 @@
 ---
 title: "著作権fully"
-aliases: ""
 world: "横断・普遍"
 system: "メタ・創作活動/メタ・コミュニティ/同系139"
 units: 1

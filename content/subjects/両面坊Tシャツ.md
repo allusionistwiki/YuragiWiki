@@ -1,6 +1,5 @@
 ---
 title: "両面坊Tシャツ"
-aliases: ""
 world: "横断・普遍"
 system: "物品・道具/現代系/同系90"
 units: 1
