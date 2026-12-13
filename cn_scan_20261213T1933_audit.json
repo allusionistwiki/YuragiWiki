@@ -1,0 +1,27 @@
+{
+ "ts": "2026-12-13 19:33",
+ "type": "cron_audit",
+ "strata": "ok (swift-1.5-iq3_xxs loaded, 8080 /health status=ok, api_key req=normal)",
+ "jobs_running_processes_json": 2,
+ "jobs_note": "processes.json 2 = chain_v28_post.run.sh (bash 25272, 18:30) + chain_subj_v1.run.sh (bash 28840, 19:09)。v28 read レーン live: lane1 DONE(62 ok)/lane2 DONE(67 ok)/lane3 30/100 稼働 — v28_lane1.log mtime 19:32:10、audit_v28_read_3.json 19:32:10 live 書込。chain_v28_post.log watch フェーズ POST_TICK i=60(19:30, LANES_DONE 差分待ち)。chain_subj.log SUBJ_POST_START 19:09 (V28_POST_DONE 待ち)。bash 556 idle 22h+（恒久 kill 推奨）。",
+ "cn_scan": {
+  "scanned": 33529,
+  "strict_hits": 0,
+  "files_with_hits": 0,
+  "note": "canonical yuragi_cn_scan.py（Unihan kSimplifiedVariant − JP_SHARED 的了叶马乌风飞书东车、frontmatter/引用「」nested/code/html/URL/[[wiki]]/md link 除去）→ 0 hits・char_counts 空・non_jis_rare 0。strict 0 基調継続。証跡 cn_scan_20261213T1933_audit.json＋latest 更新(19:32:14)。"
+ },
+ "site": {
+  "head": "ee1f190b3",
+  "sync": "main=origin (0 ahead/behind)",
+  "dirty": 0,
+  "note": "content 33,529 md 無変更。live https://allusionistwiki.github.io/YuragiWiki/ 200 確認。本 audit commit で cn_scan_latest 更新分 0 化。"
+ },
+ "work": {
+  "head": "7558de6e9",
+  "sync": "main=origin (0 ahead/behind)",
+  "dirty": 4,
+  "note": "v28/subj1 read レーン live 書込: audit_v28_read_1.json M + audit_v28_read_2.json ??(19:14) + audit_v28_read_3.json ??(19:32) + audit_subj1_read_1.json ??(19:08)。稼働中のコミット待ちで停滞でなく。"
+ },
+ "anomaly": "NONE-MAJOR: CN strict 0・site/work sync clean(0/0)・live 200・Strata ok・work 稼働中（v28 lane3 live・subj chain watch 正常）。恒久項目のみ bash 556 idle 22h+（kill 推奨）。",
+ "chain_requeue": "不要（v28 read 1/2 完・3/5 lane live・post chain watch 稼働・subj chain watch 稼働・site/work sync・CN clean・live 200）。残: bash 556 kill、v28 5 レーン完走後の post chain（aggregate→strip→rejudge→register）と subj lane は起動済 chain 側で自動進行。"
+}
