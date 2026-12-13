@@ -1,6 +1,6 @@
 ---
 title: "l_s_長剣使い召喚師"
-aliases: "L/S 長剣使い召喚師"
+aliases: "L／S 長剣使い召喚師"
 world: "横断・普遍"
 system: "人物/キュトス世界/アリアロー"
 units: 1

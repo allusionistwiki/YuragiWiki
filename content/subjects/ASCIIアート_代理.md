@@ -1,6 +1,6 @@
 ---
 title: "ASCIIアート(代理)"
-aliases: "ASCIIアート（顔文字/図形）"
+aliases: "ASCIIアート（顔文字／図形）"
 world: "横断・普遍"
 system: "メタ・創作活動/メタ・コミュニティ/ASCIIアート"
 units: 4
