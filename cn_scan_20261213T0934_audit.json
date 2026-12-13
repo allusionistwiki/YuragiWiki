@@ -1,0 +1,89 @@
+{
+ "run_id": "cn_scan_20261213T0934_audit",
+ "ts": "20261213T0934",
+ "scanned_files": 33529,
+ "cn_total": 49,
+ "cn_strict_total": 0,
+ "non_jis_rare_total": 49,
+ "warn_de_total": 30599,
+ "char_counts": {
+  "哪": 9,
+  "吒": 9,
+  "輭": 7,
+  "孁": 7,
+  "゙": 6,
+  "螕": 6,
+  "睪": 5
+ },
+ "top_files": [
+  [
+   10,
+   "subjects\\哪吒太子.md"
+  ],
+  [
+   7,
+   "subjects\\index.md"
+  ],
+  [
+   6,
+   "subjects\\ガンディスシャニティア.md"
+  ],
+  [
+   5,
+   "subjects\\大日孁貴神.md"
+  ],
+  [
+   5,
+   "subjects\\おるう_ぁのご隠居.md"
+  ],
+  [
+   3,
+   "subjects\\金城ひろし.md"
+  ],
+  [
+   3,
+   "old\\allusion_entities\\index.md"
+  ],
+  [
+   2,
+   "categories\\allusion_entities__神話・宗教.md"
+  ],
+  [
+   1,
+   "works_index\\設定資料_11.md"
+  ],
+  [
+   1,
+   "widx_authors\\言理の妖精語りて曰く、.md"
+  ],
+  [
+   1,
+   "system\\概念・思想__02.md"
+  ],
+  [
+   1,
+   "subjects\\角_羊_釆_睪.md"
+  ],
+  [
+   1,
+   "subjects\\岐阜本光健.md"
+  ],
+  [
+   1,
+   "subjects\\内田百輭.md"
+  ],
+  [
+   1,
+   "categories\\works__設定資料.md"
+  ],
+  [
+   1,
+   "categories\\allusion_entities__文学.md"
+  ]
+ ],
+ "prev_run": {
+  "id": "cn_scan_20261210T1041_audit",
+  "cn_total": 6479
+ },
+ "method": "cn_gate.find_cn (cp932 round-trip + JP_SHARED whitelist), quotes and excluded, quotes and JP-shared 的了叶马乌风飞书东车 excluded"
+}

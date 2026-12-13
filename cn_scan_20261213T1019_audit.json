@@ -1,0 +1,11 @@
+{
+ "run_id": "cn_scan_20261213T1019_audit",
+ "ts": "20261213T1019",
+ "scanned_files": 33529,
+ "cn_total": 0,
+ "cn_strict_total": 0,
+ "non_jis_rare_total": 0,
+ "char_counts": {},
+ "top_files": [],
+ "note": "canonical yuragi_cn_scan.py; 0 hits 継続（12-12 05:15 基線復帰以来）。0934 audit の rare 49 は chain 広義 net（frontmatter 込み name face）で簡体専用集合外。"
+}
