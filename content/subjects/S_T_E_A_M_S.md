@@ -2,7 +2,7 @@
 title: "S.T.E.A.M.S"
 aliases: ["紀察遊撃部隊S.T.E.A.M.S"]
 world: "横断・普遍"
-system: "組織・勢力/キュトス世界/同系102"
+system: "組織・勢力/キュトス世界/紀察"
 units: 1
 quotes: 1
 sources: "entities/紀察遊撃部隊S.T.E.A.M.S"

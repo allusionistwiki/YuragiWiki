@@ -1,7 +1,7 @@
 ---
 title: "BELive"
 world: "メタ・コミュニティ"
-system: "人物/キュトス世界/同系90・01"
+system: "人物/キュトス世界/アルセス関連人物"
 units: 7
 quotes: 10
 sources: "entities/BELive"

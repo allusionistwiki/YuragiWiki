@@ -1,7 +1,7 @@
 ---
 title: "R.I.M(ライム)陣営"
 world: "メタ・コミュニティ"
-system: "組織・勢力/キュトス世界/同系90"
+system: "組織・勢力/キュトス世界/特殊集団"
 units: 1
 quotes: 1
 sources: "entities/R.I.M(ライム)陣営"

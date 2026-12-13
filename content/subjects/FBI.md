@@ -1,7 +1,7 @@
 ---
 title: "FBI"
 world: "横断・普遍"
-system: "実世界参照・社会/現代系/同系90"
+system: "実世界参照・社会/現代系/組織・団体"
 units: 1
 quotes: 2
 sources: "allusion_entities/FBI"

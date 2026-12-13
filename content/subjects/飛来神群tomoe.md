@@ -1,7 +1,7 @@
 ---
 title: "飛来神群tomoe"
 world: "キュトス世界"
-system: "人物/キュトス世界/同系134"
+system: "人物/キュトス世界/飛来神群"
 units: 1
 quotes: 2
 sources: "entities/飛来神群tomoe"
@@ -20,7 +20,7 @@ sources: "entities/飛来神群tomoe"
 ### YJ-T169
 
 > 「それ飛来神群tomoe。」 ([YJ-T169:137](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T169/p2#post-137))
-> 「図書館の飛来神群tomoeはなんか瑤気鵑舛凌渊餞曚離献Д蕁璽箸劼佞澆妊丱ぅ箸靴討訥構砲覆辰討襦」 ([YJ-T169:175](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T169/p2#post-175))
+> 「図書館の飛来神群tomoeはなんか�瑤気鵑舛凌渊餞曚離献Д蕁璽箸劼佞澆妊丱ぅ箸靴討訥構漚砲覆辰討襦�」 ([YJ-T169:175](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T169/p2#post-175))
 
 ## 系譜リンク
 

@@ -1,7 +1,7 @@
 ---
 title: "夢の中の僕(TCG)"
 world: "横断・普遍"
-system: "メタ・創作活動/メタ・コミュニティ/同系118"
+system: "メタ・創作活動/メタ・コミュニティ/塔と神話"
 units: 1
 quotes: 2
 sources: "works/夢の中の僕(TCG)"

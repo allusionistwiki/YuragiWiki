@@ -1,7 +1,7 @@
 ---
 title: "X線"
 world: "横断・普遍"
-system: "実世界参照・科学/現代系/同系91"
+system: "実世界参照・科学/現代系/雑学"
 units: 1
 quotes: 2
 sources: "allusion_entities/X線"

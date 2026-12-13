@@ -2,7 +2,7 @@
 title: "遊星からの物体X"
 aliases: ["Code：Hi-chan.", "Code：Hi-chan.の定義"]
 world: "横断・普遍"
-system: "実世界参照・芸能/現代系/同系106"
+system: "実世界参照・芸能/現代系/実世界作品参照"
 units: 1
 quotes: 1
 sources: "allusion_entities/遊星からの物体X entities/Code_Hi-chan. works/Code_Hi-chan.の定義"

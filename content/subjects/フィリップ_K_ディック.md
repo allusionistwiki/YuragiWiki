@@ -2,7 +2,7 @@
 title: "フィリップ_K_ディック"
 aliases: ["フィリップ・K・ディック"]
 world: "横断・普遍"
-system: "実世界参照・文学/現代系/同系103"
+system: "実世界参照・文学/現代系/フィリップ・K・ディック"
 units: 1
 quotes: 1
 sources: "allusion_entities/フィリップ_K_ディック"

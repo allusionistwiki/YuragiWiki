@@ -2,7 +2,7 @@
 title: "Ic"
 aliases: ["ジェニム系人種", "ジェニム系民族", "ジェニム系民族の言語と家族観"]
 world: "キュトス世界"
-system: "種族・生物/キュトス世界/ジェニム系"
+system: "種族・生物/キュトス世界/ヒルカ"
 units: 1
 quotes: 2
 sources: "entities/Ic entities/ジェニム系人種 entities/ジェニム系民族 works/ジェニム系民族の言語と家族観"

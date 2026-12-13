@@ -2,7 +2,7 @@
 title: "pangeon"
 aliases: ["PANGEONで夢を見続ける彼女（ファーゾナー事件）", "PANGEON", "Pangeon"]
 world: "横断・普遍"
-system: "物語・文学/メタ・コミュニティ/同系90"
+system: "物語・文学/メタ・コミュニティ/神話創世"
 units: 1
 quotes: 1
 sources: "works/PANGEONで夢を見続ける彼女(ファーゾナー事件) works/pangeon works/pangeon_2"
@@ -12,7 +12,11 @@ sources: "works/PANGEONで夢を見続ける彼女(ファーゾナー事件) wor
 
 ## 定義
 
-（作者: 第1回8番(I)有瀬昴 ／ 類型: 小説 ／ 出典: [YJ-T127:35](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/127_企画リレー小説スレッド/p0035.md)）
+（作者: 言理の妖精語りて曰く、 ／ 類型: 設定文 ／ 収録群: 1）
+六本木ヒルズの１Ｆに最近オープンしたフレッシュメイドケーキ店「Pangeon」。
+スイーツが並ぶ店内は、連日大勢の若い女性たちで賑わっています。
+その、いろとりどりのスイーツの名前はどれもちょっと不思議なものばかり。
+今日はそのいくつかを紹介します。
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）
 

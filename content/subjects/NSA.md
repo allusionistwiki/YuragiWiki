@@ -1,7 +1,7 @@
 ---
 title: "NSA"
 world: "横断・普遍"
-system: "実世界参照・社会/現代系/同系91"
+system: "実世界参照・社会/現代系/ネット用語"
 units: 1
 quotes: 2
 sources: "allusion_entities/NSA"

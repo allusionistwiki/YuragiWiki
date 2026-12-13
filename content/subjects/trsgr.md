@@ -1,7 +1,7 @@
 ---
 title: "trsgr"
 world: "メタ・コミュニティ"
-system: "人物/言語魔術世界/同系90"
+system: "人物/言語魔術世界/猫騎士"
 units: 2
 quotes: 3
 sources: "entities/trsgr"

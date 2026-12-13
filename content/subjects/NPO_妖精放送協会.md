@@ -2,7 +2,7 @@
 title: "NPO_妖精放送協会"
 aliases: ["ＮＰＯ・妖精放送協会"]
 world: "メタ・コミュニティ"
-system: "組織・勢力/言語魔術世界/同系90"
+system: "組織・勢力/言語魔術世界/創世記述機構"
 units: 1
 quotes: 1
 sources: "entities/NPO_妖精放送協会"

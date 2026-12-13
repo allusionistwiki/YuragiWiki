@@ -1,7 +1,7 @@
 ---
 title: "因子【tf】"
 world: "メタ・コミュニティ"
-system: "魔術・科学の仕組み/キュトス世界/同系91・02"
+system: "魔術・科学の仕組み/キュトス世界/ゲヘナの魔術"
 units: 1
 quotes: 1
 sources: "entities/因子【tf】"

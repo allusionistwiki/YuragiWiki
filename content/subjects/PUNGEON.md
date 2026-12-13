@@ -1,7 +1,7 @@
 ---
 title: "PUNGEON"
 world: "メタ・コミュニティ"
-system: "地理・場所/キュトス世界/PUNGEON"
+system: "地理・場所/キュトス世界/超絶の究極ダンジョン"
 units: 5
 quotes: 6
 sources: "entities/PUNGEON"

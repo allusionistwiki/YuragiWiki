@@ -1,7 +1,7 @@
 ---
 title: "マルチコアCPU"
 world: "現代系"
-system: "物品・道具/現代系/同系90"
+system: "物品・道具/現代系/発明品"
 units: 1
 quotes: 1
 sources: "entities/マルチコアCPU"

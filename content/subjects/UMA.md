@@ -2,7 +2,7 @@
 title: "UMA"
 aliases: ["Unindentified Mythological Anormaly", "UMA（未確認神話性異常）"]
 world: "横断・普遍"
-system: "実世界参照・科学/現代系/同系91"
+system: "実世界参照・科学/現代系/宇宙"
 units: 2
 quotes: 2
 sources: "allusion_entities/UMA allusion_entities/Unindentified Mythological Anormaly works/UMA(未確認神話性異常) works/uma"
@@ -12,7 +12,11 @@ sources: "allusion_entities/UMA allusion_entities/Unindentified Mythological Ano
 
 ## 定義
 
-ヌアランダーラ等の呼称の由来として、実在の未確認生物（UMA）という概念を参照している
+（作者: 言理の妖精語りて曰く、 ／ 類型: 設定文 ／ 収録群: 1）
+Unindentified Mythological Anormaly
+未確認神話性異常
+何らかの異常な現象が、神話の記述に一致しているとおもわれる時に分類される。
+あまりに現実からかけ離れた現象一般に対してつけられ、
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）
 

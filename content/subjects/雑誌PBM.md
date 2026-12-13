@@ -1,7 +1,7 @@
 ---
 title: "雑誌PBM"
 world: "現代系"
-system: "実世界参照・社会/現代系/同系105"
+system: "実世界参照・社会/現代系/社会現象"
 units: 1
 quotes: 1
 sources: "entities/雑誌PBM"

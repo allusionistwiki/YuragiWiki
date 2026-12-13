@@ -2,7 +2,7 @@
 title: "HF(フッ化水素)"
 aliases: ["フッ化水素"]
 world: "横断・普遍"
-system: "実世界参照・科学/現代系/同系99"
+system: "実世界参照・科学/現代系/化学・物質"
 units: 1
 quotes: 1
 sources: "allusion_entities/フッ化水素 entities/HF(フッ化水素)"

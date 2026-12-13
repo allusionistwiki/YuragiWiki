@@ -2,7 +2,7 @@
 title: "魔王14歳online"
 aliases: ["魔王14歳Online"]
 world: "横断・普遍"
-system: "メタ・創作活動/メタ・コミュニティ/魔王14歳Online"
+system: "メタ・創作活動/メタ・コミュニティ/魔王14歳"
 units: 1
 quotes: 1
 sources: "works/魔王14歳online"

@@ -1,7 +1,7 @@
 ---
 title: "神話大戦BAXTURE"
 world: "横断・普遍"
-system: "劇中文献/キュトス世界/同系96"
+system: "劇中文献/キュトス世界/猫の国"
 units: 1
 quotes: 2
 sources: "works/神話大戦BAXTURE"

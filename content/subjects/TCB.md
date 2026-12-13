@@ -2,7 +2,7 @@
 title: "TCB"
 aliases: ["トレッサータコンペティションバトル（ＴＣＢ）"]
 world: "メタ・コミュニティ"
-system: "現象・出来事/キュトス世界/同系91・02"
+system: "現象・出来事/キュトス世界/スタンナーの呪い"
 units: 1
 quotes: 1
 sources: "entities/トレッサータコンペティションバトル(TCB)"

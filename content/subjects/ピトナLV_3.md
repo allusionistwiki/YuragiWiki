@@ -1,7 +1,7 @@
 ---
 title: "ピトナLV.3"
 world: "メタ・コミュニティ"
-system: "人物/キュトス世界/同系107"
+system: "人物/キュトス世界/ペレ"
 units: 1
 quotes: 1
 sources: "entities/ピトナLV.3"

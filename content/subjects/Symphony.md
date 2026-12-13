@@ -2,7 +2,7 @@
 title: "Symphony"
 aliases: ["ネオ・ポニイズム"]
 world: "横断・普遍"
-system: "実世界参照・芸能/現代系/音楽ジャンル"
+system: "実世界参照・芸能/現代系/音楽用語・理論"
 units: 1
 quotes: 2
 sources: "allusion_entities/Symphony allusion_entities/ネオ_ポニイズム"
@@ -20,8 +20,8 @@ sources: "allusion_entities/Symphony allusion_entities/ネオ_ポニイズム"
 
 ### YJ-T051
 
-> 「「共に」を意味するギリシア語symと、限りなく善であり美であり真であるPonyの複合語。」 ([YJ-T051:410](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T051/p5#post-410))
-> 「共にポニーの調和の中へ、というネオ・ポニイズムの思想を表す。」 ([YJ-T051:410](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T051/p5#post-410))
+> 「「共に」を意味するギリシア語symと、限りなく善であり美であり真であるPonyの複合語。」 ([YJ-T051:5](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T051/p1#post-5))
+> 「共にポニーの調和の中へ、というネオ・ポニイズムの思想を表す。」 ([YJ-T051:5](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T051/p1#post-5))
 
 ## 由来・実世界参照
 

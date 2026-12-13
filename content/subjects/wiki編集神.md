@@ -2,7 +2,7 @@
 title: "wiki編集神"
 aliases: ["Wiki編集神"]
 world: "横断・普遍"
-system: "神格・信仰/メタ・コミュニティ/同系90"
+system: "神格・信仰/メタ・コミュニティ/創世起点書"
 units: 1
 quotes: 1
 sources: "works/wiki編集神"

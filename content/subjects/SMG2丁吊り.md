@@ -1,7 +1,7 @@
 ---
 title: "SMG2丁吊り"
 world: "メタ・コミュニティ"
-system: "メタ・創作活動/メタ・コミュニティ/同系90・02"
+system: "メタ・創作活動/メタ・コミュニティ/ヒギンズ教授"
 units: 1
 quotes: 1
 sources: "entities/SMG2丁吊り"

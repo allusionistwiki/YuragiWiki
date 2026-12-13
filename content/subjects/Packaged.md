@@ -2,7 +2,7 @@
 title: "packaged"
 aliases: ["Packaged"]
 world: "横断・普遍"
-system: "実世界参照・芸能/現代系/同系91"
+system: "実世界参照・芸能/現代系/音楽ユニット"
 units: 1
 quotes: 2
 sources: "allusion_entities/Packaged works/packaged"
@@ -12,7 +12,8 @@ sources: "allusion_entities/Packaged works/packaged"
 
 ## 定義
 
-初音ミクを用いた実在のオリジナル楽曲タイトルとして言及されている。
+（作者: sillat ／ 類型: 歌詞 ／ 収録群: 1）
+ぱ、ぱっけーじど、ですぅ…。
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）
 

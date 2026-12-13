@@ -1,7 +1,7 @@
 ---
 title: "Erehwon"
 world: "横断・普遍"
-system: "実世界参照・文学/現代系/同系90・01"
+system: "実世界参照・文学/現代系/現代異世界"
 units: 1
 quotes: 1
 sources: "allusion_entities/Erehwon"

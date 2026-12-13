@@ -1,7 +1,7 @@
 ---
 title: "両面坊Tシャツ"
 world: "横断・普遍"
-system: "物品・道具/現代系/同系90"
+system: "物品・道具/現代系/架空の発明品"
 units: 1
 quotes: 2
 sources: "entities/両面坊Tシャツ"

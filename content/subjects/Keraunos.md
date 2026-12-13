@@ -2,7 +2,7 @@
 title: "Keraunos"
 aliases: ["敷設した路の牙（ドンナァシュトラーセ）"]
 world: "メタ・コミュニティ"
-system: "実世界参照・神話/現代系/同系90"
+system: "実世界参照・神話/現代系/神話の武器"
 units: 1
 quotes: 2
 sources: "allusion_entities/Keraunos entities/敷設した路の牙(ドンナァシュトラーセ)"

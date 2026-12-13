@@ -12,8 +12,11 @@ sources: "allusion_entities/Nothung entities/Nothung works/再会_再開_goldtwo
 
 ## 定義
 
-投稿12で再生の刃として名前が挙げられており、ワーグナーのオペラ『ニーベルングの指環』に登場する実在の剣名（ジークフリートの剣）を参照している。
-作中実体面に同一名の独立記事: [[entities/Nothung|Nothung]]
+（作者: 言理の妖精語りて曰く、 ／ 類型: 詩 ／ 収録群: 1）
+【再会≠再開-Gold two-】
+神の家に三振りの剣
+第一は剣は、英雄の刃(Gramr)
+第二は剣は、再生の刃(Nothung)
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）
 

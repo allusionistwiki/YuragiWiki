@@ -2,7 +2,7 @@
 title: "村人A"
 aliases: ["村人神アルセス"]
 world: "メタ・コミュニティ"
-system: "人物/メタ・コミュニティ/同系91"
+system: "人物/メタ・コミュニティ/同人気スレ登場人物"
 units: 3
 quotes: 5
 sources: "entities/村人A entities/村人神アルセス"

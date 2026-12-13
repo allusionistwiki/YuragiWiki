@@ -1,7 +1,7 @@
 ---
 title: "著作権fully"
 world: "横断・普遍"
-system: "メタ・創作活動/メタ・コミュニティ/同系139"
+system: "メタ・創作活動/メタ・コミュニティ/災厄の剣"
 units: 1
 quotes: 1
 sources: "works/著作権fully"

@@ -1,7 +1,7 @@
 ---
 title: "corsesca"
 world: "横断・普遍"
-system: "実世界参照・生活/現代系/同系90"
+system: "実世界参照・生活/現代系/格闘スポーツ"
 units: 1
 quotes: 1
 sources: "allusion_entities/corsesca"

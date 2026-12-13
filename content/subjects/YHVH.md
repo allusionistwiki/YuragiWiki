@@ -1,7 +1,7 @@
 ---
 title: "YHVH"
 world: "横断・普遍"
-system: "実世界参照・神話/現代系/同系90"
+system: "実世界参照・神話/現代系/神話の武器"
 units: 1
 quotes: 1
 sources: "allusion_entities/YHVH"

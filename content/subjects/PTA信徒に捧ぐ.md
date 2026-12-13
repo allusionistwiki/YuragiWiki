@@ -1,7 +1,7 @@
 ---
 title: "PTA信徒に捧ぐ。"
 world: "現代系"
-system: "物語・文学/メタ・コミュニティ/同系90"
+system: "物語・文学/メタ・コミュニティ/異界の冒険"
 units: 1
 quotes: 1
 sources: "entities/PTA信徒に捧ぐ。 works/PTA信徒に捧ぐ。"

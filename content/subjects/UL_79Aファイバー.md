@@ -1,7 +1,7 @@
 ---
 title: "UL-79Aファイバー"
 world: "キュトス世界"
-system: "実世界参照・科学/現代系/同系91"
+system: "実世界参照・科学/現代系/素材"
 units: 1
 quotes: 1
 sources: "allusion_entities/UL-79Aファイバー entities/UL-79Aファイバー"

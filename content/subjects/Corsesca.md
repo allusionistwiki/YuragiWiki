@@ -1,7 +1,7 @@
 ---
 title: "Corsesca"
 world: "メタ・コミュニティ"
-system: "物品・道具/キュトス世界/同系90・01"
+system: "物品・道具/キュトス世界/アシャツの書"
 units: 1
 quotes: 2
 sources: "entities/Corsesca"

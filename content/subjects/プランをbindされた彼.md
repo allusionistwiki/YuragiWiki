@@ -1,7 +1,7 @@
 ---
 title: "プランをbindされた彼"
 world: "メタ・コミュニティ"
-system: "メタ・創作活動/メタ・コミュニティ/同系94・01"
+system: "メタ・創作活動/メタ・コミュニティ/地獄ハーレム"
 units: 1
 quotes: 1
 sources: "entities/プランをbindされた彼"

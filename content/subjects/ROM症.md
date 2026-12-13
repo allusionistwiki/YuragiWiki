@@ -1,7 +1,7 @@
 ---
 title: "ROM症"
 world: "メタ・コミュニティ"
-system: "概念・思想/キュトス世界/同系90・01"
+system: "概念・思想/キュトス世界/超常現象"
 units: 1
 quotes: 1
 sources: "entities/ROM症"

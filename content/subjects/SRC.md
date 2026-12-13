@@ -1,7 +1,7 @@
 ---
 title: "SRC"
 world: "横断・普遍"
-system: "実世界参照・社会/現代系/同系91"
+system: "実世界参照・社会/現代系/ネット用語"
 units: 2
 quotes: 3
 sources: "allusion_entities/SRC"

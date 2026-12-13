@@ -1,7 +1,7 @@
 ---
 title: "PTS"
 world: "メタ・コミュニティ"
-system: "魔術・科学の仕組み/キュトス世界/同系90・01"
+system: "魔術・科学の仕組み/キュトス世界/ゲヘナの魔術"
 units: 1
 quotes: 2
 sources: "entities/PTS"
@@ -11,7 +11,6 @@ sources: "entities/PTS"
 
 ## 定義
 
-PTS（PsycoTelepathySystem）は、人間の遠感現象を機械的な支援によって増強し制御する技術であり、この時代の通信機器の基礎技術として位置づけられている。作中では、身体が機能しない人物が周囲の通信機器を五感の代わりとして世界を認識するために使用されるほか、違法な先鋭的運用により他者の五感を盗んだり、身体制御系を乗っ取ったりする手段としても描かれている。
 * [YJ-T089:146](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/089_物語スレッド/p0146.md): PTS（PsycoTelepathySystem）とは人間の持つ遠感現象を機械的な支援で増強かつ制御したものでこの時代の通信機器の基礎技術でした。 / PTSは遠感現象を増強・制御する通信機器の基礎技術である。
 * [[allusion_entities/アザゼル|アザゼル]]、[[subjects/肉体泥棒アザゼル|肉体泥棒]]、悪魔憐歌
 

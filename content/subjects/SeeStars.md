@@ -1,7 +1,7 @@
 ---
 title: "SeeStars"
 world: "横断・普遍"
-system: "実世界参照・ブランド/現代系/同系91"
+system: "実世界参照・ブランド/現代系/掲示板"
 units: 1
 quotes: 1
 sources: "allusion_entities/SeeStars"

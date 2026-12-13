@@ -2,7 +2,7 @@
 title: "R_サーティーン"
 aliases: ["R・サーティーン"]
 world: "メタ・コミュニティ"
-system: "人物/キュトス世界/同系90・01"
+system: "人物/キュトス世界/アーク"
 units: 1
 quotes: 1
 sources: "entities/R_サーティーン"

@@ -1,7 +1,7 @@
 ---
 title: "KIYURA"
 world: "メタ・コミュニティ"
-system: "概念・思想/現代系/同系90"
+system: "概念・思想/現代系/きゆら世界観"
 units: 1
 quotes: 2
 sources: "entities/KIYURA"
