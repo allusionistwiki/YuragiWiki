@@ -3,7 +3,7 @@ title: "MMO"
 run: publish
 type: "ゲーム・遊戯"
 class: "ゲーム・遊戯/ゲーム・遊戯/共通01"
-system: "実世界参照・ゲーム/現代系/MMORPG"
+system: "実世界参照・ゲーム/現代系/MMO"
 ---
 
 # MMO（実世界参照 実体）
