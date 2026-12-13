@@ -1,0 +1,18 @@
+{
+ "scanned_files": 33746,
+ "cn_total": 1,
+ "cn_strict_total": 1,
+ "non_jis_rare_total": 1,
+ "char_counts": {
+  "蹰": 1
+ },
+ "top_files": [
+  [
+   1,
+   "full\\YJ-T081\\p5.md"
+  ]
+ ],
+ "files_with_hits": 1,
+ "method": "Unihan kSimplifiedVariant targets (Unicode 16.0.0) minus JP_SHARED(的了叶马乌风飞书东车); frontmatter+quoted(nested)+fenced/inline code+html comments/tags+URL+[[wiki]]+md link targets stripped",
+ "scanned_at": "2026-12-14 08:14:47"
+}
