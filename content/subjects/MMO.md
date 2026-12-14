@@ -1,7 +1,7 @@
 ---
 title: "MMO"
 world: "横断・普遍"
-system: "実世界参照・ゲーム/現代系/MMORPG"
+system: "実世界参照・ゲーム/現代系/MMO"
 units: 2
 quotes: 3
 sources: "allusion_entities/MMO"

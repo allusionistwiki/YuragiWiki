@@ -3,7 +3,7 @@ title: "Mistletoe"
 run: publish
 type: "生活"
 class: "生活/生活/共通00"
-system: "実世界参照・神話/現代系/神話の武器"
+system: "実世界参照・神話/現代系/特異な現象"
 ---
 
 # Mistletoe（実世界参照 実体）

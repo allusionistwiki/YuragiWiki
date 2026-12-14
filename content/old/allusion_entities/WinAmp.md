@@ -3,7 +3,7 @@ title: "WinAmp"
 run: publish
 type: "ブランド・商品"
 class: "ブランド・商品/ブランド・商品/共通02"
-system: "実世界参照・ブランド/現代系/音楽再生"
+system: "実世界参照・ブランド/現代系/ソフト"
 ---
 
 # WinAmp（実世界参照 実体）

@@ -3,7 +3,7 @@ title: "Mjölnir"
 run: publish
 type: "神話・宗教"
 class: "神話・宗教/神話・宗教/ミョルニール"
-system: "実世界参照・神話/現代系/神話の武器"
+system: "実世界参照・神話/現代系/雷霆の神"
 ---
 
 # Mjölnir（実世界参照 実体）

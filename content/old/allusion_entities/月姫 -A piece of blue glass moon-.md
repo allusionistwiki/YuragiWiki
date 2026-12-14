@@ -3,7 +3,7 @@ title: "月姫 -A piece of blue glass moon-"
 run: publish
 type: "芸能"
 class: "芸能/芸能/共通12"
-system: "実世界参照・芸能/現代系/007映画"
+system: "実世界参照・芸能/現代系/アニメ作品"
 ---
 
 # 月姫 -A piece of blue glass moon-（実世界参照 実体）

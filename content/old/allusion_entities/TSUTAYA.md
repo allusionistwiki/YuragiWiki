@@ -3,7 +3,7 @@ title: "TSUTAYA"
 run: publish
 type: "ブランド・商品"
 class: "ブランド・商品/ブランド・商品/共通01"
-system: "実世界参照・ブランド/現代系/メディア・端末"
+system: "実世界参照・ブランド/現代系/ソフト"
 ---
 
 # TSUTAYA（実世界参照 実体）

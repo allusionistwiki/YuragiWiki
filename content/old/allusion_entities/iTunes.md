@@ -3,7 +3,7 @@ title: "iTunes"
 run: publish
 type: "ブランド・商品"
 class: "ブランド・商品/ブランド・商品/共通02"
-system: "実世界参照・ブランド/現代系/アップル製品"
+system: "実世界参照・ブランド/現代系/デバイス"
 ---
 
 # iTunes（実世界参照 実体）

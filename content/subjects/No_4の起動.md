@@ -2,7 +2,7 @@
 title: "No.4の起動"
 aliases: ["No.4"]
 world: "メタ・コミュニティ"
-system: "物品・道具/キュトス世界/同系90・01"
+system: "物品・道具/キュトス世界/アシャツの書"
 units: 1
 quotes: 1
 sources: "entities/No.4 works/No.4の起動"

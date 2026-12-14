@@ -3,7 +3,7 @@ title: "JaneStyle"
 run: publish
 type: "文学"
 class: "文学/文学/共通00"
-system: "実世界参照・ブランド/現代系/ウェブサービス"
+system: "実世界参照・ブランド/現代系/インターネットサービス"
 ---
 
 # JaneStyle（実世界参照 実体）

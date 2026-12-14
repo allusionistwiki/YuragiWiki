@@ -29,4 +29,3 @@ link_audit: "20261122T2100_l1en_deterministic"
 ## 関連創作（作品ページ）
 
 - [[works/M男|Ｍ男]]
-- [[works/美戦九士|美戦九士]]

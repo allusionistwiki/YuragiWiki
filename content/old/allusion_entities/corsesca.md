@@ -3,7 +3,7 @@ title: "corsesca"
 run: publish
 type: "生活"
 class: "生活/生活/共通00"
-system: "実世界参照・生活/現代系/格闘スポーツ"
+system: "実世界参照・生活/現代系/遊戯"
 ---
 
 # corsesca（実世界参照 実体）

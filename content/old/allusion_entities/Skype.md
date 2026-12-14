@@ -3,7 +3,7 @@ title: "Skype"
 run: publish
 type: "ブランド・商品"
 class: "ブランド・商品/ブランド・商品/Skype"
-system: "実世界参照・ブランド/現代系/通信・SNS"
+system: "実世界参照・ブランド/現代系/ソフト"
 ---
 
 # Skype（実世界参照 実体）

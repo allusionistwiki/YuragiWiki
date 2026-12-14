@@ -93,10 +93,8 @@ PHAEDRA氏（原文ではPHAERRAと表記される箇所あり）が主催する
 - [[works/TCG戦闘システムを用いたRPGキャンペーンシナリオ案(合従連衡ありの財宝争奪戦)|TCG戦闘システムを用いたRPGキャンペーンシナリオ案（合従連衡ありの財宝争奪戦）]]
 - [[works/TRPGキャラクター作成ルール|TRPGキャラクター作成ルール]]
 - [[works/anti_the_spear_仰ぎ見る批判者|Anti-the Spear / 仰ぎ見る批判者]]
-- [[works/groundbound_dragon_他英訳案|Groundbound Dragon 他英訳案]]
 - [[works/h_t_t_pカードゲーム案|h.t.t.pカードゲーム案]]
 - [[works/pta聖都カバチン大司教の聖戦|PTA聖都カバチン大司教の聖戦]]
-- [[works/ray_緋叉女|Ray＠緋叉女]]
 - [[works/spin_on|Spin On]]
 - [[works/tcg|TCG]]
 - [[works/tcg_c1開催告知|TCG-C1開催告知]]
@@ -108,8 +106,10 @@ PHAEDRA氏（原文ではPHAERRAと表記される箇所あり）が主催する
 - [[works/tcg野試合案内|TCG野試合案内]]
 - [[works/tcg非公式試合参加募集|TCG非公式試合参加募集]]
 - [[works/tcg風物語連動ゲーム案|TCG風物語連動ゲーム案]]
+- [[works/『364日のオタク』ゲーム概要|『３６４日のオタク』ゲーム概要]]
+- [[works/【TCG】【神】ああああ|【TCG】【神】ああああ]]
 
-（全 319 作品・全一覧は[[entities_map/index|実体索引 体系版]]参照）
+（全 311 作品・全一覧は[[entities_map/index|実体索引 体系版]]参照）
 
 ## 対応する実世界参照（allusion 側）
 

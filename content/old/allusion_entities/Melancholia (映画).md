@@ -3,7 +3,7 @@ title: "Melancholia (映画)"
 run: publish
 type: "芸能"
 class: "芸能/芸能/共通00"
-system: "実世界参照・芸能/現代系/SF映画"
+system: "実世界参照・芸能/現代系/アニメ・映画作品"
 ---
 
 # Melancholia (映画)（実世界参照 実体）

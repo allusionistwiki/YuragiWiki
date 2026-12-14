@@ -2,7 +2,7 @@
 title: "Ukonvasara"
 aliases: ["Mjölnir"]
 world: "横断・普遍"
-system: "実世界参照・神話/現代系/雷神の武器"
+system: "実世界参照・神話/現代系/神話の武器"
 units: 1
 quotes: 4
 sources: "allusion_entities/Mjölnir allusion_entities/Ukonvasara"
@@ -20,10 +20,10 @@ sources: "allusion_entities/Mjölnir allusion_entities/Ukonvasara"
 
 ### YJ-T084
 
-> 「Mjölnirより招く！」 ([YJ-T084:363](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T084/p4#post-363))
-> 「―――Ukonvasara」 ([YJ-T084:376](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T084/p4#post-376))
-> 「Mjölnirより喚起せしは【息を飲む猛威（ギニッシャルド）】。」 ([YJ-T084:384](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T084/p4#post-384))
-> 「Ukonvasaraより喚起せしは【滅ぶべき鉄槌（アイアントゥーレジィ）】。」 ([YJ-T084:384](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T084/p4#post-384))
+> 「Mjölnirより喚起せしは【息を飲む猛威（ギニッシャルド）】。」 ([YJ-T084:4](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T084/p1#post-4))
+> 「Mjölnirより招く！」 ([YJ-T084:4](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T084/p1#post-4))
+> 「Ukonvasaraより喚起せしは【滅ぶべき鉄槌（アイアントゥーレジィ）】。」 ([YJ-T084:4](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T084/p1#post-4))
+> 「―――Ukonvasara」 ([YJ-T084:4](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T084/p1#post-4))
 
 ## 由来・実世界参照
 

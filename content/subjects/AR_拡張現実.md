@@ -2,7 +2,7 @@
 title: "AR（拡張現実）"
 aliases: ["リメイク", "光の文字"]
 world: "メタ・コミュニティ"
-system: "実世界参照・科学/現代系/通信技術"
+system: "実世界参照・科学/現代系/工学技術"
 units: 1
 quotes: 3
 sources: "allusion_entities/AR（拡張現実） entities/リメイク entities/光の文字"
@@ -20,9 +20,9 @@ sources: "allusion_entities/AR（拡張現実） entities/リメイク entities/
 
 ### YJ-T004
 
-> 「そしてそれは、新たなる技術によって拡張現実（ＡＲ）として表現され、光の文字となりて浮かびあがって宙を埋めていくのだ。」 ([YJ-T004:75](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T004/p1#post-75))
-> 「新たなる技術によって拡張現実（ＡＲ）として表現され、光の文字となりて浮かびあがって宙を埋めていくのだ」 ([YJ-T004:75](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T004/p1#post-75))
-> 「注釈、引用、言及、付記、関連図書に参考図書、二次創作に偽書にリメイク、そしてそれは、新たなる技術によって拡張現実（ＡＲ）として表現され」 ([YJ-T004:75](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T004/p1#post-75))
+> 「そしてそれは、新たなる技術によって拡張現実（ＡＲ）として表現され、光の文字となりて浮かびあがって宙を埋めていくのだ。」 ([YJ-T004:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T004/p1#post-1))
+> 「新たなる技術によって拡張現実（ＡＲ）として表現され、光の文字となりて浮かびあがって宙を埋めていくのだ」 ([YJ-T004:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T004/p1#post-1))
+> 「注釈、引用、言及、付記、関連図書に参考図書、二次創作に偽書にリメイク、そしてそれは、新たなる技術によって拡張現実（ＡＲ）として表現され」 ([YJ-T004:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T004/p1#post-1))
 
 ## 由来・実世界参照
 
