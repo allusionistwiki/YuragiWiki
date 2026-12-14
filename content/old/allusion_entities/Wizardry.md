@@ -3,7 +3,7 @@ title: "Wizardry"
 run: publish
 type: "ゲーム・遊戯"
 class: "ゲーム・遊戯/ゲーム・遊戯/Wizardry"
-system: "実世界参照・ゲーム/現代系/魔法使い"
+system: "実世界参照・ゲーム/現代系/T〜Z行ゲーム群"
 ---
 
 # Wizardry（実世界参照 実体）
