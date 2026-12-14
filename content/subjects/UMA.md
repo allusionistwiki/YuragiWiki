@@ -1,6 +1,6 @@
 ---
-title: "uma"
-aliases: ["UMA", "Unindentified Mythological Anormaly", "UMA（未確認神話性異常）"]
+title: "UMA"
+aliases: ["Unindentified Mythological Anormaly", "UMA（未確認神話性異常）"]
 world: "横断・普遍"
 system: "実世界参照・科学/現代系/宇宙"
 units: 2
@@ -8,7 +8,7 @@ quotes: 2
 sources: "allusion_entities/UMA allusion_entities/Unindentified Mythological Anormaly works/UMA(未確認神話性異常) works/uma"
 ---
 
-# uma
+# UMA
 
 ## 定義
 

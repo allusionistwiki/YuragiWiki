@@ -2,7 +2,7 @@
 title: "威力棒vii"
 aliases: ["ちんぴょろすぽーん革命", "高度国防国家", "お題：ちんぴょろすぽーん（タイトル案）"]
 world: "メタ・コミュニティ"
-system: "現象・出来事/キュトス世界/同人気スレ史"
+system: "現象・出来事/キュトス世界/10月の擾乱/神話的事件群"
 units: 1
 quotes: 2
 sources: "entities/ちんぴょろすぽーん革命 entities/威力棒vii entities/高度国防国家 works/お題_ちんぴょろすぽーん(タイトル案)"

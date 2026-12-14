@@ -1,7 +1,7 @@
 ---
 title: "Tbilisi"
 world: "横断・普遍"
-system: "実世界参照・地理/現代系/都市"
+system: "実世界参照・地理/現代系/架空世界"
 units: 1
 quotes: 1
 sources: "allusion_entities/Tbilisi"

@@ -2,7 +2,7 @@
 title: "pangeon"
 aliases: ["PANGEONで夢を見続ける彼女（ファーゾナー事件）", "PANGEON", "Pangeon"]
 world: "横断・普遍"
-system: "物語・文学/メタ・コミュニティ/神話創世"
+system: "物語・文学/メタ・コミュニティ/アルセス連環"
 units: 1
 quotes: 1
 sources: "works/PANGEONで夢を見続ける彼女(ファーゾナー事件) works/pangeon works/pangeon_2"

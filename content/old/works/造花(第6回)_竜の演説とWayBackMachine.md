@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "物語・文学/メタ・コミュニティ/無題"
+system: "物語・文学/メタ・コミュニティ/記述投稿物語群"
 class: "物語/企画リレー小説スレッド/g0・造"
 title: "造花（第6回）：竜の演説とWayBack Machine"
 work: "造花（第6回）：竜の演説とWayBack Machine"

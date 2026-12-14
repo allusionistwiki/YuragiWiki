@@ -3,7 +3,7 @@ title: "Runner Runna"
 run: publish
 type: "ゲーム・遊戯"
 class: "ゲーム・遊戯/ゲーム・遊戯/共通01"
-system: "実世界参照・ゲーム/現代系/T〜Z行ゲーム群"
+system: "実世界参照・ゲーム/現代系/その他ゲーム"
 ---
 
 # Runner Runna（実世界参照 実体）

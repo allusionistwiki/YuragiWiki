@@ -2,7 +2,7 @@
 title: "R_サーティーン"
 aliases: ["R・サーティーン"]
 world: "メタ・コミュニティ"
-system: "人物/キュトス世界/アーク"
+system: "人物/キュトス世界/変異の三手"
 units: 1
 quotes: 1
 sources: "entities/R_サーティーン"

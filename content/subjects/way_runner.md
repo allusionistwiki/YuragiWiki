@@ -2,7 +2,7 @@
 title: "way_runner"
 aliases: ["way runner"]
 world: "横断・普遍"
-system: "神格・信仰/キュトス世界/高気圧"
+system: "神格・信仰/キュトス世界/もにょもにょ神群"
 units: 1
 quotes: 1
 sources: "works/way_runner"

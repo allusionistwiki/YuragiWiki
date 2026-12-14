@@ -3,7 +3,7 @@ title: "Frederica Bernkastel"
 run: publish
 type: "歴史・人物"
 class: "歴史・人物/歴史・人物/共通00"
-system: "実世界参照・文学/現代系/異世界とSFの系譜"
+system: "実世界参照・文学/現代系/80年代SF"
 ---
 
 # Frederica Bernkastel（実世界参照 実体）

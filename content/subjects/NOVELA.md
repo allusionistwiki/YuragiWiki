@@ -1,7 +1,7 @@
 ---
 title: "NOVELA"
 world: "横断・普遍"
-system: "実世界参照・芸能/現代系/同人音楽"
+system: "実世界参照・芸能/現代系/アニメ・映画作品"
 units: 1
 quotes: 1
 sources: "allusion_entities/NOVELA"

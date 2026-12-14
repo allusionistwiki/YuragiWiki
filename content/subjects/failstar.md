@@ -1,7 +1,7 @@
 ---
 title: "failstar"
 world: "メタ・コミュニティ"
-system: "人物/キュトス世界/アルセス関連人物"
+system: "人物/キュトス世界/セザール"
 units: 1
 quotes: 2
 sources: "entities/failstar"

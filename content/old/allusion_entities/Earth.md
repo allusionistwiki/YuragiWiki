@@ -3,7 +3,7 @@ title: "Earth"
 run: publish
 type: "地理"
 class: "地理/地理/地球"
-system: "実世界参照・地理/現代系/架空世界"
+system: "実世界参照・地理/現代系/自然地形"
 ---
 
 # Earth（実世界参照 実体）

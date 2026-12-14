@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "物語・文学/キュトス世界/アグメレミル"
+system: "物語・文学/キュトス世界/猫の国"
 class: "韻文/必殺技・大魔法・特殊アイテム/g0"
 title: "Are You Ready Cats！"
 work: "Are You Ready Cats！"

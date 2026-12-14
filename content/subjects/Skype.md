@@ -1,7 +1,7 @@
 ---
 title: "Skype"
 world: "横断・普遍"
-system: "実世界参照・ブランド/現代系/通信・SNS"
+system: "実世界参照・ブランド/現代系/ソフト"
 units: 3
 quotes: 4
 sources: "allusion_entities/Skype"

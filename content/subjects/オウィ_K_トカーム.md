@@ -2,7 +2,7 @@
 title: "オウィ_K_トカーム"
 aliases: ["オウィ・K・トカーム", "紀神たちの夕べ"]
 world: "キュトス世界"
-system: "人物/キュトス世界/オウィ"
+system: "人物/キュトス世界/エル"
 units: 1
 quotes: 2
 sources: "entities/オウィ_K_トカーム works/紀神たちの夕べ"

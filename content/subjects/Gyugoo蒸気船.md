@@ -2,7 +2,7 @@
 title: "Gyugoo蒸気船"
 aliases: ["Gyugoo"]
 world: "メタ・コミュニティ"
-system: "組織・勢力/キュトス世界/特殊集団"
+system: "組織・勢力/キュトス世界/ゆらぎ"
 units: 1
 quotes: 2
 sources: "entities/Gyugoo entities/Gyugoo蒸気船"

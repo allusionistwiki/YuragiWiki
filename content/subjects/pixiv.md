@@ -1,7 +1,7 @@
 ---
 title: "pixiv"
 world: "横断・普遍"
-system: "実世界参照・ブランド/現代系/Webサービス"
+system: "実世界参照・ブランド/現代系/SNS・投稿"
 units: 4
 quotes: 4
 sources: "allusion_entities/pixiv"

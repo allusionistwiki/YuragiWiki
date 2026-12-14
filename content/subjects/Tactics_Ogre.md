@@ -1,7 +1,7 @@
 ---
 title: "Tactics Ogre"
 world: "横断・普遍"
-system: "実世界参照・ゲーム/現代系/戦略シミュレーション"
+system: "実世界参照・ゲーム/現代系/T〜Z行ゲーム群"
 units: 1
 quotes: 1
 sources: "allusion_entities/Tactics Ogre"

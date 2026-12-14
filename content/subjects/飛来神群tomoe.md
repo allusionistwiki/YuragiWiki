@@ -1,7 +1,7 @@
 ---
 title: "飛来神群tomoe"
 world: "キュトス世界"
-system: "人物/キュトス世界/飛来神群"
+system: "人物/キュトス世界/ゲヘナの系譜"
 units: 1
 quotes: 2
 sources: "entities/飛来神群tomoe"

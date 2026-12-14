@@ -1,7 +1,7 @@
 ---
 title: "超ARテニス部"
 world: "現代系"
-system: "組織・勢力/現代系/架空組織"
+system: "組織・勢力/現代系/風紀・治安維持群"
 units: 1
 quotes: 1
 sources: "entities/超ARテニス部"

@@ -2,7 +2,7 @@
 title: "staynight"
 aliases: ["Fate／stay night"]
 world: "横断・普遍"
-system: "実世界参照・ゲーム/現代系/シリーズ"
+system: "実世界参照・ゲーム/現代系/Fate"
 units: 4
 quotes: 5
 sources: "allusion_entities/Fate_stay night"

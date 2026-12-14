@@ -1,7 +1,7 @@
 ---
 title: "TeraAirasis"
 world: "言語魔術世界"
-system: "概念・思想/キュトス世界/世界構造"
+system: "概念・思想/キュトス世界/アルセス"
 units: 1
 quotes: 2
 sources: "entities/TeraAirasis"

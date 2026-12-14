@@ -2,7 +2,7 @@
 title: "Earth"
 aliases: ["Earthes"]
 world: "メタ・コミュニティ"
-system: "実世界参照・地理/現代系/地理"
+system: "実世界参照・地理/現代系/架空世界"
 units: 1
 quotes: 1
 sources: "allusion_entities/Earth entities/Earthes"

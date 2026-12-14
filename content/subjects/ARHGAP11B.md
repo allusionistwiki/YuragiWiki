@@ -1,7 +1,7 @@
 ---
 title: "ARHGAP11B"
 world: "横断・普遍"
-system: "実世界参照・科学/現代系/科学技術"
+system: "実世界参照・科学/現代系/脳科学"
 units: 1
 quotes: 1
 sources: "allusion_entities/ARHGAP11B"

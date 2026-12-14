@@ -3,7 +3,7 @@ title: "RTSMG"
 run: publish
 type: "ゲーム・遊戯"
 class: "ゲーム・遊戯/ゲーム・遊戯/共通01"
-system: "実世界参照・ゲーム/現代系/T〜Z行ゲーム群"
+system: "実世界参照・ゲーム/現代系/RTS・ストラテジー"
 ---
 
 # RTSMG（実世界参照 実体）

@@ -1,7 +1,7 @@
 ---
 title: "RTSMG"
 world: "横断・普遍"
-system: "実世界参照・ゲーム/現代系/魔法使い"
+system: "実世界参照・ゲーム/現代系/T〜Z行ゲーム群"
 units: 1
 quotes: 1
 sources: "allusion_entities/RTSMG"

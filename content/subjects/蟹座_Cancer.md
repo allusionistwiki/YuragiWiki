@@ -2,7 +2,7 @@
 title: "蟹座 (Cancer)"
 aliases: ["蟹"]
 world: "現代系"
-system: "実世界参照・科学/現代系/生命と生物"
+system: "実世界参照・科学/現代系/自然科学の雑学"
 units: 2
 quotes: 2
 sources: "allusion_entities/蟹 allusion_entities/蟹座 (Cancer) entities/蟹"

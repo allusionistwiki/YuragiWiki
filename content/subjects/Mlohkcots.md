@@ -2,7 +2,7 @@
 title: "Mlohkcots"
 aliases: ["ストックホルム症候群"]
 world: "メタ・コミュニティ"
-system: "実世界参照・科学/現代系/意識と知覚"
+system: "実世界参照・科学/現代系/生存戦略"
 units: 2
 quotes: 3
 sources: "allusion_entities/ストックホルム症候群 entities/Mlohkcots"
@@ -11,7 +11,8 @@ sources: "allusion_entities/ストックホルム症候群 entities/Mlohkcots"
 # Mlohkcots
 
 ## 定義
-MlohkcotsはMr.すとっくほるむと呼ばれ、恋愛におけるストックホルム症候群に関連する存在として言及される。
+
+投稿33の「Mlohkcots」がストックホルムの逆さ綴りであることを受け、その心理現象として実在する用語を定義して説明している。
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）
 

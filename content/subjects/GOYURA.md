@@ -2,7 +2,7 @@
 title: "GOYURA"
 aliases: ["先代魔法少女戦隊GOYURA"]
 world: "現代系"
-system: "組織・勢力/現代系/国際組織"
+system: "組織・勢力/現代系/ゆらぎ市"
 units: 1
 quotes: 1
 sources: "entities/先代魔法少女戦隊GOYURA"

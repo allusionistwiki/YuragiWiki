@@ -1,7 +1,7 @@
 ---
 title: "STG"
 world: "横断・普遍"
-system: "実世界参照・ゲーム/現代系/アクション・シューティング"
+system: "実世界参照・ゲーム/現代系/T〜Z行ゲーム群"
 units: 4
 quotes: 5
 sources: "allusion_entities/STG"

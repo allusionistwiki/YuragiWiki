@@ -2,7 +2,7 @@
 title: "Ukonvasara"
 aliases: ["Mjölnir"]
 world: "横断・普遍"
-system: "実世界参照・神話/現代系/神話の武器"
+system: "実世界参照・神話/現代系/雷霆の神"
 units: 1
 quotes: 4
 sources: "allusion_entities/Mjölnir allusion_entities/Ukonvasara"

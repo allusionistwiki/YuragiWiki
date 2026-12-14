@@ -1,7 +1,7 @@
 ---
 title: "Invade社"
 world: "キュトス世界"
-system: "組織・勢力/キュトス世界/ゆらぎ企業"
+system: "組織・勢力/キュトス世界/ゆらぎ"
 units: 1
 quotes: 1
 sources: "entities/Invade社"

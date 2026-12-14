@@ -1,7 +1,7 @@
 ---
 title: "iPod touch"
 world: "横断・普遍"
-system: "実世界参照・ブランド/現代系/スマホ"
+system: "実世界参照・ブランド/現代系/iPod"
 units: 1
 quotes: 1
 sources: "allusion_entities/iPod touch"

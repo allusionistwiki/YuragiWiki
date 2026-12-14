@@ -2,7 +2,7 @@
 title: "Mistletoe"
 aliases: ["Mjolnir"]
 world: "横断・普遍"
-system: "実世界参照・神話/現代系/神話の武器"
+system: "実世界参照・神話/現代系/特異な現象"
 units: 3
 quotes: 4
 sources: "allusion_entities/Mistletoe allusion_entities/Mjolnir"

@@ -3,7 +3,7 @@ title: "Hello, World! (ゲーム)"
 run: publish
 type: "ゲーム・遊戯"
 class: "ゲーム・遊戯/ゲーム・遊戯/共通01"
-system: "実世界参照・ゲーム/現代系/ゲーム作品"
+system: "実世界参照・ゲーム/現代系/SF・近未来"
 ---
 
 # Hello, World! (ゲーム)（実世界参照 実体）

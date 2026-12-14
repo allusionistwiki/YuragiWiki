@@ -3,7 +3,7 @@ title: "SMG"
 run: publish
 type: "科学・技術"
 class: "科学・技術/科学・技術/共通01"
-system: "実世界参照・ゲーム/現代系/T〜Z行ゲーム群"
+system: "実世界参照・ゲーム/現代系/RTS・ストラテジー"
 ---
 
 # SMG（実世界参照 実体）

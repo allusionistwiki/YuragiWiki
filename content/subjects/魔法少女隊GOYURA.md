@@ -1,7 +1,7 @@
 ---
 title: "魔法少女隊GOYURA"
 world: "現代系"
-system: "組織・勢力/キュトス世界/魔法使いの学院"
+system: "組織・勢力/キュトス世界/多言世界"
 units: 1
 quotes: 1
 sources: "entities/魔法少女隊GOYURA"
