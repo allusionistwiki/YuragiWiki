@@ -1,14 +1,14 @@
 {
  "scanned_files": 33877,
- "cn_total": 141,
+ "cn_total": 131,
  "cn_strict_total": 2,
- "non_jis_rare_total": 139,
+ "non_jis_rare_total": 129,
  "char_counts": {
   "嶰": 24,
   "�": 53,
   "捥": 2,
-  "哪": 3,
-  "吒": 3,
+  "哪": 1,
+  "吒": 1,
   "唫": 2,
   "🍆": 1,
   "睪": 2,
@@ -16,7 +16,7 @@
   "螕": 5,
   "ㇲ": 4,
   "瀆": 1,
-  "孁": 6,
+  "孁": 4,
   "鱓": 1,
   "俱": 1,
   "搔": 1,
@@ -38,9 +38,7 @@
   "輭": 1,
   "類": 1,
   "唎": 1,
-  "漚": 1,
-  "゙": 2,
-  "鄱": 2
+  "漚": 1
  },
  "top_files": [
   {
@@ -66,10 +64,6 @@
   {
    "file": "full\\YJ-T081\\p10.md",
    "hits": 8
-  },
-  {
-   "file": "subjects\\index.md",
-   "hits": 5
   },
   {
    "file": "flicker\\YJ-Ferlkonig.md",
@@ -122,9 +116,13 @@
   {
    "file": "full\\YJ-T026\\p5.md",
    "hits": 2
+  },
+  {
+   "file": "full\\YJ-T080\\p1.md",
+   "hits": 2
   }
  ],
- "files_with_hits": 46,
+ "files_with_hits": 41,
  "method": "cn_gate._CN_STRICT + cp932 round-trip; frontmatter+quoted(nested)+fenced/inline code+html comments/tags+URL+[[wiki]]+md link targets stripped; JP_SHARED excluded",
- "scanned_at": "2026-12-15 01:14:05"
+ "scanned_at": "2026-12-15 03:16:18"
 }
