@@ -1,0 +1,26 @@
+{
+ "ts": "2026-12-15 13:11",
+ "type": "cron_audit",
+ "strata": "ok (llama-server 8080 応答=auth-required 正常, swift-1.5-iq3_xxs, server.py PID1616/14924 稼働)",
+ "jobs_running_processes_json": 1,
+ "jobs_note": "awiki2 processes.json=1: watch_v119_lf.sh PID25512 (13:02 起動, persist, chain_v119 DONE/ABORT マーカー監視)。chain_v119.sh 本体 PID7400/10280 稼働、12:48 FM_GATE PASS 後 quartz build PID21864 進行中(12:48〜)。audit レーン live: audit_leaf_drift ldrift7 PID3772・audit_v27_lanes v30 PID5976 (13:02 起動)。停滞なし。",
+ "cn_scan": {
+  "scanned": 34106,
+  "strict_hits": 2,
+  "files_with_hits": 47,
+  "note": "scan_yuragi_site_cn (cn_gate._CN_STRICT + cp932 round-trip, 引用/frontmatter/コード/URL/リンク先除去, JP_SHARED 除外)。strict 2 = 𠀋(full/YJ-T076/p3)/類(full/YJ-T169/p1) — 11:27 audit 裁定と同一の raw 原文逐語 mojibake、生成物 CN 混入に非ず。rare 141（嶰24・置換子53・注音・ASM 絵文字系、flicker ASCII 群）は 0922/1127 baseline と完全一致、新規混入 0。"
+ },
+ "site": {
+  "head": "e17e7957e",
+  "sync": "main=origin (0 ahead/behind)",
+  "dirty": 2262,
+  "note": "dirty 2262 = chain_v119 公開レーンが linkfix/textify/nlfix で content 書換済（12:47-12:48、UNRES=0/PASS）＋subject_pages regen 反映。quartz build 完走後 chain 側コミット想定、停滞でなく。"
+ },
+ "work": {
+  "head": "8c614f5a6",
+  "sync": "main=origin (0 ahead/behind)",
+  "dirty": 13,
+  "note": "dirty = tick18 v29 repair/stub converge 後派生: subject_pages run 20261215T1227_a891(latest.txt 更新済) + ldrift7/v30 audit シート(13:02 稼働中書込)。gate_ledger next=V119_DONE poll→CI/live 検証→v30 完→register_v12→subj4。"
+ },
+ "anomaly": "NONE-MAJOR: CN strict 2 は raw 逐語 mojibake 裁定（措置不要）・rare baseline 一致・Strata ok・chain_v119/watch/audit レーン全て live、job 停滞なし。"
+}
