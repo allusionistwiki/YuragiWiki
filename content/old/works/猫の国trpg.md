@@ -1,11 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
-system: "メタ・創作活動/メタ・コミュニティ/最果ての物語"
-class: "設定資料/TCG・ゲーム設定/猫の国"
 title: "猫の国TRPG"
 work: "猫の国TRPG"
 author: "言理の妖精語りて曰く、"
-type: "設定資料"
+type: "設定文"
 chains: 1
 run: 20261122T0533_l1works
 link_audit: "20261122T0533_l1works"

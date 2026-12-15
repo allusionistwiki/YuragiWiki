@@ -1,7 +1,7 @@
 ---
 title: "スチームキューブNo.6"
 world: "横断・普遍"
-system: "物品・道具/キュトス世界/ビテロの鞣し革"
+system: "物品・道具/キュトス世界/スチームキューブ"
 units: 1
 quotes: 1
 sources: "entities/スチームキューブNo.6"

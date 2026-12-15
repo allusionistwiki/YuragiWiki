@@ -1,11 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
-system: "メタ・創作活動/メタ・コミュニティ/造語集"
-class: "設定資料/技術・科学設定/共通01"
 title: "都市船CG製作スレ"
 work: "都市船CG製作スレ"
 author: "BELive"
-type: "設定資料"
+type: "設定文"
 chains: 2
 run: 20261122T0533_l1works
 link_audit: "20261122T0533_l1works"

@@ -1,11 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
-system: "現象・出来事/キュトス世界/ポニーテール現象"
-class: "設定資料/言語・用語設定/ポニー"
 title: "MP（萌えポニー）"
 work: "MP（萌えポニー）"
 author: "模倣者エンピツ"
-type: "設定資料"
+type: "設定文"
 chains: 1
 run: 20261122T0533_l1works
 link_audit: "20261122T0533_l1works"

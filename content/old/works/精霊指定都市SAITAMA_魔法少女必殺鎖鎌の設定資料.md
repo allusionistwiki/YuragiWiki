@@ -1,11 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
-system: "世界観・宇宙論/現代系/魔法少女きゆら系"
-class: "設定資料/TCG・ゲーム設定/共通02"
 title: "精霊指定都市SAITAMA/魔法少女必殺鎖鎌の設定資料"
 work: "精霊指定都市SAITAMA/魔法少女必殺鎖鎌の設定資料"
 author: "【観測庁】"
-type: "設定資料"
+type: "設定文"
 run: 20261122T2200_l1works
 link_audit: "P2全件実読判定→機械照合"
 ---
@@ -41,6 +38,6 @@ link_audit: "P2全件実読判定→機械照合"
 > 
 
 
-→ 投稿元: [[full/YJ-T059/p1#post-55|YJ-T059:55]]
+→ 投稿元: [[full/YJ-T059#post-55|YJ-T059:55]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。

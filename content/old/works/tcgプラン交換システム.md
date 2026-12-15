@@ -1,11 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
-system: "メタ・創作活動/メタ・コミュニティ/TCG対戦戦略"
-class: "設定資料/メタ設定/TCG"
 title: "TCGプラン交換システム"
 work: "TCGプラン交換システム"
 author: "からすとうさぎ"
-type: "設定資料"
+type: "設定文"
 chains: 1
 run: 20261122T0533_l1works
 link_audit: "20261122T0533_l1works"

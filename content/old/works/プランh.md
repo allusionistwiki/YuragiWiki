@@ -1,11 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
-system: "メタ・創作活動/メタ・コミュニティ/対戦予想"
-class: "設定資料/TCG・ゲーム設定/プラン"
 title: "プランH"
 work: "プランH"
 author: "たんぽぽ"
-type: "設定資料"
+type: "設定文"
 chains: 1
 run: 20261122T0533_l1works
 link_audit: "20261122T0533_l1works"

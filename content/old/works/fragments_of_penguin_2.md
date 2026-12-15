@@ -1,11 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
-system: "物語・文学/キュトス世界/ポニー教"
-class: "韻文/ポニーにならいて/共通00"
 title: "Fragments of Penguin"
 work: "Fragments of Penguin"
 author: "雨が降っていた"
-type: "韻文"
+type: "詩"
 chains: 1
 run: 20261122T0533_l1works
 link_audit: "20261122T0533_l1works"

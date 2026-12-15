@@ -1,7 +1,7 @@
 ---
 title: "パターンB灼熱波"
 world: "メタ・コミュニティ"
-system: "技・武具/キュトス世界/天津陰流"
+system: "技・武具/キュトス世界/灼熱波"
 units: 1
 quotes: 1
 sources: "entities/パターンB灼熱波"

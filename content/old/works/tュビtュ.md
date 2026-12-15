@@ -1,11 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
-system: "人物/キュトス世界/魔路神群"
-class: "設定資料/言語・用語設定/一行記述スレッド"
 title: "ｔュビｔュ"
 work: "ｔュビｔュ"
 author: "言理の妖精語りて曰く、"
-type: "設定資料"
+type: "設定文"
 chains: 1
 run: 20261122T0533_l1works
 link_audit: "20261122T0533_l1works"

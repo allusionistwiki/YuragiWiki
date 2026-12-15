@@ -1,7 +1,7 @@
 ---
 title: "MCU"
 world: "横断・普遍"
-system: "実世界参照・芸能/現代系/映像技術・その他"
+system: "実世界参照・芸能/現代系/実在芸能作品群"
 units: 1
 quotes: 1
 sources: "allusion_entities/MCU"

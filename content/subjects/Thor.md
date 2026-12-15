@@ -2,7 +2,7 @@
 title: "Thor"
 aliases: ["Sugawara no Michizane", "Takemikazuchi", "蒸気の槍", "雷神"]
 world: "キュトス世界"
-system: "実世界参照・神話/現代系/神話の武器"
+system: "実世界参照・神話/現代系/雷霆の神"
 units: 3
 quotes: 6
 sources: "allusion_entities/Sugawara no Michizane allusion_entities/Takemikazuchi allusion_entities/Thor entities/蒸気の槍 entities/雷神"

@@ -1,11 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
-system: "物語・文学/キュトス世界/カーズガン"
-class: "物語/物語スレッド/g0・紀"
 title: "紀元槍の戦い（BLAME風SF）"
 work: "紀元槍の戦い（BLAME風SF）"
 author: "言理の妖精語りて曰く、"
-type: "物語"
+type: "小説"
 run: 20261122T2200_l1worksP3
 link_audit: "P2全件実読判定→機械照合"
 ---
@@ -41,6 +38,6 @@ link_audit: "P2全件実読判定→機械照合"
 > 
 
 
-→ 投稿元: [[full/YJ-T089/p3#post-239|YJ-T089:239]]
+→ 投稿元: [[full/YJ-T089#post-239|YJ-T089:239]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。

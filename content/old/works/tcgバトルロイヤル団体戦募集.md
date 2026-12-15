@@ -1,11 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
-system: "メタ・創作活動/メタ・コミュニティ/ゲーム企画"
-class: "メタ・議論/ニヴの怪発明/共通00"
 title: "TCGバトルロイヤル団体戦募集"
 work: "TCGバトルロイヤル団体戦募集"
 author: "Ｃｏ"
-type: "メタ・議論"
+type: "販促文・宣伝文"
 chains: 1
 run: 20261122T0533_l1works
 link_audit: "20261122T0533_l1works"

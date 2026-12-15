@@ -1,11 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
-system: "メタ・創作活動/メタ・コミュニティ/物語断片"
-class: "設定資料/人物設定/ニヴの怪発明"
 title: "Ray＠緋叉女"
 work: "Ray＠緋叉女"
 author: "niv"
-type: "設定資料"
+type: "設定文"
 chains: 1
 run: 20261122T0533_l1works
 link_audit: "20261122T0533_l1works"

@@ -1,11 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
-system: "物語・文学/現代系/黄泉兎橋"
-class: "物語/企画リレー小説スレッド/g0・星"
 title: "星見の塔とPANGEON"
 work: "星見の塔とPANGEON"
 author: "第一回4番（1）"
-type: "物語"
+type: "小説"
 run: 20261122T2200_l1worksP3
 link_audit: "P2全件実読判定→機械照合"
 ---
@@ -41,6 +38,6 @@ link_audit: "P2全件実読判定→機械照合"
 > 
 
 
-→ 投稿元: [[full/YJ-T127/p1#post-16|YJ-T127:16]]
+→ 投稿元: [[full/YJ-T127#post-16|YJ-T127:16]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。

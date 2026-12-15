@@ -1,7 +1,7 @@
 ---
 title: "ターゲットD号"
 world: "横断・普遍"
-system: "人物/キュトス世界/タ行からテ行の登場人物"
+system: "人物/キュトス世界/タ行の人間"
 units: 1
 quotes: 1
 sources: "entities/ターゲットD号"

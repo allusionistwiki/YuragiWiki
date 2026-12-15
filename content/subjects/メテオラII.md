@@ -1,7 +1,7 @@
 ---
 title: "メテオラII"
 world: "キュトス世界"
-system: "人物/キュトス世界/メテオラ関連"
+system: "人物/キュトス世界/メテオラ"
 units: 1
 quotes: 2
 sources: "entities/メテオラII"

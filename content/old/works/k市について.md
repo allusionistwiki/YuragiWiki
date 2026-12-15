@@ -1,11 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
-system: "地理・場所/現代系/ゆらぎ市"
-class: "物語/物語スレッド/共通00"
 title: "K市について"
 work: "K市について"
 author: "K市について"
-type: "物語"
+type: "短編・小説"
 chains: 1
 run: 20261122T0533_l1works
 link_audit: "20261122T0533_l1works"

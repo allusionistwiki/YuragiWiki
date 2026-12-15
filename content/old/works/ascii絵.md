@@ -1,12 +1,8 @@
 ---
-tax_run: "20261205T1340_l1rcw"
-system: "メタ・創作活動/メタ・コミュニティ/日常の断片"
-class: "設定資料/場所・地域設定/共通00"
-subtype: "物品・技設定"
 title: "ASCII絵"
 work: "ASCII絵"
 author: "『這い寄る木炭』磯部"
-type: "設定資料"
+type: "その他創作"
 chains: 1
 run: 20261122T0533_l1works
 link_audit: "20261122T0533_l1works"
