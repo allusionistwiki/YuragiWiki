@@ -1,61 +1,44 @@
 {
- "scanned_files": 49476,
- "cn_total": 529,
- "cn_strict_total": 14,
- "non_jis_rare_total": 515,
+ "scanned_files": 34226,
+ "cn_total": 131,
+ "cn_strict_total": 2,
+ "non_jis_rare_total": 129,
  "char_counts": {
-  "鄴": 1,
-  "别": 3,
-  "�": 311,
-  "处": 1,
-  "鄱": 1,
-  "捥": 7,
   "嶰": 24,
-  "哪": 5,
-  "吒": 5,
+  "�": 53,
+  "捥": 2,
+  "哪": 1,
+  "吒": 1,
   "唫": 2,
-  "🍆": 3,
-  "睪": 12,
-  "祅": 3,
-  "螕": 23,
-  "ㇲ": 14,
-  "瀆": 3,
-  "孁": 10,
-  "鱓": 3,
-  "俱": 3,
-  "搔": 3,
-  "剝": 3,
-  "徯": 5,
-  "变": 1,
-  "ゔ": 16,
+  "🍆": 1,
+  "睪": 2,
+  "祅": 1,
+  "螕": 5,
+  "ㇲ": 4,
+  "瀆": 1,
+  "孁": 4,
+  "鱓": 1,
+  "俱": 1,
+  "搔": 1,
+  "剝": 1,
+  "徯": 3,
+  "ゔ": 4,
   "𠀋": 1,
-  "ㄈ": 3,
-  "ㄌ": 3,
-  "ㄘ": 3,
-  "ㄑ": 3,
-  "ㄥ": 3,
-  "ㄦ": 6,
-  "ㄜ": 3,
-  "蹰": 3,
-  "駃": 4,
-  "騠": 4,
+  "ㄈ": 1,
+  "ㄌ": 1,
+  "ㄘ": 1,
+  "ㄑ": 1,
+  "ㄥ": 1,
+  "ㄦ": 2,
+  "ㄜ": 1,
+  "蹰": 1,
+  "駃": 2,
+  "騠": 2,
   "蠊": 1,
-  "輭": 3,
-  "類": 3,
-  "唎": 3,
-  "漚": 1,
-  "护": 1,
-  "說": 1,
-  "赖": 1,
-  "质": 4,
-  "纪": 2,
-  "华": 2,
-  "锅": 2,
-  "纤": 2,
-  "压": 2,
-  "绍": 1,
-  "纳": 1,
-  "场": 1
+  "輭": 1,
+  "類": 1,
+  "唎": 1,
+  "漚": 1
  },
  "top_files": [
   {
@@ -63,27 +46,11 @@
    "hits": 25
   },
   {
-   "file": "old\\works\\言理の妖精語りて曰く_2.md",
-   "hits": 11
-  },
-  {
-   "file": "works\\言理の妖精語りて曰く_2.md",
-   "hits": 11
-  },
-  {
    "file": "flicker\\YJ-Ftimetide.md",
    "hits": 10
   },
   {
    "file": "full\\YJ-T169\\p2.md",
-   "hits": 10
-  },
-  {
-   "file": "old\\works\\無題_言理の妖精語りて曰く_2.md",
-   "hits": 10
-  },
-  {
-   "file": "works\\無題_言理の妖精語りて曰く_2.md",
    "hits": 10
   },
   {
@@ -99,47 +66,63 @@
    "hits": 8
   },
   {
-   "file": "old\\works\\ガンディスシャニティアの最高神螕神と網鋼螕の巡礼路.md",
-   "hits": 8
-  },
-  {
-   "file": "works\\ガンディスシャニティアの最高神螕神と網鋼螕の巡礼路.md",
-   "hits": 8
-  },
-  {
-   "file": "old\\works\\キ神郷2.md",
-   "hits": 6
-  },
-  {
-   "file": "works\\キ神郷2.md",
-   "hits": 6
-  },
-  {
-   "file": "old\\works\\猫の国とクリスタル合衆国.md",
-   "hits": 5
-  },
-  {
-   "file": "old\\works\\角_羊_釆_睪.md",
-   "hits": 5
-  },
-  {
-   "file": "works\\猫の国とクリスタル合衆国.md",
-   "hits": 5
-  },
-  {
-   "file": "works\\角_羊_釆_睪.md",
-   "hits": 5
-  },
-  {
    "file": "flicker\\YJ-Ferlkonig.md",
    "hits": 4
   },
   {
    "file": "full\\YJ-T017\\p3.md",
    "hits": 4
+  },
+  {
+   "file": "full\\YJ-T081\\p6.md",
+   "hits": 4
+  },
+  {
+   "file": "full\\YJ-T169\\p1.md",
+   "hits": 4
+  },
+  {
+   "file": "full\\YJ-T010\\p1.md",
+   "hits": 3
+  },
+  {
+   "file": "full\\YJ-T051\\p4.md",
+   "hits": 3
+  },
+  {
+   "file": "flicker\\YJ-Fbelive.md",
+   "hits": 2
+  },
+  {
+   "file": "full\\YJ-T001\\p5.md",
+   "hits": 2
+  },
+  {
+   "file": "full\\YJ-T015\\p2.md",
+   "hits": 2
+  },
+  {
+   "file": "full\\YJ-T016\\p2.md",
+   "hits": 2
+  },
+  {
+   "file": "full\\YJ-T022\\p4.md",
+   "hits": 2
+  },
+  {
+   "file": "full\\YJ-T025\\p4.md",
+   "hits": 2
+  },
+  {
+   "file": "full\\YJ-T026\\p5.md",
+   "hits": 2
+  },
+  {
+   "file": "full\\YJ-T080\\p1.md",
+   "hits": 2
   }
  ],
- "files_with_hits": 334,
+ "files_with_hits": 41,
  "method": "cn_gate._CN_STRICT + cp932 round-trip; frontmatter+quoted(nested)+fenced/inline code+html comments/tags+URL+[[wiki]]+md link targets stripped; JP_SHARED excluded",
- "scanned_at": "2026-12-16 07:29:39"
+ "scanned_at": "2026-12-16 08:13:22"
 }
