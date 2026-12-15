@@ -2,7 +2,7 @@
 title: "OKAMAのカナリア"
 aliases: ["オカマのカナリア"]
 world: "メタ・コミュニティ"
-system: "実世界参照・文学/現代系/神話と伝承"
+system: "実世界参照・文学/現代系/文学の系譜"
 units: 1
 quotes: 2
 sources: "allusion_entities/オカマのカナリア entities/OKAMAのカナリア"

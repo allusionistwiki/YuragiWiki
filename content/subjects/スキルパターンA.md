@@ -2,7 +2,7 @@
 title: "スキルパターンA"
 aliases: ["スキルパターンB", "スキルパターン威力神"]
 world: "メタ・コミュニティ"
-system: "メタ・創作活動/メタ・コミュニティ/TCG"
+system: "メタ・創作活動/メタ・コミュニティ/スキルパターン"
 units: 6
 quotes: 11
 sources: "entities/スキルパターンA entities/スキルパターンB entities/スキルパターン威力神"

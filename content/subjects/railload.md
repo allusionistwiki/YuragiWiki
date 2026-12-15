@@ -2,7 +2,7 @@
 title: "railload"
 aliases: ["エンドミット", "デルゴ", "RailLoad"]
 world: "言語魔術世界"
-system: "世界観・宇宙論/キュトス世界/トロス紀"
+system: "世界観・宇宙論/キュトス世界/バベル"
 units: 1
 quotes: 3
 sources: "entities/エンドミット entities/デルゴ works/railload works/エンドミット"
