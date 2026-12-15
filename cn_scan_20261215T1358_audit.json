@@ -1,0 +1,42 @@
+{
+ "ts": "2026-12-15 14:00",
+ "type": "cron_audit",
+ "strata": "ok (llama-server 127.0.0.1:8080 応答=auth-required 正常, swift-1.5-iq3_xxs, Strata venv python PID1616/14924/21840 稼働)",
+ "jobs_running_processes_json": 1,
+ "jobs_note": "awiki2 processes.json=1: watch_v119_lf.sh PID25512 (13:02, persist)。chain_v119.sh 本体 PID7400 稼働継続。subject regen run 20261215T1340_1ff9 (7760p) 13:40 REGEN_EXIT 0、quartz build 13:48 RC0、site commit c6134ff7d 13:53、push 13:54。CI watch poll 進行中(13:58 poll=3)。停滞なし。",
+ "anomalies": [
+  {
+   "id": "CN_LEAK_WORKS",
+   "severity": "high",
+   "detail": "site origin/main c6134ff7d (v119 publish 13:53) に content/works 6446+entities 1 = 6447 ページで簡体字「类型」ヘッダ混入（_scan 実測 strict 6464: 类型 6447 + baseline mojibake 𠀋/類 2 + 处护说赖战质纪华锅记显纤维压绍观纳 14 系 works）。混入行『（作者: … ／ 类型: 設定文 ／ 収録群: N）』。",
+   "root_cause": "供給 run 20261121T0743_l1works/works 6453 ページが 类型（11-21 生成時の汚染）。publish_yuragi_site.py の works ピッカー（normkey 品質スコア=max(len+500*[[full/]+120*[[])）が汚染 run の版を優先採用。他 _l1works run（20261120/22/23 系）は 类型 0。",
+   "baseline_delta": "0738/1127/1311 audit: strict 0〜2(raw 逐語 mojibake レベル)。新規混入 6462。rare(嶰24・置換子・注音) baseline 一致。",
+   "gate_note": "frontmatter の type: \"設定文\" は英字キーで正常。混入は本文ヘッダ行のみ。",
+   "remediation_suggestion": "1) 供給 20261121T0743_l1works 隔離（quarantine/）。2) publish emit に cn_gate strict ゲート追加（hits>0 で emit 拒否）＋ 类型→類型 正規化安全網。3) 次 chain で works 再生成・再 publish。"
+  },
+  {
+   "id": "WORK_PUSH_FAIL",
+   "severity": "low",
+   "detail": "chain_v119 WORK_PUSH_EXIT 128 (13:54, unstaged audit レーンファイルで pull --rebase 失敗)。→ 13:56 audit 側で commit+push 修復済み（work main=origin 一致）。run 20261215T1340_1ff9 含む。"
+  }
+ ],
+ "cn_scan": {
+  "scanned": 49405,
+  "strict_hits": 6464,
+  "rare_hits": 343,
+  "files_with_hits": 6513,
+  "type_hits": 6447,
+  "method": "scan_yuragi_site_cn (cn_gate._CN_STRICT + cp932 round-trip, frontmatter/引用 nested/コード/URL/リンク除去, JP_SHARED 除外)"
+ },
+ "site": {
+  "head_before": "c453c5619",
+  "head_after": "c6134ff7d",
+  "sync": "main=origin (0/0)",
+  "dirty_at_scan": 5247,
+  "dirty_now": 0
+ },
+ "work": {
+  "head": "2cf4f879a + audit lanes commit",
+  "sync": "main=origin (修復後 0/0)"
+ }
+}
