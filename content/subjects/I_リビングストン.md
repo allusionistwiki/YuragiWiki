@@ -2,7 +2,7 @@
 title: "I_リビングストン"
 aliases: ["I・リビングストン"]
 world: "横断・普遍"
-system: "実世界参照・歴史・人物/現代系/現代文化"
+system: "実世界参照・歴史・人物/現代系/文学"
 units: 1
 quotes: 1
 sources: "allusion_entities/I_リビングストン"

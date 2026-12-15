@@ -1,7 +1,7 @@
 ---
 title: "Aの魔法陣"
 world: "現代系"
-system: "メタ・創作活動/メタ・コミュニティ/同人作品群"
+system: "メタ・創作活動/メタ・コミュニティ/百合ボーイズ"
 units: 1
 quotes: 1
 sources: "entities/Aの魔法陣"

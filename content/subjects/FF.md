@@ -1,7 +1,7 @@
 ---
 title: "FF"
 world: "横断・普遍"
-system: "実世界参照・ゲーム/現代系/RPG"
+system: "実世界参照・ゲーム/現代系/ファイナルファンタジー"
 units: 2
 quotes: 2
 sources: "allusion_entities/FF"

@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "メタ・創作活動/メタ・コミュニティ/創作断片"
+system: "メタ・創作活動/メタ・コミュニティ/炊飯器の歌"
 class: "韻文/ゆらぎ実況スレッド6/共通00"
 title: "Packaged"
 work: "Packaged"

@@ -1,7 +1,7 @@
 ---
 title: "PANGEON"
 world: "メタ・コミュニティ"
-system: "地理・場所/キュトス世界/カバチン"
+system: "地理・場所/キュトス世界/アレの霊廟"
 units: 1
 quotes: 1
 sources: "entities/PANGEON"

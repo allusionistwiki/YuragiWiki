@@ -2,7 +2,7 @@
 title: "FF6"
 aliases: ["魔列車"]
 world: "キュトス世界"
-system: "実世界参照・ゲーム/現代系/RPG"
+system: "実世界参照・ゲーム/現代系/ファイナルファンタジー"
 units: 1
 quotes: 3
 sources: "allusion_entities/FF6 entities/魔列車"
