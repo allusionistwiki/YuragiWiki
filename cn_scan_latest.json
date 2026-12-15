@@ -126,6 +126,5 @@
  ],
  "files_with_hits": 47,
  "method": "cn_gate._CN_STRICT + cp932 round-trip; frontmatter+quoted(nested)+fenced/inline code+html comments/tags+URL+[[wiki]]+md link targets stripped; JP_SHARED excluded",
- "scanned_at": "2026-12-15 16:05:39",
- "note": "类型leak cleared: strict 2 == baseline mojibake (YJ-T076/p3 𠀋, YJ-T169/p1 類); rare 141 == baseline"
+ "scanned_at": "2026-12-15 16:44:45"
 }
