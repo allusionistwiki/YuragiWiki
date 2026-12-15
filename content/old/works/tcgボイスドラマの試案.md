@@ -1,4 +1,7 @@
 ---
+tax_run: "20261205T1121_l1map"
+system: "メタ・創作活動/メタ・コミュニティ/TCG対戦戦略"
+class: "脚本/雑談スレッド3/共通00"
 title: "TCGボイスドラマの試案"
 work: "TCGボイスドラマの試案"
 author: "bothhands"

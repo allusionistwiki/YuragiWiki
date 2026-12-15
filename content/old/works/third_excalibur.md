@@ -1,8 +1,11 @@
 ---
+tax_run: "20261205T1121_l1map"
+system: "技・武具/キュトス世界/デモゴルグ"
+class: "設定資料/技能・戦闘設定/共通00"
 title: "THIRD EXCALIBUR"
 work: "THIRD EXCALIBUR"
 author: "言理の妖精語りて曰く、"
-type: "設定文"
+type: "設定資料"
 chains: 8
 run: 20261122T0533_l1works
 link_audit: "20261122T0533_l1works"
@@ -661,3 +664,7 @@ Disk3入れたら「ディスク4を」って・・・。
 **198** 言理の妖精語りて曰く、 2007-04-25T23:01:48+09:00 [#198](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T025/p2#post-198)
 
 もはや意味不明
+
+## 実世界参照 実体
+
+- 本作名と同一の対象名が実世界参照として解析されています: [[allusion_entities/THIRD EXCALIBUR|THIRD EXCALIBUR]]

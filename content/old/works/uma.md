@@ -1,8 +1,11 @@
 ---
+tax_run: "20261205T1121_l1map"
+system: "概念・思想/横断・普遍/存在論"
+class: "設定資料/世界観・概念設定/共通00"
 title: "UMA"
 work: "UMA"
 author: "言理の妖精語りて曰く、"
-type: "設定文"
+type: "設定資料"
 chains: 1
 run: 20261122T0533_l1works
 link_audit: "20261122T0533_l1works"
@@ -30,3 +33,7 @@ Unindentified Mythological Anormaly
 あまりに現実からかけ離れた現象一般に対してつけられ、
 
 相当する記述が神話に見つかった場合はMAと呼ばれ、そうでなかった場合はnMAと呼ばれる。
+
+## 実世界参照 実体
+
+- 本作名と同一の対象名が実世界参照として解析されています: [[allusion_entities/UMA|UMA]]

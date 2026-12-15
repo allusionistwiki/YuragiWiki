@@ -1,8 +1,11 @@
 ---
+tax_run: "20261205T1121_l1map"
+system: "物語・文学/キュトス世界/騎士と魔女"
+class: "韻文/歌曲・歌詞スレ/共通01"
 title: "騎士と魔女-Gold nine-"
 work: "騎士と魔女-Gold nine-"
 author: "言理の妖精語りて曰く、"
-type: "詩"
+type: "韻文"
 chains: 1
 run: 20261122T0533_l1works
 link_audit: "20261122T0533_l1works"

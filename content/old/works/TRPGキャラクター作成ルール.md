@@ -1,8 +1,11 @@
 ---
+tax_run: "20261205T1121_l1map"
+system: "メタ・創作活動/メタ・コミュニティ/日常の断片"
+class: "設定資料/TCG・ゲーム設定/ルール"
 title: "TRPGキャラクター作成ルール"
 work: "TRPGキャラクター作成ルール"
 author: "ザリス"
-type: "設定文"
+type: "設定資料"
 run: 20261122T2200_l1works
 link_audit: "P2全件実読判定→機械照合"
 ---
@@ -38,6 +41,6 @@ link_audit: "P2全件実読判定→機械照合"
 > 
 
 
-→ 投稿元: [[full/YJ-T109#post-162|YJ-T109:162]]
+→ 投稿元: [[full/YJ-T109/p2#post-162|YJ-T109:162]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。

@@ -1,8 +1,11 @@
 ---
+tax_run: "20261205T1121_l1map"
+system: "物語・文学/キュトス世界/ラクルラール派"
+class: "物語/単発/共通00"
 title: "Error Tales"
 work: "Error Tales"
 author: "(匿名)"
-type: "短編・小説"
+type: "物語"
 chains: 1
 run: 20261122T0533_l1works
 link_audit: "20261122T0533_l1works"

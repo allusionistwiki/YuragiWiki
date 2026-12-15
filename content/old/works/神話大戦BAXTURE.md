@@ -1,8 +1,11 @@
 ---
+tax_run: "20261205T1121_l1map"
+system: "劇中文献/キュトス世界/猫と魔神の文献群"
+class: "劇中作品文/神話の記述/g0"
 title: "神話大戦BAXTURE"
 work: "神話大戦BAXTURE"
 author: "(匿名)"
-type: "劇中作品"
+type: "劇中作品文"
 run: 20261122T2200_l1worksP3
 link_audit: "P2全件実読判定→機械照合"
 ---
@@ -31,6 +34,6 @@ link_audit: "P2全件実読判定→機械照合"
 
 > 　（オッド・カストス『神話大戦BAXTURE』）
 
-→ 投稿元: [[full/YJ-M2706511#post-139|YJ-M2706511:139]]
+→ 投稿元: [[full/YJ-M2706511/p2#post-139|YJ-M2706511:139]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。

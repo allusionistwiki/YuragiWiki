@@ -1,8 +1,11 @@
 ---
+tax_run: "20261205T1121_l1map"
+system: "世界観・宇宙論/キュトス世界/世界観設定"
+class: "設定資料/場所・地域設定/PUNGEON"
 title: "PUNGEON"
 work: "PUNGEON"
 author: "【PUNGEON THE DUNGEON】"
-type: "設定文"
+type: "設定資料"
 chains: 1
 run: 20261122T0533_l1works
 link_audit: "20261122T0533_l1works"

@@ -1,8 +1,11 @@
 ---
+tax_run: "20261205T1121_l1map"
+system: "物語・文学/現代系/墓参りと夜"
+class: "物語/企画リレー小説スレッド/共通01"
 title: "墓参りの決意（END）"
 work: "墓参りの決意（END）"
 author: "第1回8番(XI)"
-type: "小説"
+type: "物語"
 run: 20261122T2200_l1worksP3
 link_audit: "P2全件実読判定→機械照合"
 ---
@@ -38,6 +41,6 @@ link_audit: "P2全件実読判定→機械照合"
 > 
 
 
-→ 投稿元: [[full/YJ-T127#post-71|YJ-T127:71]]
+→ 投稿元: [[full/YJ-T127/p1#post-71|YJ-T127:71]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。

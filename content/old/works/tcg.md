@@ -1,8 +1,11 @@
 ---
+tax_run: "20261205T1121_l1map"
+system: "メタ・創作活動/メタ・コミュニティ/TCG対戦戦略"
+class: "メタ・議論/単発/g0"
 title: "TCG"
 work: "TCG"
 author: "からすとうさぎ"
-type: "販促文・宣伝文"
+type: "メタ・議論"
 chains: 1
 run: 20261122T0533_l1works
 link_audit: "20261122T0533_l1works"
@@ -30,3 +33,7 @@ http://d.hatena.ne.jp/Erlkonig/20081024/1224853540
 
 神話のスピンオフゲームです。
 参加者が募集されています。
+
+## 実世界参照 実体
+
+- 本作名と同一の対象名が実世界参照として解析されています: [[allusion_entities/TCG|TCG]]

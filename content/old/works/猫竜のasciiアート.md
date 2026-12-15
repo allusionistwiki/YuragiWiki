@@ -1,8 +1,12 @@
 ---
+tax_run: "20261205T1340_l1rcw"
+system: "メタ・創作活動/メタ・コミュニティ/月影の物語"
+class: "メタ・議論/雑談スレッド2/共通00"
+subtype: "随筆"
 title: "猫竜のASCIIアート"
 work: "猫竜のASCIIアート"
 author: "【学名アルセスカブリ】"
-type: "その他創作"
+type: "メタ・議論"
 chains: 1
 run: 20261122T0533_l1works
 link_audit: "20261122T0533_l1works"

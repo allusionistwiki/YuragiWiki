@@ -1,8 +1,11 @@
 ---
+tax_run: "20261205T1121_l1map"
+system: "メタ・創作活動/メタ・コミュニティ/TCG-C1"
+class: "メタ・議論/ニヴの怪発明/共通00"
 title: "TCG-C1開催告知"
 work: "TCG-C1開催告知"
 author: "かに"
-type: "販促文・宣伝文"
+type: "メタ・議論"
 chains: 1
 run: 20261122T0533_l1works
 link_audit: "20261122T0533_l1works"

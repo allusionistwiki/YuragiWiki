@@ -1,8 +1,11 @@
 ---
+tax_run: "20261205T1121_l1map"
+system: "生活・文化/キュトス世界/伝承記録"
+class: "設定資料/雑設定/共通00"
 title: "yarranayka"
 work: "yarranayka"
 author: "言理の妖精語りて曰く、"
-type: "設定文"
+type: "設定資料"
 chains: 1
 run: 20261122T0533_l1works
 link_audit: "20261122T0533_l1works"

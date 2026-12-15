@@ -1,8 +1,11 @@
 ---
+tax_run: "20261205T1121_l1map"
+system: "物語・文学/キュトス世界/ラクルラール派"
+class: "劇中作品文/ポニーにならいて/共通00"
 title: "PTA聖都カバチン大司教の聖戦"
 work: "PTA聖都カバチン大司教の聖戦"
 author: "模倣者エンピツ"
-type: "劇中作品文(TCGカード・劇中ゲーム・劇中書物等の文面)"
+type: "劇中作品文"
 chains: 1
 run: 20261120T0902_l1works
 link_audit: "20261120T0902_l1works"

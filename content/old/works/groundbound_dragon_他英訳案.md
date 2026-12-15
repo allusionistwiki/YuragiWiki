@@ -1,8 +1,12 @@
 ---
+tax_run: "20261205T1340_l1rcw"
+system: "メタ・創作活動/メタ・コミュニティ/物語断片"
+class: "メタ・議論/罠トルソー/共通00"
+subtype: "システム考察"
 title: "Groundbound Dragon 他英訳案"
 work: "Groundbound Dragon 他英訳案"
 author: "niv"
-type: "その他創作"
+type: "メタ・議論"
 chains: 1
 run: 20261122T0533_l1works
 link_audit: "20261122T0533_l1works"
