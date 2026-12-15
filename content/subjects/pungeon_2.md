@@ -2,7 +2,7 @@
 title: "pungeon"
 aliases: ["PUNGEON"]
 world: "横断・普遍"
-system: "世界観・宇宙論/キュトス世界/キュトス"
+system: "世界観・宇宙論/キュトス世界/世界観設定"
 units: 5
 quotes: 6
 sources: "works/pungeon"

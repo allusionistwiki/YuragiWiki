@@ -2,7 +2,7 @@
 title: "プランh"
 aliases: ["プランH"]
 world: "横断・普遍"
-system: "メタ・創作活動/メタ・コミュニティ/怪発明企画"
+system: "メタ・創作活動/メタ・コミュニティ/ニヴの怪発明"
 units: 1
 quotes: 1
 sources: "works/プランh"

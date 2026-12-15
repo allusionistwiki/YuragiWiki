@@ -2,7 +2,7 @@
 title: "aマホ"
 aliases: ["Aマホ"]
 world: "横断・普遍"
-system: "メタ・創作活動/メタ・コミュニティ/創作の記録"
+system: "メタ・創作活動/メタ・コミュニティ/創作文"
 units: 9
 quotes: 13
 sources: "works/aマホ"

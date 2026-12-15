@@ -2,7 +2,7 @@
 title: "ザ_ワールドusbメモリ"
 aliases: ["ザ・ワールドUSBメモリ"]
 world: "横断・普遍"
-system: "物語・文学/現代系/ゆらぎ市物語"
+system: "メタ・創作活動/メタ・コミュニティ/シナリオ"
 units: 1
 quotes: 1
 sources: "works/ザ_ワールドusbメモリ"

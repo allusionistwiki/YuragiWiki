@@ -2,7 +2,7 @@
 title: "イドsim"
 aliases: ["イドSIM"]
 world: "横断・普遍"
-system: "物品・道具/キュトス世界/アミラージュ"
+system: "物品・道具/キュトス世界/聖剣"
 units: 1
 quotes: 1
 sources: "works/イドsim"

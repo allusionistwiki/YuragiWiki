@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "メタ・創作活動/メタ・コミュニティ/不条理なる理論"
+system: "メタ・創作活動/メタ・コミュニティ/法楽と雑記"
 class: "韻文/歌曲・歌詞スレ/共通01"
 title: "法楽の廻廊-Silver six-"
 work: "法楽の廻廊-Silver six-"

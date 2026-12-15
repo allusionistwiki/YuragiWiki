@@ -2,7 +2,7 @@
 title: "t_a_f"
 aliases: ["T・A・F"]
 world: "横断・普遍"
-system: "現象・出来事/メタ・コミュニティ/虚構戦記"
+system: "現象・出来事/現代系/きゆら"
 units: 1
 quotes: 1
 sources: "works/t_a_f"

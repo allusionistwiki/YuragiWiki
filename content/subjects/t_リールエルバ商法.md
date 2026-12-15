@@ -2,7 +2,7 @@
 title: "t_リールエルバ商法"
 aliases: ["T・リールエルバ商法"]
 world: "横断・普遍"
-system: "生活・文化/キュトス世界/キュトス71姉妹"
+system: "生活・文化/キュトス世界/民俗風俗"
 units: 1
 quotes: 1
 sources: "works/t_リールエルバ商法"

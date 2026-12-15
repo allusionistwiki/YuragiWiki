@@ -2,7 +2,7 @@
 title: "ray_緋叉女"
 aliases: ["Ray＠緋叉女"]
 world: "横断・普遍"
-system: "メタ・創作活動/メタ・コミュニティ/同人創作構想集"
+system: "メタ・創作活動/メタ・コミュニティ/創作文"
 units: 1
 quotes: 1
 sources: "works/ray_緋叉女"

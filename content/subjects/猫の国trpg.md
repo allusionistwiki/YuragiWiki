@@ -2,7 +2,7 @@
 title: "猫の国trpg"
 aliases: ["猫の国TRPG"]
 world: "横断・普遍"
-system: "メタ・創作活動/メタ・コミュニティ/猫と犬"
+system: "メタ・創作活動/メタ・コミュニティ/最果ての物語"
 units: 1
 quotes: 1
 sources: "works/猫の国trpg"

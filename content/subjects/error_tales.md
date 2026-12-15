@@ -2,7 +2,7 @@
 title: "error_tales"
 aliases: ["Error Tales"]
 world: "横断・普遍"
-system: "メタ・創作活動/メタ・コミュニティ/セルラテリス"
+system: "物語・文学/キュトス世界/ラクルラール派"
 units: 1
 quotes: 1
 sources: "works/error_tales"

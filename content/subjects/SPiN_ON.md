@@ -2,7 +2,7 @@
 title: "SPiN_ON"
 aliases: ["SPiN／ON"]
 world: "メタ・コミュニティ"
-system: "メタ・創作活動/メタ・コミュニティ/同人創作"
+system: "メタ・創作活動/メタ・コミュニティ/ヒギンズ教授"
 units: 2
 quotes: 2
 sources: "entities/SPiN_ON"

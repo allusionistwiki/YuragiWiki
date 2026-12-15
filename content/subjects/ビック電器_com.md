@@ -2,7 +2,7 @@
 title: "ビック電器_com"
 aliases: ["ビック電器.com"]
 world: "横断・普遍"
-system: "メタ・創作活動/メタ・コミュニティ/ビークレット"
+system: "メタ・創作活動/メタ・コミュニティ/ネギ兵器と実在否定"
 units: 1
 quotes: 2
 sources: "works/ビック電器_com"

@@ -3,7 +3,7 @@ title: "NOVELA"
 run: publish
 type: "芸能"
 class: "芸能/芸能/共通00"
-system: "実世界参照・芸能/現代系/アニメ・映画作品"
+system: "実世界参照・芸能/現代系/映像技術・その他"
 ---
 
 # NOVELA（実世界参照 実体）

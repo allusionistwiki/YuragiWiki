@@ -2,7 +2,7 @@
 title: "ゴッツgx"
 aliases: ["ゴッツＧＸ"]
 world: "横断・普遍"
-system: "メタ・創作活動/メタ・コミュニティ/異世界群像"
+system: "人物/キュトス世界/シャ"
 units: 1
 quotes: 2
 sources: "works/ゴッツgx"

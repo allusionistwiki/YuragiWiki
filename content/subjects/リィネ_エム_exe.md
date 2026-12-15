@@ -2,7 +2,7 @@
 title: "リィネ_エム_exe"
 aliases: ["リィネ・エム.exe"]
 world: "横断・普遍"
-system: "魔術・科学の仕組み/キュトス世界/写心術"
+system: "魔術・科学の仕組み/言語魔術世界/言霊魔術"
 units: 1
 quotes: 1
 sources: "works/リィネ_エム_exe"

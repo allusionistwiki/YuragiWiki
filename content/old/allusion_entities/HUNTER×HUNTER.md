@@ -3,7 +3,7 @@ title: "HUNTER×HUNTER"
 run: publish
 type: "文学"
 class: "文学/文学/共通00"
-system: "実世界参照・文学/現代系/80年代SF"
+system: "実世界参照・文学/現代系/週刊少年ジャンプ"
 ---
 
 # HUNTER×HUNTER（実世界参照 実体）

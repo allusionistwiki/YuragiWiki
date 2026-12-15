@@ -2,7 +2,7 @@
 title: "vrきゆら学園"
 aliases: ["VRきゆら学園"]
 world: "横断・普遍"
-system: "組織・勢力/キュトス世界/グリム"
+system: "組織・勢力/キュトス世界/魔導国家ヘクセン"
 units: 1
 quotes: 1
 sources: "works/vrきゆら学園"

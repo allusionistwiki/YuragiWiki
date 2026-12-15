@@ -2,7 +2,7 @@
 title: "コロンのハコnews"
 aliases: ["コロンのハコNEWS"]
 world: "横断・普遍"
-system: "メタ・創作活動/メタ・コミュニティ/異世界群像"
+system: "メタ・創作活動/メタ・コミュニティ/世界観構築"
 units: 1
 quotes: 1
 sources: "works/コロンのハコnews"

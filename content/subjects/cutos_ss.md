@@ -2,7 +2,7 @@
 title: "cutos_ss"
 aliases: ["CUTOS ss"]
 world: "横断・普遍"
-system: "魔術・科学の仕組み/キュトス世界/融血呪"
+system: "魔術・科学の仕組み/キュトス世界/科学法則"
 units: 1
 quotes: 1
 sources: "works/cutos_ss"

@@ -2,7 +2,7 @@
 title: "プランa"
 aliases: ["プランA"]
 world: "横断・普遍"
-system: "メタ・創作活動/メタ・コミュニティ/怪発明企画"
+system: "メタ・創作活動/メタ・コミュニティ/ニヴの怪発明"
 units: 3
 quotes: 5
 sources: "works/プランa"

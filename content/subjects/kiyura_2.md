@@ -2,7 +2,7 @@
 title: "kiyura"
 aliases: ["KIYURA"]
 world: "横断・普遍"
-system: "概念・思想/メタ・コミュニティ/外汚物"
+system: "メタ・創作活動/メタ・コミュニティ/魔法少女"
 units: 1
 quotes: 2
 sources: "works/kiyura"
