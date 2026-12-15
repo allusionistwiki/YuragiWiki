@@ -1,0 +1,27 @@
+{
+ "ts": "2026-12-15 11:27",
+ "type": "cron_audit",
+ "strata": "ok (health.json: swift-1.5-iq3_xxs loaded, /v1/models 応答=auth-required 正常)",
+ "jobs_running_processes_json": 0,
+ "jobs_note": "awiki2 processes.json 0（全 profile: allusionist-wiki=1 は L2 監査レーンのみ）。chain live は台帳側で確認: ovf_verdict_v103_tick17a-d 10:01-10:25、v29_repair_verdict.json 11:18 書込（audit 実行中も進行）、gate_ledger tick_0930 absorb 完走 GATE_CLEAN 3045 葉記録。PID19520 absorb は tick0930 で完結済み。job 停滞なし。",
+ "cn_scan": {
+  "scanned": 34056,
+  "strict_hits": 0,
+  "files_with_hits": 0,
+  "note": "canonical yuragi_cn_scan.py（Unihan kSimplifiedVariant − JP_SHARED 蹰含む）→ 0 hits、cn_scan_latest 更新(11:19)。cn_gate.find_cn クロスチェック: strict 2 = 𠀋(full/YJ-T076/p3.md L809)/類(full/YJ-T169/p1.md L670)、両者 raw 原文逐語の mojibake 確認（076 structured.jsonl post272『勇者は全長２０𠀋…』・169 原文 p670 置換文字列）。生成物の CN 混入でなく措置不要。09:22 scan の strict2 と同一。"
+ },
+ "site": {
+  "head": "50f40fdf0",
+  "sync": "main=origin (0 ahead/behind)",
+  "dirty": 0,
+  "note": "content 34,056 md。HEAD=tick15 stub converge GATE_CLEAN 3014 葉(v118 chain 09:10)。本 audit commit で証跡 0 化。"
+ },
+ "work": {
+  "head": "2a5015b9b",
+  "sync": "main=origin (0 ahead/behind)",
+  "dirty": 34,
+  "note": "dirty 34 = tick17 ovf verdict 4 件(10:01-10:25 生成) + v29 移設/repair レーン live(leaf_relocate/stub/system_* 書換、v29_repair_verdict 11:18)。稼働中の証跡で chain 側次 tick コミット想定、停滞でなく。"
+ },
+ "anomaly": "NONE-MAJOR: CN strict 0（cn_gate 2 hit は raw 逐語 mojibake と裁定）・site sync clean・work dirty は live レーン証跡・Strata ok・chain 進行確認（11:18 書込）。",
+ "chain_requeue": "不要（tick17→v29 レーン live、次 tick で chain 側コミット想定。監視残: v29 repair 完走と GATE_CLEAN 更新）。"
+}
