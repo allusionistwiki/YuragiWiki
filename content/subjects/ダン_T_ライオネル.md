@@ -2,7 +2,7 @@
 title: "ダン_T_ライオネル"
 aliases: ["ダン・T・ライオネル"]
 world: "横断・普遍"
-system: "実世界参照・歴史・人物/現代系/実在の著名人"
+system: "実世界参照・歴史・人物/現代系/その他人物"
 units: 1
 quotes: 1
 sources: "allusion_entities/ダン_T_ライオネル"

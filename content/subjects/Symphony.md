@@ -2,7 +2,7 @@
 title: "Symphony"
 aliases: ["ネオ・ポニイズム"]
 world: "横断・普遍"
-system: "実世界参照・芸能/現代系/音楽用語・理論"
+system: "実世界参照・芸能/現代系/アニメ・音楽"
 units: 1
 quotes: 2
 sources: "allusion_entities/Symphony allusion_entities/ネオ_ポニイズム"

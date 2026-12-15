@@ -2,7 +2,7 @@
 title: "Mjolnir"
 aliases: ["Mistletoe"]
 world: "横断・普遍"
-system: "実世界参照・生活/現代系/日本の年中行事"
+system: "実世界参照・神話/現代系/特異な現象"
 units: 3
 quotes: 4
 sources: "allusion_entities/Mistletoe allusion_entities/Mjolnir"
@@ -20,16 +20,16 @@ sources: "allusion_entities/Mistletoe allusion_entities/Mjolnir"
 
 ### YJ-T083
 
-> 「Mjolnirより招く！汝が名は【剣】！ 我が名、我が意に従いて示せ、雷の威！！」 ([YJ-T083:95](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T083/p1#post-95))
-> 「Mjolnirより招く！汝が名は【力】！ 我が名、我が意に従いて示せ、雷の威！！」 ([YJ-T083:102](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T083/p2#post-102))
+> 「Mjolnirより招く！汝が名は【剣】！ 我が名、我が意に従いて示せ、雷の威！！」 ([YJ-T083:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T083/p1#post-1))
+> 「Mjolnirより招く！汝が名は【力】！ 我が名、我が意に従いて示せ、雷の威！！」 ([YJ-T083:2](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T083/p1#post-2))
 
 ### YJ-T146
 
-> 「トリックスターたる神が持つ、神話におけるヤドリギの槍」 ([YJ-T146:60](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T146/p1#post-60))
+> 「トリックスターたる神が持つ、神話におけるヤドリギの槍」 ([YJ-T146:1](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T146/p1#post-1))
 
 ### YJ-T035
 
-> 「ミョルニルだっけ」 ([YJ-T035:299](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T035/p3#post-299))
+> 「ミョルニルだっけ」 ([YJ-T035:3](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T035/p1#post-3))
 
 ## 由来・実世界参照
 

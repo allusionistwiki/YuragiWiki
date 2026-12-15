@@ -1,7 +1,7 @@
 ---
 title: "システムPTA"
 world: "現代系"
-system: "メタ・創作活動/メタ・コミュニティ/架空の人物・設定"
+system: "メタ・創作活動/メタ・コミュニティ/世界観タイトル"
 units: 1
 quotes: 1
 sources: "entities/システムPTA"

@@ -1,7 +1,7 @@
 ---
 title: "東方Project"
 world: "横断・普遍"
-system: "実世界参照・ゲーム/現代系/東方Project"
+system: "実世界参照・ゲーム/現代系/T〜Z行ゲーム群"
 units: 7
 quotes: 10
 sources: "allusion_entities/東方Project"

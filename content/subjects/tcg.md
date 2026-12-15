@@ -2,7 +2,7 @@
 title: "TCG"
 aliases: ["Trading Card Game (TCG)", "TCGC1", "アルター・テオゴニア", "アルター・テオゴニア・エンジン"]
 world: "メタ・コミュニティ"
-system: "実世界参照・ゲーム/現代系/T〜Z行ゲーム群"
+system: "実世界参照・ゲーム/現代系/カードゲーム"
 units: 18
 quotes: 32
 sources: "allusion_entities/TCG allusion_entities/Trading Card Game (TCG) entities/TCG entities/TCGC1 entities/アルター_テオゴニア works/アルター_テオゴニア works/アルター_テオゴニア_エンジン"

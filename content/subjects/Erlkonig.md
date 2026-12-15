@@ -1,7 +1,7 @@
 ---
 title: "Erlkonig"
 world: "横断・普遍"
-system: "実世界参照・文学/現代系/異世界とSFの系譜"
+system: "実世界参照・文学/現代系/80年代SF"
 units: 1
 quotes: 1
 sources: "allusion_entities/Erlkonig"

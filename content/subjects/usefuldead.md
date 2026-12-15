@@ -1,7 +1,7 @@
 ---
 title: "usefuldead"
 world: "横断・普遍"
-system: "物語・文学/キュトス世界/肉粘土ヴァルケイン"
+system: "物語・文学/キュトス世界/アルセスとキュトス"
 units: 1
 quotes: 1
 sources: "works/usefuldead"
