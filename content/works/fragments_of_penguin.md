@@ -58,7 +58,7 @@ link_audit: "20261122T0533_l1works"
 
 **321** 言理の妖精語りて曰く、 2007-02-28T19:35:29+09:00 [#321](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T051/p4#post-321)
 
-ペンギンさんちの侶辰舛磴
+ペンギンさんちの�徯侶辰舛磴�
 
 **322** 言理の妖精語りて曰く、 2007-02-28T19:41:31+09:00 [#322](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T051/p4#post-322)
 

@@ -1,53 +1,58 @@
 {
  "scanned_files": 49476,
- "cn_total": 328,
- "cn_strict_total": 9,
- "non_jis_rare_total": 319,
+ "cn_total": 529,
+ "cn_strict_total": 14,
+ "non_jis_rare_total": 515,
  "char_counts": {
+  "鄴": 1,
+  "别": 3,
+  "�": 311,
+  "处": 1,
+  "鄱": 1,
+  "捥": 7,
   "嶰": 24,
-  "�": 181,
-  "捥": 4,
-  "哪": 3,
-  "吒": 3,
+  "哪": 5,
+  "吒": 5,
   "唫": 2,
-  "🍆": 2,
-  "睪": 7,
-  "祅": 2,
-  "螕": 14,
-  "ㇲ": 9,
-  "瀆": 2,
-  "孁": 7,
-  "鱓": 2,
-  "俱": 2,
-  "搔": 2,
-  "剝": 2,
-  "徯": 4,
-  "ゔ": 10,
+  "🍆": 3,
+  "睪": 12,
+  "祅": 3,
+  "螕": 23,
+  "ㇲ": 14,
+  "瀆": 3,
+  "孁": 10,
+  "鱓": 3,
+  "俱": 3,
+  "搔": 3,
+  "剝": 3,
+  "徯": 5,
+  "变": 1,
+  "ゔ": 16,
   "𠀋": 1,
-  "ㄈ": 2,
-  "ㄌ": 2,
-  "ㄘ": 2,
-  "ㄑ": 2,
-  "ㄥ": 2,
-  "ㄦ": 4,
-  "ㄜ": 2,
-  "蹰": 2,
-  "駃": 3,
-  "騠": 3,
+  "ㄈ": 3,
+  "ㄌ": 3,
+  "ㄘ": 3,
+  "ㄑ": 3,
+  "ㄥ": 3,
+  "ㄦ": 6,
+  "ㄜ": 3,
+  "蹰": 3,
+  "駃": 4,
+  "騠": 4,
   "蠊": 1,
-  "輭": 2,
-  "類": 2,
-  "唎": 2,
+  "輭": 3,
+  "類": 3,
+  "唎": 3,
   "漚": 1,
   "护": 1,
   "說": 1,
   "赖": 1,
-  "质": 2,
-  "纪": 1,
-  "华": 1,
-  "锅": 1,
-  "纤": 1,
-  "压": 1,
+  "质": 4,
+  "纪": 2,
+  "华": 2,
+  "锅": 2,
+  "纤": 2,
+  "压": 2,
   "绍": 1,
   "纳": 1,
   "场": 1
@@ -62,6 +67,10 @@
    "hits": 11
   },
   {
+   "file": "works\\言理の妖精語りて曰く_2.md",
+   "hits": 11
+  },
+  {
    "file": "flicker\\YJ-Ftimetide.md",
    "hits": 10
   },
@@ -71,6 +80,10 @@
   },
   {
    "file": "old\\works\\無題_言理の妖精語りて曰く_2.md",
+   "hits": 10
+  },
+  {
+   "file": "works\\無題_言理の妖精語りて曰く_2.md",
    "hits": 10
   },
   {
@@ -90,7 +103,15 @@
    "hits": 8
   },
   {
+   "file": "works\\ガンディスシャニティアの最高神螕神と網鋼螕の巡礼路.md",
+   "hits": 8
+  },
+  {
    "file": "old\\works\\キ神郷2.md",
+   "hits": 6
+  },
+  {
+   "file": "works\\キ神郷2.md",
    "hits": 6
   },
   {
@@ -102,39 +123,23 @@
    "hits": 5
   },
   {
+   "file": "works\\猫の国とクリスタル合衆国.md",
+   "hits": 5
+  },
+  {
+   "file": "works\\角_羊_釆_睪.md",
+   "hits": 5
+  },
+  {
    "file": "flicker\\YJ-Ferlkonig.md",
    "hits": 4
   },
   {
    "file": "full\\YJ-T017\\p3.md",
    "hits": 4
-  },
-  {
-   "file": "full\\YJ-T081\\p6.md",
-   "hits": 4
-  },
-  {
-   "file": "full\\YJ-T169\\p1.md",
-   "hits": 4
-  },
-  {
-   "file": "old\\works\\フィリスとナタク.md",
-   "hits": 4
-  },
-  {
-   "file": "full\\YJ-T010\\p1.md",
-   "hits": 3
-  },
-  {
-   "file": "full\\YJ-T051\\p4.md",
-   "hits": 3
-  },
-  {
-   "file": "old\\works\\fragments_of_penguin.md",
-   "hits": 3
   }
  ],
- "files_with_hits": 184,
+ "files_with_hits": 334,
  "method": "cn_gate._CN_STRICT + cp932 round-trip; frontmatter+quoted(nested)+fenced/inline code+html comments/tags+URL+[[wiki]]+md link targets stripped; JP_SHARED excluded",
- "scanned_at": "2026-12-16 06:55:42"
+ "scanned_at": "2026-12-16 07:29:39"
 }
