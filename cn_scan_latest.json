@@ -1,78 +1,51 @@
 {
- "scanned_files": 49405,
- "cn_total": 6807,
- "cn_strict_total": 6464,
- "non_jis_rare_total": 343,
+ "scanned_files": 34148,
+ "cn_total": 143,
+ "cn_strict_total": 2,
+ "non_jis_rare_total": 141,
  "char_counts": {
-  "鄴": 1,
-  "别": 3,
-  "种": 3,
-  "�": 183,
-  "处": 1,
-  "鄱": 3,
-  "捥": 5,
-  "类": 6447,
   "嶰": 24,
-  "哪": 5,
-  "吒": 5,
+  "�": 53,
+  "捥": 2,
+  "哪": 3,
+  "吒": 3,
   "唫": 2,
-  "🍆": 2,
-  "睪": 9,
-  "祅": 2,
-  "螕": 14,
-  "ㇲ": 9,
-  "瀆": 2,
-  "孁": 9,
-  "鱓": 2,
-  "俱": 2,
-  "搔": 2,
-  "剝": 2,
-  "徯": 4,
-  "变": 2,
-  "ゔ": 10,
+  "🍆": 1,
+  "睪": 4,
+  "祅": 1,
+  "螕": 5,
+  "ㇲ": 4,
+  "瀆": 1,
+  "孁": 6,
+  "鱓": 1,
+  "俱": 1,
+  "搔": 1,
+  "剝": 1,
+  "徯": 3,
+  "ゔ": 4,
   "𠀋": 1,
-  "ㄈ": 2,
-  "ㄌ": 2,
-  "ㄘ": 2,
-  "ㄑ": 2,
-  "ㄥ": 2,
-  "ㄦ": 4,
-  "ㄜ": 2,
-  "蹰": 2,
-  "駃": 3,
-  "騠": 3,
+  "ㄈ": 1,
+  "ㄌ": 1,
+  "ㄘ": 1,
+  "ㄑ": 1,
+  "ㄥ": 1,
+  "ㄦ": 2,
+  "ㄜ": 1,
+  "蹰": 1,
+  "駃": 2,
+  "騠": 2,
   "蠊": 1,
-  "輭": 2,
-  "類": 2,
-  "唎": 2,
+  "輭": 1,
+  "類": 1,
+  "唎": 1,
   "漚": 1,
   "゙": 2,
-  "护": 1,
-  "說": 1,
-  "赖": 1,
-  "战": 2,
-  "质": 2,
-  "纪": 1,
-  "华": 1,
-  "锅": 1,
-  "记": 1,
-  "显": 1,
-  "纤": 1,
-  "维": 1,
-  "压": 1,
-  "绍": 1,
-  "观": 1,
-  "纳": 1,
-  "场": 1
+  "鄱": 2
  },
  "top_files": [
   {
    "file": "flicker\\YJ-Fruna_way.md",
    "hits": 25
-  },
-  {
-   "file": "works\\言理の妖精語りて曰く_2.md",
-   "hits": 12
   },
   {
    "file": "flicker\\YJ-Ftimetide.md",
@@ -83,15 +56,7 @@
    "hits": 10
   },
   {
-   "file": "works\\無題_言理の妖精語りて曰く_2.md",
-   "hits": 10
-  },
-  {
    "file": "flicker\\YJ-Frakujitu.md",
-   "hits": 9
-  },
-  {
-   "file": "works\\ガンディスシャニティアの最高神螕神と網鋼螕の巡礼路.md",
    "hits": 9
   },
   {
@@ -103,32 +68,8 @@
    "hits": 8
   },
   {
-   "file": "works\\キ神郷2.md",
-   "hits": 7
-  },
-  {
    "file": "subjects\\index.md",
    "hits": 6
-  },
-  {
-   "file": "works\\猫の国とクリスタル合衆国.md",
-   "hits": 6
-  },
-  {
-   "file": "works\\角_羊_釆_睪.md",
-   "hits": 6
-  },
-  {
-   "file": "works\\ゆらぎ.md",
-   "hits": 5
-  },
-  {
-   "file": "works\\フィリスとナタク.md",
-   "hits": 5
-  },
-  {
-   "file": "works\\偶然の三女神.md",
-   "hits": 5
   },
   {
    "file": "flicker\\YJ-Ferlkonig.md",
@@ -145,9 +86,46 @@
   {
    "file": "full\\YJ-T169\\p1.md",
    "hits": 4
+  },
+  {
+   "file": "full\\YJ-T010\\p1.md",
+   "hits": 3
+  },
+  {
+   "file": "full\\YJ-T051\\p4.md",
+   "hits": 3
+  },
+  {
+   "file": "flicker\\YJ-Fbelive.md",
+   "hits": 2
+  },
+  {
+   "file": "full\\YJ-T001\\p5.md",
+   "hits": 2
+  },
+  {
+   "file": "full\\YJ-T015\\p2.md",
+   "hits": 2
+  },
+  {
+   "file": "full\\YJ-T016\\p2.md",
+   "hits": 2
+  },
+  {
+   "file": "full\\YJ-T022\\p4.md",
+   "hits": 2
+  },
+  {
+   "file": "full\\YJ-T025\\p4.md",
+   "hits": 2
+  },
+  {
+   "file": "full\\YJ-T026\\p5.md",
+   "hits": 2
   }
  ],
- "files_with_hits": 6513,
+ "files_with_hits": 47,
  "method": "cn_gate._CN_STRICT + cp932 round-trip; frontmatter+quoted(nested)+fenced/inline code+html comments/tags+URL+[[wiki]]+md link targets stripped; JP_SHARED excluded",
- "scanned_at": "2026-12-15 14:37:35"
+ "scanned_at": "2026-12-15 16:05:39",
+ "note": "类型leak cleared: strict 2 == baseline mojibake (YJ-T076/p3 𠀋, YJ-T169/p1 類); rare 141 == baseline"
 }
