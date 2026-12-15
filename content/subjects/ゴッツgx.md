@@ -2,7 +2,7 @@
 title: "ゴッツgx"
 aliases: ["ゴッツＧＸ"]
 world: "横断・普遍"
-system: "人物/キュトス世界/シャ"
+system: "人物/キュトス世界/傭兵"
 units: 1
 quotes: 2
 sources: "works/ゴッツgx"

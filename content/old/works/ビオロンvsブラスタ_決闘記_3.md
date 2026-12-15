@@ -7,8 +7,8 @@ work: "ビオロンVSブラスタ 決闘記"
 author: "第二十二試合：ビオロンＶＳブラスタ4"
 type: "物語"
 chains: 1
-run: 20261121T0743_l1works
-link_audit: "20261121T0743_l1works"
+run: 20261122T0533_l1works
+link_audit: "20261122T0533_l1works"
 ---
 
 # ビオロンVSブラスタ 決闘記

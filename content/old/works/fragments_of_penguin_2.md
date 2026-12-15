@@ -7,8 +7,8 @@ work: "Fragments of Penguin"
 author: "雨が降っていた"
 type: "韻文"
 chains: 1
-run: 20261121T0743_l1works
-link_audit: "20261121T0743_l1works"
+run: 20261122T0533_l1works
+link_audit: "20261122T0533_l1works"
 ---
 
 # Fragments of Penguin

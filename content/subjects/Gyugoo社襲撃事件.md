@@ -2,7 +2,7 @@
 title: "Gyugoo社襲撃事件"
 aliases: ["Gyugoo航空ドック", "航空ドック", "Gyugoo航空ドックの戦闘", "Gyugoo航空ドックの襲撃"]
 world: "メタ・コミュニティ"
-system: "物語・文学/キュトス世界/アグメレミル"
+system: "現象・出来事/キュトス世界/10月の擾乱"
 units: 1
 quotes: 4
 sources: "entities/Gyugoo社襲撃事件 entities/Gyugoo航空ドック entities/航空ドック works/Gyugoo航空ドックの戦闘 works/Gyugoo航空ドックの襲撃"

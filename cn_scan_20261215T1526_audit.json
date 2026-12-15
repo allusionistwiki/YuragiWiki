@@ -1,0 +1,22 @@
+{
+ "scanned_at": "2026-12-15 15:26:21",
+ "scanned_files": 34148,
+ "cn_strict_total": 2,
+ "files_with_hits": 2,
+ "char_counts": {
+  "𠀋": 1,
+  "類": 1
+ },
+ "top_files": [
+  [
+   "full\\YJ-T076\\p3.md",
+   1
+  ],
+  [
+   "full\\YJ-T169\\p1.md",
+   1
+  ]
+ ],
+ "decode_errors": [],
+ "method": "cn_gate.find_cn(allow_in_quotes) on site content worktree; 的/了/叶/马/乌/风/飞/书/东/车 excluded per cron"
+}

@@ -7,8 +7,8 @@ work: "ヴィゼルフォンスVS沼女"
 author: "第二十三試合:ヴィゼルフォンスVS沼女1"
 type: "物語"
 chains: 1
-run: 20261121T0743_l1works
-link_audit: "20261121T0743_l1works"
+run: 20261122T0533_l1works
+link_audit: "20261122T0533_l1works"
 ---
 
 # ヴィゼルフォンスVS沼女

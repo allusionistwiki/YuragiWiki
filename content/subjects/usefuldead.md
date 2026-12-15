@@ -1,7 +1,7 @@
 ---
 title: "usefuldead"
 world: "横断・普遍"
-system: "物語・文学/キュトス世界/愛と日常の断片"
+system: "物語・文学/キュトス世界/アルセスとキュトス"
 units: 1
 quotes: 1
 sources: "works/usefuldead"

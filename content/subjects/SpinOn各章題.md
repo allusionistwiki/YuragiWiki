@@ -2,7 +2,7 @@
 title: "SpinOn各章題"
 aliases: ["Spin On"]
 world: "横断・普遍"
-system: "物語・文学/キュトス世界/魍魎魔類抄"
+system: "物語・文学/キュトス世界/アグメレミル"
 units: 1
 quotes: 1
 sources: "works/SpinOn各章題 works/spin_on"
@@ -12,7 +12,11 @@ sources: "works/SpinOn各章題 works/spin_on"
 
 ## 定義
 
-（作者: 言理の妖精語りて曰く、 ／ 類型: 設定文 ／ 出典: [YJ-T031:89](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/031_『猫の国』スレッド/p0062-0125.md)）
+（作者: 言理の妖精語りて曰く、 ／ 類型: 劇中作品文(TCGカード・劇中ゲーム・劇中書物等の文面) ／ 収録群: 1）
+枚数はばら撒かれ事件の時よりもさらに増えていた。紛失した一枚は新たに描き下ろされ、
+くんずほぐれつ戦記絵巻はさらなる成長を遂げていた。しかも絵の合間合間には
+これまた直視し辛いポエム調＋文語調まじりの文章が。そして、
+【表紙】にあたるらしい一枚にはタイトルが付されていた……。
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）
 

@@ -1,7 +1,7 @@
 ---
 title: "trsgr"
 world: "メタ・コミュニティ"
-system: "人物/言語魔術世界/ねじれた魔女"
+system: "人物/言語魔術世界/言理の妖精"
 units: 2
 quotes: 3
 sources: "entities/trsgr"

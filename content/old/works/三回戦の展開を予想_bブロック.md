@@ -8,8 +8,8 @@ work: "三回戦の展開を予想：Ｂブロック"
 author: "《三回戦の展開を予想：Ｂブロック》"
 type: "メタ・議論"
 chains: 1
-run: 20261121T0743_l1works
-link_audit: "20261121T0743_l1works"
+run: 20261122T0533_l1works
+link_audit: "20261122T0533_l1works"
 ---
 
 # 三回戦の展開を予想：Ｂブロック

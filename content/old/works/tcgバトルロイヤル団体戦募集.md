@@ -7,8 +7,8 @@ work: "TCGバトルロイヤル団体戦募集"
 author: "Ｃｏ"
 type: "メタ・議論"
 chains: 1
-run: 20261121T0743_l1works
-link_audit: "20261121T0743_l1works"
+run: 20261122T0533_l1works
+link_audit: "20261122T0533_l1works"
 ---
 
 # TCGバトルロイヤル団体戦募集
