@@ -1,6 +1,5 @@
 ---
-title: "packaged"
-aliases: ["Packaged"]
+title: "Packaged"
 world: "横断・普遍"
 system: "実世界参照・芸能/現代系/アニメ・音楽"
 units: 1
@@ -8,7 +7,7 @@ quotes: 2
 sources: "allusion_entities/Packaged works/packaged"
 ---
 
-# packaged
+# Packaged
 
 ## 定義
 

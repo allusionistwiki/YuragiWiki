@@ -2,7 +2,7 @@
 title: "K"
 aliases: ["K-219", "少女神きゆら", "紀ゆらぎ使い", "紀揺らぎ使い", "少女魔法きゆら"]
 world: "現代系"
-system: "実世界参照・芸能/現代系/映像技術・その他"
+system: "実世界参照・芸能/現代系/実在芸能作品群"
 units: 2
 quotes: 4
 sources: "allusion_entities/K-219 entities/少女神きゆら entities/紀ゆらぎ使い entities/紀揺らぎ使い works/少女神きゆら works/少女魔法きゆら works/紀ゆらぎ使い"

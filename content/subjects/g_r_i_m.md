@@ -1,5 +1,5 @@
 ---
-title: "G_R_I_M"
+title: "g_r_i_m"
 aliases: ["G.R.I.M"]
 world: "メタ・コミュニティ"
 system: "組織・勢力/キュトス世界/ゆらぎ"
@@ -8,7 +8,7 @@ quotes: 3
 sources: "entities/G_R_I_M works/g_r_i_m"
 ---
 
-# G_R_I_M
+# g_r_i_m
 
 ## 定義
 

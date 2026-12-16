@@ -4,7 +4,7 @@ aliases: ["スキルパターンB", "スキルパターン威力神"]
 world: "メタ・コミュニティ"
 system: "メタ・創作活動/メタ・コミュニティ/スキルパターン"
 units: 6
-quotes: 11
+quotes: 10
 sources: "entities/スキルパターンA entities/スキルパターンB entities/スキルパターン威力神"
 ---
 
@@ -17,7 +17,7 @@ sources: "entities/スキルパターンA entities/スキルパターンB entiti
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）
 
-（6 篇・11 引用。引用は L0 原文への逐語照合を通過したものだけ。）
+（6 篇・10 引用。引用は L0 原文への逐語照合を通過したものだけ。）
 
 ### YJ-T025
 
@@ -34,23 +34,18 @@ sources: "entities/スキルパターンA entities/スキルパターンB entiti
 > 「プランA：自分が後攻の場合、スキルパターンBに変更する」 ([YJ-T098:19](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T098/p1#post-19))
 > 「プランB：自分が先攻の場合、スキルパターンAに変更する」 ([YJ-T098:19](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T098/p1#post-19))
 
-### YJ-T121
-
-> 「スキルパターン
-
-
-
-Ａ：火剣水地」 ([YJ-T121:9](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T121/p1#post-9))
-> 「スキルパターンＡ：風風風風風」 ([YJ-T121:28](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T121/p1#post-28))
-
 ### YJ-T165
 
 > 「Co > そういえばヨナキュアのスキルパターンＢが気になって気になってます。」 ([YJ-T165:25](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T165/p1#post-25))
-> 「スロウリィ > あとスキルパタンＡは剣が無駄になりそうな予感。」 ([YJ-T165:62](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T165/p1#post-62))
+> 「No.15雲空　体力１ > ティアテラがスキルパターンＢとなっておるから、狙われる可能性があり申すな。」 ([YJ-T165:90](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T165/p1#post-90))
 
 ### YJ-T078
 
 > 「相手が沙羅双樹を維持中で報復を二回分構えているならスキルパターンＢに変更する。」 ([YJ-T078:182](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T078/p2#post-182))
+
+### YJ-T121
+
+> 「スキルパターンＡ：風風風風風」 ([YJ-T121:28](https://allusionistwiki.github.io/YuragiWiki/full/YJ-T121/p1#post-28))
 
 ## 系譜リンク
 
