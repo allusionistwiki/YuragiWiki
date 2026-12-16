@@ -1,0 +1,138 @@
+{
+ "scanned_files": 50881,
+ "cn_total": 527,
+ "cn_strict_total": 11,
+ "non_jis_rare_total": 516,
+ "char_counts": {
+  "别": 5,
+  "�": 313,
+  "处": 2,
+  "嶰": 24,
+  "捥": 7,
+  "哪": 5,
+  "吒": 5,
+  "唫": 2,
+  "🍆": 3,
+  "睪": 12,
+  "祅": 3,
+  "螕": 23,
+  "ㇲ": 14,
+  "瀆": 3,
+  "孁": 10,
+  "鱓": 3,
+  "俱": 3,
+  "搔": 3,
+  "剝": 3,
+  "徯": 5,
+  "变": 1,
+  "ゔ": 16,
+  "𠀋": 1,
+  "ㄈ": 3,
+  "ㄌ": 3,
+  "ㄘ": 3,
+  "ㄑ": 3,
+  "ㄥ": 3,
+  "ㄦ": 6,
+  "ㄜ": 3,
+  "蹰": 3,
+  "駃": 4,
+  "騠": 4,
+  "蠊": 1,
+  "輭": 3,
+  "類": 3,
+  "唎": 3,
+  "漚": 1,
+  "鄱": 1,
+  "质": 4,
+  "纪": 2,
+  "华": 2,
+  "锅": 2,
+  "纤": 2,
+  "压": 2
+ },
+ "top_files": [
+  {
+   "file": "flicker\\YJ-Fruna_way.md",
+   "hits": 25
+  },
+  {
+   "file": "old\\works\\言理の妖精語りて曰く_2.md",
+   "hits": 11
+  },
+  {
+   "file": "works\\言理の妖精語りて曰く_2.md",
+   "hits": 11
+  },
+  {
+   "file": "flicker\\YJ-Ftimetide.md",
+   "hits": 10
+  },
+  {
+   "file": "full\\YJ-T169\\p2.md",
+   "hits": 10
+  },
+  {
+   "file": "old\\works\\無題_言理の妖精語りて曰く_2.md",
+   "hits": 10
+  },
+  {
+   "file": "works\\無題_言理の妖精語りて曰く_2.md",
+   "hits": 10
+  },
+  {
+   "file": "flicker\\YJ-Frakujitu.md",
+   "hits": 9
+  },
+  {
+   "file": "full\\YJ-T065\\p9.md",
+   "hits": 8
+  },
+  {
+   "file": "full\\YJ-T081\\p10.md",
+   "hits": 8
+  },
+  {
+   "file": "old\\works\\ガンディスシャニティアの最高神螕神と網鋼螕の巡礼路.md",
+   "hits": 8
+  },
+  {
+   "file": "works\\ガンディスシャニティアの最高神螕神と網鋼螕の巡礼路.md",
+   "hits": 8
+  },
+  {
+   "file": "old\\works\\キ神郷2.md",
+   "hits": 6
+  },
+  {
+   "file": "works\\キ神郷2.md",
+   "hits": 6
+  },
+  {
+   "file": "old\\works\\猫の国とクリスタル合衆国.md",
+   "hits": 5
+  },
+  {
+   "file": "old\\works\\角_羊_釆_睪.md",
+   "hits": 5
+  },
+  {
+   "file": "works\\猫の国とクリスタル合衆国.md",
+   "hits": 5
+  },
+  {
+   "file": "works\\角_羊_釆_睪.md",
+   "hits": 5
+  },
+  {
+   "file": "flicker\\YJ-Ferlkonig.md",
+   "hits": 4
+  },
+  {
+   "file": "full\\YJ-T017\\p3.md",
+   "hits": 4
+  }
+ ],
+ "files_with_hits": 335,
+ "method": "cn_gate._CN_STRICT + cp932 round-trip; frontmatter+quoted(nested)+fenced/inline code+html comments/tags+URL+[[wiki]]+md link targets stripped; JP_SHARED excluded",
+ "scanned_at": "2026-12-17 00:00:56"
+}
