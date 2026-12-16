@@ -1,8 +1,11 @@
 ---
+tax_run: "20261205T1121_l1map"
+system: "物語・文学/キュトス世界/十一重奏曲"
+class: "韻文/歌曲・歌詞スレ/共通00"
 title: "十一重奏曲-Gold seven-"
 work: "十一重奏曲-Gold seven-"
 author: "言理の妖精語りて曰く、"
-type: "詩"
+type: "韻文"
 run: 20261122T2200_l1worksP3
 link_audit: "P2全件実読判定→機械照合"
 ---
@@ -38,6 +41,6 @@ link_audit: "P2全件実読判定→機械照合"
 > 
 
 
-→ 投稿元: [[full/YJ-T168#post-17|YJ-T168:17]]
+→ 投稿元: [[full/YJ-T168/p1#post-17|YJ-T168:17]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。

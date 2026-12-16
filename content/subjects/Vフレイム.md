@@ -1,6 +1,5 @@
 ---
-title: "vフレイム"
-aliases: ["Vフレイム"]
+title: "Vフレイム"
 world: "メタ・コミュニティ"
 system: "人物/キュトス世界/Vフレイム"
 units: 1
@@ -8,7 +7,7 @@ quotes: 1
 sources: "entities/Vフレイム works/vフレイム"
 ---
 
-# vフレイム
+# Vフレイム
 
 ## 定義
 作中 1 篇・1 件の逐語引用で確認される対象。

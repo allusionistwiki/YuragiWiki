@@ -1,8 +1,13 @@
 ---
+tax_run: "20261205T1219_l1rc"
+system: "言語・文字/言語魔術世界/架空言語"
+class: "言語/言語/共通00"
+world: "メタ・コミュニティ"
+subtype: "造語体系"
 title: "EIti/h"
 run: 20261122T2100_l1en
 term: "EIti/h"
-type: "作中実体"
+type: "言語"
 count: 1
 link_audit: "20261122T2100_l1en_deterministic"
 ---
@@ -24,3 +29,24 @@ link_audit: "20261122T2100_l1en_deterministic"
 
 ※ 本記事は作中側抽出（Lane M）台帳からの決定論組立（v0.14 創作活動基準）。
 → [[entities_index|実体索引]] ／ [[entities_map/index|体系版索引]]
+
+## 言及篇
+
+- [[units/YJ-T143|おためし記述スレッド]]（1 件）
+
+初出 2007-03-27 ／ 最終言及 2007-03-27（1 件）
+
+## 共起実体
+
+- [[entities/おじいさん|おじいさん?]]（共起 1 篇）
+- [[entities/かっぱえびせんの山|かっぱえびせんの山]]（共起 1 篇）
+- [[entities/キュトス|キュトス]]（共起 1 篇）
+- [[entities/シルミマセヌラ|シルミマセヌラ]]（共起 1 篇）
+- [[entities/パンゲオン_ザ_ダンジョン|パンゲオン・ザ・ダンジョン]]（共起 1 篇）
+- [[entities/人類|人類]]（共起 1 篇）
+- [[entities/呪いの箱|呪いの箱]]（共起 1 篇）
+- [[entities/委員会|委員会]]（共起 1 篇）
+- [[entities/果樹園|果樹園]]（共起 1 篇）
+- [[entities/花園|花園]]（共起 1 篇）
+- [[entities/醤油|醤油]]（共起 1 篇）
+- [[entities/隠し階段|隠し階段]]（共起 1 篇）

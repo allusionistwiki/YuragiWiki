@@ -1,8 +1,13 @@
 ---
+tax_run: "20261205T1219_l1rc"
+system: "生活・文化/現代系/ネット用語"
+class: "メタ・外界/メタ・外界/共通00"
+world: "メタ・コミュニティ"
+subtype: "参加者活動"
 title: "RONDО"
 run: 20261122T2100_l1en
 term: "RONDО"
-type: "作中実体"
+type: "メタ・外界"
 count: 1
 link_audit: "20261122T2100_l1en_deterministic"
 ---

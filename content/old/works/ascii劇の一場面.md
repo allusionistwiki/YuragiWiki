@@ -1,4 +1,7 @@
 ---
+tax_run: "20261205T1121_l1map"
+system: "メタ・創作活動/メタ・コミュニティ/日常の断片"
+class: "脚本/一行記述スレッド/共通00"
 title: "ASCII劇の一場面"
 work: "ASCII劇の一場面"
 author: "アリアロー"

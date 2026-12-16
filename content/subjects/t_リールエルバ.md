@@ -2,7 +2,7 @@
 title: "t_リールエルバ"
 aliases: ["Ｔ・リールエルバ", "T・リールエルバ"]
 world: "横断・普遍"
-system: "人物/キュトス世界/イストリン派"
+system: "人物/キュトス世界/末妹系譜"
 units: 1
 quotes: 2
 sources: "entities/Ｔ_リールエルバ works/t_リールエルバ"

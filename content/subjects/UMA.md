@@ -12,8 +12,8 @@ sources: "allusion_entities/UMA allusion_entities/Unindentified Mythological Ano
 
 ## 定義
 作中 2 篇・2 件の逐語引用で確認される対象。
-- 「Unindentified Mythological Anormaly」
 - 「ちなみにヌアランダーラとナルマミンガの呼称は、旧地球で語られた未確定生物（猫の国でいうUMA）からとられている。」
+- 「Unindentified Mythological Anormaly」
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）
 

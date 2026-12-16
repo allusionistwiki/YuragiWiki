@@ -1,4 +1,10 @@
 ---
+tax_run: "20261205T1434_l1rct"
+system: "組織・勢力/キュトス世界/多言世界"
+class: "仕組み/仕組み/共通00"
+world: "メタ・コミュニティ"
+subtype: "経済"
+type: "仕組み"
 title: "G.R.I.M"
 run: 20261119T1140_l1tp
 model: swift-1.5-iq3_xxs
@@ -36,3 +42,7 @@ link_audit: "20261120T1630_l11tpaud2"
 
 ---
 出典: L0 台帳 `L0/runs/20261117T2021_l0c`・検索索引 `20261117T2022_l0si`
+
+## 実体面（同一名）
+
+[[entities/G_R_I_M|作中実体面]]

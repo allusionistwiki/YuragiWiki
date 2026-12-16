@@ -1,8 +1,12 @@
 ---
+tax_run: "20261205T1340_l1rcw"
+system: "メタ・創作活動/メタ・コミュニティ/魔王14歳"
+class: "メタ・議論/【魔王14歳Online】/共通00"
+subtype: "企画・構想"
 title: "魔王14歳Online"
 work: "魔王14歳Online"
 author: "言理の妖精語りて曰く、"
-type: "その他創作"
+type: "メタ・議論"
 chains: 1
 run: 20261122T0533_l1works
 link_audit: "20261122T0533_l1works"

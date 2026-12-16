@@ -1,8 +1,11 @@
 ---
+tax_run: "20261205T1121_l1map"
+system: "メタ・創作活動/メタ・コミュニティ/トトカルチョ"
+class: "韻文/ゆらぎラジオ/共通00"
 title: "USBメモリ、やっ、あっ、らめぇ"
 work: "USBメモリ、やっ、あっ、らめぇ"
 author: "Niv"
-type: "韻文・格言・謎かけ"
+type: "韻文"
 chains: 1
 run: 20261120T0902_l1works
 link_audit: "20261120T0902_l1works"

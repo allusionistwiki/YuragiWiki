@@ -10,10 +10,8 @@ sources: "allusion_entities/Doppelgänger"
 # Doppelgänger
 
 ## 定義
-
-「Doppel...接頭辞」「Doppelfenster二重窓」と、ドイツ語の語源・実在の言語学的事項を参照して用語の定義を行っている。
-名詞の頭に付ける。
-「二重・二倍」例：Doppelfenster二重窓」 YJ-T037:229
+作中 4 篇・4 件の逐語引用で確認される対象。
+- 「造語です。いろいろあって造語です。」
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）
 

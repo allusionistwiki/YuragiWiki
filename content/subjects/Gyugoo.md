@@ -2,7 +2,7 @@
 title: "Gyugoo"
 aliases: ["Gyugoo蒸気船"]
 world: "メタ・コミュニティ"
-system: "組織・勢力/キュトス世界/ゆらぎ"
+system: "組織・勢力/キュトス世界/騎士団"
 units: 1
 quotes: 2
 sources: "entities/Gyugoo entities/Gyugoo蒸気船"
@@ -11,9 +11,9 @@ sources: "entities/Gyugoo entities/Gyugoo蒸気船"
 # Gyugoo
 
 ## 定義
-
-ベルディーラが目を向けた、作中に存在する蒸気船の名称。
-スチームキューブが存在し、内部から声が発せられた作中の乗り物名。
+作中 1 篇・2 件の逐語引用で確認される対象。
+- 「そう言って、彼女はGyugoo蒸気船へと目を向けた。」
+- 「技術長アーサー・ルクヒが言うと、Gyugoo蒸気船の中から声が聞こえる。」
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）
 

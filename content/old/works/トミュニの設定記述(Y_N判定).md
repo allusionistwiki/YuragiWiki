@@ -1,8 +1,11 @@
 ---
+tax_run: "20261205T1121_l1map"
+system: "人物/キュトス世界/末妹系譜"
+class: "設定資料/人物設定/トミュニ"
 title: "トミュニの設定記述（Y/N判定）"
 work: "トミュニの設定記述（Y/N判定）"
 author: "zeno"
-type: "設定文"
+type: "設定資料"
 run: 20261122T2200_l1works
 link_audit: "P2全件実読判定→機械照合"
 ---
@@ -35,6 +38,6 @@ link_audit: "P2全件実読判定→機械照合"
 
 > がY。後はN
 
-→ 投稿元: [[full/YJ-T096#post-87|YJ-T096:87]]
+→ 投稿元: [[full/YJ-T096/p1#post-87|YJ-T096:87]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。

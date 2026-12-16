@@ -2,7 +2,7 @@
 title: "ドラクエII"
 aliases: ["ドラゴンクエストII 悪霊の神々"]
 world: "横断・普遍"
-system: "実世界参照・ゲーム/現代系/ドラゴン"
+system: "実世界参照・ゲーム/現代系/ストリートファイター"
 units: 2
 quotes: 4
 sources: "allusion_entities/ドラゴンクエストII 悪霊の神々"

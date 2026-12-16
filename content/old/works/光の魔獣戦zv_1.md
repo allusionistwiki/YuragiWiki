@@ -1,8 +1,11 @@
 ---
+tax_run: "20261205T1121_l1map"
+system: "物語・文学/キュトス世界/時の旅人"
+class: "物語/物語スレッド/共通08"
 title: "光の魔獣戦ＺＶ 1"
 work: "光の魔獣戦ＺＶ 1"
 author: "光の魔獣戦ＺＶ　1"
-type: "短編・小説"
+type: "物語"
 chains: 1
 run: 20261122T0533_l1works
 link_audit: "20261122T0533_l1works"

@@ -1,4 +1,9 @@
 ---
+tax_run: "20261205T1352_l1rct"
+system: "魔術・科学の仕組み/キュトス世界/MP体系"
+class: "仕組み/仕組み/【参加者必見】まずいかもスレ"
+subtype: "技術・魔法"
+type: "仕組み"
 title: "MP"
 run: 20261119T1140_l1tp
 model: swift-1.5-iq3_xxs

@@ -1,8 +1,11 @@
 ---
+tax_run: "20261205T1121_l1map"
+system: "物語・文学/言語魔術世界/言語魔術師の講義"
+class: "物語/流転世界【　　　　　】/共通00"
 title: "宇宙怪獣大決戦2 【言語】VS【世界】！！"
 work: "宇宙怪獣大決戦2 【言語】VS【世界】！！"
 author: "言理の妖精語りて曰く、"
-type: "短編・小説"
+type: "物語"
 chains: 1
 run: 20261122T0920_l1works
 link_audit: "20261122T0920_l1works"

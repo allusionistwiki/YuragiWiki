@@ -2,7 +2,7 @@
 title: "アルメ_L_グラム"
 aliases: ["アルメ・Ｌ・グラム"]
 world: "キュトス世界"
-system: "人物/キュトス世界/キュトスの姉妹"
+system: "人物/キュトス世界/七十一姉妹"
 units: 1
 quotes: 1
 sources: "entities/アルメ_L_グラム"

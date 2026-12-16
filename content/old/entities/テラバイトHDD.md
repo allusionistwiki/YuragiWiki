@@ -1,8 +1,12 @@
 ---
+tax_run: "20261205T1219_l1rc"
+system: "実世界参照・科学/現代系/情報技術"
+class: "メタ・外界/メタ・外界/共通"
+subtype: "系そのもの"
 title: "テラバイトHDD"
 run: 20261122T2100_l1en
 term: "テラバイトHDD"
-type: "作中実体"
+type: "メタ・外界"
 count: 1
 link_audit: "20261122T2100_l1en_deterministic"
 ---
@@ -14,7 +18,6 @@ link_audit: "20261122T2100_l1en_deterministic"
 ### [[units/YJ-T091|YJ-T091]]
 
 2016年の近未来において標準的なストレージ技術として言及されている用語。
-> 「マルチコアCPUとかテラバイトHDDとか当たり前になってそう。」 [[full/YJ-T091#post-22|YJ-022:22]]
 
 ---
 

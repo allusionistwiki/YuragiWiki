@@ -1,7 +1,7 @@
 ---
 title: "ROM症"
 world: "メタ・コミュニティ"
-system: "概念・思想/キュトス世界/アルセス"
+system: "概念・思想/キュトス世界/真実"
 units: 1
 quotes: 1
 sources: "entities/ROM症"

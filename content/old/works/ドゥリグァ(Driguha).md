@@ -1,8 +1,11 @@
 ---
+tax_run: "20261205T1121_l1map"
+system: "神格・信仰/横断・普遍/神話体系"
+class: "設定資料/宗教・神格設定/ドゥリグァ（Driguha）"
 title: "ドゥリグァ（Driguha）"
 work: "ドゥリグァ（Driguha）"
 author: "ドラッヘンリーゼ"
-type: "設定文"
+type: "設定資料"
 run: 20261122T2200_l1worksP3
 link_audit: "P2全件実読判定→機械照合"
 ---
@@ -38,6 +41,6 @@ link_audit: "P2全件実読判定→機械照合"
 > 異名：狂酸の水龍（アシッド・ドリッガー）
 
 
-→ 投稿元: [[full/YJ-M6948914#post-4|YJ-M6948914:4]]
+→ 投稿元: [[full/YJ-M6948914/p1#post-4|YJ-M6948914:4]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。

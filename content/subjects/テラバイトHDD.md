@@ -1,7 +1,7 @@
 ---
 title: "テラバイトHDD"
 world: "横断・普遍"
-system: "実世界参照・科学/現代系/情報"
+system: "実世界参照・科学/現代系/情報技術"
 units: 1
 quotes: 1
 sources: "entities/テラバイトHDD"

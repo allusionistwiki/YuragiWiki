@@ -1,8 +1,11 @@
 ---
+tax_run: "20261205T1121_l1map"
+system: "地理・場所/キュトス世界/超絶の究極ダンジョン"
+class: "設定資料/場所・地域設定/PUNGEON"
 title: "超絶の究極ダンジョンPUNGEON"
 work: "超絶の究極ダンジョンPUNGEON"
 author: "【PUNGEON THE DUNGEON】"
-type: "設定文"
+type: "設定資料"
 run: 20261122T2200_l1works
 link_audit: "P2全件実読判定→機械照合"
 ---
@@ -35,6 +38,6 @@ link_audit: "P2全件実読判定→機械照合"
 
 > 　　　　　　　　　　　　　　　　　　その名は超絶の究極ダンジョン――PUNGEON
 
-→ 投稿元: [[full/YJ-T041#post-1|YJ-T041:1]]
+→ 投稿元: [[full/YJ-T041/p1#post-1|YJ-T041:1]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。

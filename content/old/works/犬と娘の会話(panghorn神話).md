@@ -1,8 +1,11 @@
 ---
+tax_run: "20261205T1121_l1map"
+system: "メタ・創作活動/メタ・コミュニティ/最果ての物語"
+class: "物語/１００人の死者たち/g0"
 title: "犬と娘の会話（panghorn神話）"
 work: "犬と娘の会話（panghorn神話）"
 author: "言理の妖精語りて曰く、"
-type: "小説"
+type: "物語"
 run: 20261122T2200_l1works
 link_audit: "P2全件実読判定→機械照合"
 ---
@@ -38,6 +41,6 @@ link_audit: "P2全件実読判定→機械照合"
 > 
 
 
-→ 投稿元: [[full/YJ-T058#post-93|YJ-T058:93]]
+→ 投稿元: [[full/YJ-T058/p1#post-93|YJ-T058:93]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。

@@ -1,8 +1,11 @@
 ---
+tax_run: "20261205T1121_l1map"
+system: "メタ・創作活動/メタ・コミュニティ/大会運営"
+class: "メタ・議論/ニヴの怪発明/共通00"
 title: "TCG野試合案内"
 work: "TCG野試合案内"
 author: "咲ちゃん"
-type: "販促文・宣伝文"
+type: "メタ・議論"
 chains: 1
 run: 20261122T0533_l1works
 link_audit: "20261122T0533_l1works"

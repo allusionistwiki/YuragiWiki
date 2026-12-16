@@ -14,10 +14,10 @@ sources: "allusion_entities/TCG allusion_entities/Trading Card Game (TCG) entiti
 作中 18 篇・32 件の逐語引用で確認される対象。
 - 「TCG効果？」
 - 「TCG二回戦結果」
+- 「ゲームの略称です。」
 - 「TCGって何の単位系？」
 - 「【TCG最終戦終了！】」
 - 「TCGキャラクターリスト」
-- 「TCGキャラメイクしてます。」
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）
 

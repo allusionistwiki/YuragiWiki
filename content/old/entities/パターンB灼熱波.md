@@ -1,8 +1,13 @@
 ---
+tax_run: "20261205T1219_l1rc"
+system: "技・武具/キュトス世界/灼熱波"
+class: "技・能力・方法/技・能力・方法/共通01"
+world: "メタ・コミュニティ"
+subtype: "魔法・呪文"
 title: "パターンB灼熱波"
 run: 20261122T2100_l1en
 term: "パターンB灼熱波"
-type: "作中実体"
+type: "技・能力・方法"
 count: 1
 link_audit: "20261122T2100_l1en_deterministic"
 ---
@@ -20,3 +25,8 @@ link_audit: "20261122T2100_l1en_deterministic"
 
 ※ 本記事は作中側抽出（Lane M）台帳からの決定論組立（v0.14 創作活動基準）。
 → [[entities_index|実体索引]] ／ [[entities_map/index|体系版索引]]
+
+## 関連創作（作品ページ）
+
+- [[works/戦う消防士_ミズーリ|戦う消防士 ミズーリ]]
+- [[works/苦痛は諦めてはいなかった|苦痛は諦めてはいなかった]]

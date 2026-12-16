@@ -10,8 +10,8 @@ sources: "works/魔女狩りTRPGの設定案"
 # 魔女狩りTRPGの設定案
 
 ## 定義
-
-（作者: 言理の妖精語りて曰く、 ／ 類型: 設定文 ／ 出典: [YJ-T165:34](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/165_チャットログ保存スレッド/p0011-0183.md)）
+作中 2 篇・4 件の逐語引用で確認される対象。
+- 「魔女狩りゲーム楽しそうじゃの。」
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）
 

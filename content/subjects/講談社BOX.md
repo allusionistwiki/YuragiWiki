@@ -1,7 +1,7 @@
 ---
 title: "講談社BOX"
 world: "横断・普遍"
-system: "実世界参照・社会/現代系/社会・文化"
+system: "実世界参照・社会/現代系/現代文化"
 units: 2
 quotes: 2
 sources: "allusion_entities/講談社BOX"

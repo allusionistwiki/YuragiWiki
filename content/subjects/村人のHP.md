@@ -1,7 +1,7 @@
 ---
 title: "村人のHP"
 world: "横断・普遍"
-system: "概念・思想/メタ・コミュニティ/擬似神"
+system: "概念・思想/キュトス世界/オドミーナ理論"
 units: 1
 quotes: 1
 sources: "entities/村人のHP"

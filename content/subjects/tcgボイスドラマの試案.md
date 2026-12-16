@@ -2,7 +2,7 @@
 title: "tcgボイスドラマの試案"
 aliases: ["TCGボイスドラマの試案"]
 world: "横断・普遍"
-system: "メタ・創作活動/メタ・コミュニティ/TCG対戦戦略"
+system: "メタ・創作活動/メタ・コミュニティ/雑記"
 units: 1
 quotes: 1
 sources: "works/tcgボイスドラマの試案"

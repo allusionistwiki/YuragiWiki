@@ -1,8 +1,12 @@
 ---
+tax_run: "20261205T1340_l1rcw"
+system: "メタ・創作活動/メタ・コミュニティ/塔"
+class: "設定資料/雑設定/共通01"
+subtype: "物品・技設定"
 title: "地獄USBメモリ"
 work: "地獄USBメモリ"
 author: "からすとうさぎ"
-type: "その他創作"
+type: "設定資料"
 chains: 1
 run: 20261120T0902_l1works
 link_audit: "20261120T0902_l1works"

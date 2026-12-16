@@ -1,8 +1,11 @@
 ---
+tax_run: "20261205T1121_l1map"
+system: "物語・文学/メタ・コミュニティ/星神話"
+class: "物語/乗り物・機械・兵器スレッド/共通00"
 title: "担任AIアザミ"
 work: "担任AIアザミ"
 author: "言理の妖精語りて曰く、"
-type: "短編・小説"
+type: "物語"
 chains: 1
 run: 20261122T0533_l1works
 link_audit: "20261122T0533_l1works"

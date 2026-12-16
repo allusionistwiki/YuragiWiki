@@ -1,8 +1,11 @@
 ---
+tax_run: "20261205T1121_l1map"
+system: "メタ・創作活動/メタ・コミュニティ/再会_再開_Goldtwo"
+class: "韻文/歌曲・歌詞スレ/共通00"
 title: "再会≠再開-Goldtwo-"
 work: "再会≠再開-Goldtwo-"
 author: "言理の妖精語りて曰く、"
-type: "詩"
+type: "韻文"
 chains: 1
 run: 20261122T0533_l1works
 link_audit: "20261122T0533_l1works"

@@ -1,8 +1,13 @@
 ---
+tax_run: "20261205T1601_l1rc"
+system: "物語・文学/メタ・コミュニティ/詩と無題作品"
+class: "メタ・外界/メタ・外界/共通00"
+world: "言語魔術世界"
+subtype: "参加者活動"
 title: "Qlairenose fim te Ers"
 run: 20261122T2100_l1en
 term: "Qlairenose fim te Ers"
-type: "作中実体"
+type: "メタ・外界"
 count: 1
 link_audit: "20261122T2100_l1en_deterministic"
 ---
@@ -14,7 +19,7 @@ link_audit: "20261122T2100_l1en_deterministic"
 ### [[units/YJ-T095|YJ-T095]]
 
 物語スレッドにおいて、その中に名前だけが登場する作品名として言及されている。
-> 「物語スレッド（Qlairenose fim te Ers（4）の中に名前だけ）」 [[full/YJ-T095#post-60|YJ-322:60]]
+> 「物語スレッド（Qlairenose fim te Ers（4）の中に名前だけ）」 [[full/YJ-T095/p1#post-60|YJ-322:60]]
 
 ---
 

@@ -1,8 +1,11 @@
 ---
+tax_run: "20261205T1121_l1map"
+system: "現象・出来事/キュトス世界/グレンテルヒ"
+class: "物語/汎用記述スレッド３/共通00"
 title: "スチームキューブNo.4"
 work: "スチームキューブNo.4"
 author: "スチームキューブＮｏ．4"
-type: "短編・小説"
+type: "物語"
 chains: 1
 run: 20261122T0533_l1works
 link_audit: "20261122T0533_l1works"

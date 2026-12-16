@@ -11,8 +11,9 @@ sources: "works/SiX_ピストンズ"
 # SiX_ピストンズ
 
 ## 定義
-
-（作者: 言理の妖精語りて曰く、 ／ 類型: 詩 ／ 出典: [YJ-T163:6](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/163_練習・チラシの裏・書き殴りスレ/p0004-0008.md)）
+作中 3 篇・4 件の逐語引用で確認される対象。
+- 「「六つの迸る男根」
+- 「Six・ピストンズは「六つの迸る男根」にルビを振る。」
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）
 

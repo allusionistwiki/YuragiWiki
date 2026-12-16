@@ -2,7 +2,7 @@
 title: "Nothung"
 aliases: ["再会≠再開-Goldtwo-", "再会≠再開-Gold two-"]
 world: "横断・普遍"
-system: "メタ・創作活動/メタ・コミュニティ/言理の妖精語りて曰く"
+system: "メタ・創作活動/メタ・コミュニティ/再会_再開_Goldtwo"
 units: 1
 quotes: 1
 sources: "allusion_entities/Nothung entities/Nothung works/再会_再開_goldtwo works/再会≠再開-Goldtwo-"

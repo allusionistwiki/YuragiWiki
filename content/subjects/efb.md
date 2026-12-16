@@ -2,7 +2,7 @@
 title: "efb"
 aliases: ["EFB"]
 world: "横断・普遍"
-system: "現象・出来事/キュトス世界/猫と竜の関係史"
+system: "現象・出来事/キュトス世界/神話的出来事"
 units: 1
 quotes: 1
 sources: "works/efb"

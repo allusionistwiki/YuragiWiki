@@ -1,8 +1,13 @@
 ---
+tax_run: "20261205T1219_l1rc"
+system: "人物/キュトス世界/人類の祖"
+class: "人物/人物/キュトス世界・オ"
+world: "キュトス世界"
+subtype: "登場人物"
 title: "オウィ・K・トカーム"
 run: 20261122T2100_l1en
 term: "オウィ・K・トカーム"
-type: "作中実体"
+type: "人物"
 count: 1
 link_audit: "20261122T2100_l1en_deterministic"
 ---

@@ -11,8 +11,7 @@ sources: "works/ASCIIアート(代理) works/ASCIIアート(顔文字_図形)"
 # ASCIIアート(代理)
 
 ## 定義
-
-（作者: アルセス（紀神（えらい）） ／ 類型: 詩 ／ 出典: [YJ-T105:14](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/105_薫桜子のモロ動画配信日決定/p0014-0015.md)）
+作中 4 篇・4 件の逐語引用で確認される対象。
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）
 

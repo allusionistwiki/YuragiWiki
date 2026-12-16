@@ -1,7 +1,7 @@
 ---
 title: "MTG"
 world: "横断・普遍"
-system: "種族・生物/キュトス世界/MTG"
+system: "種族・生物/キュトス世界/亜人"
 units: 6
 quotes: 8
 sources: "allusion_entities/MTG"

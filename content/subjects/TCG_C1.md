@@ -1,7 +1,7 @@
 ---
 title: "TCG-C1"
 world: "メタ・コミュニティ"
-system: "メタ・創作活動/メタ・コミュニティ/TCG-C1"
+system: "メタ・創作活動/メタ・コミュニティ/メタ・コミュニティ"
 units: 1
 quotes: 2
 sources: "entities/TCG-C1"

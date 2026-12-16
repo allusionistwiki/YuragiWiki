@@ -1,8 +1,12 @@
 ---
+tax_run: "20261205T1340_l1rcw"
+system: "物語・文学/キュトス世界/ディスカレイリーグ"
+class: "物語/星見の塔　談話の間/共通00"
+subtype: "断片・構想"
 title: "ガロアンディアンとSV嬢"
 work: "ガロアンディアンとSV嬢"
 author: "トミュニ"
-type: "その他創作"
+type: "物語"
 chains: 1
 run: 20261122T0533_l1works
 link_audit: "20261122T0533_l1works"

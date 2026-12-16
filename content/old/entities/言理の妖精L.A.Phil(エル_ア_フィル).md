@@ -1,8 +1,13 @@
 ---
+tax_run: "20261205T1219_l1rc"
+system: "人物/言語魔術世界/異界の魔術師"
+class: "人物/人物/言語魔術世界"
+world: "言語魔術世界"
+subtype: "登場人物"
 title: "言理の妖精Ｌ．Ａ．Ｐｈｉｌ（エル・ア・フィル）"
 run: 20261122T2100_l1en
 term: "言理の妖精Ｌ．Ａ．Ｐｈｉｌ（エル・ア・フィル）"
-type: "作中実体"
+type: "人物"
 count: 1
 link_audit: "20261122T2100_l1en_deterministic"
 ---

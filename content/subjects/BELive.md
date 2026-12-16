@@ -1,7 +1,7 @@
 ---
 title: "BELive"
 world: "メタ・コミュニティ"
-system: "人物/キュトス世界/変異の三手"
+system: "人物/キュトス世界/アーク"
 units: 7
 quotes: 10
 sources: "entities/BELive"

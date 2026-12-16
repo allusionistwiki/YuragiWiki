@@ -2,7 +2,7 @@
 title: "心羅_G_フランベルジュ"
 aliases: ["心羅・G・フランベルジュ"]
 world: "メタ・コミュニティ"
-system: "人物/キュトス世界/猫の国の住人"
+system: "人物/キュトス世界/異界の住人"
 units: 4
 quotes: 4
 sources: "entities/心羅_G_フランベルジュ"

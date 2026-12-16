@@ -1,8 +1,13 @@
 ---
+tax_run: "20261205T1219_l1rc"
+system: "人物/キュトス世界/輝ける赤子"
+class: "人物/人物/共通27"
+world: "メタ・コミュニティ"
+subtype: "登場人物"
 title: "黄金ミミズ（worthworm）"
 run: 20261122T2100_l1en
 term: "黄金ミミズ（worthworm）"
-type: "作中実体"
+type: "人物"
 count: 1
 link_audit: "20261122T2100_l1en_deterministic"
 ---
@@ -14,7 +19,7 @@ link_audit: "20261122T2100_l1en_deterministic"
 ### [[units/YJ-T025|YJ-T025]]
 
 ティリカが自身を呼ぶべきとして提案した名称。ワースワームの対比として用いられている。
-> 「『黄金ミミズ（worthworm）』くらいには呼んでくれても良いんじゃあないかしら？」」 [[full/YJ-T025#post-1|YJ-36:1]]
+> 「『黄金ミミズ（worthworm）』くらいには呼んでくれても良いんじゃあないかしら？」」 [[full/YJ-T025/p1#post-1|YJ-36:1]]
 
 ---
 

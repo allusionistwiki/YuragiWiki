@@ -1,4 +1,7 @@
 ---
+tax_run: "20261205T1121_l1map"
+system: "メタ・創作活動/メタ・コミュニティ/フリードリヒ"
+class: "脚本/共通90"
 title: "フリードリヒVSティム ボイスドラマ"
 work: "フリードリヒVSティム ボイスドラマ"
 author: "bothhands"

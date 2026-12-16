@@ -2,7 +2,7 @@
 title: "コロンのハコnews"
 aliases: ["コロンのハコNEWS"]
 world: "横断・普遍"
-system: "メタ・創作活動/メタ・コミュニティ/日常の断片"
+system: "メタ・創作活動/メタ・コミュニティ/別宇宙セラテリス"
 units: 1
 quotes: 1
 sources: "works/コロンのハコnews"
