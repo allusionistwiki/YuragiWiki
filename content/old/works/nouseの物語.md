@@ -1,11 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
-system: "物語・文学/現代系/神話と設定"
-class: "物語/ＮｏＵｓｅ/共通00"
 title: "NoUseの物語"
 work: "NoUseの物語"
 author: "言理の妖精語りて曰く、"
-type: "物語"
+type: "短編・小説"
 chains: 1
 run: 20261122T0533_l1works
 link_audit: "20261122T0533_l1works"

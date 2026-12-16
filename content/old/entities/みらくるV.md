@@ -1,13 +1,8 @@
 ---
-tax_run: "20261205T1219_l1rc"
-system: "メタ・創作活動/メタ・コミュニティ/世界"
-class: "メタ・外界/メタ・外界/共通00"
-world: "メタ・コミュニティ"
-subtype: "参加者活動"
 title: "みらくるV"
 run: 20261122T2100_l1en
 term: "みらくるV"
-type: "メタ・外界"
+type: "作中実体"
 count: 1
 link_audit: "20261122T2100_l1en_deterministic"
 ---

@@ -1,11 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
-system: "メタ・創作活動/メタ・コミュニティ/アート"
-class: "韻文/雑談スレッド2/g0"
 title: "ASCIIアート（顔文字/図形）"
 work: "ASCIIアート（顔文字/図形）"
 author: "【学名アルセスカブリ】"
-type: "韻文"
+type: "詩"
 run: 20261122T2200_l1works
 link_audit: "P2全件実読判定→機械照合"
 ---
@@ -41,6 +38,6 @@ link_audit: "P2全件実読判定→機械照合"
 > 
 
 
-→ 投稿元: [[full/YJ-T172/p1#post-56|YJ-T172:56]]
+→ 投稿元: [[full/YJ-T172#post-56|YJ-T172:56]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。

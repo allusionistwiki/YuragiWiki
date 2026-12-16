@@ -1,11 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
-system: "メタ・創作活動/メタ・コミュニティ/PTD"
-class: "設定資料/メタ設定/共通00"
 title: "PtD基本説明"
 work: "PtD基本説明"
 author: "言理の妖精語りて曰く、"
-type: "設定資料"
+type: "設定文"
 chains: 1
 run: 20261122T0533_l1works
 link_audit: "20261122T0533_l1works"

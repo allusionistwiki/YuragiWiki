@@ -1,11 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
-system: "現象・出来事/現代系/きゆら"
-class: "設定資料/世界観・概念設定/必殺技・大魔法・特殊アイテム"
 title: "T・A・F"
 work: "T・A・F"
 author: "言理の妖精語りて曰く、"
-type: "設定資料"
+type: "設定文"
 chains: 1
 run: 20261122T0533_l1works
 link_audit: "20261122T0533_l1works"

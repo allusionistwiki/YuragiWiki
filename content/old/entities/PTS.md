@@ -1,13 +1,9 @@
 ---
-tax_run: "20261205T1121_l1map"
-system: "魔術・科学の仕組み/キュトス世界/ゲヘナの魔術"
-class: "概念・思想/概念・思想/物語スレッド"
-world: "メタ・コミュニティ"
 title: "PTS"
 run: 20261122T1200_enK_l1en
 model: swift-1.5-iq3_xxs
 term: "PTS"
-type: "概念・思想"
+type: "用語"
 count: 1
 generated: "2026-11-22T12:28:34.538922"
 link_audit: "20261122T1200_enK_l1en_audit"
@@ -27,10 +23,6 @@ PTS（PsycoTelepathySystem）は、人間の遠感現象を機械的な支援に
 
 ## 関連する実体
 
-* [[allusion_entities/アザゼル|アザゼル]]、[[subjects/肉体泥棒アザゼル|肉体泥棒]]、悪魔憐歌
+* [[subjects/アザゼル|アザゼル]]、[[subjects/肉体泥棒アザゼル|肉体泥棒]]、悪魔憐歌
 
 ※ 本記事は作中創作実体（v0.13 創作活動基準）として Lane K で生成・監査済。
-
-## 関連創作（作品ページ）
-
-- [[works/肉体泥棒アザゼル|肉体泥棒アザゼル]]

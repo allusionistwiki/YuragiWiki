@@ -1,13 +1,8 @@
 ---
-tax_run: "20261205T1219_l1rc"
-system: "人物/キュトス世界/カーズガン"
-class: "人物/人物/ゆらぎ実況スレッド5"
-world: "メタ・コミュニティ"
-subtype: "集団愛称"
 title: "怪盗ハックルバック with ナインスチーム"
 run: 20261122T2100_l1en
 term: "怪盗ハックルバック with ナインスチーム"
-type: "人物"
+type: "作中実体"
 count: 1
 link_audit: "20261122T2100_l1en_deterministic"
 ---

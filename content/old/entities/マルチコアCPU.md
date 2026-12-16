@@ -1,13 +1,8 @@
 ---
-tax_run: "20261205T1219_l1rc"
-system: "物品・道具/現代系/架空の発明品"
-class: "物品/物品/現代神話"
-world: "現代系"
-subtype: "魔道具・遺物・機器"
 title: "マルチコアCPU"
 run: 20261122T2100_l1en
 term: "マルチコアCPU"
-type: "物品"
+type: "作中実体"
 count: 1
 link_audit: "20261122T2100_l1en_deterministic"
 ---
@@ -19,7 +14,7 @@ link_audit: "20261122T2100_l1en_deterministic"
 ### [[units/YJ-T091|YJ-T091]]
 
 2016年の近未来において当たり前になっているとされる技術要素。高度情報化社会の一端を示す用語として登場する。
-> 「マルチコアCPUとかテラバイトHDDとか当たり前になってそう。」 [[full/YJ-T091/p1#post-22|YJ-022:22]]
+> 「マルチコアCPUとかテラバイトHDDとか当たり前になってそう。」 [[full/YJ-T091#post-22|YJ-022:22]]
 
 ---
 

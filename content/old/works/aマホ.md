@@ -1,12 +1,8 @@
 ---
-tax_run: "20261205T1340_l1rcw"
-system: "メタ・創作活動/メタ・コミュニティ/炊飯器の歌"
-class: "メタ・議論/ゆらぎ実況スレッド6/共通00"
-subtype: "随筆"
 title: "Aマホ"
 work: "Aマホ"
 author: "bothhands"
-type: "メタ・議論"
+type: "その他創作"
 chains: 1
 run: 20261122T0533_l1works
 link_audit: "20261122T0533_l1works"

@@ -1,11 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
-system: "物語・文学/キュトス世界/トミュニvsミブレル"
-class: "物語/星見の塔　談話の間/共通00"
 title: "トミュニVSミブレル（5）"
 work: "トミュニVSミブレル（5）"
 author: "【トミュニ】　　　ＶＳミブレル　（5）"
-type: "物語"
+type: "短編・小説"
 chains: 1
 run: 20261122T0533_l1works
 link_audit: "20261122T0533_l1works"

@@ -1,11 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
-system: "物語・文学/キュトス世界/詩ろっぷ"
-class: "物語/汎用記述スレッド/共通02"
 title: "超絶の究極ダンジョン――PUNGEON"
 work: "超絶の究極ダンジョン――PUNGEON"
 author: "言理の妖精語りて曰く、"
-type: "物語"
+type: "小説"
 run: 20261122T2200_l1works
 link_audit: "P2全件実読判定→機械照合"
 ---
@@ -38,6 +35,6 @@ link_audit: "P2全件実読判定→機械照合"
 
 > 　　　　　　　　　　　　　　　　　　その名は超絶の究極ダンジョン――PUNGEON
 
-→ 投稿元: [[full/YJ-T135/p1#post-76|YJ-T135:76]]
+→ 投稿元: [[full/YJ-T135#post-76|YJ-T135:76]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。

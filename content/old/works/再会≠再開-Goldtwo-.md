@@ -1,11 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
-system: "メタ・創作活動/メタ・コミュニティ/再会_再開_Goldtwo"
-class: "韻文/歌曲・歌詞スレ/共通00"
 title: "再会≠再開-Gold two-"
 work: "再会≠再開-Gold two-"
 author: "言理の妖精語りて曰く、"
-type: "韻文"
+type: "詩"
 run: 20261122T2200_l1worksP3
 link_audit: "P2全件実読判定→機械照合"
 ---
@@ -41,6 +38,6 @@ link_audit: "P2全件実読判定→機械照合"
 > 
 
 
-→ 投稿元: [[full/YJ-T168/p1#post-12|YJ-T168:12]]
+→ 投稿元: [[full/YJ-T168#post-12|YJ-T168:12]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。

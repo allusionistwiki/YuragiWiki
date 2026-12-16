@@ -1,12 +1,8 @@
 ---
-tax_run: "20261205T1340_l1rcw"
-system: "メタ・創作活動/メタ・コミュニティ/魔法少女"
-class: "設定資料/言語・用語設定/共通00"
-subtype: "人物設定"
 title: "KIYURA"
 work: "KIYURA"
 author: "言理の妖精語りて曰く、"
-type: "設定資料"
+type: "その他創作"
 chains: 1
 run: 20261122T0533_l1works
 link_audit: "20261122T0533_l1works"

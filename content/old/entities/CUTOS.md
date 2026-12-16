@@ -1,13 +1,8 @@
 ---
-tax_run: "20261205T1219_l1rc"
-system: "魔術・科学の仕組み/キュトス世界/ゲヘナの魔術"
-class: "物品/物品/共通00"
-world: "キュトス世界"
-subtype: "魔道具・遺物・機器"
 title: "CUTOS"
 run: 20261122T2100_l1en
 term: "CUTOS"
-type: "物品"
+type: "作中実体"
 count: 1
 link_audit: "20261122T2100_l1en_deterministic"
 ---
@@ -25,13 +20,3 @@ Contemporal Unificative Thinking Over Synapses（シナプス横断即時思考�
 
 ※ 本記事は作中側抽出（Lane M）台帳からの決定論組立（v0.14 創作活動基準）。
 → [[entities_index|実体索引]] ／ [[entities_map/index|体系版索引]]
-
-## 関連創作（作品ページ）
-
-- [[works/a_2|a_2]]
-- [[works/cutos_ss|CUTOS ss]]
-- [[works/シナプス同調空間横断即時思考伝達装置|シナプス同調空間横断即時思考伝達装置]]
-- [[works/スマダルツォンら魔法使い|スマダルツォンら魔法使い]]
-- [[works/テララ|テララ]]
-- [[works/マグドール魔術|マグドール魔術]]
-- [[works/脳|脳]]

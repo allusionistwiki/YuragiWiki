@@ -1,11 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
-system: "世界観・宇宙論/現代系/魔法少女きゆら系"
-class: "設定資料/世界観・概念設定/共通08"
 title: "魔王14歳Onlineの世界観"
 work: "魔王14歳Onlineの世界観"
 author: "言理の妖精語りて曰く、"
-type: "設定資料"
+type: "設定文"
 run: 20261122T2200_l1works
 link_audit: "P2全件実読判定→機械照合"
 ---
@@ -41,6 +38,6 @@ link_audit: "P2全件実読判定→機械照合"
 > 
 
 
-→ 投稿元: [[full/YJ-T076/p1#post-1|YJ-T076:1]]
+→ 投稿元: [[full/YJ-T076#post-1|YJ-T076:1]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。

@@ -1,11 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
-system: "メタ・創作活動/メタ・コミュニティ/決闘記述"
-class: "物語/汎用記述スレッド 2/共通02"
 title: "決闘記述 無邪気/RAY"
 work: "決闘記述 無邪気/RAY"
 author: "言理の妖精語りて曰く、"
-type: "物語"
+type: "短編・小説"
 chains: 1
 run: 20261122T0533_l1works
 link_audit: "20261122T0533_l1works"

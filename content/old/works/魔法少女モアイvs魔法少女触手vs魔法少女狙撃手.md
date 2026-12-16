@@ -1,11 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
-system: "物語・文学/キュトス世界/魔女と魔槍"
-class: "物語/物語スレッド/共通12"
 title: "魔法少女モアイVS魔法少女触手VS魔法少女狙撃手"
 work: "魔法少女モアイVS魔法少女触手VS魔法少女狙撃手"
 author: "魔法少女モアイVS魔法少女触手VS魔法少女狙撃手"
-type: "物語"
+type: "短編・小説"
 chains: 1
 run: 20261122T0533_l1works
 link_audit: "20261122T0533_l1works"

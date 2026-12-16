@@ -1,13 +1,8 @@
 ---
-tax_run: "20261205T1219_l1rc"
-system: "実世界参照・社会/現代系/社会現象"
-class: "メタ・外界/メタ・外界/共通04"
-world: "現代系"
-subtype: "参加者活動"
 title: "雑誌PBM"
 run: 20261122T2100_l1en
 term: "雑誌PBM"
-type: "メタ・外界"
+type: "作中実体"
 count: 1
 link_audit: "20261122T2100_l1en_deterministic"
 ---
@@ -19,7 +14,7 @@ link_audit: "20261122T2100_l1en_deterministic"
 ### [[units/YJ-T165|YJ-T165]]
 
 作中のゲーム形式またはメディア。シナリオ作成の参考として言及されている。
-> 「雑誌PBMみたくシナリオつくって行動するか…… (12/16 06:58)」 [[full/YJ-T165/p2#post-118|YJ-T165:118]]
+> 「雑誌PBMみたくシナリオつくって行動するか…… (12/16 06:58)」 [[full/YJ-T165|YJ-T165]]
 
 ---
 

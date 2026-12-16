@@ -1,11 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
-system: "物語・文学/キュトス世界/アルスタと刑事"
-class: "物語/企画リレー小説スレッド/g0・ア"
 title: "アルスタと刑事の対話（PANGEON内劇中）"
 work: "アルスタと刑事の対話（PANGEON内劇中）"
 author: "第１回３番（２／４）"
-type: "物語"
+type: "小説"
 run: 20261122T2200_l1worksP3
 link_audit: "P2全件実読判定→機械照合"
 ---
@@ -41,6 +38,6 @@ link_audit: "P2全件実読判定→機械照合"
 > 
 
 
-→ 投稿元: [[full/YJ-T127/p1#post-12|YJ-T127:12]]
+→ 投稿元: [[full/YJ-T127#post-12|YJ-T127:12]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。

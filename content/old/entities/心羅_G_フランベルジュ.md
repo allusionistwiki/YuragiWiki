@@ -1,13 +1,8 @@
 ---
-tax_run: "20261205T1219_l1rc"
-system: "人物/キュトス世界/猫の国の住人"
-class: "人物/人物/外典【女の子だけが使える秘密の魔法 】魔導書"
-world: "メタ・コミュニティ"
-subtype: "登場人物"
 title: "心羅・G・フランベルジュ"
 run: 20261122T2100_l1en
 term: "心羅・G・フランベルジュ"
-type: "人物"
+type: "作中実体"
 count: 1
 link_audit: "20261122T2100_l1en_deterministic"
 ---

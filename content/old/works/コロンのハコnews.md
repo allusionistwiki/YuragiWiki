@@ -1,12 +1,8 @@
 ---
-tax_run: "20261205T1340_l1rcw"
-system: "メタ・創作活動/メタ・コミュニティ/日常の断片"
-class: "メタ・議論/共通90"
-subtype: "運営・告知"
 title: "コロンのハコNEWS"
 work: "コロンのハコNEWS"
 author: "utsm3"
-type: "メタ・議論"
+type: "その他創作"
 chains: 1
 run: 20261122T0533_l1works
 link_audit: "20261122T0533_l1works"

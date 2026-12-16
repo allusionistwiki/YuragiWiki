@@ -1,11 +1,8 @@
 ---
-tax_run: "20261205T1121_l1map"
-system: "物語・文学/キュトス世界/アグメレミル"
-class: "設定資料/文献・記録設定/共通"
 title: "Spin On 各章題"
 work: "Spin On 各章題"
 author: "言理の妖精語りて曰く、"
-type: "設定資料"
+type: "設定文"
 run: 20261122T2200_l1works
 link_audit: "P2全件実読判定→機械照合"
 ---
@@ -38,6 +35,6 @@ link_audit: "P2全件実読判定→機械照合"
 
 > 第五章：Spin On EXISTENCE
 
-→ 投稿元: [[full/YJ-T031/p1#post-89|YJ-T031:89]]
+→ 投稿元: [[full/YJ-T031#post-89|YJ-T031:89]]
 
 ※ 本頁は Lane P（無作為カバレッジ監査→機械候補 1,189→LLM 全件実読判定 creative 1,034）による創作索引の増分。

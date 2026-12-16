@@ -1,13 +1,8 @@
 ---
-tax_run: "20261205T1219_l1rc"
-system: "メタ・創作活動/キュトス世界/ブレイスヴァ"
-class: "メタ・外界/メタ・外界/都市船計画スレ"
-world: "メタ・コミュニティ"
-subtype: "参加者活動"
 title: "EVA GREEN"
 run: 20261122T2100_l1en
 term: "EVA GREEN"
-type: "メタ・外界"
+type: "作中実体"
 count: 1
 link_audit: "20261122T2100_l1en_deterministic"
 ---
@@ -19,7 +14,7 @@ link_audit: "20261122T2100_l1en_deterministic"
 ### [[units/YJ-T173|YJ-T173]]
 
 緑化船の命名候補の一つ。英語表記の案。
-> 「EVA GREEN」 [[full/YJ-T173/p1#post-47|YJ-001:47]]
+> 「EVA GREEN」 [[full/YJ-T173#post-47|YJ-001:47]]
 
 ---
 
