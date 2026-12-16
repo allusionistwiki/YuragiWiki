@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "メタ・創作活動/メタ・コミュニティ/言理の妖精語りて曰く"
+system: "メタ・創作活動/メタ・コミュニティ/再会_再開_Goldtwo"
 class: "韻文/歌曲・歌詞スレ/共通00"
 title: "再会≠再開-Goldtwo-"
 work: "再会≠再開-Goldtwo-"

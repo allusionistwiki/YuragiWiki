@@ -1,6 +1,6 @@
 ---
 tax_run: "20261205T1121_l1map"
-system: "世界観・宇宙論/キュトス世界/世界観設定"
+system: "世界観・宇宙論/キュトス世界/他世界要素"
 class: "設定資料/場所・地域設定/PUNGEON"
 title: "PUNGEON"
 work: "PUNGEON"
