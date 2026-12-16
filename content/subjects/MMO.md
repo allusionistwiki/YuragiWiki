@@ -10,8 +10,10 @@ sources: "allusion_entities/MMO"
 # MMO
 
 ## 定義
-
-作中ゲームのジャンル定義（Massive Multi-player Online）として明示
+作中 2 篇・3 件の逐語引用で確認される対象。
+- 「MMO【魚人大戦】には、二種類の特殊通貨がある」
+- 「「パンゲオン・ザ・ダンジョンってMMOですか？」」
+- 「Massive Multi-player Onlineという意味でMMOだ。」
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）
 

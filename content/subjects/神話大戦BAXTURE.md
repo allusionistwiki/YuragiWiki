@@ -10,8 +10,9 @@ sources: "works/神話大戦BAXTURE"
 # 神話大戦BAXTURE
 
 ## 定義
-
-（作者: (匿名) ／ 類型: 劇中作品 ／ 出典: [YJ-M2706511:139](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/mixi/373088/神話の記述/p0139.md)）
+作中 1 篇・2 件の逐語引用で確認される対象。
+- 「（オッド・カストス『神話大戦BAXTURE』）」
+- 「（『神話大戦BAXTUREカード大辞典』巻頭特集「イラストレーターに聞くお気に入りの１枚」）」
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）
 

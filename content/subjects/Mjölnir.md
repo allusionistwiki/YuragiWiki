@@ -11,8 +11,11 @@ sources: "allusion_entities/Mjölnir allusion_entities/Ukonvasara"
 # Mjölnir
 
 ## 定義
-
-北欧神話における雷神トールが持つ武器（雷槌）として、作中の魔術の喚起源・命名源として明示的に参照されている。
+作中 1 篇・4 件の逐語引用で確認される対象。
+- 「Mjölnirより招く！」
+- 「Mjölnirより喚起せしは【息を飲む猛威（ギニッシャルド）】。」
+- 「―――Ukonvasara」
+- 「Ukonvasaraより喚起せしは【滅ぶべき鉄槌（アイアントゥーレジィ）】。」
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）
 

@@ -10,9 +10,9 @@ sources: "entities/PTS"
 # PTS
 
 ## 定義
-
-* [YJ-T089:146](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/089_物語スレッド/p0146.md): PTS（PsycoTelepathySystem）とは人間の持つ遠感現象を機械的な支援で増強かつ制御したものでこの時代の通信機器の基礎技術でした。 / PTSは遠感現象を増強・制御する通信機器の基礎技術である。
-* [[allusion_entities/アザゼル|アザゼル]]、[[subjects/肉体泥棒アザゼル|肉体泥棒]]、悪魔憐歌
+作中 1 篇・2 件の逐語引用で確認される対象。
+- 「けれども彼女はPTSを使って世界を認識していました。」
+- 「PTS（PsycoTelepathySystem）とは人間の持つ遠感現象を機械的な支援で増強かつ制御したものでこの時代の通信機器の基礎技術でした。」
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）
 

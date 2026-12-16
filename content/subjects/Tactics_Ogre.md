@@ -10,8 +10,8 @@ sources: "allusion_entities/Tactics Ogre"
 # Tactics Ogre
 
 ## 定義
-
-無料ゲームの形式名として実在作品を参照し、作中キャラ登録の手段として提示
+作中 1 篇・1 件の逐語引用で確認される対象。
+- 「Tactics Ogre de Endless Battle」
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）
 

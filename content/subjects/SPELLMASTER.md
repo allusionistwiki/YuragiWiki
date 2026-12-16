@@ -10,8 +10,8 @@ sources: "allusion_entities/SPELLMASTER"
 # SPELLMASTER
 
 ## 定義
-
-トレカゲーム風PBeM制作のきっかけとなった既存ゲームサイトとして言及
+作中 1 篇・1 件の逐語引用で確認される対象。
+- 「トレカゲーム風PBeM作ろうと思ったのは昨日の晩にチャットでSPELLMASTER@wikiの存在を知ったのがきっかけです」
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）
 

@@ -10,8 +10,8 @@ sources: "allusion_entities/Future is Wild"
 # FutureisWild
 
 ## 定義
-
-URL付きで実在の未来生物予測番組（作品）を参照し、創作のインスピレーション源として提示
+作中 1 篇・1 件の逐語引用で確認される対象。
+- 「http://www.futureiswild.jp/characters.html」
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）
 

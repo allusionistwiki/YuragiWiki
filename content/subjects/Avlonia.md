@@ -10,8 +10,8 @@ sources: "allusion_entities/Avlonia"
 # Avlonia
 
 ## 定義
-
-実在のMMORPG『Final Fantasy XI』の大陸名を、作中の地名命名に対する批判的比喩として使用
+作中 1 篇・1 件の逐語引用で確認される対象。
+- 「ご丁寧にAvloniaなんて名前つけやがって」
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）
 

@@ -10,8 +10,8 @@ sources: "allusion_entities/Mary Sue"
 # Mary Sue
 
 ## 定義
-
-実在のネット用語・概念のアナグラムとして作中名を解説
+作中 1 篇・1 件の逐語引用で確認される対象。
+- 「rusymareでMary Sueのアナグラム」
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）
 

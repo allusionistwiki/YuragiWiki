@@ -11,12 +11,8 @@ sources: "allusion_entities/Nothung entities/Nothung works/再会_再開_goldtwo
 # Nothung
 
 ## 定義
-
-（作者: 言理の妖精語りて曰く、 ／ 類型: 詩 ／ 収録群: 1）
-【再会≠再開-Gold two-】
-神の家に三振りの剣
-第一は剣は、英雄の刃(Gramr)
-第二は剣は、再生の刃(Nothung)
+作中 1 篇・1 件の逐語引用で確認される対象。
+- 「第二は剣は、再生の刃(Nothung)」
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）
 

@@ -10,9 +10,8 @@ sources: "allusion_entities/Gramr entities/Gramr"
 # Gramr
 
 ## 定義
-
-神の家に三振りの剣のうち第一の「英雄の刃」。再会される名剣。
-実世界参照面に同一名の独立記事: [[allusion_entities/Gramr|Gramr]]（作中作面と実世界参照面の住み分け）
+作中 1 篇・1 件の逐語引用で確認される対象。
+- 「第一は剣は、英雄の刃(Gramr)」
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）
 

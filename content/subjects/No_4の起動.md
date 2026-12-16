@@ -11,8 +11,8 @@ sources: "entities/No.4 works/No.4の起動"
 # No.4の起動
 
 ## 定義
-
-（作者: 言理の妖精語りて曰く、 ／ 類型: 小説 ／ 出典: [YJ-T005:82](https://github.com/allusionistwiki/YuragiWiki/blob/main/raw/bbs/jbbs/movie-7039/005_汎用記述スレッド３/p0027-0232.md)）
+作中 1 篇・1 件の逐語引用で確認される対象。
+- 「秘める神話を体現するように、No.4が起動した。」
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）
 

@@ -11,12 +11,9 @@ sources: "allusion_entities/UMA allusion_entities/Unindentified Mythological Ano
 # uma
 
 ## 定義
-
-（作者: 言理の妖精語りて曰く、 ／ 類型: 設定文 ／ 収録群: 1）
-Unindentified Mythological Anormaly
-未確認神話性異常
-何らかの異常な現象が、神話の記述に一致しているとおもわれる時に分類される。
-あまりに現実からかけ離れた現象一般に対してつけられ、
+作中 2 篇・2 件の逐語引用で確認される対象。
+- 「Unindentified Mythological Anormaly」
+- 「ちなみにヌアランダーラとナルマミンガの呼称は、旧地球で語られた未確定生物（猫の国でいうUMA）からとられている。」
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）
 

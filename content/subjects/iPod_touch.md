@@ -10,8 +10,8 @@ sources: "allusion_entities/iPod touch"
 # iPod touch
 
 ## 定義
-
-時代追従のための買い替え対象として実在製品を参照
+作中 1 篇・1 件の逐語引用で確認される対象。
+- 「今年の冬にipod touchに変える」
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）
 
