@@ -12,7 +12,6 @@ sources: "allusion_entities/Packaged works/packaged"
 ## 定義
 作中 1 篇・2 件の逐語引用で確認される対象。
 - 「初音ミクだと「Packaged」というオリジナル曲ばっかり聴いてます。」
-- 「ぱ、ぱっけーじど、ですぅ…。」
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）
 

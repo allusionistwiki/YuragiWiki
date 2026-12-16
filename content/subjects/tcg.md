@@ -11,7 +11,7 @@ sources: "allusion_entities/TCG allusion_entities/Trading Card Game (TCG) entiti
 # TCG
 
 ## 定義
-作中 18 篇・32 件の逐語引用で確認される対象。
+作中 18 篇・32 件の逐語引用で収集した対象。
 - 「TCG効果？」
 - 「TCG二回戦結果」
 - 「ゲームの略称です。」

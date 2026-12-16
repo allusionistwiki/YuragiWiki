@@ -11,7 +11,7 @@ sources: "allusion_entities/Sugawara no Michizane allusion_entities/Takemikazuch
 # Thor
 
 ## 定義
-作中 3 篇・6 件の逐語引用で確認される対象。
+作中 3 篇・6 件の逐語引用で収集した対象。
 - 「タケミカヅチ」
 - 「北欧神話で、トール。」
 - 「《蒸気の槍》とは最高に相性が悪かったらしくてな。」

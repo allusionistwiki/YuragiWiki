@@ -11,7 +11,7 @@ sources: "allusion_entities/Mistletoe allusion_entities/Mjolnir"
 # Mistletoe
 
 ## 定義
-作中 3 篇・4 件の逐語引用で確認される対象。
+作中 3 篇・4 件の逐語引用で収集した対象。
 - 「ミョルニルだっけ」
 - 「トリックスターたる神が持つ、神話におけるヤドリギの槍」
 - 「Mjolnirより招く！汝が名は【剣】！ 我が名、我が意に従いて示せ、雷の威！！」

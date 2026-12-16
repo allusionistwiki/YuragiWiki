@@ -11,7 +11,7 @@ sources: "allusion_entities/蟹 allusion_entities/蟹座 (Cancer) entities/蟹"
 # 蟹座 (Cancer)
 
 ## 定義
-作中 2 篇・2 件の逐語引用で確認される対象。
+作中 2 篇・2 件の逐語引用で収集した対象。
 - 「「存在」「不在」「蟹」のことです。」
 - 「キャンサーってのは、巨大なカニのことだ。」
 

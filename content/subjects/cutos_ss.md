@@ -11,7 +11,7 @@ sources: "works/cutos_ss"
 # cutos_ss
 
 ## 定義
-作中 1 篇・1 件の逐語引用で確認される対象。
+作中 1 篇・1 件の逐語引用で収集した対象。
 - 「当初は三者以上の同時接続は不可能だったが、後継機のCUTOS ss（Contemporal Unificative Thinking Over Synapses synchronized sphere）では、SSSへのアクセスが標準装備され、億単位の人間が同時に情報をやりとりできるようになった。」
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）

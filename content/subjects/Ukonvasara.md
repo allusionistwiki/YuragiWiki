@@ -14,8 +14,6 @@ sources: "allusion_entities/Mjölnir allusion_entities/Ukonvasara"
 作中 1 篇・4 件の逐語引用で確認される対象。
 - 「―――Ukonvasara」
 - 「Ukonvasaraより喚起せしは【滅ぶべき鉄槌（アイアントゥーレジィ）】。」
-- 「Mjölnirより招く！」
-- 「Mjölnirより喚起せしは【息を飲む猛威（ギニッシャルド）】。」
 
 ## 登場の流れ（原文引用・逐語＋投稿アンカー）
 
